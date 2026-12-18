@@ -4,6 +4,10 @@
 
 # Transliterator polyfill
 
+> [!WARNING]
+> **Experimental.** This package is an experiment. Its API, the transliterator IDs it accepts and its output can
+> still change between `0.x` releases; pin an exact version if you try it.
+
 A **limited** polyfill for PHP's `transliterator_transliterate()` and `Transliterator` (ext-intl) for PHP >= 7.1,
 backed by [voku/portable-ascii](https://github.com/voku/portable-ascii).
 
