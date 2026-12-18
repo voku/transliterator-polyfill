@@ -22,10 +22,10 @@ $acceptNewFailures = \in_array('--accept-new-failures', \array_slice($argv, 1), 
 $newFailures = [];
 
 /**
- * Writes the whole file or nothing: a temporary file next to it, then a rename.
+ * Writes the whole file or nothing: a temporary file next to it (per process), then a rename.
  */
 $write = static function (string $file, string $contents): void {
-    $temporary = $file . '.tmp';
+    $temporary = $file . '.' . \getmypid() . '.tmp';
     if (\file_put_contents($temporary, $contents) !== \strlen($contents) || !\rename($temporary, $file)) {
         @\unlink($temporary);
         \fwrite(\STDERR, "could not write $file\n");

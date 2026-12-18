@@ -34,8 +34,12 @@ Needs ext-intl and a CLDR checkout (only `common/testData/transforms` is used):
 git clone --depth 1 --filter=blob:none --sparse https://github.com/unicode-org/cldr.git /tmp/cldr
 git -C /tmp/cldr sparse-checkout set common/testData/transforms
 php tests/tools/import-cldr-fixtures.php /tmp/cldr
-php tests/tools/update-conformance-baseline.php
+php tests/tools/update-conformance-baseline.php --accept-new-failures
 ```
+
+New word lists can move or add failing lines, so the updater needs `--accept-new-failures` here; without it, it
+refuses to add a line that did not fail before. The flag applies to both baselines (this one and
+[../icu-testsuite](../icu-testsuite/README.md)): review both diffs before committing them.
 
 With ext-intl, `IcuConformanceTest` also checks the fixtures against the installed ICU when its major version is
 the one the fixtures were made with.
