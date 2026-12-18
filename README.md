@@ -5,16 +5,21 @@
 # Transliterator polyfill
 
 > [!WARNING]
-> **Experimental.** This package is an experiment. Its API, the transliterator IDs it accepts and its output can
-> still change between `0.x` releases; pin an exact version if you try it.
+> **Experimental.** This package is an experiment. Its API and its output can still change between `0.x` releases;
+> pin an exact version if you try it.
 
-A **limited** polyfill for PHP's `transliterator_transliterate()` and `Transliterator` (ext-intl) for PHP >= 7.1,
-backed by [voku/portable-ascii](https://github.com/voku/portable-ascii).
+A polyfill for PHP's `transliterator_transliterate()` and `Transliterator` (ext-intl) for PHP >= 7.1: ICU's
+transliteration engine ported to plain PHP, with the transliterator rules of ICU 74.2 and Unicode 15.1 data.
 
-It supports the transliterator IDs that are commonly used to turn text into ASCII, such as
-`Any-Latin; Latin-ASCII` or `NFD; [:Nonspacing Mark:] Remove; NFC`, and nothing else. It is **not** an ICU
-implementation: it does not parse ICU rules, and its output can differ from ICU's (see
-[Differences from ext-intl](#differences-from-ext-intl)).
+- every ID `Transliterator::listIDs()` lists in ext-intl (ICU 74), their inverses (`createInverse()`,
+  `Transliterator::REVERSE`) and compound IDs with filters, like `[:Greek:] Greek-Latin/UNGEGN; Lower` or
+  `NFD; [:Nonspacing Mark:] Remove; NFC`
+- `Any-Latin` and the other `Any-<script>` IDs, which pick a transliterator per script run, and IDs with a locale,
+  like `ru-Latin` or `Grek-sr_Latn/BGN`, found through ICU's locale fallback
+- `Transliterator::createFromRules()` with ICU's rule syntax: variables, sets, contexts, segments, quantifiers,
+  cursor placement, `&Function()` calls, `::ID` blocks and both directions
+- ext-intl's error behaviour: `null` / `false` with ICU's error code and message (including parse errors with
+  offset and context), and the same warnings, `ValueError`s and `TypeError`s
 
 The classes live in the `Voku\Transliterator` namespace. The package does **not** define the global
 `transliterator_transliterate()` function or `\Transliterator` class, so it never changes what code that relies on
@@ -35,75 +40,120 @@ use Voku\Transliterator\TransliteratorPolyfill;
 TransliteratorPolyfill::transliterate('Any-Latin; Latin-ASCII', 'Ελληνικά, Привет, Ærøskøbing');
 // 'Ellenika, Privet, AEroskobing'
 
-TransliteratorPolyfill::transliterate('NFD; [:Nonspacing Mark:] Remove; NFC', 'Crème brûlée');
-// 'Creme brulee'
+TransliteratorPolyfill::transliterate('Any-Latin', '日本語 한국어 Ελληνικά');
+// 'rì běn yǔ hangug-eo Ellēniká'
 
 TransliteratorPolyfill::transliterate('de-ASCII', 'Größe Ärger');
 // 'Groesse Aerger'
 
-$transliterator = Transliterator::create('Russian-Latin/BGN; Any-Lower');
-$transliterator->transliterate('Москва');
-// 'moskva'
+$transliterator = Transliterator::create('Katakana-Latin');
+$transliterator->transliterate('オーシャンビュー');                  // 'ōshanbyū'
+$transliterator->createInverse()->transliterate('ōshanbyū');    // 'オーシャンビュー'
+
+Transliterator::createFromRules('::Lower; ([aeiou]) > &Any-Upper($1);')->transliterate('Hello World');
+// 'hEllO wOrld'
 ```
+
+`TransliteratorPolyfill::transliterate()` is `transliterator_transliterate()`; `TransliteratorPolyfill::getErrorCode()`
+and `getErrorMessage()` are `intl_get_error_code()` and `intl_get_error_message()`. `Transliterator` has the methods
+and the `$id` property of `\Transliterator`. Every result above is what ext-intl returns.
 
 To use ext-intl where it is installed and the polyfill only where it is not:
 
 ```php
-$ascii = \function_exists('transliterator_transliterate')
+$result = \function_exists('transliterator_transliterate')
     ? \transliterator_transliterate($id, $string)
     : TransliteratorPolyfill::transliterate($id, $string);
 ```
 
-## Supported transliterator IDs
+### Errors
 
-An ID is a `;`-separated list of steps, applied in order. Step names are case-insensitive.
+As in ext-intl (PHP 8.3):
 
-| Step | What it does |
-| --- | --- |
-| `Any-Latin`, `Latin-ASCII`, `Any-ASCII` | all three transliterate to ASCII with `ASCII::to_transliterate()` |
-| `NFC`, `NFD`, `NFKC`, `NFKD` | Unicode normalization with `\Normalizer` (ext-intl, else `symfony/polyfill-intl-normalizer`) |
-| `[:Nonspacing Mark:] Remove` | removes combining marks (`\p{Mn}`) |
-| `Any-Upper`, `Any-Lower` | `mb_strtoupper()` / `mb_strtolower()`; without ext-mbstring only ASCII letters change |
-| `<language>-ASCII`, `<language>-Latin`, `<language>-Latin/BGN` | the language-specific rules of `ASCII::to_ascii()` |
+- `Transliterator::create()`, `createFromRules()` and `createInverse()` return `null` without a warning;
+  `TransliteratorPolyfill::getErrorMessage()` says why, e.g.
+  `transliterator_create: unable to open ICU transliterator with id "Latin-Klingon": U_INVALID_ID` or
+  `transliterator_create_from_rules: unable to create ICU transliterator from rules (parse error at offset 0, before or at "ffff"): U_MISSING_OPERATOR`
+- `TransliteratorPolyfill::transliterate()` with an ID that cannot be created triggers a warning
+  (`Could not create transliterator with ID "…" (…)`) and returns `false`
+- invalid UTF-8 and a `$start` / `$end` past the end of the string return `false` with an error message, without a
+  warning; a negative `$start`, an `$end` below `-1` or a `$start` after `$end` throw `\ValueError` on PHP 8 (on
+  PHP 7 they return `false` with `U_ILLEGAL_ARGUMENT_ERROR`, as ext-intl did)
+- `$start` and `$end` count UTF-16 code units, as in ext-intl
+- a scalar or an object with `__toString()` as the transliterator is cast to an ID; anything else is a `\TypeError`
 
-Languages: `Amharic`, `Arabic`, `Armenian`, `Azerbaijani`, `Belarusian`, `Bengali`, `Bulgarian`, `Georgian`,
-`Greek`, `Han`, `Kazakh`, `Kirghiz`, `Korean`, `Macedonian`, `Mongolian`, `Oriya`, `Pashto`, `Persian`, `Russian`,
-`Serbian`, `Thai`, `Turkmen`, `Ukrainian`, `Uzbek`, and `de`, `de_at`, `de_ch` (`de` expands `ä` to `ae`,
-`de_at` / `de_ch` do not).
+## Requirements
 
-Any other step, for example `Latin; Title` or `Katakana-Hiragana`, is rejected.
+- PHP >= 7.1 and `symfony/polyfill-intl-normalizer` (installed with the package), for `NFC`, `NFD`, `NFKC`, `NFKD`
+- optional: **ext-intl**, for the word breaks ICU inserts in Thai, Lao, Khmer and Burmese text (`Thai-Latin`,
+  `Any-Latin`, `Any-BreakInternal`), which come from ICU's dictionaries; without ext-intl those words are not
+  broken. ext-intl's `Normalizer` is also faster.
+- optional: **ext-mbstring**, which makes converting the text to and from code points faster
 
 ## Differences from ext-intl
 
-- **Output:** the transliteration comes from portable-ascii's tables, not from ICU, so some results differ, e.g.
-  `Greek-Latin` gives `Athina` for `Αθήνα` where ICU gives `Athḗna`.
-- **No ICU rules:** IDs with rule syntax (`<`, `>`), `Transliterator::createFromRules()`,
-  `createInverse()` and `Transliterator::REVERSE` are not supported and trigger `E_USER_WARNING`:
-  `TransliteratorPolyfill::transliterate()` then returns `false`, the factory methods (`create()`,
-  `createFromRules()`, `createInverse()`) return `null`.
-- **Errors:** an unsupported or empty ID, invalid UTF-8 or an object other than this package's `Transliterator`
-  triggers `E_USER_WARNING`; `transliterate()` then returns `false` and `Transliterator::create()` returns `null`.
-- **Offsets:** `$start` and `$end` count Unicode code points, not UTF-16 code units as in ICU. A negative `$start`,
-  an `$end` below `-1` or a `$start` after `$end` throw `\ValueError` on PHP 8 and trigger `E_USER_WARNING` and
-  return `false` on PHP 7. A `$start` past the end of the string returns the string unchanged.
-- **Extensions:** `Any-Upper` / `Any-Lower` need ext-mbstring for
-  non-ASCII letters (see the table above).
+- Warnings are `E_USER_WARNING`, not `E_WARNING`.
+- Error messages follow PHP 8.3; newer PHP versions prefix them with the method (`Transliterator::create(): …`), and
+  PHP 8.6+ can throw `IntlException`, which the polyfill does not. The `ValueError` messages number the arguments
+  as PHP 8.4+ does (PHP 8.3 says `Argument #2 ($string)` where it means `$start`).
+- No `Transliterator::toRules()` (a PHP 8.7 API); `Transliterator` is `final`.
+- `listIDs()` gives the same IDs as ICU 74, in another order (ICU's comes from a hash table).
+- A `$start` or `$end` inside a surrogate pair: ICU reads the whole code point at either half in most
+  transliterators, the polyfill splits the pair, so the result can differ.
+- A rule text with several errors: ICU reports the first error it meets on its way through the rule, which can be
+  another error than the polyfill reports (`(+a) > b;` is `U_ILLEGAL_CHARACTER` in ICU, `U_MISPLACED_QUANTIFIER`
+  here).
+- ICU 74 crashes on `x > &Any-Upper($1); (ab) > &Any-Upper($1);`; the polyfill returns `null` with
+  `U_INTERNAL_TRANSLITERATOR_ERROR`.
+
+## Performance
+
+The polyfill caches transliterators by ID; `transliterator_transliterate()` with an ID string does not, so there
+the polyfill is faster than ext-intl (about 230 µs per call there for `Any-Latin; Latin-ASCII`). With a
+`Transliterator` object ext-intl is about 2 to 4 times faster. Per call on PHP 8.3, with ext-intl and ext-mbstring
+installed:
+
+| ID | text | µs |
+| --- | --- | ---: |
+| `Any-Latin; Latin-ASCII` | `Hello World` | 8 |
+| `Any-Latin; Latin-ASCII` | `Un été brûlant sur la côte, Größe Ärger` | 42 |
+| `Any-Latin; Latin-ASCII` | `Привет, как дела? Москва` | 50 |
+| `Any-Latin; Latin-ASCII` | `Ελληνικά Αθήνα` | 75 |
+| `NFD; [:Nonspacing Mark:] Remove; NFC` | `Crème brûlée à la française` | 17 |
+| `Latin-ASCII` | `déjà vu résumé naïve` | 26 |
+
+If ASCII is all you need, [voku/portable-ascii](https://github.com/voku/portable-ascii)'s tables are 3 to 25 times
+faster, with output that is not always ICU's.
 
 ## Tests
 
 ```bash
 composer install
-vendor/bin/phpunit                                  # PHPUnit 10 / 11
+vendor/bin/phpunit                                     # PHPUnit 10 / 11
 vendor/bin/phpunit --configuration phpunit-legacy.xml  # PHPUnit 7.5 - 9
 ```
 
-The CI runs the tests on PHP 7.2 - 8.5, with and without ext-intl and ext-mbstring, checks the PHP 7.1 floor and
-runs PHPStan (level 8).
+- `TransliteratorPolyfillUpstreamCompatibilityTest`: PHP's own `ext/intl` transliterator tests (PHPT), ported
+- `ExtIntlFixturesTest`: ext-intl's recorded output ([tests/fixtures/ext-intl](tests/fixtures/ext-intl)) for every
+  listed ID and its inverse on 13 sample texts in many scripts, 71 rule texts with their parse errors, 1,000 IDs
+  with a locale, character names and FCD / FCC; `tests/tools/generate-ext-intl-fixtures.php` records them again
+- `IcuTestSuiteTest`: the 915 test vectors of ICU4C's own transliterator tests
+  ([tests/fixtures/icu-testsuite](tests/fixtures/icu-testsuite/README.md))
+- `IcuConformanceTest`: about 28,000 words from Unicode CLDR's transform test data
+  ([tests/fixtures/icu-conformance](tests/fixtures/icu-conformance/README.md))
 
-`IcuConformanceTest` compares the polyfill with ICU on about 28,000 words from Unicode CLDR's transform test data;
-[tests/fixtures/icu-conformance/README.md](tests/fixtures/icu-conformance/README.md) shows how far each ID is
-from ICU's output and how to work on it. `IcuTestSuiteTest` runs the 915 test vectors of ICU4C's own transliterator
-tests ([tests/fixtures/icu-testsuite](tests/fixtures/icu-testsuite/README.md)), including rule-based transliterators.
+The fixtures were checked with ext-intl and ICU 74.2; where ICU 74 is installed the tests check them against it
+again. The polyfill passes all of them, with and without ext-intl (without it, apart from the dictionary word
+breaks). The CI runs the tests on PHP 7.2 - 8.5, with and without ext-intl and ext-mbstring, checks the PHP 7.1
+floor and runs PHPStan (level 8).
+
+## How it works
+
+`src/Icu` ports ICU4C's transliteration code: the ID parser and registry (`transreg.cpp`, `tridpars.cpp`), the
+rule parser (`rbt_pars.cpp`), the rule-based transliterator (`rbt*.cpp`, `strmatch.cpp`, `quant.cpp`,
+`funcrepl.cpp`), `UnicodeSet` patterns, and the compound, `Any-<script>`, case, normalization, name, escape and
+break transliterators. `resources/` holds ICU 74.2's transliterator rules and the Unicode data they need,
+generated by `build/generate-translit-data.php` and `build/generate-unicode-data.php` from ICU's sources.
 
 ## History
 
@@ -113,8 +163,10 @@ extracted in [#132](https://github.com/voku/portable-ascii/pull/132),
 [#158](https://github.com/voku/portable-ascii/issues/158), [#162](https://github.com/voku/portable-ascii/issues/162)
 and [#167](https://github.com/voku/portable-ascii/pull/167); the
 [extraction contract](docs/history/extraction-contract.md) and the
-[experiment report](docs/history/extraction-experiment.md) are kept in `docs/history/`.
+[experiment report](docs/history/extraction-experiment.md) are kept in `docs/history/`. Version 0.1.0 was a limited
+polyfill on portable-ascii's tables; the ICU engine replaced it.
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). `src/Icu` is a port of ICU4C and `resources/` holds data from ICU 74.2; both are
+under the Unicode License v3, see [LICENSE-ICU](LICENSE-ICU).
