@@ -1,0 +1,1 @@
+::NFD();[:Soft_Dotted:] [^[:ccc=Not_Reordered:][:ccc=Above:]]* { ̇ → ;::Any-Upper();::NFC();

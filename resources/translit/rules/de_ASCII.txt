@@ -1,0 +1,1 @@
+$AE = [Ä {A ̈}];$OE = [Ö {O ̈}];$UE = [Ü {U ̈}];[ä {a ̈}] → ae;[ö {o ̈}] → oe;[ü {u ̈}] → ue;{$AE} [:Lowercase:] → Ae;{$OE} [:Lowercase:] → Oe;{$UE} [:Lowercase:] → Ue;$AE → AE;$OE → OE;$UE → UE;::Any-ASCII;

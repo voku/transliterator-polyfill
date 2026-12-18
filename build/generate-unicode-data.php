@@ -214,9 +214,97 @@ foreach ($aliases['values'] as &$values) {
 unset($values);
 export('aliases.php', 'property and value aliases (loose names: lower case without spaces, "_" and "-")', $aliases);
 
+// Full case mappings of single code points in the root locale, as ICU's Any-Lower/Any-Upper/Any-Title apply them
+// (the context-dependent final sigma is handled in code).
+$caseMaps = ['lower' => [], 'upper' => [], 'title' => []];
+$lower = \Transliterator::create('Any-Lower');
+$upper = \Transliterator::create('Any-Upper');
+$title = \Transliterator::create('Any-Title');
+for ($cp = 0; $cp <= 0x10FFFF; ++$cp) {
+    if (!\IntlChar::hasBinaryProperty($cp, \IntlChar::PROPERTY_CHANGES_WHEN_CASEMAPPED)) {
+        continue;
+    }
+    $char = \IntlChar::chr($cp);
+    foreach (['lower' => $lower, 'upper' => $upper, 'title' => $title] as $kind => $t) {
+        $mapped = $t->transliterate($char);
+        if ($mapped !== $char) {
+            $caseMaps[$kind][$cp] = $mapped;
+        }
+    }
+}
+export('case.php', 'full case mappings in the root locale: lower/upper/title => code point => string', $caseMaps);
+
+// FCD16 values for Any-FCD / Any-FCC: lead and trail combining class of each code point's canonical decomposition,
+// as (lccc << 8) | tccc, for the code points where they are not both 0.
+$fcd = [];
+for ($cp = 0; $cp <= 0x10FFFF; ++$cp) {
+    if ($cp >= 0xD800 && $cp <= 0xDFFF) {
+        continue;
+    }
+    $nfd = (string) \Normalizer::normalize(\IntlChar::chr($cp), \Normalizer::FORM_D);
+    $cps = \preg_split('//u', $nfd, -1, \PREG_SPLIT_NO_EMPTY) ?: [];
+    if ($cps === []) {
+        continue;
+    }
+    $value = (\IntlChar::getCombiningClass(\IntlChar::ord($cps[0])) << 8) | \IntlChar::getCombiningClass(\IntlChar::ord(\end($cps)));
+    if ($value !== 0) {
+        $fcd[$cp] = $value;
+    }
+}
+export('fcd.php', 'FCD16 values: code point => (lead combining class << 8) | trail combining class', $fcd);
+
+// Character names for Any-Name / Name-Any, as u_charName(U_EXTENDED_CHAR_NAME) gives them. Names of the form
+// "<PREFIX>-<hex code point>" become ranges, Hangul syllables and "<category-hex>" names are computed in code.
+// Lines: "%<prefix> <start hex> <end hex>" for the ranges, "!max <length>" for the longest name (ICU's
+// uprv_getMaxCharNameLength()), then for each name in code point order: the distance to the previous code point
+// in base 36 (empty for 1), one letter A-Z for the length of the prefix shared with the previous name, the rest.
+$names = '';
+$ranges = [];
+$maxLength = 0;
+$previous = '';
+$previousCp = -1;
+for ($cp = 0; $cp <= 0x10FFFF; ++$cp) {
+    foreach ([\IntlChar::UNICODE_CHAR_NAME, \IntlChar::CHAR_NAME_ALIAS] as $choice) {
+        $maxLength = \max($maxLength, \strlen((string) \IntlChar::charName($cp, $choice)));
+    }
+    $name = (string) \IntlChar::charName($cp, \IntlChar::UNICODE_CHAR_NAME);
+    if ($name === '' || ($cp >= 0xAC00 && $cp <= 0xD7A3)) {
+        continue;
+    }
+    $hex = \sprintf('%04X', $cp);
+    if (\substr($name, -\strlen($hex) - 1) === '-' . $hex) {
+        $prefix = \substr($name, 0, -\strlen($hex) - 1);
+        $last = \count($ranges) - 1;
+        if ($last >= 0 && $ranges[$last][0] === $prefix && $ranges[$last][2] === $cp - 1) {
+            $ranges[$last][2] = $cp;
+        } else {
+            $ranges[] = [$prefix, $cp, $cp];
+        }
+        continue;
+    }
+    $shared = 0;
+    $max = \min(\strlen($previous), \strlen($name), 25);
+    while ($shared < $max && $previous[$shared] === $name[$shared]) {
+        ++$shared;
+    }
+    $names .= ($cp - $previousCp === 1 ? '' : \base_convert((string) ($cp - $previousCp), 10, 36))
+        . \chr(0x41 + $shared) . \substr($name, $shared) . "\n";
+    $previous = $name;
+    $previousCp = $cp;
+}
+$header = '';
+foreach ($ranges as [$prefix, $start, $end]) {
+    if ($start === $end) {
+        \fwrite(\STDERR, "lone hex name $prefix-$start\n");
+        exit(1);
+    }
+    $header .= \sprintf("%%%s %X %X\n", $prefix, $start, $end);
+}
+\file_put_contents($target . '/names.txt', $header . '!max ' . $maxLength . "\n" . $names);
+
 \file_put_contents($target . '/VERSION', 'ICU ' . \INTL_ICU_VERSION . ', Unicode ' . \implode('.', \array_slice(\IntlChar::getUnicodeVersion(), 0, 3)) . "\n");
 
 echo 'ICU ', \INTL_ICU_VERSION, "\n";
-foreach (\glob($target . '/*.php') ?: [] as $file) {
+foreach (\array_merge(\glob($target . '/*.php') ?: [], [$target . '/names.txt']) as $file) {
     \printf("%-14s %6.0f KB\n", \basename($file), \filesize($file) / 1024);
 }

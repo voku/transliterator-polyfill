@@ -12,7 +12,7 @@ namespace Voku\Transliterator\Icu;
  *
  * @internal
  */
-final class UnicodeSet
+final class UnicodeSet implements Matcher
 {
     /**
      * U+FFFF stands for "end of text" in a set ([z$] in a rule matches "z" or the end of the text).
@@ -33,6 +33,16 @@ final class UnicodeSet
      * @var array<int, bool>
      */
     private $cache = [];
+
+    /** @var list<list<int>>|null */
+    private $stringCodePoints;
+
+    /**
+     * The pattern this set was parsed from, for toPattern().
+     *
+     * @var string|null
+     */
+    public $pattern;
 
     /**
      * @param list<int>    $ranges
@@ -73,8 +83,9 @@ final class UnicodeSet
     {
         $c = $chars[$pos] ?? '';
 
-        return $c === '['
-            || ($c === '\\' && (($chars[$pos + 1] ?? '') === 'p' || ($chars[$pos + 1] ?? '') === 'P'));
+        // UnicodeSet::resemblesPattern(): "[" needs a character after it, "[:" and "\\p" four
+        return ($c === '[' && isset($chars[$pos + 1]))
+            || ($c === '\\' && isset($chars[$pos + 4]) && ($chars[$pos + 1] === 'p' || $chars[$pos + 1] === 'P'));
     }
 
     /**
@@ -84,6 +95,52 @@ final class UnicodeSet
      * @param callable(string): (UnicodeSet|string|null)|null $variables
      */
     public static function parse(array $chars, int &$pos, ?callable $variables = null): self
+    {
+        $start = $pos;
+        $set = self::doParse($chars, $pos, $variables);
+        $set->pattern = self::rebuildPattern(\array_slice($chars, $start, $pos - $start));
+
+        return $set;
+    }
+
+    /**
+     * Approximates the pattern ICU rebuilds while parsing: the source without white space, except inside
+     * property expressions.
+     *
+     * @param list<string> $chars
+     */
+    private static function rebuildPattern(array $chars): string
+    {
+        $out = '';
+        $inProperty = false;
+        $count = \count($chars);
+        for ($i = 0; $i < $count; ++$i) {
+            $c = $chars[$i];
+            if ($c === '\\' && $i + 1 < $count) {
+                $out .= $c . $chars[++$i];
+                if (!$inProperty && ($chars[$i] === 'p' || $chars[$i] === 'P' || $chars[$i] === 'N')) {
+                    $inProperty = true;
+                }
+                continue;
+            }
+            if (!$inProperty && $c === '[' && ($chars[$i + 1] ?? '') === ':') {
+                $inProperty = true;
+            } elseif ($inProperty && ($c === '}' || ($c === ']' && \substr($out, -1) === ':'))) {
+                $inProperty = false;
+            } elseif (!$inProperty && Pattern::isWhitespace($c)) {
+                continue;
+            }
+            $out .= $c;
+        }
+
+        return $out;
+    }
+
+    /**
+     * @param list<string>                                    $chars
+     * @param callable(string): (UnicodeSet|string|null)|null $variables
+     */
+    private static function doParse(array $chars, int &$pos, ?callable $variables = null): self
     {
         $c = $chars[$pos] ?? '';
         if ($c === '\\' || ($c === '[' && ($chars[$pos + 1] ?? '') === ':')) {
@@ -256,6 +313,83 @@ final class UnicodeSet
     }
 
     /**
+     * Matches one code point of the set, or the longest of its strings; at the end of the text ($offset === $limit) a
+     * set with U+FFFF ("$") matches without moving.
+     */
+    public function matches(Text $text, int &$offset, int $limit): bool
+    {
+        if ($offset === $limit) {
+            return $this->contains(self::ETHER);
+        }
+        $forward = $offset < $limit;
+        if ($this->strings !== []) {
+            if ($this->stringCodePoints === null) {
+                $this->stringCodePoints = [];
+                foreach ($this->strings as $string) {
+                    $this->stringCodePoints[] = Utf8::codePoints($string);
+                }
+            }
+            // longest first
+            foreach ($this->stringCodePoints as $trial) {
+                $n = \count($trial);
+                if ($forward) {
+                    if ($limit - $offset < $n) {
+                        continue;
+                    }
+                    for ($i = 0; $i < $n; ++$i) {
+                        if ($text->cp[$offset + $i] !== $trial[$i]) {
+                            continue 2;
+                        }
+                    }
+                    $offset += $n;
+                } else {
+                    if ($offset - $limit < $n) {
+                        continue;
+                    }
+                    for ($i = 0; $i < $n; ++$i) {
+                        if ($text->cp[$offset - $i] !== $trial[$n - 1 - $i]) {
+                            continue 2;
+                        }
+                    }
+                    $offset -= $n;
+                }
+
+                return true;
+            }
+        }
+        if ($this->contains($text->cp[$offset])) {
+            $offset += $forward ? 1 : -1;
+
+            return true;
+        }
+
+        return false;
+    }
+
+    public function matchesIndexValue(int $v): bool
+    {
+        $ranges = $this->ranges;
+        for ($i = 0, $n = \count($ranges); $i < $n; $i += 2) {
+            $low = $ranges[$i];
+            $high = $ranges[$i + 1];
+            if (($low & ~0xFF) === ($high & ~0xFF)) {
+                if (($low & 0xFF) <= $v && $v <= ($high & 0xFF)) {
+                    return true;
+                }
+            } elseif (($low & 0xFF) <= $v || $v <= ($high & 0xFF)) {
+                return true;
+            }
+        }
+        foreach ($this->strings as $string) {
+            if ((Utf8::ord($string) & 0xFF) === $v) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    /**
      * @return list<int>
      */
     public function ranges(): array
@@ -341,5 +475,83 @@ final class UnicodeSet
         }
 
         return Utf8::ord($chars[$pos++]);
+    }
+
+    /**
+     * UnicodeSet::toPattern(): the parsed pattern, or one generated from the ranges.
+     */
+    public function toPattern(bool $escapeUnprintable = false): string
+    {
+        if ($this->pattern !== null) {
+            $out = '';
+            $backslashes = 0;
+            foreach (Utf8::codePoints($this->pattern) as $c) {
+                if ($escapeUnprintable ? RuleWriter::isUnprintable($c) : self::shouldAlwaysBeEscaped($c)) {
+                    if ($backslashes % 2 === 1) {
+                        $out = \substr($out, 0, -1);
+                    }
+                    $out .= RuleWriter::escape($c);
+                    $backslashes = 0;
+                } else {
+                    $out .= Utf8::chr($c);
+                    $backslashes = $c === 0x5C ? $backslashes + 1 : 0;
+                }
+            }
+
+            return $out;
+        }
+
+        $out = '[';
+        $ranges = $this->ranges;
+        $count = \count($ranges);
+        $i = 0;
+        if ($count >= 4 && $ranges[0] === 0 && $ranges[$count - 1] === 0x10FFFF && $this->strings === []) {
+            // the complement is shorter
+            $out .= '^';
+            $complement = [];
+            for ($j = 1; $j + 1 < $count; $j += 2) {
+                $complement[] = $ranges[$j] + 1;
+                $complement[] = $ranges[$j + 1] - 1;
+            }
+            $ranges = $complement;
+            $count = \count($ranges);
+        }
+        for (; $i < $count; $i += 2) {
+            $out .= self::appendToPattern($ranges[$i], $escapeUnprintable);
+            if ($ranges[$i] !== $ranges[$i + 1]) {
+                if ($ranges[$i] + 1 !== $ranges[$i + 1] || $ranges[$i] === 0xDBFF) {
+                    $out .= '-';
+                }
+                $out .= self::appendToPattern($ranges[$i + 1], $escapeUnprintable);
+            }
+        }
+        foreach ($this->strings as $string) {
+            $out .= '{';
+            foreach (Utf8::codePoints($string) as $c) {
+                $out .= self::appendToPattern($c, $escapeUnprintable);
+            }
+            $out .= '}';
+        }
+
+        return $out . ']';
+    }
+
+    private static function appendToPattern(int $c, bool $escapeUnprintable): string
+    {
+        if ($escapeUnprintable ? RuleWriter::isUnprintable($c) : self::shouldAlwaysBeEscaped($c)) {
+            return RuleWriter::escape($c);
+        }
+        $char = Utf8::chr($c);
+        if (\strpos('[]-^&\\{}:$', $char) !== false || Pattern::isWhitespace($char)) {
+            return '\\' . $char;
+        }
+
+        return $char;
+    }
+
+    private static function shouldAlwaysBeEscaped(int $c): bool
+    {
+        return $c < 0x20 || ($c >= 0x7F && $c <= 0x9F) || ($c >= 0xD800 && $c <= 0xDFFF)
+            || ($c >= 0xFDD0 && $c <= 0xFDEF) || ($c & 0xFFFE) === 0xFFFE || $c > 0x10FFFF;
     }
 }
