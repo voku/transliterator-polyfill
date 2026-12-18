@@ -45,8 +45,8 @@ final class BreakTransliterator extends BaseTransliterator
                         break;
                     }
                     if ($boundary === 0
-                        || !self::$letterOrMark->contains($text->cp[$boundary - 1])
-                        || !self::$letterOrMark->contains($text->cp[$boundary])) {
+                        || !self::$letterOrMark->contains($text->at($boundary - 1))
+                        || !self::$letterOrMark->contains($text->at($boundary))) {
                         continue;
                     }
                     $boundaries[] = $boundary;

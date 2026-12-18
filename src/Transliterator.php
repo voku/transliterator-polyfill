@@ -46,6 +46,11 @@ final class Transliterator
         $this->error = new IntlError();
     }
 
+    public function __clone()
+    {
+        $this->error = new IntlError();
+    }
+
     /**
      * Creates a transliterator from an ID like "Any-Latin; Latin-ASCII" or "[:Greek:] Greek-Latin/UNGEGN; Lower".
      *
@@ -55,7 +60,7 @@ final class Transliterator
     {
         $error = TransliteratorPolyfill::lastError();
         $error->reset();
-        if (!self::checkDirection($direction, 'transliterator_create', $error)) {
+        if (!self::checkDirection($direction, 'create', $error)) {
             return null;
         }
         if (!TransliteratorId::isValidUtf8($id)) {
@@ -83,7 +88,7 @@ final class Transliterator
     {
         $error = TransliteratorPolyfill::lastError();
         $error->reset();
-        if (!self::checkDirection($direction, 'transliterator_create_from_rules', $error)) {
+        if (!self::checkDirection($direction, 'createFromRules', $error)) {
             return null;
         }
         if (!TransliteratorId::isValidUtf8($rules)) {
@@ -137,7 +142,7 @@ final class Transliterator
      */
     public function transliterate(string $string, int $start = 0, int $end = -1)
     {
-        return TransliteratorPolyfill::transliterate($this, $string, $start, $end);
+        return TransliteratorPolyfill::run($this, $string, $start, $end, true);
     }
 
     public function getId(): string
@@ -200,18 +205,23 @@ final class Transliterator
 
     /**
      * PHP 8 throws a ValueError for another direction, PHP 7 returned null with U_ILLEGAL_ARGUMENT_ERROR.
+     *
+     * @param string $method "create" or "createFromRules"
      */
-    private static function checkDirection(int $direction, string $function, IntlError $error): bool
+    private static function checkDirection(int $direction, string $method, IntlError $error): bool
     {
         if ($direction === self::FORWARD || $direction === self::REVERSE) {
             return true;
         }
         if (\PHP_VERSION_ID >= 80000) {
             throw new \ValueError(
-                $function . '(): Argument #2 ($direction) must be either Transliterator::FORWARD or Transliterator::REVERSE'
+                'Transliterator::' . $method . '(): Argument #2 ($direction) must be either Transliterator::FORWARD or Transliterator::REVERSE'
             );
         }
-        $error->set('U_ILLEGAL_ARGUMENT_ERROR', $function . ': invalid direction');
+        $error->set(
+            'U_ILLEGAL_ARGUMENT_ERROR',
+            ($method === 'create' ? 'transliterator_create' : 'transliterator_create_from_rules') . ': invalid direction'
+        );
 
         return false;
     }

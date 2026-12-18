@@ -46,7 +46,7 @@ final class CharNames
     /** @var int */
     private static $maxLength = 0;
 
-    /** @var list<int>|null General_Category ranges, flattened: start, end, index into $categoryNames */
+    /** @var list<array{0: int, 1: int, 2: int}>|null General_Category ranges: start, end, index into $categoryNames */
     private static $categories;
 
     /** @var array<string, true>|null */
@@ -99,9 +99,8 @@ final class CharNames
         $upper = \strtoupper($name);
         foreach (self::$ranges as [$prefix, $start, $end]) {
             $digits = \strlen(\sprintf('%04X', $start));
-            if (\strncmp($upper, $prefix . '-', \strlen($prefix) + 1) === 0
-                && \preg_match('/^[0-9A-F]{' . $digits . '}$/', (string) \substr($upper, \strlen($prefix) + 1)) === 1) {
-                $cp = (int) \hexdec(\substr($upper, \strlen($prefix) + 1));
+            if (\preg_match('/^' . \preg_quote($prefix, '/') . '-([0-9A-F]{' . $digits . '})$/', $upper, $m) === 1) {
+                $cp = (int) \hexdec($m[1]);
                 if ($cp >= $start && $cp <= $end) {
                     return $cp;
                 }

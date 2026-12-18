@@ -33,6 +33,21 @@ final class Utf8
      */
     public static function codePoints(string $string): array
     {
+        if ($string === '') {
+            return [];
+        }
+        if (\preg_match('/[\x80-\xFF]/', $string) === 0) {
+            return \array_values((array) \unpack('C*', $string));
+        }
+        if (\function_exists('mb_convert_encoding')) {
+            if (\preg_match('//u', $string) !== 1) {
+                throw new \InvalidArgumentException('invalid UTF-8');
+            }
+            /** @var list<int> $codePoints */
+            $codePoints = \array_values((array) \unpack('N*', (string) \mb_convert_encoding($string, 'UTF-32BE', 'UTF-8')));
+
+            return $codePoints;
+        }
         $codePoints = [];
         foreach (self::chars($string) as $char) {
             $codePoints[] = self::ord($char);

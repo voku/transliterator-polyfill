@@ -57,6 +57,11 @@ final class Quantifier implements Matcher
         return $this->min === 0 || $this->matcher->matchesIndexValue($v);
     }
 
+    public function mayStartWith(int $c): bool
+    {
+        return $this->min === 0 || $this->matcher->mayStartWith($c);
+    }
+
     /**
      * Quantifier::toPattern().
      */

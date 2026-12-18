@@ -22,6 +22,11 @@ interface Matcher
     public function matchesIndexValue(int $v): bool;
 
     /**
+     * Whether this can match text that starts with $c (false only if it cannot).
+     */
+    public function mayStartWith(int $c): bool;
+
+    /**
      * The matcher as rule text (ICU's toPattern()).
      */
     public function toPattern(bool $escapeUnprintable = false): string;

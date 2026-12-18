@@ -88,8 +88,9 @@ final class IdParser
     /**
      * Parses a compound ID.
      *
-     * @param list<SingleId>  $list         the elements, in the order they run
-     * @param UnicodeSet|null $globalFilter
+     * @param list<SingleId>|null $list         the elements, in the order they run
+     * @param UnicodeSet|null     $globalFilter
+     * @param-out list<SingleId>  $list
      */
     public static function parseCompoundId(string $id, int $dir, string &$canonId, ?array &$list, ?UnicodeSet &$globalFilter): bool
     {
@@ -165,6 +166,7 @@ final class IdParser
      * Parses "[filter]" or "([filter])" at $pos; $withParens: -1 either, 0 none, 1 required (and reports which).
      *
      * @param list<string> $chars
+     * @param-out ($canonId is null ? null : string) $canonId
      */
     public static function parseGlobalFilter(array $chars, int &$pos, int $dir, int &$withParens, ?string &$canonId): ?UnicodeSet
     {
@@ -375,9 +377,6 @@ final class IdParser
         if ($source === '') {
             $source = 'Any';
             $sawSource = false;
-        }
-        if ($target === '') {
-            $target = 'Any';
         }
 
         return ['source' => $source, 'target' => $target, 'variant' => $variant, 'sawSource' => $sawSource, 'filter' => $filter];

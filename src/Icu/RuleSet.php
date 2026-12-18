@@ -17,10 +17,14 @@ final class RuleSet
     /** @var array<int, list<Rule>>|null */
     private $index;
 
+    /** @var array<int, list<Rule>> per code point: the rules of its bin that can match it */
+    private $byCodePoint = [];
+
     public function addRule(Rule $rule): void
     {
         $this->rules[] = $rule;
         $this->index = null;
+        $this->byCodePoint = [];
     }
 
     /**
@@ -70,14 +74,37 @@ final class RuleSet
      */
     public function transliterate(Text $text, Position $pos): void
     {
-        if ($this->index === null) {
-            $this->freeze();
-        }
-        foreach ($this->index[$text->cp[$pos->start] & 0xFF] as $rule) {
+        $c = $text->cp[$pos->start];
+        $rules = $this->byCodePoint[$c] ?? $this->rulesFor($c);
+        foreach ($rules as $rule) {
             if ($rule->matchAndReplace($text, $pos)) {
                 return;
             }
         }
         ++$pos->start;
+    }
+
+    /**
+     * ICU tries the rules of the code point's bin in order; the ones that cannot match it are left out here.
+     *
+     * @return list<Rule>
+     */
+    private function rulesFor(int $c): array
+    {
+        if ($this->index === null) {
+            $this->freeze();
+        }
+        \assert($this->index !== null);
+        $rules = [];
+        foreach ($this->index[$c & 0xFF] as $rule) {
+            if ($rule->mayStartWith($c)) {
+                $rules[] = $rule;
+            }
+        }
+        if (\count($this->byCodePoint) >= 4096) {
+            $this->byCodePoint = [];
+        }
+
+        return $this->byCodePoint[$c] = $rules;
     }
 }

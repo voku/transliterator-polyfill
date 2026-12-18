@@ -103,6 +103,16 @@ final class StringMatcher implements Matcher, Replacer
         return \is_int($e) ? (($e & 0xFF) === $v) : $e->matchesIndexValue($v);
     }
 
+    public function mayStartWith(int $c): bool
+    {
+        if ($this->pattern === []) {
+            return true;
+        }
+        $e = $this->elements()[0];
+
+        return \is_int($e) ? $e === $c : $e->mayStartWith($c);
+    }
+
     public function resetMatch(): void
     {
         $this->matchStart = -1;

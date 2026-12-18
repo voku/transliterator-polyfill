@@ -102,6 +102,16 @@ final class Rule
         return $m === null || $m->matchesIndexValue($v);
     }
 
+    /**
+     * Whether the rule can match text whose first code point after the ante context is $c.
+     */
+    public function mayStartWith(int $c): bool
+    {
+        $m = $this->key ?? $this->postContext;
+
+        return $m === null || $m->mayStartWith($c);
+    }
+
     public function matchAndReplace(Text $text, Position $pos): bool
     {
         foreach ($this->segments as $segment) {

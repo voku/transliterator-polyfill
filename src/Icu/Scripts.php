@@ -180,7 +180,7 @@ final class Scripts
             \usort($flat, static function (array $a, array $b): int {
                 return $a[0] <=> $b[0];
             });
-            self::$ranges = \array_merge(...\array_values($flat));
+            self::$ranges = \array_merge(...$flat);
         }
         $r = self::$ranges;
         $lo = 0;

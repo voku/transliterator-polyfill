@@ -389,6 +389,20 @@ final class UnicodeSet implements Matcher
         return false;
     }
 
+    public function mayStartWith(int $c): bool
+    {
+        if ($this->contains($c)) {
+            return true;
+        }
+        foreach ($this->strings as $string) {
+            if ($string === '' || Utf8::ord($string) === $c) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
     /**
      * @return list<int>
      */

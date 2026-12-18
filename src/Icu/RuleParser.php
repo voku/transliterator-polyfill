@@ -51,7 +51,7 @@ final class RuleParser
     /** @var int|null */
     private $dotStandIn;
 
-    /** @var list<int> per rule: segment number - 1 => stand-in */
+    /** @var array<int, int> per rule: segment number - 1 => stand-in */
     private $segmentStandins = [];
 
     /** @var array<int, StringMatcher> per rule: segment number - 1 => matcher */
@@ -261,15 +261,32 @@ final class RuleParser
     }
 
     /**
+     * Clears what RuleHalf::parse() records about a rule through this parser.
+     */
+    private function beginRule(): void
+    {
+        $this->segmentStandins = [];
+        $this->segmentObjects = [];
+        $this->undefinedVariableName = '';
+    }
+
+    /**
+     * @return array{0: string, 1: array<int, int>, 2: array<int, StringMatcher>} the undefined variable name, the
+     *                                                                           segment stand-ins and the segments
+     */
+    private function ruleState(): array
+    {
+        return [$this->undefinedVariableName, $this->segmentStandins, $this->segmentObjects];
+    }
+
+    /**
      * @param list<string> $rule
      */
     private function doParseRule(array $rule, int $pos, int $limit): int
     {
-        $this->segmentStandins = [];
-        $this->segmentObjects = [];
+        $this->beginRule();
         $left = new RuleHalf($this);
         $right = new RuleHalf($this);
-        $this->undefinedVariableName = '';
 
         $pos = $left->parse($rule, $pos, $limit);
         if ($pos === $limit) {
@@ -300,9 +317,11 @@ final class RuleParser
                 throw new RuleSyntaxException('U_UNQUOTED_SPECIAL', 'unquoted special character "' . $rule[$pos] . '"');
             }
         }
+        // what the two halves recorded through this parser
+        [$undefinedVariableName, $segmentStandins, $segmentObjects] = $this->ruleState();
 
         if ($op === '=') {
-            if ($this->undefinedVariableName === '') {
+            if ($undefinedVariableName === '') {
                 throw new RuleSyntaxException('U_BAD_VARIABLE_DEFINITION', 'bad variable definition');
             }
             if (\count($left->text) !== 1 || $left->text[0] !== $this->variableLimit) {
@@ -311,22 +330,22 @@ final class RuleParser
             if ($left->anchorStart || $left->anchorEnd || $right->anchorStart || $right->anchorEnd) {
                 throw new RuleSyntaxException('U_MALFORMED_VARIABLE_DEFINITION', 'malformed variable definition');
             }
-            $this->variableNames[$this->undefinedVariableName] = $right->text;
+            $this->variableNames[$undefinedVariableName] = $right->text;
             ++$this->variableLimit;
 
             return $pos;
         }
 
-        if ($this->undefinedVariableName !== '') {
-            throw new RuleSyntaxException('U_UNDEFINED_VARIABLE', 'undefined variable $' . $this->undefinedVariableName);
+        if ($undefinedVariableName !== '') {
+            throw new RuleSyntaxException('U_UNDEFINED_VARIABLE', 'undefined variable $' . $undefinedVariableName);
         }
         // ICU goes on after these errors, so a later one in this rule is the one it reports
         $pending = null;
-        if (\count($this->segmentStandins) > \count($this->segmentObjects)) {
+        if (\count($segmentStandins) > \count($segmentObjects)) {
             $pending = new RuleSyntaxException('U_UNDEFINED_SEGMENT_REFERENCE', 'undefined segment reference');
         }
-        foreach ($this->segmentStandins as $i => $standin) {
-            if (!isset($this->segmentObjects[$i])) {
+        foreach ($segmentStandins as $i => $standin) {
+            if (!isset($segmentObjects[$i])) {
                 $pending = new RuleSyntaxException('U_INTERNAL_TRANSLITERATOR_ERROR', 'undefined segment reference');
             }
         }
@@ -364,9 +383,9 @@ final class RuleParser
         }
 
         $segments = [];
-        $count = $this->segmentObjects === [] ? 0 : \max(\array_keys($this->segmentObjects)) + 1;
+        $count = $segmentObjects === [] ? 0 : \max(\array_keys($segmentObjects)) + 1;
         for ($i = 0; $i < $count; ++$i) {
-            $segments[] = $this->segmentObjects[$i];
+            $segments[] = $segmentObjects[$i];
         }
 
         \assert($this->curData !== null);

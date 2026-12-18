@@ -12,7 +12,7 @@ namespace Voku\Transliterator\Icu;
  */
 final class Registry
 {
-    /** @var array{rules: array<string, array{0: string, 1: string, 2: string, 3?: int}>, any: array<string, array{0: string, 1: string, 2: string}>, available: list<string>}|null */
+    /** @var array{rules: array<string, array{0: string, 1: 'alias', 2: string}|array{0: string, 1: 'file'|'internal', 2: string, 3: int}>, any: array<string, array{0: string, 1: string, 2: string}>, available: list<string>}|null */
     private static $data;
 
     /**
@@ -36,7 +36,6 @@ final class Registry
         if (!IdParser::parseCompoundId($id, $dir, $canonId, $list, $globalFilter)) {
             return null;
         }
-        \assert(\is_array($list));
 
         $trans = [];
         foreach ($list as $single) {
@@ -269,7 +268,7 @@ final class Registry
     private static $lastKey = '';
 
     /**
-     * @return array{rules: array<string, array{0: string, 1: string, 2: string, 3?: int}>, any: array<string, array{0: string, 1: string, 2: string}>, available: list<string>}
+     * @return array{rules: array<string, array{0: string, 1: 'alias', 2: string}|array{0: string, 1: 'file'|'internal', 2: string, 3: int}>, any: array<string, array{0: string, 1: string, 2: string}>, available: list<string>}
      */
     private static function data(): array
     {

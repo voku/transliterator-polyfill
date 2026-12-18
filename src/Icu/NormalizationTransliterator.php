@@ -43,9 +43,7 @@ final class NormalizationTransliterator extends BaseTransliterator
         } elseif ($this->form === self::FCC) {
             $cps = self::composeContiguous(self::nfd($slice));
         } else {
-            $string = (new Text($slice))->toString();
-            $normalized = \Normalizer::normalize($string, $this->form);
-            $cps = \is_string($normalized) ? Utf8::codePoints($normalized) : $slice;
+            $cps = $this->normalize($slice);
         }
         if ($cps !== $slice) {
             $text->replace($pos->start, $pos->limit, $cps);
@@ -54,6 +52,60 @@ final class NormalizationTransliterator extends BaseTransliterator
             $pos->contextLimit += $delta;
         }
         $pos->start = $pos->limit;
+    }
+
+    /**
+     * Normalizer::normalize() on the pieces that need it. Below U+00C0 (NFD), U+0300 (NFC) and U+00A0 (NFKD,
+     * NFKC) every character is a normalization boundary (quick check "yes", combining class 0), so text in between
+     * normalizes on its own; for NFC and NFKC a piece starts one character early, with the starter that the
+     * piece's first character can compose with.
+     *
+     * @param list<int> $slice
+     *
+     * @return list<int>
+     */
+    private function normalize(array $slice): array
+    {
+        if ($this->form === \Normalizer::FORM_D) {
+            $inert = 0xC0;
+        } elseif ($this->form === \Normalizer::FORM_C) {
+            $inert = 0x300;
+        } else {
+            $inert = 0xA0;
+        }
+        $compose = $this->form === \Normalizer::FORM_C || $this->form === \Normalizer::FORM_KC;
+
+        $out = [];
+        $n = \count($slice);
+        $changed = false;
+        for ($i = 0; $i < $n; ++$i) {
+            if ($slice[$i] < $inert) {
+                $out[] = $slice[$i];
+
+                continue;
+            }
+            $start = $i;
+            if ($compose && $i > 0) {
+                --$start;
+                \array_pop($out);
+            }
+            while ($i < $n && $slice[$i] >= $inert) {
+                ++$i;
+            }
+            $piece = \array_slice($slice, $start, $i - $start);
+            $normalized = \Normalizer::normalize((new Text($piece))->toString(), $this->form);
+            if (\is_string($normalized)) {
+                $normalizedPiece = Utf8::codePoints($normalized);
+                $changed = $changed || $normalizedPiece !== $piece;
+                $piece = $normalizedPiece;
+            }
+            foreach ($piece as $c) {
+                $out[] = $c;
+            }
+            --$i;
+        }
+
+        return $changed ? $out : $slice;
     }
 
     /**
@@ -105,7 +157,7 @@ final class NormalizationTransliterator extends BaseTransliterator
                     break;
                 }
                 ++$i;
-                if ($fcd <= 1 || ($fcd & 0xFF) === 0) {
+                if (($fcd & 0xFF) === 0) {
                     break;
                 }
             }
@@ -152,7 +204,8 @@ final class NormalizationTransliterator extends BaseTransliterator
             }
         }
 
-        return $out;
+        // $out[$starter] = ... keeps the keys in order
+        return \array_values($out);
     }
 
     /**
