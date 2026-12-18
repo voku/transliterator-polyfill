@@ -42,7 +42,7 @@ final class ExtensionEnvironmentContractTest extends \PHPUnit\Framework\TestCase
 
     public function testUnicodeUppercaseDoesNotNeedMbstring(): void
     {
-        // the case mappings are ICU's own data (resources/unicode/case.php), not mb_strtoupper()
+        // UTF8::strtoupper() of voku/portable-utf8 gives the full mapping (ß -> SS) also with symfony/polyfill-mbstring
         static::assertSame('ÄSS', TransliteratorPolyfill::transliterate('Any-Upper', 'äß'));
     }
 }

@@ -5,6 +5,15 @@
 - UTF-8 to and from code points now comes from [`voku/portable-utf8`](https://github.com/voku/portable-utf8)
   (`UTF8::codepoints()`, `chr()`, `ord()`, `str_split()`, `strlen()`), which the package now requires; its own
   helper `Icu\Utf8` is gone. The output does not change.
+- `Any-Lower`, `Any-Upper` and `Any-Title` take the lower- and uppercase mappings from `UTF8::strtolower()` /
+  `UTF8::strtoupper()` of `voku/portable-utf8` (now `^7.1`, which gives Unicode 15.1 on every PHP version, with or
+  without mbstring), one call per run of characters instead of one per character. Only the titlecase mappings that
+  differ from the uppercase ones stay as data: `resources/unicode/title.php` (1.8 KB) replaces `case.php`
+  (53.6 KB). The output does not change (checked for every code point and 440,000 random strings against ext-intl,
+  with and without mbstring); on 1 KB of text `Any-Lower` is 1.5–3.2×, `Any-Upper` 2.4–18× and `Any-Title` 1.1–1.8×
+  faster.
+- tests: the ext-intl fixtures get `case`: `Any-Lower` / `Any-Upper` / `Any-Title` of every code point that changes
+  when case mapped, and of text around the final sigma
 - tests: the environment contract checks `extension_loaded('mbstring')`, because `voku/portable-utf8` brings
   `symfony/polyfill-mbstring`; `Any-Upper` does not need mbstring (`ä` gives `Ä` without it too)
 

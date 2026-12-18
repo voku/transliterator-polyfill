@@ -21,7 +21,7 @@ final class ExtIntlFixtures
 {
     public const DIR = __DIR__ . '/fixtures/ext-intl';
 
-    public const NAMES = ['ids', 'rules', 'locales', 'names', 'normalization'];
+    public const NAMES = ['ids', 'rules', 'locales', 'names', 'normalization', 'case'];
 
     /** Text in many scripts, for every ID */
     private const SAMPLES = [
@@ -39,6 +39,14 @@ final class ExtIntlFixtures
         "<>=←→ \u{1F600} ½ ﬁ",
         'abc\u0041&#x42;U+0043',
     ];
+
+    /**
+     * For the case fixture: Greek capital and small sigma, cased letters, case-ignorable ones (apostrophe, full
+     * stop, middle dot, combining marks, modifier letter apostrophe, ZWJ, Greek ypogegrammeni), uncased ones, and
+     * full or titlecase mappings (ǅ, ß, İ, ŉ, ﬀ, ᾳ)
+     */
+    private const CASE_POOL = [0x3A3, 0x3C3, 0x3C2, 0x41, 0x61, 0x391, 0x3B1, 0x3AC, 0x27, 0x2E, 0xB7, 0x301, 0x345,
+        0x2BC, 0x200D, 0x20, 0x2D, 0x31, 0x1C5, 0x1C4, 0xDF, 0x130, 0x149, 0xFB00, 0x1FB3, 0x2160, 0x24D0, 0x10570];
 
     /** The Thai sample: ICU breaks its words with a dictionary, which needs ext-intl */
     private const THAI_SAMPLE = 9;
@@ -185,6 +193,37 @@ final class ExtIntlFixtures
                 for ($k = 0; $k < 1500; ++$k) {
                     $seed = ($seed * 1103515245 + 12345) & 0x7FFFFFFF;
                     $length = 1 + ($seed >> 8) % 7;
+                    $text = '';
+                    for ($j = 0; $j < $length; ++$j) {
+                        $seed = ($seed * 1103515245 + 12345) & 0x7FFFFFFF;
+                        $text .= $pool[($seed >> 8) % \count($pool)];
+                    }
+                    $cases[] = ['text' => $text];
+                }
+
+                return $cases;
+
+            case 'case':
+                // every code point that changes when case mapped, separated by spaces (so that Any-Title maps each),
+                // then text around the Greek capital sigma (final sigma) with case-ignorable code points
+                $codePoints = [];
+                for ($c = 0; $c <= 0x10FFFF; ++$c) {
+                    if (\IntlChar::hasBinaryProperty($c, \IntlChar::PROPERTY_CHANGES_WHEN_CASEMAPPED)) {
+                        $codePoints[] = $c;
+                    }
+                }
+                $cases = [];
+                foreach (\array_chunk($codePoints, 64) as $chunk) {
+                    $cases[] = ['codePoints' => $chunk];
+                }
+                $pool = [];
+                foreach (self::CASE_POOL as $c) {
+                    $pool[] = self::chr($c);
+                }
+                $seed = 7;
+                for ($k = 0; $k < 400; ++$k) {
+                    $seed = ($seed * 1103515245 + 12345) & 0x7FFFFFFF;
+                    $length = 1 + ($seed >> 8) % 8;
                     $text = '';
                     for ($j = 0; $j < $length; ++$j) {
                         $seed = ($seed * 1103515245 + 12345) & 0x7FFFFFFF;
@@ -372,6 +411,19 @@ final class ExtIntlFixtures
                 foreach (['Any-FCD', 'Any-FCC'] as $id) {
                     $t = self::create($native, $id, Transliterator::FORWARD);
                     $out[$id] = $t === null ? null : $t->transliterate($case['text']);
+                }
+
+                return $out;
+
+            case 'case':
+                $text = $case['text'] ?? '';
+                foreach ($case['codePoints'] ?? [] as $i => $c) {
+                    $text .= ($i > 0 ? ' ' : '') . self::chr($c);
+                }
+                $out = [];
+                foreach (['Any-Lower', 'Any-Upper', 'Any-Title'] as $id) {
+                    $t = self::create($native, $id, Transliterator::FORWARD);
+                    $out[$id] = $t === null ? null : $t->transliterate($text);
                 }
 
                 return $out;
