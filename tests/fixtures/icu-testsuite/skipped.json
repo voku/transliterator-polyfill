@@ -1,0 +1,230 @@
+[
+ {
+  "file": "transtst.cpp",
+  "test": "TestKeyboard",
+  "line": 464,
+  "reason": "incremental keyboard transliteration (transliterate(text, UTransPosition, insertion) + finishTransliteration)"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestKeyboard2",
+  "line": 499,
+  "reason": "incremental keyboard transliteration (transliterate(text, UTransPosition, insertion) + finishTransliteration)"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestKeyboard3",
+  "line": 533,
+  "reason": "incremental keyboard transliteration (transliterate(text, UTransPosition, insertion) + finishTransliteration)"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestFiltering",
+  "line": 695,
+  "reason": "custom C++ UnicodeFilter subclass set via adoptFilter (Any-Hex excluding c)"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestPositionHandling",
+  "line": 1070,
+  "reason": "transliterate(text, UTransPosition) with contextStart/contextLimit/start/limit (case 1)"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestPositionHandling",
+  "line": 1070,
+  "reason": "transliterate(text, UTransPosition) with contextStart/contextLimit/start/limit (case 2)"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestPositionHandling",
+  "line": 1070,
+  "reason": "transliterate(text, UTransPosition) with contextStart/contextLimit/start/limit (case 3)"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestCompoundRBT",
+  "line": 1612,
+  "reason": "toRules() checks (and Upper(Lower);(NFKC) inverse-ID checks)"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestCompoundFilter",
+  "line": 1723,
+  "reason": "filter set via adoptFilter(new UnicodeSet(\"[^A]\")) on compound \"Greek-Latin; Latin-Greek; Lower\"; input BA\\u039A\\u0391 -> \\u03b2A\\u03ba\\u03b1"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestToRules",
+  "line": 1831,
+  "reason": "toRules() / UnicodeSet toPattern checks only"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestContext",
+  "line": 1874,
+  "reason": "UTransPosition {0,2,0,1}: rules \"de > x; {d}e > y;\" input \"de\" -> \"ye\""
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestQuantifier",
+  "line": 1963,
+  "reason": "UTransPosition {0,5,3,5}: \"a+ {b} > | @@ c; x > y; (a+ c) > '(' $1 ')';\" \"xxxab\" -> \"xxx(ac)\""
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestQuantifier",
+  "line": 1970,
+  "reason": "UTransPosition {0,4,0,2}: \"{b} a+ > c @@ |; x > y; a > A;\" \"baxx\" -> \"caxx\""
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestSTV",
+  "line": 2107,
+  "reason": "registerInstance() of custom C++ Transliterator subclass (TestTrans); no transliteration output checked"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestNewEngine",
+  "line": 2519,
+  "reason": "CompoundTransliterator built from array {a_to_A rules, NFD, A_to_b rules} with adopted UnicodeSet filter [:Ll:]; \"aAaA\" -> \"bAbA\""
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestToRulesMark",
+  "line": 3276,
+  "reason": "checkRules(): toRules() comparison"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestSpecialCases",
+  "line": 3524,
+  "reason": "Greek-Latin/FAKE: custom rules registered via registerInstance (overrides an ID); \"(\\u03BC\\u03C0)\" -> \"(b)\""
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestSpecialCases",
+  "line": 3524,
+  "reason": "\"nfd;Dev1;Dev2;nfc\" uses custom registered Any-Dev1/Any-Dev2 rule transliterators; \"xy\" -> \"Z\""
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestIncrementalProgress",
+  "line": 3733,
+  "reason": "incremental transliterate(text, UTransPosition) progress check over all available IDs; no fixed expected output"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestUserFunction",
+  "line": 3923,
+  "reason": "custom-registered ID Any-hex2 (registerFactory) from rules \"(.) > &hex($1);\"; \"abc\" -> \\u0061\\u0062\\u0063"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestUserFunction",
+  "line": 3941,
+  "reason": "custom-registered ID Any-gif2 using registered &Gif/&Hex2 functions"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestUserFunction",
+  "line": 3953,
+  "reason": "rules call &RemoveCurly(), a custom-registered ID (registerFactory)"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestSourceTargetSet",
+  "line": 4069,
+  "reason": "getSourceSet()/getTargetSet() UnicodeSet checks only"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestBeginEndToRules",
+  "line": 4453,
+  "reason": "toRules() round trip of BEGIN_END_TEST_CASES (same vectors as TestBeginEnd)"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestBeginEndToRules",
+  "line": 4479,
+  "reason": "toRules() round trip of reversed rules (same vector as TestBeginEnd line 4409)"
+ },
+ {
+  "file": "transtst.cpp",
+  "test": "TestCompoundInverse/TestAliasInverseID/TestCompoundInverseID/TestIDForms/TestCreateInstance/TestLiberalizedID/TestDisplayName/TestRegisterAlias",
+  "line": 0,
+  "reason": "ID / inverse-ID / display-name checks only, no transliteration output"
+ },
+ {
+  "file": "transapi.cpp",
+  "test": "TestSimpleKeyboardTransliterator",
+  "line": 442,
+  "reason": "incremental transliterate(text, UTransPosition, insertion)"
+ },
+ {
+  "file": "transapi.cpp",
+  "test": "TestKeyboardTransliterator1",
+  "line": 505,
+  "reason": "incremental keyboard transliteration"
+ },
+ {
+  "file": "transapi.cpp",
+  "test": "TestKeyboardTransliterator1",
+  "line": 528,
+  "reason": "incremental keyboard transliteration (char insertion)"
+ },
+ {
+  "file": "transapi.cpp",
+  "test": "TestKeyboardTransliterator2",
+  "line": 878,
+  "reason": "incremental keyboard transliteration (keyboardAux)"
+ },
+ {
+  "file": "transapi.cpp",
+  "test": "TestKeyboardTransliterator3",
+  "line": 614,
+  "reason": "incremental transliterate(text, UTransPosition)"
+ },
+ {
+  "file": "transapi.cpp",
+  "test": "TestNullTransliterator",
+  "line": 646,
+  "reason": "finishTransliteration(text, UTransPosition)"
+ },
+ {
+  "file": "transapi.cpp",
+  "test": "TestGetAdoptFilter",
+  "line": 807,
+  "reason": "custom C++ UnicodeFilter (TestFilter1) via adoptFilter"
+ },
+ {
+  "file": "transapi.cpp",
+  "test": "TestGetAdoptFilter",
+  "line": 831,
+  "reason": "custom C++ UnicodeFilter (TestFilter2) via adoptFilter"
+ },
+ {
+  "file": "transapi.cpp",
+  "test": "TestGetAdoptFilter",
+  "line": 837,
+  "reason": "custom C++ UnicodeFilter (TestFilter2) via adoptFilter"
+ },
+ {
+  "file": "transapi.cpp",
+  "test": "TestGetAdoptFilter",
+  "line": 845,
+  "reason": "custom C++ UnicodeFilter (TestFilter3) via adoptFilter"
+ },
+ {
+  "file": "transapi.cpp",
+  "test": "TestGetAdoptFilter",
+  "line": 851,
+  "reason": "custom C++ UnicodeFilter (TestFilter3) via adoptFilter"
+ },
+ {
+  "file": "trnserr.cpp",
+  "test": "TestTransliteratorErrors/TestUnicodeSetErrors/TestRBTErrors/test23365Initialization/TestCoverage",
+  "line": 57,
+  "reason": "error-handling tests only (invalid ids/rules/positions); no transliteration output"
+ }
+]

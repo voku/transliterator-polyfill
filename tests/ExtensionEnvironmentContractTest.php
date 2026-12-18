@@ -25,7 +25,7 @@ final class ExtensionEnvironmentContractTest extends \PHPUnit\Framework\TestCase
         }
 
         if ($intl !== false) {
-            static::assertSame($intl === '1', \class_exists('Normalizer', true));
+            static::assertSame($intl === '1', \extension_loaded('intl'));
         }
 
         if ($mbstring !== false) {
@@ -34,15 +34,10 @@ final class ExtensionEnvironmentContractTest extends \PHPUnit\Framework\TestCase
         }
     }
 
-    public function testNfcIsNoOpWhenNormalizerIsUnavailable(): void
+    public function testNfcWorksWithAndWithoutIntl(): void
     {
-        $decomposed = "e\u{0301}";
-        $expected = \class_exists('Normalizer', true) ? 'é' : $decomposed;
-
-        static::assertSame(
-            $expected,
-            TransliteratorPolyfill::transliterate('NFC', $decomposed)
-        );
+        // without ext-intl, symfony/polyfill-intl-normalizer provides \Normalizer
+        static::assertSame('é', TransliteratorPolyfill::transliterate('NFC', "e\u{0301}"));
     }
 
     public function testUnicodeUppercaseDependsOnMbstring(): void

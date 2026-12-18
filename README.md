@@ -61,7 +61,7 @@ An ID is a `;`-separated list of steps, applied in order. Step names are case-in
 | Step | What it does |
 | --- | --- |
 | `Any-Latin`, `Latin-ASCII`, `Any-ASCII` | all three transliterate to ASCII with `ASCII::to_transliterate()` |
-| `NFC`, `NFD`, `NFKC`, `NFKD` | Unicode normalization with `\Normalizer` (ext-intl or a Normalizer polyfill); without it the step does nothing |
+| `NFC`, `NFD`, `NFKC`, `NFKD` | Unicode normalization with `\Normalizer` (ext-intl, else `symfony/polyfill-intl-normalizer`) |
 | `[:Nonspacing Mark:] Remove` | removes combining marks (`\p{Mn}`) |
 | `Any-Upper`, `Any-Lower` | `mb_strtoupper()` / `mb_strtolower()`; without ext-mbstring only ASCII letters change |
 | `<language>-ASCII`, `<language>-Latin`, `<language>-Latin/BGN` | the language-specific rules of `ASCII::to_ascii()` |
@@ -86,7 +86,7 @@ Any other step, for example `Latin; Title` or `Katakana-Hiragana`, is rejected.
 - **Offsets:** `$start` and `$end` count Unicode code points, not UTF-16 code units as in ICU. A negative `$start`,
   an `$end` below `-1` or a `$start` after `$end` throw `\ValueError` on PHP 8 and trigger `E_USER_WARNING` and
   return `false` on PHP 7. A `$start` past the end of the string returns the string unchanged.
-- **Extensions:** the normalization steps need `\Normalizer`, `Any-Upper` / `Any-Lower` need ext-mbstring for
+- **Extensions:** `Any-Upper` / `Any-Lower` need ext-mbstring for
   non-ASCII letters (see the table above).
 
 ## Tests
@@ -102,7 +102,8 @@ runs PHPStan (level 8).
 
 `IcuConformanceTest` compares the polyfill with ICU on about 28,000 words from Unicode CLDR's transform test data;
 [tests/fixtures/icu-conformance/README.md](tests/fixtures/icu-conformance/README.md) shows how far each ID is
-from ICU's output and how to work on it.
+from ICU's output and how to work on it. `IcuTestSuiteTest` runs the 915 test vectors of ICU4C's own transliterator
+tests ([tests/fixtures/icu-testsuite](tests/fixtures/icu-testsuite/README.md)), including rule-based transliterators.
 
 ## History
 
