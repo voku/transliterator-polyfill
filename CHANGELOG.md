@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (2026-12-18)
 
 - **breaking:** the polyfill is now ICU's transliteration engine in plain PHP, with ICU 74.2's rules and Unicode
   15.1 data, instead of portable-ascii's tables: its output is ICU's, and `voku/portable-ascii` is no longer a
