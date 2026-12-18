@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (unreleased)
+## 1.0.0 (2026-12-18)
 
 - first release: a limited, namespaced `transliterator_transliterate()` / `Transliterator` polyfill for PHP >= 7.1
   without ext-intl, backed by `voku/portable-ascii` 3
