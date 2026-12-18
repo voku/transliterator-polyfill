@@ -74,8 +74,9 @@ Any other step, for example `Latin; Title` or `Katakana-Hiragana`, is rejected.
 - **Output:** the transliteration comes from portable-ascii's tables, not from ICU, so some results differ, e.g.
   `Greek-Latin` gives `Athina` for `Αθήνα` where ICU gives `Athḗna`.
 - **No ICU rules:** IDs with rule syntax (`<`, `>`), `Transliterator::createFromRules()`,
-  `createInverse()` and `Transliterator::REVERSE` are not supported: they trigger `E_USER_WARNING` and return
-  `null`.
+  `createInverse()` and `Transliterator::REVERSE` are not supported and trigger `E_USER_WARNING`:
+  `TransliteratorPolyfill::transliterate()` then returns `false`, the factory methods (`create()`,
+  `createFromRules()`, `createInverse()`) return `null`.
 - **Errors:** an unsupported or empty ID, invalid UTF-8 or an object other than this package's `Transliterator`
   triggers `E_USER_WARNING`; `transliterate()` then returns `false` and `Transliterator::create()` returns `null`.
 - **Offsets:** `$start` and `$end` count Unicode code points, not UTF-16 code units as in ICU. A negative `$start`,
