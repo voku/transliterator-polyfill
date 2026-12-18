@@ -29,8 +29,8 @@ final class ExtensionEnvironmentContractTest extends \PHPUnit\Framework\TestCase
         }
 
         if ($mbstring !== false) {
-            static::assertSame($mbstring === '1', \function_exists('mb_strtoupper'));
-            static::assertSame($mbstring === '1', \function_exists('mb_strtolower'));
+            // not function_exists(): voku/portable-utf8 brings symfony/polyfill-mbstring
+            static::assertSame($mbstring === '1', \extension_loaded('mbstring'));
         }
     }
 
@@ -40,13 +40,9 @@ final class ExtensionEnvironmentContractTest extends \PHPUnit\Framework\TestCase
         static::assertSame('é', TransliteratorPolyfill::transliterate('NFC', "e\u{0301}"));
     }
 
-    public function testUnicodeUppercaseDependsOnMbstring(): void
+    public function testUnicodeUppercaseDoesNotNeedMbstring(): void
     {
-        $expected = \function_exists('mb_strtoupper') ? 'Ä' : 'ä';
-
-        static::assertSame(
-            $expected,
-            TransliteratorPolyfill::transliterate('Any-Upper', 'ä')
-        );
+        // the case mappings are ICU's own data (resources/unicode/case.php), not mb_strtoupper()
+        static::assertSame('ÄSS', TransliteratorPolyfill::transliterate('Any-Upper', 'äß'));
     }
 }

@@ -84,7 +84,9 @@ As in ext-intl (PHP 8.3):
 
 ## Requirements
 
-- PHP >= 7.1 and `symfony/polyfill-intl-normalizer` (installed with the package), for `NFC`, `NFD`, `NFKC`, `NFKD`
+- PHP >= 7.1 and, installed with the package:
+  - `symfony/polyfill-intl-normalizer`, for `NFC`, `NFD`, `NFKC`, `NFKD`
+  - [`voku/portable-utf8`](https://github.com/voku/portable-utf8), for UTF-8 to and from code points
 - optional: **ext-intl**, for the word breaks ICU inserts in Thai, Lao, Khmer and Burmese text (`Thai-Latin`,
   `Any-Latin`, `Any-BreakInternal`), which come from ICU's dictionaries; without ext-intl those words are not
   broken. ext-intl's `Normalizer` is also faster.

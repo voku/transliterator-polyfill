@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * Hex-Any and its variants: replaces escapes like \u0041, U+0041, &#x41; or \x{41} by the code point (ICU's
  * UnescapeTransliterator).
@@ -26,7 +28,7 @@ final class UnescapeTransliterator extends BaseTransliterator
         parent::__construct($id);
         $this->spec = [];
         foreach ($spec as [$prefix, $suffix, $radix, $min, $max]) {
-            $this->spec[] = [Utf8::codePoints($prefix), Utf8::codePoints($suffix), $radix, $min, $max];
+            $this->spec[] = [UTF8::codepoints($prefix), UTF8::codepoints($suffix), $radix, $min, $max];
         }
     }
 

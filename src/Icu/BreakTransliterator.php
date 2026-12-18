@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * Any-BreakInternal: inserts a space at word boundaries between letters or marks, as Thai-Latin and Khmer-Latin
  * need (ICU's BreakTransliterator).
@@ -30,7 +32,7 @@ final class BreakTransliterator extends BaseTransliterator
             $byteToIndex = [];
             foreach ($text->cp as $i => $c) {
                 $byteToIndex[\strlen($string)] = $i;
-                $string .= Utf8::chr($c);
+                $string .= UTF8::chr($c);
             }
             $byteToIndex[\strlen($string)] = $text->length();
 

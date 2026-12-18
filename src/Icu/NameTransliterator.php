@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * Any-Name ("A" => "\N{LATIN CAPITAL LETTER A}") and Name-Any (the reverse), ports of ICU's
  * UnicodeNameTransliterator and NameUnicodeTransliterator.
@@ -76,7 +78,7 @@ final class NameTransliterator extends BaseTransliterator
                 continue;
             }
 
-            $char = Utf8::chr($c);
+            $char = Text::char($c);
             if (Pattern::isWhitespace($char)) {
                 // white space runs become one space; leading white space is ignored
                 if ($name !== '' && \substr($name, -1) !== ' ') {
@@ -132,7 +134,7 @@ final class NameTransliterator extends BaseTransliterator
         while ($index < $limit) {
             $c = $text->cp[$index];
             if ($pattern[$p] === -1) {
-                if (Pattern::isWhitespace(Utf8::chr($c))) {
+                if (Pattern::isWhitespace(Text::char($c))) {
                     ++$index;
 
                     continue;

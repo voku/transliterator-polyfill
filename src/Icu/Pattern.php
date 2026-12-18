@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * Lexical helpers shared by the UnicodeSet and the rule parser; patterns are lists of UTF-8 characters.
  *
@@ -51,7 +53,7 @@ final class Pattern
         if (self::$identifierStart === null) {
             self::$identifierStart = UnicodeSet::fromPattern('[:ID_Start:]');
         }
-        $c = Utf8::ord($char);
+        $c = UTF8::ord($char);
 
         return ($bmpOnly === false || $c <= 0xFFFF) && self::$identifierStart->contains($c);
     }
@@ -67,7 +69,7 @@ final class Pattern
         if (self::$identifierPart === null) {
             self::$identifierPart = UnicodeSet::fromPattern('[:ID_Continue:]');
         }
-        $c = Utf8::ord($char);
+        $c = UTF8::ord($char);
 
         return ($bmpOnly === false || $c <= 0xFFFF) && self::$identifierPart->contains($c);
     }
@@ -137,7 +139,7 @@ final class Pattern
                     throw new \InvalidArgumentException('incomplete \c escape');
                 }
 
-                return Utf8::ord($chars[$pos++]) & 0x1F;
+                return UTF8::ord($chars[$pos++]) & 0x1F;
             case 'N':
                 throw new \InvalidArgumentException('\N{name} escapes are not supported');
         }
@@ -151,7 +153,7 @@ final class Pattern
             return $value;
         }
 
-        return Utf8::ord($c);
+        return UTF8::ord($c);
     }
 
     /**
@@ -185,7 +187,7 @@ final class Pattern
 
                 return $result;
             }
-            $result[] = Utf8::ord($chars[$pos++]);
+            $result[] = UTF8::ord($chars[$pos++]);
         }
     }
 

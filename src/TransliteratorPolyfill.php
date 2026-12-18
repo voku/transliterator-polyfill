@@ -6,7 +6,7 @@ namespace Voku\Transliterator;
 
 use Voku\Transliterator\Icu\IntlError;
 use Voku\Transliterator\Icu\Text;
-use Voku\Transliterator\Icu\Utf8;
+use voku\helper\UTF8;
 
 /**
  * Polyfill of ext-intl's transliterator_transliterate(): ICU's transliteration engine and ICU 74's rules, in plain
@@ -239,7 +239,7 @@ final class TransliteratorPolyfill
                 $c = 0x10000 + (($c - 0xD800) << 10) + ($next - 0xDC00);
                 ++$i;
             }
-            $out .= Utf8::chr($c);
+            $out .= UTF8::chr($c);
         }
 
         return $out;

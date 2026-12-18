@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * The text being transliterated, as code points (ICU's Replaceable).
  *
@@ -24,14 +26,28 @@ final class Text
 
     public static function fromString(string $string): self
     {
-        return new self(Utf8::codePoints($string));
+        return new self(UTF8::codepoints($string));
+    }
+
+    /**
+     * UTF-8 of one code point of the text: these are never negative nor above U+10FFFF, where UTF8::chr() gives
+     * "null".
+     */
+    public static function char(int $c): string
+    {
+        $char = UTF8::chr($c);
+        if ($char === null) {
+            throw new \LogicException(\sprintf('not a code point: %d', $c));
+        }
+
+        return $char;
     }
 
     public function toString(): string
     {
         $out = '';
         foreach ($this->cp as $c) {
-            $out .= Utf8::chr($c);
+            $out .= UTF8::chr($c);
         }
 
         return $out;

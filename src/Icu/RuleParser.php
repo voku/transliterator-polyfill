@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * Parses transliteration rules into ID blocks and rule sets (ICU's TransliteratorParser).
  *
@@ -85,7 +87,7 @@ final class RuleParser
     public function parse(string $rules, int $direction): void
     {
         $this->direction = $direction;
-        $rule = Utf8::chars($rules);
+        $rule = UTF8::str_split($rules);
         $limit = \count($rule);
         $pos = 0;
         $parsingIds = true;

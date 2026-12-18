@@ -23,7 +23,8 @@
     },
     "require": {
         "php": ">=7.1.0",
-        "symfony/polyfill-intl-normalizer": "^1.17"
+        "symfony/polyfill-intl-normalizer": "^1.17",
+        "voku/portable-utf8": "^7.0"
     },
     "require-dev": {
         "phpunit/phpunit": "~7.5 || ~8.5 || ~9.6 || ~10.5 || ~11.5"
