@@ -8,98 +8,39 @@ use Voku\Transliterator\Transliterator;
 use Voku\Transliterator\TransliteratorPolyfill;
 
 /**
- * Upstream compatibility matrix adapted from PHP's ext/intl PHPT tests.
+ * PHP's own ext/intl transliterator PHPT tests, ported to the polyfill.
  *
- * Source files inspected:
- * - ext/intl/tests/transliterator_transliterate_basic.phpt
- * - ext/intl/tests/transliterator_transliterate_error.phpt
- * - ext/intl/tests/transliterator_transliterate_variant1.phpt
- * - ext/intl/tests/transliterator_create_basic.phpt
- * - ext/intl/tests/transliterator_create_error.phpt
- * - ext/intl/tests/transliterator_create_inverse_basic.phpt
- * - ext/intl/tests/transliterator_to_rules_basic.phpt
- * - ext/intl/transliterator/transliterator.stub.php
+ * Every expectation was checked against ext-intl (PHP 8.3, ICU 74). Error messages follow PHP 8.3's format; newer
+ * PHP versions prefix them with the method name ("Transliterator::create(): ..."), and PHP 8.6+ can throw
+ * IntlException where 8.3 returns false.
  *
- * The other ext/intl transliterator tests cover APIs the polyfill does not have (clone, listIDs(), toRules(),
- * getErrorCode(), subclassing). The transliteration output itself is compared with ICU in IcuConformanceTest.
+ * Ported:
+ * - transliterator_create_basic.phpt, transliterator_create_error.phpt
+ * - transliterator_create_from_rule_basic.phpt, transliterator_create_from_rule_error.phpt
+ * - transliterator_create_inverse_basic.phpt, transliterator_property_id.phpt, transliterator_clone.phpt
+ * - transliterator_get_error_message_basic.phpt, transliterator_list_ids_basic.phpt
+ * - transliterator_transliterate_basic.phpt, transliterator_transliterate_error.phpt,
+ *   transliterator_transliterate_variant1.phpt, transliterator_transliterate_leak.phpt (its first half)
+ * - transliterator_to_rules_basic.phpt: only the transliteration, as toRules() is a PHP 8.7 API
  *
- * Matrix:
- * - basic.phpt / "Latin; Title" Greek transliteration => unsupported here; warn + false.
- * - basic.phpt / object-style transliteration => supported for the limited object polyfill wrapper.
- * - basic.phpt / start+end offsets => supported for limited IDs; codepoint slicing is tested here.
- * - error.phpt / start past end of string => divergence; upstream intl errors, polyfill returns input unchanged.
- * - error.phpt / invalid UTF-8 input => supported safety behavior; warn + false.
- * - variant1.phpt / ICU rule-string ID => divergence; upstream executes ICU rule, polyfill rejects it.
- * - variant1.phpt / invalid UTF-8 ID => supported safety behavior; warn + false.
- * - variant1.phpt / object with __toString() => divergence; upstream string-casts, polyfill rejects objects.
- * - create_basic.phpt / "any-latin" => supported; the ID keeps the caller's spelling, as in ICU.
- * - create_error.phpt / unknown ID, invalid UTF-8 ID => supported; warn + null.
- * - create_inverse_basic.phpt / "Katakana-Latin" + createInverse() => unsupported here; warn + null.
- * - to_rules_basic.phpt / "Any-Lower; Latin-ASCII" on "ab ÄÉ" => supported; same output as ICU.
+ * Not ported: transliterator_child.phpt and the second half of transliterator_transliterate_leak.phpt (the
+ * polyfill's Transliterator is final), transliterator_to_rules_*.phpt (no toRules()).
+ *
+ * Differences from ext-intl: warnings are E_USER_WARNING instead of E_WARNING; ValueError messages for
+ * transliterator_transliterate() number the arguments as PHP 8.4+ does (PHP 8.3 says "Argument #2 ($string)" where
+ * it means $start).
  *
  * @internal
  */
 final class TransliteratorPolyfillUpstreamCompatibilityTest extends \PHPUnit\Framework\TestCase
 {
     /**
-     * @param mixed $transliterator
-     *
-     * @return array{result: string|false, warning: string|null}
-     */
-    private static function transliterateCapturingWarning($transliterator, string $string, int $start = 0, int $end = -1): array
-    {
-        $warning = null;
-        \set_error_handler(static function (int $errno, string $errstr) use (&$warning): bool {
-            if ($errno !== \E_USER_WARNING) {
-                return false;
-            }
-
-            $warning = $errstr;
-
-            return true;
-        }, \E_USER_WARNING);
-
-        try {
-            $result = TransliteratorPolyfill::transliterate($transliterator, $string, $start, $end);
-        } finally {
-            \restore_error_handler();
-        }
-
-        return ['result' => $result, 'warning' => $warning];
-    }
-
-    private static function assertInvalidOffsets(int $start, int $end): void
-    {
-        if (\PHP_VERSION_ID >= 80000) {
-            try {
-                TransliteratorPolyfill::transliterate('Latin-ASCII', 'café', $start, $end);
-                static::fail('Expected ValueError for invalid start/end offsets.');
-            } catch (\ValueError $exception) {
-                static::assertStringContainsString('transliterator_transliterate()', $exception->getMessage());
-            }
-
-            return;
-        }
-
-        $captured = self::transliterateCapturingWarning('Latin-ASCII', 'café', $start, $end);
-
-        static::assertFalse($captured['result']);
-        static::assertNotNull($captured['warning']);
-    }
-
-    /**
-     * @param callable $callback
-     *
      * @return array{result: mixed, warning: string|null}
      */
-    private static function callCapturingWarning(callable $callback): array
+    private static function capture(callable $callback): array
     {
         $warning = null;
         \set_error_handler(static function (int $errno, string $errstr) use (&$warning): bool {
-            if ($errno !== \E_USER_WARNING) {
-                return false;
-            }
-
             $warning = $errstr;
 
             return true;
@@ -114,160 +55,331 @@ final class TransliteratorPolyfillUpstreamCompatibilityTest extends \PHPUnit\Fra
         return ['result' => $result, 'warning' => $warning];
     }
 
-    public function testBasicPhptLatinTitleIsExplicitlyUnsupported(): void
+    /**
+     * @return string the ValueError's message (PHP 8), or the intl error message (PHP 7)
+     */
+    private static function invalidArgument(callable $callback): string
     {
-        $captured = self::transliterateCapturingWarning('Latin; Title', 'Κοντογιαννάτος, Βασίλης');
+        if (\PHP_VERSION_ID >= 80000) {
+            try {
+                $callback();
+            } catch (\ValueError $e) {
+                return $e->getMessage();
+            }
+            static::fail('Expected a ValueError');
+        }
+        static::assertFalse($callback());
+        static::assertSame(1, TransliteratorPolyfill::getErrorCode());
 
-        static::assertFalse($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('Latin', $captured['warning']);
+        return TransliteratorPolyfill::getErrorMessage();
     }
 
-    public function testBasicPhptOffsetSlicingIsSupportedForLimitedIds(): void
-    {
-        $result = TransliteratorPolyfill::transliterate('Latin-ASCII', 'déjà vu résumé', 8, 14);
+    // transliterator_create_basic.phpt
 
-        static::assertSame('déjà vu resume', $result);
+    public function testCreateBasic(): void
+    {
+        $t = Transliterator::create('any-latin');
+
+        static::assertInstanceOf(Transliterator::class, $t);
+        static::assertSame('any-latin', $t->id);
+        static::assertSame('any-latin', $t->getId());
     }
 
-    public function testBasicPhptObjectMethodStyleTransliterationWorksForSupportedIds(): void
+    // transliterator_create_error.phpt
+
+    public function testCreateError(): void
     {
-        $transliterator = Transliterator::create('Latin-ASCII');
-
-        static::assertInstanceOf(Transliterator::class, $transliterator);
-        static::assertSame('Latin-ASCII', $transliterator->getId());
-        static::assertSame('cafe', $transliterator->transliterate('café'));
-        static::assertSame('cafe', TransliteratorPolyfill::transliterate($transliterator, 'café'));
-    }
-
-    public function testErrorPhptStartPastStringLengthReturnsInputUnchanged(): void
-    {
-        $captured = self::transliterateCapturingWarning('Latin-ASCII', 'str', 7);
-
-        static::assertSame('str', $captured['result']);
+        $captured = self::capture(static function () {
+            return Transliterator::create('inexistent id');
+        });
+        static::assertNull($captured['result']);
         static::assertNull($captured['warning']);
+        static::assertSame(
+            'transliterator_create: unable to open ICU transliterator with id "inexistent id": U_INVALID_ID',
+            TransliteratorPolyfill::getErrorMessage()
+        );
+        static::assertSame(65569, TransliteratorPolyfill::getErrorCode());
+
+        static::assertNull(Transliterator::create("bad UTF-8 \x8F"));
+        static::assertSame(
+            'String conversion of id to UTF-16 failed: U_INVALID_CHAR_FOUND',
+            TransliteratorPolyfill::getErrorMessage()
+        );
+        static::assertSame(10, TransliteratorPolyfill::getErrorCode());
     }
 
-    public function testErrorPhptStartGreaterThanEndStillRejectsInvalidOffsets(): void
+    // transliterator_create_from_rule_basic.phpt
+
+    public function testCreateFromRulesBasic(): void
     {
-        self::assertInvalidOffsets(7, 6);
+        $rules = "α <> y;\n\\`\\` } a > “;";
+
+        $t = Transliterator::createFromRules($rules);
+        static::assertInstanceOf(Transliterator::class, $t);
+        static::assertSame('RulesTransPHP', $t->id);
+        static::assertSame('“akk ``bkk “aooy', $t->transliterate('``akk ``bkk ``aooy'));
+
+        $u = Transliterator::createFromRules($rules, Transliterator::REVERSE);
+        static::assertInstanceOf(Transliterator::class, $u);
+        static::assertSame('``akk ``bkk ``aooα', $u->transliterate('``akk ``bkk ``aooy'));
     }
 
-    public function testErrorPhptInvalidUtf8InputIsRejectedSafely(): void
+    // transliterator_create_from_rule_error.phpt
+
+    public function testCreateFromRulesError(): void
     {
-        $captured = self::transliterateCapturingWarning('Latin-ASCII', "\x80\x03");
+        static::assertNull(Transliterator::createFromRules("\x8Fss"));
+        static::assertSame(
+            'String conversion of rules to UTF-16 failed: U_INVALID_CHAR_FOUND',
+            TransliteratorPolyfill::getErrorMessage()
+        );
+
+        static::assertNull(Transliterator::createFromRules("\\`\\` } a > “;\n\\`\\` } a > b;"));
+        static::assertSame(
+            'transliterator_create_from_rules: unable to create ICU transliterator from rules '
+            . '(parse error after "{\'``\'}a > “;", before or at "{\'``\'}a > b;"): U_RULE_MASK_ERROR',
+            TransliteratorPolyfill::getErrorMessage()
+        );
+
+        static::assertNull(Transliterator::createFromRules('ffff'));
+        static::assertSame(
+            'transliterator_create_from_rules: unable to create ICU transliterator from rules '
+            . '(parse error at offset 0, before or at "ffff"): U_MISSING_OPERATOR',
+            TransliteratorPolyfill::getErrorMessage()
+        );
+    }
+
+    // transliterator_create_inverse_basic.phpt and transliterator_property_id.phpt
+
+    public function testCreateInverseBasic(): void
+    {
+        $tr = Transliterator::create('Katakana-Latin');
+        static::assertInstanceOf(Transliterator::class, $tr);
+        static::assertSame('Katakana-Latin', $tr->id);
+
+        $original = 'オーシャンビュー';
+        $latin = $tr->transliterate($original);
+        static::assertSame('ōshanbyū', $latin);
+
+        $inverse = $tr->createInverse();
+        static::assertInstanceOf(Transliterator::class, $inverse);
+        static::assertSame('Latin-Katakana', $inverse->id);
+        static::assertSame($original, $inverse->transliterate($latin));
+    }
+
+    public function testCreateInverseOfACompoundId(): void
+    {
+        $tr = Transliterator::create('Any-Latin; Hex-Any');
+        static::assertInstanceOf(Transliterator::class, $tr);
+
+        $inverse = $tr->createInverse();
+        static::assertInstanceOf(Transliterator::class, $inverse);
+        static::assertSame('Any-Hex;Any-Null', $inverse->id);
+        static::assertSame(0, TransliteratorPolyfill::getErrorCode());
+    }
+
+    // transliterator_clone.phpt
+
+    public function testClone(): void
+    {
+        $t = Transliterator::create('hex-any');
+        static::assertInstanceOf(Transliterator::class, $t);
+        static::assertSame('a 万', $t->transliterate('a U+4E07'));
+
+        $u = clone $t;
+        static::assertSame('hex-any', $u->id);
+        static::assertSame('a 万', $u->transliterate('a U+4E07'));
+    }
+
+    // transliterator_get_error_message_basic.phpt
+
+    public function testGetErrorMessageBasic(): void
+    {
+        $t = Transliterator::create('[\p{Bidi_Mirrored}] Hex');
+        static::assertInstanceOf(Transliterator::class, $t);
+
+        static::assertFalse($t->transliterate("\x8F"));
+        static::assertSame(10, $t->getErrorCode());
+        static::assertSame('String conversion of string to UTF-16 failed: U_INVALID_CHAR_FOUND', $t->getErrorMessage());
+
+        static::assertSame('', $t->transliterate(''));
+        static::assertSame(0, $t->getErrorCode());
+        static::assertSame('U_ZERO_ERROR', $t->getErrorMessage());
+    }
+
+    // transliterator_list_ids_basic.phpt
+
+    public function testListIdsBasic(): void
+    {
+        $ids = Transliterator::listIDs();
+
+        static::assertGreaterThan(100, \count($ids));
+        static::assertContains('Latin-ASCII', $ids);
+        static::assertContains('Any-Latin', $ids);
+    }
+
+    // transliterator_transliterate_basic.phpt
+
+    public function testTransliterateBasic(): void
+    {
+        $t = Transliterator::create('Latin; Title');
+        static::assertInstanceOf(Transliterator::class, $t);
+        $s = 'Κοντογιαννάτος, Βασίλης';
+
+        static::assertSame('Kontogiannátos, Basílēs', $t->transliterate($s));
+        static::assertSame('Kontogiannátos, Basílēs', TransliteratorPolyfill::transliterate($t, $s));
+        static::assertSame('ΚονTogiannátos, Basílēs', $t->transliterate($s, 3));
+        static::assertSame('ΚονTογιαννάτος, Βασίλης', $t->transliterate($s, 3, 4));
+    }
+
+    // transliterator_transliterate_error.phpt
+
+    public function testTransliterateErrorStartPastTheEnd(): void
+    {
+        $tr = Transliterator::create('latin');
+        static::assertInstanceOf(Transliterator::class, $tr);
+
+        $captured = self::capture(static function () use ($tr) {
+            return TransliteratorPolyfill::transliterate($tr, 'str', 7);
+        });
+        static::assertFalse($captured['result']);
+        static::assertNull($captured['warning']);
+        static::assertSame(
+            'transliterator_transliterate: Neither "start" nor the "end" arguments can exceed the number of UTF-16 code units (in this case, 3): U_ILLEGAL_ARGUMENT_ERROR',
+            TransliteratorPolyfill::getErrorMessage()
+        );
+        static::assertSame(1, $tr->getErrorCode());
+    }
+
+    public function testTransliterateErrorInvalidOffsets(): void
+    {
+        $tr = Transliterator::create('latin');
+        static::assertInstanceOf(Transliterator::class, $tr);
+
+        if (\PHP_VERSION_ID < 80000) {
+            static::assertSame(
+                'transliterator_transliterate: "start" argument should be non-negative and not bigger than "end" (if defined): U_ILLEGAL_ARGUMENT_ERROR',
+                self::invalidArgument(static function () use ($tr) {
+                    return TransliteratorPolyfill::transliterate($tr, 'str', 7, 6);
+                })
+            );
+            static::assertSame(
+                'transliterator_transliterate: "end" argument should be either non-negative or -1: U_ILLEGAL_ARGUMENT_ERROR',
+                self::invalidArgument(static function () use ($tr) {
+                    return $tr->transliterate('str', -1, -2);
+                })
+            );
+
+            return;
+        }
+
+        $cases = [
+            'transliterator_transliterate(): Argument #3 ($start) must be less than or equal to argument #4 ($end)' => static function () use ($tr) {
+                return TransliteratorPolyfill::transliterate($tr, 'str', 7, 6);
+            },
+            'transliterator_transliterate(): Argument #4 ($end) must be greater than or equal to -1' => static function () use ($tr) {
+                return TransliteratorPolyfill::transliterate($tr, 'str', 0, -2);
+            },
+            'transliterator_transliterate(): Argument #3 ($start) must be greater than or equal to 0' => static function () use ($tr) {
+                return TransliteratorPolyfill::transliterate($tr, 'str', -1);
+            },
+            'Transliterator::transliterate(): Argument #2 ($start) must be less than or equal to argument #3 ($end)' => static function () use ($tr) {
+                return $tr->transliterate('str', 7, 6);
+            },
+            'Transliterator::transliterate(): Argument #2 ($start) must be greater than or equal to 0' => static function () use ($tr) {
+                return $tr->transliterate('str', -1);
+            },
+            'Transliterator::transliterate(): Argument #3 ($end) must be greater than or equal to -1' => static function () use ($tr) {
+                return $tr->transliterate('str', -1, -2);
+            },
+        ];
+        foreach ($cases as $message => $callback) {
+            static::assertSame($message, self::invalidArgument($callback));
+        }
+
+        // an ID is created before the offsets are checked
+        static::assertSame(
+            'transliterator_transliterate(): Argument #3 ($start) must be greater than or equal to 0',
+            self::invalidArgument(static function () {
+                return TransliteratorPolyfill::transliterate('latin', 'str', -1);
+            })
+        );
+    }
+
+    public function testTransliterateErrorBadUtf8(): void
+    {
+        $tr = Transliterator::create('latin');
+        static::assertInstanceOf(Transliterator::class, $tr);
+
+        $captured = self::capture(static function () use ($tr) {
+            return TransliteratorPolyfill::transliterate($tr, "\x80\x03");
+        });
+        static::assertFalse($captured['result']);
+        static::assertNull($captured['warning']);
+        static::assertSame(10, TransliteratorPolyfill::getErrorCode());
+        static::assertSame(
+            'String conversion of string to UTF-16 failed: U_INVALID_CHAR_FOUND',
+            TransliteratorPolyfill::getErrorMessage()
+        );
+    }
+
+    // transliterator_transliterate_variant1.phpt
+
+    public function testTransliterateVariant1RuleId(): void
+    {
+        static::assertSame('\u0020o', TransliteratorPolyfill::transliterate('[\p{White_Space}] hex', ' o'));
+    }
+
+    public function testTransliterateVariant1BadUtf8Id(): void
+    {
+        $captured = self::capture(static function () {
+            return TransliteratorPolyfill::transliterate("\x8F", ' o');
+        });
 
         static::assertFalse($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('invalid UTF-8', $captured['warning']);
+        static::assertSame(
+            "transliterator_transliterate(): Could not create transliterator with ID \"\x8F\" (String conversion of id to UTF-16 failed: U_INVALID_CHAR_FOUND)",
+            $captured['warning']
+        );
+        static::assertSame(10, TransliteratorPolyfill::getErrorCode());
     }
 
-    public function testOffsetSemanticsAreCodepointBasedInsteadOfUtf16Units(): void
+    public function testTransliterateVariant1StringableObject(): void
     {
-        $result = TransliteratorPolyfill::transliterate('Latin-ASCII', '😀café', 1);
-
-        static::assertSame('😀cafe', $result);
-    }
-
-    public function testVariant1PhptIcuRuleStringsAreRejectedInsteadOfExecuted(): void
-    {
-        $captured = self::transliterateCapturingWarning('[\p{White_Space}] hex', ' o');
-
-        static::assertFalse($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('[\p{White_Space}] hex', $captured['warning']);
-    }
-
-    public function testVariant1PhptInvalidUtf8IdIsRejectedSafely(): void
-    {
-        $captured = self::transliterateCapturingWarning("\x8F", ' o');
-
-        static::assertFalse($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('invalid UTF-8', $captured['warning']);
-    }
-
-    public function testVariant1PhptStringableObjectsAreRejectedInsteadOfStringCast(): void
-    {
-        $transliterator = new class {
+        $id = new class() {
             public function __toString(): string
             {
                 return 'inexistent id';
             }
         };
 
-        $captured = self::transliterateCapturingWarning($transliterator, ' o');
+        $captured = self::capture(static function () use ($id) {
+            return TransliteratorPolyfill::transliterate($id, ' o');
+        });
 
         static::assertFalse($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('object', $captured['warning']);
+        static::assertSame(
+            'transliterator_transliterate(): Could not create transliterator with ID "inexistent id" '
+            . '(transliterator_create: unable to open ICU transliterator with id "inexistent id": U_INVALID_ID)',
+            $captured['warning']
+        );
+        static::assertSame(65569, TransliteratorPolyfill::getErrorCode());
     }
 
-    public function testCreateRejectsAnUnsupportedIdUpFront(): void
+    // transliterator_transliterate_leak.phpt
+
+    public function testTransliterateLoneSurrogateResultIsAnError(): void
     {
-        // Like transliterator_create(): an unsupported ID gives null, not an object that fails on its first use.
-        $captured = self::callCapturingWarning(static function () {
-            return Transliterator::create('Latin-ASCII; Katakana-Hiragana');
-        });
+        static::assertFalse(TransliteratorPolyfill::transliterate('Hex-Any', '\uD800'));
+        static::assertSame('Error converting value to UTF-8: U_INVALID_CHAR_FOUND', TransliteratorPolyfill::getErrorMessage());
 
-        static::assertNull($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('transliterator_create()', $captured['warning']);
-        static::assertStringContainsString('"Katakana-Hiragana"', $captured['warning']);
+        static::assertSame('😀x', TransliteratorPolyfill::transliterate('Hex-Any', '\uD83D\uDE00x'));
+        static::assertSame(0, TransliteratorPolyfill::getErrorCode());
     }
 
-    public function testCreateAcceptsSupportedPipelinesAndLanguageAliases(): void
-    {
-        $transliterator = Transliterator::create(' NFD; [:Nonspacing Mark:] Remove; NFC; Russian-Latin/BGN; Any-Lower ;');
+    // transliterator_to_rules_basic.phpt
 
-        static::assertInstanceOf(Transliterator::class, $transliterator);
-        static::assertSame('NFD;[:Nonspacing Mark:] Remove;NFC;Russian-Latin/BGN;Any-Lower', $transliterator->getId());
-        static::assertSame('privet', $transliterator->transliterate('Привет'));
-    }
-
-    public function testCreateFromRulesIsRejectedBecauseThereIsNoFullIcuParserExecutor(): void
-    {
-        $captured = self::callCapturingWarning(static function () {
-            return Transliterator::createFromRules('[\p{White_Space}] hex');
-        });
-
-        static::assertNull($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('full ICU rule parser/executor', $captured['warning']);
-    }
-
-    public function testCreateBasicPhptKeepsTheIdAsGiven(): void
-    {
-        $transliterator = Transliterator::create('any-latin');
-
-        static::assertInstanceOf(Transliterator::class, $transliterator);
-        static::assertSame('any-latin', $transliterator->getId());
-    }
-
-    public function testCreateErrorPhptUnknownAndInvalidUtf8IdsGiveNull(): void
-    {
-        foreach (['inexistent id', "bad UTF-8 \x8F"] as $id) {
-            $captured = self::callCapturingWarning(static function () use ($id) {
-                return Transliterator::create($id);
-            });
-
-            static::assertNull($captured['result'], $id);
-            static::assertNotNull($captured['warning'], $id);
-        }
-    }
-
-    public function testCreateInverseBasicPhptKatakanaLatinIsUnsupported(): void
-    {
-        $captured = self::callCapturingWarning(static function () {
-            return Transliterator::create('Katakana-Latin');
-        });
-
-        static::assertNull($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('"Katakana-Latin"', $captured['warning']);
-    }
-
-    public function testToRulesBasicPhptAnyLowerLatinAsciiGivesIcusOutput(): void
+    public function testToRulesBasicTransliteration(): void
     {
         static::assertSame('ab ae', TransliteratorPolyfill::transliterate('Any-Lower; Latin-ASCII', 'ab ÄÉ'));
     }

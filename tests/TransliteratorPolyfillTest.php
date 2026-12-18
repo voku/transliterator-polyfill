@@ -4,21 +4,14 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Tests;
 
+use Voku\Transliterator\Transliterator;
 use Voku\Transliterator\TransliteratorPolyfill;
 
 /**
- * Tests for the transliterator_transliterate() polyfill.
+ * Tests for the transliterator_transliterate() polyfill; every expected value is ext-intl's (PHP 8.3, ICU 74).
  *
- * This polyfill supports a LIMITED subset of ICU transliterator IDs:
- * - NFC, NFD, NFKC, NFKD (normalization)
- * - [:Nonspacing Mark:] Remove
- * - Any-Latin, Latin-ASCII, Any-ASCII
- *
- * Upstream php-src / ICU compatibility cases live in
- * TransliteratorPolyfillUpstreamCompatibilityTest.
- *
- * This file stays focused on polyfill-specific behavior and additional
- * functional coverage outside the upstream-derived matrix.
+ * php-src's own PHPT tests are ported in TransliteratorPolyfillUpstreamCompatibilityTest; ICU's own test vectors
+ * and CLDR's test data run in IcuTestSuiteTest and IcuConformanceTest.
  *
  * @internal
  */
@@ -212,9 +205,9 @@ final class TransliteratorPolyfillTest extends \PHPUnit\Framework\TestCase
 
     public function testArabicLatinAlias(): void
     {
-        // ج is "j", as in ICU's "Arabic-Latin; Latin-ASCII" (portable-ascii 2.x gave "g")
-        $result = TransliteratorPolyfill::transliterate('Arabic-Latin', 'أبجد');
-        static::assertSame('abjd', $result);
+        // ج is "j" (portable-ascii 2.x gave "g"); Arabic-Latin itself keeps ICU's diacritics
+        static::assertSame('ạ̉bjd', TransliteratorPolyfill::transliterate('Arabic-Latin', 'أبجد'));
+        static::assertSame('abjd', TransliteratorPolyfill::transliterate('Arabic-Latin; Latin-ASCII', 'أبجد'));
     }
 
     // ─── Mixed-language / accented character tests ──────────────────────
@@ -249,8 +242,8 @@ final class TransliteratorPolyfillTest extends \PHPUnit\Framework\TestCase
             'Any-Latin; Latin-ASCII',
             'биологическом'
         );
-        // Divergence: native ICU produces "biologiceskom", our tables produce "biologicheskom"
-        static::assertSame('biologicheskom', $result);
+        // ICU's Cyrillic-Latin is ISO 9 (ч → č), so Latin-ASCII gives "c", not "ch"
+        static::assertSame('biologiceskom', $result);
     }
 
     public function testArabicText(): void
@@ -323,67 +316,86 @@ final class TransliteratorPolyfillTest extends \PHPUnit\Framework\TestCase
         self::assertInvalidOffsets(0, -2);
     }
 
-    // ─── Unsupported-ID tests ───────────────────────────────────────────
+    // ─── IDs ICU does not know ──────────────────────────────────────────
 
-    public function testUnsupportedIdReturnsFalse(): void
+    /**
+     * @return iterable<string, array{string}>
+     */
+    public static function provideUnknownIds(): iterable
     {
-        $result = @TransliteratorPolyfill::transliterate('Katakana-Hiragana', 'テスト');
-        static::assertFalse($result);
+        yield 'unknown ID' => ['Latin-Klingon'];
+        yield 'rules are not an ID' => ['a > b; b > c;'];
+        yield 'empty ID' => [''];
+        yield 'only semicolons' => [';;;'];
+        yield 'one unknown step' => ['Latin-ASCII; Latin-Klingon'];
     }
 
-    public function testUnsupportedIdTriggersWarning(): void
+    /**
+     * @dataProvider provideUnknownIds
+     */
+    #[\PHPUnit\Framework\Attributes\DataProvider('provideUnknownIds')]
+    public function testUnknownIdWarnsAndReturnsFalse(string $id): void
     {
-        $captured = self::transliterateCapturingWarning('Katakana-Hiragana', 'テスト');
+        $captured = self::transliterateCapturingWarning($id, 'test');
 
+        $error = 'transliterator_create: unable to open ICU transliterator with id "' . $id . '": U_INVALID_ID';
         static::assertFalse($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('Katakana-Hiragana', $captured['warning']);
+        static::assertSame(
+            'transliterator_transliterate(): Could not create transliterator with ID "' . $id . '" (' . $error . ')',
+            $captured['warning']
+        );
+        static::assertSame(65569, TransliteratorPolyfill::getErrorCode());
+        static::assertSame($error, TransliteratorPolyfill::getErrorMessage());
+
+        // a failed ID is cached, and still warns
+        $again = self::transliterateCapturingWarning($id, 'test');
+        static::assertFalse($again['result']);
+        static::assertSame($captured['warning'], $again['warning']);
     }
 
-    public function testCustomIcuRulesReturnFalse(): void
+    public function testASuccessfulCallClearsTheLastError(): void
     {
-        $result = @TransliteratorPolyfill::transliterate('a > b; b > c;', 'abc');
-        static::assertFalse($result);
+        @TransliteratorPolyfill::transliterate('Latin-Klingon', 'test');
+        static::assertSame(65569, TransliteratorPolyfill::getErrorCode());
+
+        static::assertSame('test', TransliteratorPolyfill::transliterate('Latin-ASCII', 'test'));
+        static::assertSame(0, TransliteratorPolyfill::getErrorCode());
+        static::assertSame('U_ZERO_ERROR', TransliteratorPolyfill::getErrorMessage());
     }
 
-    public function testCustomIcuRulesTriggersWarning(): void
+    public function testKatakanaHiragana(): void
     {
-        $captured = self::transliterateCapturingWarning('a > b; b > c;', 'abc');
-
-        static::assertFalse($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('custom ICU rules', $captured['warning']);
+        static::assertSame('てすと', TransliteratorPolyfill::transliterate('Katakana-Hiragana', 'テスト'));
+        static::assertSame('test', TransliteratorPolyfill::transliterate('Latin-ASCII; Katakana-Hiragana', 'test'));
+        static::assertSame('resume', TransliteratorPolyfill::transliterate('Latin-ASCII; Katakana-Hiragana', 'résumé'));
     }
 
-    public function testEmptyIdReturnsFalse(): void
+    public function testUndefinedSegmentInAFunctionCallIsAnError(): void
     {
-        $result = @TransliteratorPolyfill::transliterate('', 'test');
-        static::assertFalse($result);
+        // ICU 74 crashes on this one after it sets U_INTERNAL_TRANSLITERATOR_ERROR; without the function call
+        // (x > $1; (ab) > $1;) ext-intl reports U_MALFORMED_RULE
+        static::assertNull(Transliterator::createFromRules('x > &Any-Upper($1); (ab) > &Any-Upper($1);'));
+        static::assertStringEndsWith('U_INTERNAL_TRANSLITERATOR_ERROR', TransliteratorPolyfill::getErrorMessage());
+
+        static::assertNull(Transliterator::createFromRules('x > $1; (ab) > $1;'));
+        static::assertSame(
+            'transliterator_create_from_rules: unable to create ICU transliterator from rules '
+            . '(parse error at offset 0, before or at "x > $1; (ab) > "): U_MALFORMED_RULE',
+            TransliteratorPolyfill::getErrorMessage()
+        );
     }
 
-    public function testEmptyIdTriggersWarning(): void
+    public function testOffsetsCountUtf16CodeUnits(): void
     {
-        $captured = self::transliterateCapturingWarning('', 'test');
+        // as in ext-intl: U+1F600 is two UTF-16 code units
+        static::assertSame('😀cafe', TransliteratorPolyfill::transliterate('Latin-ASCII', '😀café', 2));
+        static::assertSame('😀\u00E9', TransliteratorPolyfill::transliterate('Any-Hex', '😀é', 2, 3));
+        static::assertSame('\uD83D\uDE00é', TransliteratorPolyfill::transliterate('Any-Hex', '😀é', 0, 2));
 
-        static::assertFalse($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('empty transliterator ID', $captured['warning']);
-    }
-
-    public function testMixedSupportedAndUnsupportedStepsReturnsFalse(): void
-    {
-        // 'Latin-ASCII' is supported, but 'Katakana-Hiragana' is not
-        $result = @TransliteratorPolyfill::transliterate('Latin-ASCII; Katakana-Hiragana', 'test');
-        static::assertFalse($result);
-    }
-
-    public function testMixedSupportedAndUnsupportedStepsTriggerWarningForUnsupportedStep(): void
-    {
-        $captured = self::transliterateCapturingWarning('Latin-ASCII; Katakana-Hiragana', 'résumé');
-
-        static::assertFalse($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('Katakana-Hiragana', $captured['warning']);
+        // an offset inside a surrogate pair splits it, and a lone surrogate does not convert back to UTF-8
+        static::assertFalse(TransliteratorPolyfill::transliterate('Any-Hex', '😀é', 1, 3));
+        static::assertSame('Error converting value to UTF-8: U_INVALID_CHAR_FOUND', TransliteratorPolyfill::getErrorMessage());
+        static::assertSame('😀cafe', TransliteratorPolyfill::transliterate('Latin-ASCII', '😀café', 1));
     }
 
     // ─── Invalid-input / edge-case tests ────────────────────────────────
@@ -400,27 +412,40 @@ final class TransliteratorPolyfillTest extends \PHPUnit\Framework\TestCase
         static::assertSame('Hello World 123', $result);
     }
 
-    public function testNonStringTransliteratorReturnsFalse(): void
+    public function testScalarTransliteratorIsCastToAnId(): void
     {
-        $result = @TransliteratorPolyfill::transliterate(42, 'test');
-        static::assertFalse($result);
-    }
-
-    public function testNonStringTransliteratorTriggersWarning(): void
-    {
+        // transliterator_transliterate(Transliterator|string ...) casts an int to a string ID
         $captured = self::transliterateCapturingWarning(42, 'test');
 
         static::assertFalse($captured['result']);
-        static::assertNotNull($captured['warning']);
-        static::assertStringContainsString('integer', $captured['warning']);
+        static::assertSame(
+            'transliterator_transliterate(): Could not create transliterator with ID "42" '
+            . '(transliterator_create: unable to open ICU transliterator with id "42": U_INVALID_ID)',
+            $captured['warning']
+        );
+    }
+
+    public function testArrayTransliteratorIsATypeError(): void
+    {
+        if (\PHP_VERSION_ID < 80000) {
+            $captured = self::transliterateCapturingWarning([], 'test');
+            static::assertFalse($captured['result']);
+            static::assertNotNull($captured['warning']);
+
+            return;
+        }
+
+        $this->expectException(\TypeError::class);
+        $this->expectExceptionMessage(
+            'transliterator_transliterate(): Argument #1 ($transliterator) must be of type Transliterator|string, array given'
+        );
+        TransliteratorPolyfill::transliterate([], 'test');
     }
 
     public function testNullBytesInString(): void
     {
-        // Divergence: native ext-intl preserves null bytes ("a\x00b\x00c"),
-        // but the underlying ASCII::to_transliterate() strips them.
         $result = TransliteratorPolyfill::transliterate('Latin-ASCII', "a\x00b\x00c");
-        static::assertSame('abc', $result);
+        static::assertSame("a\x00b\x00c", $result);
     }
 
     public function testEmojiPreserved(): void
@@ -434,12 +459,6 @@ final class TransliteratorPolyfillTest extends \PHPUnit\Framework\TestCase
     {
         $result = TransliteratorPolyfill::transliterate('Any-Latin; Latin-ASCII', 'café 😀');
         static::assertSame('cafe 😀', $result);
-    }
-
-    public function testOnlySemicolonsId(): void
-    {
-        $result = @TransliteratorPolyfill::transliterate(';;;', 'test');
-        static::assertFalse($result);
     }
 
     // ─── Deterministic output tests ─────────────────────────────────────

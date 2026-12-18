@@ -3,7 +3,8 @@
 declare(strict_types=1);
 
 /*
- * IcuConformanceTest without PHPUnit, for the CI job without ext-mbstring (PHPUnit needs mbstring):
+ * IcuConformanceTest, IcuTestSuiteTest and ExtIntlFixturesTest without PHPUnit, for the CI job without ext-mbstring
+ * (PHPUnit needs mbstring):
  * exits with 1 when the polyfill's mismatches with ICU differ from baseline.json.
  *
  *   php tests/tools/check-conformance.php
@@ -60,6 +61,24 @@ if ($regressions !== [] || $fixed !== []) {
         \count($fixed),
         \implode(', ', \array_slice($fixed, 0, 10))
     );
+}
+
+// ext-intl's recorded output
+require_once __DIR__ . '/../ExtIntlFixtures.php';
+foreach (\Voku\Transliterator\Tests\ExtIntlFixtures::NAMES as $name) {
+    ++$checked;
+    $recorded = \Voku\Transliterator\Tests\ExtIntlFixtures::load($name);
+    $replayed = \Voku\Transliterator\Tests\ExtIntlFixtures::replay($name, $recorded);
+    $differences = 0;
+    foreach ($recorded as $i => $entry) {
+        if (\Voku\Transliterator\Tests\ExtIntlFixtures::withoutIntl($entry) !== \Voku\Transliterator\Tests\ExtIntlFixtures::withoutIntl($replayed[$i])) {
+            ++$differences;
+        }
+    }
+    if ($differences > 0) {
+        ++$failed;
+        \fprintf(\STDERR, "ext-intl fixture %s: %d of %d entries differ\n", $name, $differences, \count($recorded));
+    }
 }
 
 if ($failed > 0) {
