@@ -96,6 +96,16 @@ vendor/bin/phpunit --configuration phpunit-legacy.xml  # PHPUnit 7.5 - 9
 The CI runs the tests on PHP 7.2 - 8.5, with and without ext-intl and ext-mbstring, checks the PHP 7.1 floor and
 runs PHPStan (level 8).
 
+## History
+
+The package started in [voku/portable-ascii](https://github.com/voku/portable-ascii) as a request for a
+`transliterator_transliterate()` polyfill ([#32](https://github.com/voku/portable-ascii/issues/32)) and was
+extracted in [#132](https://github.com/voku/portable-ascii/pull/132),
+[#158](https://github.com/voku/portable-ascii/issues/158), [#162](https://github.com/voku/portable-ascii/issues/162)
+and [#167](https://github.com/voku/portable-ascii/pull/167); the
+[extraction contract](docs/history/extraction-contract.md) and the
+[experiment report](docs/history/extraction-experiment.md) are kept in `docs/history/`.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
