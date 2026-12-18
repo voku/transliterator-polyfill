@@ -14,7 +14,14 @@ use Voku\Transliterator\TransliteratorPolyfill;
  * - ext/intl/tests/transliterator_transliterate_basic.phpt
  * - ext/intl/tests/transliterator_transliterate_error.phpt
  * - ext/intl/tests/transliterator_transliterate_variant1.phpt
+ * - ext/intl/tests/transliterator_create_basic.phpt
+ * - ext/intl/tests/transliterator_create_error.phpt
+ * - ext/intl/tests/transliterator_create_inverse_basic.phpt
+ * - ext/intl/tests/transliterator_to_rules_basic.phpt
  * - ext/intl/transliterator/transliterator.stub.php
+ *
+ * The other ext/intl transliterator tests cover APIs the polyfill does not have (clone, listIDs(), toRules(),
+ * getErrorCode(), subclassing). The transliteration output itself is compared with ICU in IcuConformanceTest.
  *
  * Matrix:
  * - basic.phpt / "Latin; Title" Greek transliteration => unsupported here; warn + false.
@@ -25,6 +32,10 @@ use Voku\Transliterator\TransliteratorPolyfill;
  * - variant1.phpt / ICU rule-string ID => divergence; upstream executes ICU rule, polyfill rejects it.
  * - variant1.phpt / invalid UTF-8 ID => supported safety behavior; warn + false.
  * - variant1.phpt / object with __toString() => divergence; upstream string-casts, polyfill rejects objects.
+ * - create_basic.phpt / "any-latin" => supported; the ID keeps the caller's spelling, as in ICU.
+ * - create_error.phpt / unknown ID, invalid UTF-8 ID => supported; warn + null.
+ * - create_inverse_basic.phpt / "Katakana-Latin" + createInverse() => unsupported here; warn + null.
+ * - to_rules_basic.phpt / "Any-Lower; Latin-ASCII" on "ab ÄÉ" => supported; same output as ICU.
  *
  * @internal
  */
@@ -223,5 +234,41 @@ final class TransliteratorPolyfillUpstreamCompatibilityTest extends \PHPUnit\Fra
         static::assertNull($captured['result']);
         static::assertNotNull($captured['warning']);
         static::assertStringContainsString('full ICU rule parser/executor', $captured['warning']);
+    }
+
+    public function testCreateBasicPhptKeepsTheIdAsGiven(): void
+    {
+        $transliterator = Transliterator::create('any-latin');
+
+        static::assertInstanceOf(Transliterator::class, $transliterator);
+        static::assertSame('any-latin', $transliterator->getId());
+    }
+
+    public function testCreateErrorPhptUnknownAndInvalidUtf8IdsGiveNull(): void
+    {
+        foreach (['inexistent id', "bad UTF-8 \x8F"] as $id) {
+            $captured = self::callCapturingWarning(static function () use ($id) {
+                return Transliterator::create($id);
+            });
+
+            static::assertNull($captured['result'], $id);
+            static::assertNotNull($captured['warning'], $id);
+        }
+    }
+
+    public function testCreateInverseBasicPhptKatakanaLatinIsUnsupported(): void
+    {
+        $captured = self::callCapturingWarning(static function () {
+            return Transliterator::create('Katakana-Latin');
+        });
+
+        static::assertNull($captured['result']);
+        static::assertNotNull($captured['warning']);
+        static::assertStringContainsString('"Katakana-Latin"', $captured['warning']);
+    }
+
+    public function testToRulesBasicPhptAnyLowerLatinAsciiGivesIcusOutput(): void
+    {
+        static::assertSame('ab ae', TransliteratorPolyfill::transliterate('Any-Lower; Latin-ASCII', 'ab ÄÉ'));
     }
 }

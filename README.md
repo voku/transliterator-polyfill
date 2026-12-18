@@ -96,6 +96,10 @@ vendor/bin/phpunit --configuration phpunit-legacy.xml  # PHPUnit 7.5 - 9
 The CI runs the tests on PHP 7.2 - 8.5, with and without ext-intl and ext-mbstring, checks the PHP 7.1 floor and
 runs PHPStan (level 8).
 
+`IcuConformanceTest` compares the polyfill with ICU on about 28,000 words from Unicode CLDR's transform test data;
+[tests/fixtures/icu-conformance/README.md](tests/fixtures/icu-conformance/README.md) shows how far each ID is
+from ICU's output and how to work on it.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
