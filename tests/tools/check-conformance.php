@@ -43,6 +43,25 @@ foreach (IcuConformance::suiteNames() as $name) {
     }
 }
 
+// ICU4C's own test vectors
+require_once __DIR__ . '/../IcuTestSuite.php';
+++$checked;
+$failures = \Voku\Transliterator\Tests\IcuTestSuite::failures();
+$suiteBaseline = \Voku\Transliterator\Tests\IcuTestSuite::loadBaseline();
+$regressions = \array_diff($failures, $suiteBaseline);
+$fixed = \array_diff($suiteBaseline, $failures);
+if ($regressions !== [] || $fixed !== []) {
+    ++$failed;
+    \fprintf(
+        \STDERR,
+        "ICU test suite: %d regression(s) (vectors %s), %d fixed (vectors %s)\n",
+        \count($regressions),
+        \implode(', ', \array_slice($regressions, 0, 10)),
+        \count($fixed),
+        \implode(', ', \array_slice($fixed, 0, 10))
+    );
+}
+
 if ($failed > 0) {
     \fwrite(\STDERR, $failed . ' of ' . $checked . " conformance checks differ from baseline.json\n");
     exit(1);

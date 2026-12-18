@@ -13,7 +13,7 @@ use voku\helper\ASCII;
  * It is intended for environments where ext-intl is not installed.
  *
  * Supported transliterator pipeline steps:
- * - NFC, NFD, NFKC, NFKD (Unicode normalization; requires Normalizer class from ext-intl or a polyfill)
+ * - NFC, NFD, NFKC, NFKD (Unicode normalization with \Normalizer from ext-intl or symfony/polyfill-intl-normalizer)
  * - [:Nonspacing Mark:] Remove (combining mark removal via \p{Mn} regex)
  * - Any-Latin, Latin-ASCII, Any-ASCII
  * - Any-Upper, Any-Lower

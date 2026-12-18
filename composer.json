@@ -23,13 +23,14 @@
     },
     "require": {
         "php": ">=7.1.0",
-        "voku/portable-ascii": "^3.0"
+        "voku/portable-ascii": "^3.0",
+        "symfony/polyfill-intl-normalizer": "^1.17"
     },
     "require-dev": {
         "phpunit/phpunit": "~7.5 || ~8.5 || ~9.6 || ~10.5 || ~11.5"
     },
     "suggest": {
-        "ext-intl": "Use the native transliterator_transliterate() where available; the Unicode normalization steps (NFC, NFD, NFKC, NFKD) need the Normalizer class",
+        "ext-intl": "Use the native transliterator_transliterate() where available; ext-intl's Normalizer is faster than symfony/polyfill-intl-normalizer",
         "ext-mbstring": "Unicode-aware Any-Upper / Any-Lower"
     },
     "autoload": {
