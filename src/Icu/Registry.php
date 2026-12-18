@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * Creates transliterators from IDs and rules: ICU's Transliterator::createInstance(), createFromRules(),
  * createBasicInstance() and TransliteratorRegistry, with ICU 74's rule data from resources/translit.
@@ -148,7 +150,7 @@ final class Registry
         }
         foreach ($set->strings() as $string) {
             $out .= '{';
-            foreach (Utf8::codePoints($string) as $cp) {
+            foreach (UTF8::codepoints($string) as $cp) {
                 $out .= \sprintf('\\U%08X', $cp);
             }
             $out .= '}';

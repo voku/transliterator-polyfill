@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * Any-Lower, Any-Upper and Any-Title with full case mappings in the root locale (ICU's CaseMapTransliterator and
  * TitlecaseTransliterator).
@@ -31,6 +33,8 @@ final class CaseTransliterator extends BaseTransliterator
     }
 
     /**
+     * @param 'lower'|'upper'|'title' $kind
+     *
      * @return list<int>|null the full mapping, or null if $c maps to itself
      */
     private static function map(string $kind, int $c): ?array
@@ -40,7 +44,7 @@ final class CaseTransliterator extends BaseTransliterator
         }
         $s = self::$maps[$kind][$c] ?? null;
 
-        return $s === null ? null : Utf8::codePoints($s);
+        return \is_string($s) ? UTF8::codepoints($s) : null;
     }
 
     /**

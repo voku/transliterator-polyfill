@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * Any-Hex and its variants: replaces each code point by an escape like \u0041 or &#x41; (ICU's EscapeTransliterator).
  *
@@ -82,7 +84,7 @@ final class EscapeTransliterator extends BaseTransliterator
             } else {
                 $escaped = $this->escape($c);
             }
-            $cps = Utf8::codePoints($escaped);
+            $cps = UTF8::codepoints($escaped);
             $text->replace($start, $start + 1, $cps);
             $start += \count($cps);
             $limit += \count($cps) - 1;

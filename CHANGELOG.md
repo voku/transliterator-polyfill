@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- UTF-8 to and from code points now comes from [`voku/portable-utf8`](https://github.com/voku/portable-utf8)
+  (`UTF8::codepoints()`, `chr()`, `ord()`, `str_split()`, `strlen()`), which the package now requires; its own
+  helper `Icu\Utf8` is gone. The output does not change.
+- tests: the environment contract checks `extension_loaded('mbstring')`, because `voku/portable-utf8` brings
+  `symfony/polyfill-mbstring`; `Any-Upper` does not need mbstring (`ä` gives `Ä` without it too)
+
 ## 0.2.0 (2026-12-18)
 
 - **breaking:** the polyfill is now ICU's transliteration engine in plain PHP, with ICU 74.2's rules and Unicode

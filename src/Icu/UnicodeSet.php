@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * A set of code points (and strings) in ICU's UnicodeSet pattern syntax, as used by transliteration rules:
  * [a-z], [^abc], [:Lu:], [:^Greek:], \p{ccc=230}, \P{L}, [[:L:]-[a-z]], [[:Lu:]&[:Greek:]], [{ab}c], $variables.
@@ -53,7 +55,7 @@ final class UnicodeSet implements Matcher
         $this->ranges = $ranges;
         $strings = \array_values(\array_unique($strings));
         \usort($strings, static function (string $a, string $b): int {
-            return Utf8::length($b) <=> Utf8::length($a) ?: \strcmp($a, $b);
+            return UTF8::strlen($b) <=> UTF8::strlen($a) ?: \strcmp($a, $b);
         });
         $this->strings = $strings;
     }
@@ -63,7 +65,7 @@ final class UnicodeSet implements Matcher
      */
     public static function fromPattern(string $pattern, ?callable $variables = null): self
     {
-        $chars = Utf8::chars($pattern);
+        $chars = UTF8::str_split($pattern);
         $pos = 0;
         $set = self::parse($chars, $pos, $variables);
         Pattern::skipWhitespace($chars, $pos);
@@ -206,7 +208,7 @@ final class UnicodeSet implements Matcher
                     $nested = $value;
                 } else {
                     $addPending();
-                    foreach (Utf8::codePoints($value) as $cp) {
+                    foreach (UTF8::codepoints($value) as $cp) {
                         $ranges = RangeSet::union($ranges, [$cp, $cp]);
                     }
                     $first = false;
@@ -263,11 +265,11 @@ final class UnicodeSet implements Matcher
                         ++$pos;
                         continue;
                     }
-                    $string .= Utf8::chr(self::readCodePoint($chars, $pos));
+                    $string .= UTF8::chr(self::readCodePoint($chars, $pos));
                 }
                 ++$pos;
-                if (Utf8::length($string) === 1) {
-                    $cp = Utf8::ord($string);
+                if (UTF8::strlen($string) === 1) {
+                    $cp = UTF8::ord($string);
                     $ranges = RangeSet::union($ranges, [$cp, $cp]);
                 } elseif ($string !== '') {
                     $strings[] = $string;
@@ -334,7 +336,7 @@ final class UnicodeSet implements Matcher
             if ($this->stringCodePoints === null) {
                 $this->stringCodePoints = [];
                 foreach ($this->strings as $string) {
-                    $this->stringCodePoints[] = Utf8::codePoints($string);
+                    $this->stringCodePoints[] = UTF8::codepoints($string);
                 }
             }
             // longest first
@@ -389,7 +391,7 @@ final class UnicodeSet implements Matcher
             }
         }
         foreach ($this->strings as $string) {
-            if ((Utf8::ord($string) & 0xFF) === $v) {
+            if ((UTF8::ord($string) & 0xFF) === $v) {
                 return true;
             }
         }
@@ -403,7 +405,7 @@ final class UnicodeSet implements Matcher
             return true;
         }
         foreach ($this->strings as $string) {
-            if ($string === '' || Utf8::ord($string) === $c) {
+            if ($string === '' || UTF8::ord($string) === $c) {
                 return true;
             }
         }
@@ -496,7 +498,7 @@ final class UnicodeSet implements Matcher
             throw new \InvalidArgumentException('unexpected end of pattern');
         }
 
-        return Utf8::ord($chars[$pos++]);
+        return UTF8::ord($chars[$pos++]);
     }
 
     /**
@@ -507,7 +509,7 @@ final class UnicodeSet implements Matcher
         if ($this->pattern !== null) {
             $out = '';
             $backslashes = 0;
-            foreach (Utf8::codePoints($this->pattern) as $c) {
+            foreach (UTF8::codepoints($this->pattern) as $c) {
                 if ($escapeUnprintable ? RuleWriter::isUnprintable($c) : self::shouldAlwaysBeEscaped($c)) {
                     if ($backslashes % 2 === 1) {
                         $out = \substr($out, 0, -1);
@@ -515,7 +517,7 @@ final class UnicodeSet implements Matcher
                     $out .= RuleWriter::escape($c);
                     $backslashes = 0;
                 } else {
-                    $out .= Utf8::chr($c);
+                    $out .= UTF8::chr($c);
                     $backslashes = $c === 0x5C ? $backslashes + 1 : 0;
                 }
             }
@@ -549,7 +551,7 @@ final class UnicodeSet implements Matcher
         }
         foreach ($this->strings as $string) {
             $out .= '{';
-            foreach (Utf8::codePoints($string) as $c) {
+            foreach (UTF8::codepoints($string) as $c) {
                 $out .= self::appendToPattern($c, $escapeUnprintable);
             }
             $out .= '}';
@@ -563,7 +565,7 @@ final class UnicodeSet implements Matcher
         if ($escapeUnprintable ? RuleWriter::isUnprintable($c) : self::shouldAlwaysBeEscaped($c)) {
             return RuleWriter::escape($c);
         }
-        $char = Utf8::chr($c);
+        $char = Text::char($c);
         if (\strpos('[]-^&\\{}:$', $char) !== false || Pattern::isWhitespace($char)) {
             return '\\' . $char;
         }

@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * Port of ICU_Utility::appendToRule(): writes rule text, quoting special characters.
  *
@@ -64,26 +66,26 @@ final class RuleWriter
                 } elseif ($this->escapeUnprintable && self::isUnprintable($c)) {
                     $this->rule .= self::escape($c);
                 } else {
-                    $this->rule .= Utf8::chr($c);
+                    $this->rule .= UTF8::chr($c);
                 }
             }
         } elseif ($this->quoteBuf === [] && ($c === 0x27 || $c === 0x5C)) {
-            $this->rule .= '\\' . Utf8::chr($c);
+            $this->rule .= '\\' . UTF8::chr($c);
         } elseif ($this->quoteBuf !== []
             || ($c >= 0x21 && $c <= 0x7E && !(($c >= 0x30 && $c <= 0x39) || ($c >= 0x41 && $c <= 0x5A) || ($c >= 0x61 && $c <= 0x7A)))
-            || Pattern::isWhitespace(Utf8::chr($c))) {
+            || Pattern::isWhitespace(Text::char($c))) {
             $this->quoteBuf[] = $c;
             if ($c === 0x27) {
                 $this->quoteBuf[] = $c;
             }
         } else {
-            $this->rule .= Utf8::chr($c);
+            $this->rule .= UTF8::chr($c);
         }
     }
 
     public function appendText(string $text, bool $isLiteral): void
     {
-        foreach (Utf8::codePoints($text) as $c) {
+        foreach (UTF8::codepoints($text) as $c) {
             $this->append($c, $isLiteral);
         }
     }
@@ -125,7 +127,7 @@ final class RuleWriter
     {
         $out = '';
         foreach ($cps as $c) {
-            $out .= Utf8::chr($c);
+            $out .= UTF8::chr($c);
         }
 
         return $out;

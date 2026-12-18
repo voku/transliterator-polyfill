@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * Any-NFC, Any-NFD, Any-NFKC and Any-NFKD; uses Normalizer (ext-intl or symfony/polyfill-intl-normalizer).
  *
@@ -95,7 +97,7 @@ final class NormalizationTransliterator extends BaseTransliterator
             $piece = \array_slice($slice, $start, $i - $start);
             $normalized = \Normalizer::normalize((new Text($piece))->toString(), $this->form);
             if (\is_string($normalized)) {
-                $normalizedPiece = Utf8::codePoints($normalized);
+                $normalizedPiece = UTF8::codepoints($normalized);
                 $changed = $changed || $normalizedPiece !== $piece;
                 $piece = $normalizedPiece;
             }
@@ -215,8 +217,8 @@ final class NormalizationTransliterator extends BaseTransliterator
     {
         $key = $a . ',' . $b;
         if (!\array_key_exists($key, self::$composites)) {
-            $composed = \Normalizer::normalize(Utf8::chr($a) . Utf8::chr($b), \Normalizer::FORM_C);
-            $cps = \is_string($composed) ? Utf8::codePoints($composed) : [];
+            $composed = \Normalizer::normalize(UTF8::chr($a) . UTF8::chr($b), \Normalizer::FORM_C);
+            $cps = \is_string($composed) ? UTF8::codepoints($composed) : [];
             self::$composites[$key] = \count($cps) === 1 ? $cps[0] : null;
         }
 
@@ -232,7 +234,7 @@ final class NormalizationTransliterator extends BaseTransliterator
     {
         $normalized = \Normalizer::normalize((new Text($cps))->toString(), \Normalizer::FORM_D);
 
-        return \is_string($normalized) ? Utf8::codePoints($normalized) : $cps;
+        return \is_string($normalized) ? UTF8::codepoints($normalized) : $cps;
     }
 
     private static function fcd16(int $c): int

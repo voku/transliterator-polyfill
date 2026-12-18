@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * One side of a rule while it is parsed (ICU's RuleHalf in rbt_pars.cpp).
  *
@@ -135,7 +137,7 @@ final class RuleHalf
                             throw new RuleSyntaxException('U_UNTERMINATED_QUOTE', 'unterminated quote');
                         }
                         for ($i = $pos; $i < $iq; ++$i) {
-                            $buf[] = Utf8::ord($rule[$i]);
+                            $buf[] = UTF8::ord($rule[$i]);
                         }
                         $pos = $iq + 1;
                         if ($pos < $limit && $rule[$pos] === "'") {
@@ -153,7 +155,7 @@ final class RuleHalf
                 continue;
             }
 
-            $cp = Utf8::ord($c);
+            $cp = UTF8::ord($c);
             $p->checkVariableRange($cp);
             if (\strpos($illegal, $c) !== false) {
                 throw new RuleSyntaxException('U_ILLEGAL_CHARACTER', 'illegal character "' . $c . '"');

@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * Parses transliterator IDs like "[:Latin:] NFD; Lower; (Upper)" (ICU's TransliteratorIDParser).
  *
@@ -94,7 +96,7 @@ final class IdParser
      */
     public static function parseCompoundId(string $id, int $dir, string &$canonId, ?array &$list, ?UnicodeSet &$globalFilter): bool
     {
-        $chars = Utf8::chars($id);
+        $chars = UTF8::str_split($id);
         $pos = 0;
         $list = [];
         $globalFilter = null;

@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator\Icu;
 
+use voku\helper\UTF8;
+
 /**
  * ext-intl's error reporting: an ICU error code plus a message, formatted like intl_get_error_message().
  *
@@ -134,9 +136,9 @@ final class IntlError
     private static function units(string $string): array
     {
         $units = [];
-        foreach (Utf8::chars($string) as $c) {
+        foreach (UTF8::str_split($string) as $c) {
             $units[] = $c;
-            if (Utf8::ord($c) > 0xFFFF) {
+            if (UTF8::ord($c) > 0xFFFF) {
                 $units[] = null;
             }
         }
