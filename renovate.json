@@ -1,0 +1,15 @@
+{
+    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+    "extends": [
+        "config:recommended"
+    ],
+    "packageRules": [
+        {
+            "description": "Stay on PHPUnit 11 or lower: PHPUnit 12 needs PHP >= 8.3 and the tests also run on PHP 7.2 - 8.2; the CI picks the newest PHPUnit each PHP version can install",
+            "matchPackageNames": [
+                "phpunit/phpunit"
+            ],
+            "allowedVersions": "<12"
+        }
+    ]
+}
