@@ -9,3 +9,4 @@
 /phpunit.xml export-ignore
 /phpunit-legacy.xml export-ignore
 /renovate.json export-ignore
+/docs export-ignore

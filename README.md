@@ -4,6 +4,10 @@
 
 # Transliterator polyfill
 
+> [!WARNING]
+> **Experimental.** This package is an experiment. Its API, the transliterator IDs it accepts and its output can
+> still change between `0.x` releases; pin an exact version if you try it.
+
 A **limited** polyfill for PHP's `transliterator_transliterate()` and `Transliterator` (ext-intl) for PHP >= 7.1,
 backed by [voku/portable-ascii](https://github.com/voku/portable-ascii).
 
@@ -99,6 +103,16 @@ runs PHPStan (level 8).
 `IcuConformanceTest` compares the polyfill with ICU on about 28,000 words from Unicode CLDR's transform test data;
 [tests/fixtures/icu-conformance/README.md](tests/fixtures/icu-conformance/README.md) shows how far each ID is
 from ICU's output and how to work on it.
+
+## History
+
+The package started in [voku/portable-ascii](https://github.com/voku/portable-ascii) as a request for a
+`transliterator_transliterate()` polyfill ([#32](https://github.com/voku/portable-ascii/issues/32)) and was
+extracted in [#132](https://github.com/voku/portable-ascii/pull/132),
+[#158](https://github.com/voku/portable-ascii/issues/158), [#162](https://github.com/voku/portable-ascii/issues/162)
+and [#167](https://github.com/voku/portable-ascii/pull/167); the
+[extraction contract](docs/history/extraction-contract.md) and the
+[experiment report](docs/history/extraction-experiment.md) are kept in `docs/history/`.
 
 ## License
 
