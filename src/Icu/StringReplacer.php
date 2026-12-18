@@ -1,0 +1,159 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Voku\Transliterator\Icu;
+
+/**
+ * A rule's output: code points, "$n" segment copies and "&ID( )" function calls, plus the cursor (ICU's StringReplacer).
+ *
+ * @internal
+ */
+final class StringReplacer implements Replacer
+{
+    /** @var list<int> */
+    private $output;
+
+    /** @var int cursor position in the output, may be negative or past its end ("@") */
+    private $cursorPos;
+
+    /** @var bool */
+    private $hasCursor;
+
+    /** @var RuleData */
+    private $data;
+
+    /** @var list<int|Replacer>|null */
+    private $elements;
+
+    /**
+     * @param list<int> $output
+     */
+    public function __construct(array $output, ?int $cursorPos, RuleData $data)
+    {
+        $this->output = $output;
+        $this->cursorPos = $cursorPos ?? 0;
+        $this->hasCursor = $cursorPos !== null;
+        $this->data = $data;
+    }
+
+    /**
+     * @return list<int|Replacer>
+     */
+    private function elements(): array
+    {
+        if ($this->elements === null) {
+            $this->elements = [];
+            foreach ($this->output as $c) {
+                $this->elements[] = $this->data->lookupReplacer($c) ?? $c;
+            }
+        }
+
+        return $this->elements;
+    }
+
+    /**
+     * The output, and in $cursorAt the offset into it where the cursor goes (when the cursor is inside it).
+     *
+     * @return list<int>
+     */
+    private function build(Text $text, ?int &$cursorAt): array
+    {
+        $out = [];
+        $cursorAt = null;
+        foreach ($this->elements() as $i => $e) {
+            if ($i === $this->cursorPos) {
+                $cursorAt = \count($out);
+            }
+            if (\is_int($e)) {
+                $out[] = $e;
+            } else {
+                foreach ($e->produce($text) as $c) {
+                    $out[] = $c;
+                }
+            }
+        }
+        if ($this->cursorPos === \count($this->output)) {
+            $cursorAt = \count($out);
+        }
+
+        return $out;
+    }
+
+    public function produce(Text $text): array
+    {
+        return $this->build($text, $cursorAt);
+    }
+
+    /**
+     * Replaces [$start, $limit) with the output; returns the output length and sets $cursor.
+     */
+    public function replace(Text $text, int $start, int $limit, int &$cursor): int
+    {
+        $out = $this->build($text, $cursorAt);
+        $outLen = \count($out);
+        $text->replace($start, $limit, $out);
+
+        if ($this->hasCursor) {
+            $outputLength = \count($this->output);
+            if ($this->cursorPos < 0) {
+                $newStart = $start;
+                $n = $this->cursorPos;
+                while ($n < 0 && $newStart > 0) {
+                    --$newStart;
+                    ++$n;
+                }
+                $newStart += $n;
+            } elseif ($this->cursorPos > $outputLength) {
+                $newStart = $start + $outLen;
+                $n = $this->cursorPos - $outputLength;
+                $length = $text->length();
+                while ($n > 0 && $newStart < $length) {
+                    ++$newStart;
+                    --$n;
+                }
+                $newStart += $n;
+            } else {
+                $newStart = $start + (int) $cursorAt;
+            }
+            $cursor = $newStart;
+        }
+
+        return $outLen;
+    }
+
+    /**
+     * StringReplacer::toReplacerPattern().
+     */
+    public function toReplacerPattern(bool $escapeUnprintable = false): string
+    {
+        $w = new RuleWriter($escapeUnprintable);
+        $cursor = $this->cursorPos;
+        if ($this->hasCursor && $cursor < 0) {
+            while ($cursor++ < 0) {
+                $w->append(0x40, true);
+            }
+        }
+        $length = \count($this->output);
+        foreach ($this->output as $i => $c) {
+            if ($this->hasCursor && $i === $cursor) {
+                $w->append(0x7C, true);
+            }
+            $r = $this->data->lookupReplacer($c);
+            if ($r === null) {
+                $w->append($c, false);
+            } else {
+                $w->appendText(' ' . $r->toReplacerPattern($escapeUnprintable) . ' ', true);
+            }
+        }
+        if ($this->hasCursor && $cursor > $length) {
+            $cursor -= $length;
+            while ($cursor-- > 0) {
+                $w->append(0x40, true);
+            }
+            $w->append(0x7C, true);
+        }
+
+        return $w->flush();
+    }
+}

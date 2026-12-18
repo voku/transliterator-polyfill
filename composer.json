@@ -1,6 +1,6 @@
 {
     "name": "voku/transliterator-polyfill",
-    "description": "Limited transliterator_transliterate() / Transliterator polyfill for PHP without ext-intl, backed by voku/portable-ascii.",
+    "description": "transliterator_transliterate() / Transliterator polyfill for PHP without ext-intl: ICU's transliteration engine and ICU's rules in plain PHP.",
     "type": "library",
     "keywords": [
         "php",
@@ -23,15 +23,13 @@
     },
     "require": {
         "php": ">=7.1.0",
-        "voku/portable-ascii": "^3.0",
         "symfony/polyfill-intl-normalizer": "^1.17"
     },
     "require-dev": {
         "phpunit/phpunit": "~7.5 || ~8.5 || ~9.6 || ~10.5 || ~11.5"
     },
     "suggest": {
-        "ext-intl": "Use the native transliterator_transliterate() where available; ext-intl's Normalizer is faster than symfony/polyfill-intl-normalizer",
-        "ext-mbstring": "Unicode-aware Any-Upper / Any-Lower"
+        "ext-intl": "Use the native transliterator_transliterate() where available; also gives Thai, Lao, Khmer and Burmese word breaks to Any-BreakInternal and a faster Normalizer"
     },
     "autoload": {
         "psr-4": {

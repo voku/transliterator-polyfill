@@ -4,490 +4,278 @@ declare(strict_types=1);
 
 namespace Voku\Transliterator;
 
-use voku\helper\ASCII;
+use Voku\Transliterator\Icu\IntlError;
+use Voku\Transliterator\Icu\Text;
+use Voku\Transliterator\Icu\Utf8;
 
 /**
- * Polyfill implementation for transliterator_transliterate().
+ * Polyfill of ext-intl's transliterator_transliterate(): ICU's transliteration engine and ICU 74's rules, in plain
+ * PHP.
  *
- * This is a LIMITED polyfill that supports only a subset of ICU transliterator IDs.
- * It is intended for environments where ext-intl is not installed.
- *
- * Supported transliterator pipeline steps:
- * - NFC, NFD, NFKC, NFKD (Unicode normalization with \Normalizer from ext-intl or symfony/polyfill-intl-normalizer)
- * - [:Nonspacing Mark:] Remove (combining mark removal via \p{Mn} regex)
- * - Any-Latin, Latin-ASCII, Any-ASCII
- * - Any-Upper, Any-Lower
- * - limited language aliases backed by existing package rules, e.g. de-ASCII and Turkmen-Latin/BGN
- *
- * Unsupported IDs trigger E_USER_WARNING and return false.
- * Custom ICU rules (containing '>' or '<' operators) are not supported and return false.
- *
- * @phpstan-type SupportedLanguageAlias 'am'|'ar'|'az'|'be'|'bg'|'bn'|'de'|'de_at'|'de_ch'|'el'|'fa'|'hy'|'ka'|'kk'|'ko'|'ky'|'mk'|'mn'|'or'|'ps'|'ru'|'sr'|'th'|'tk'|'uk'|'uz'|'zh'
- * @phpstan-type NormalizedStep array{type: 'step', value: string}|array{type: 'language', value: SupportedLanguageAlias}
+ * As in ext-intl, errors return false and are reported through getErrorCode() / getErrorMessage() (for
+ * intl_get_error_code() / intl_get_error_message()); only an ID that cannot be created triggers a warning
+ * (E_USER_WARNING here, E_WARNING in ext-intl).
  */
 final class TransliteratorPolyfill
 {
-    private const CODEPOINT_SPLIT_PATTERN = '/./us';
-    private const NONSPACING_MARK_PATTERN = '/\p{Mn}/u';
-    private const TITLECASE_UMLAUT_PATTERN = '/[ÄÖÜ](?=\p{Ll})/u';
-
     /**
-     * @var list<string>
+     * Transliterators created from IDs, by ID; the error code and message of an ID that failed.
+     *
+     * @var array<string, Transliterator|array{0: int, 1: string}>
      */
-    private const SUPPORTED_STEPS = [
-        'NFKC',
-        'NFKD',
-        'NFC',
-        'NFD',
-        '[:Nonspacing Mark:] Remove',
-        'Any-Latin',
-        'Latin-ASCII',
-        'Any-ASCII',
-        'Any-Upper',
-        'Any-Lower',
-    ];
+    private static $cache = [];
 
     /**
-     * @var array<string, SupportedLanguageAlias>
+     * @var IntlError|null
      */
-    private const LANGUAGE_STEP_ALIASES = [
-        'amharic' => 'am',
-        'arabic' => 'ar',
-        'azerbaijani' => 'az',
-        'belarusian' => 'be',
-        'bulgarian' => 'bg',
-        'bengali' => 'bn',
-        'greek' => 'el',
-        'persian' => 'fa',
-        'armenian' => 'hy',
-        'georgian' => 'ka',
-        'kazakh' => 'kk',
-        'kirghiz' => 'ky',
-        'korean' => 'ko',
-        'macedonian' => 'mk',
-        'mongolian' => 'mn',
-        'oriya' => 'or',
-        'pashto' => 'ps',
-        'russian' => 'ru',
-        'serbian' => 'sr',
-        'thai' => 'th',
-        'turkmen' => 'tk',
-        'ukrainian' => 'uk',
-        'uzbek' => 'uz',
-        'han' => 'zh',
-        'de' => 'de',
-        'de_at' => 'de_at',
-        'de_ch' => 'de_ch',
-    ];
+    private static $lastError;
 
     /**
-     * @param mixed  $transliterator
-     * @param string $string
-     * @param int    $start
-     * @param int    $end
+     * transliterator_transliterate(): returns false on failure; an ID that cannot be created triggers a warning.
+     *
+     * @param Transliterator|string|mixed $transliterator a Transliterator or an ID like "Any-Latin; Latin-ASCII"
+     * @param int                         $start          UTF-16 code unit offset where transliteration starts
+     * @param int                         $end            UTF-16 code unit offset where it ends, -1 for the end
      *
      * @return string|false
      */
     public static function transliterate($transliterator, string $string, int $start = 0, int $end = -1)
     {
-        if ($transliterator instanceof Transliterator) {
-            $transliterator = $transliterator->getId();
+        self::lastError()->reset();
+        if (!$transliterator instanceof Transliterator) {
+            if (\is_scalar($transliterator) || $transliterator === null
+                || (\is_object($transliterator) && \method_exists($transliterator, '__toString'))) {
+                // ext-intl takes Transliterator|string, so PHP casts scalars and Stringable objects
+                $transliterator = (string) $transliterator;
+            } else {
+                $message = 'transliterator_transliterate(): Argument #1 ($transliterator) must be of type Transliterator|string, '
+                    . \gettype($transliterator) . ' given';
+                if (\PHP_VERSION_ID >= 80000) {
+                    throw new \TypeError($message);
+                }
+                \trigger_error($message, \E_USER_WARNING);
+
+                return false;
+            }
+            $transliterator = self::fromId($transliterator);
+            if ($transliterator === null) {
+                return false;
+            }
         }
 
-        if (!\is_string($transliterator)) {
-            \trigger_error(
-                'transliterator_transliterate(): Argument #1 ($transliterator) must be of type Transliterator|string, '
-                . \gettype($transliterator) . ' given',
-                \E_USER_WARNING
-            );
-
-            return false;
-        }
-
-        if (!TransliteratorId::isValidUtf8($transliterator)) {
-            \trigger_error(
-                'transliterator_transliterate(): invalid UTF-8 in transliterator ID. Transliterator IDs must be valid UTF-8 strings.',
-                \E_USER_WARNING
-            );
-
-            return false;
-        }
-
-        if (!TransliteratorId::isValidUtf8($string)) {
-            \trigger_error(
-                'transliterator_transliterate(): invalid UTF-8 in input string. Input strings must be valid UTF-8.',
-                \E_USER_WARNING
-            );
-
-            return false;
-        }
-
-        if (!self::validateOffsets($start, $end)) {
-            return false;
-        }
-
-        $transliterator = TransliteratorId::normalize($transliterator);
-
-        if (TransliteratorId::containsUnsupportedRuleSyntax($transliterator)) {
-            \trigger_error(
-                'transliterator_transliterate(): polyfill does not support custom ICU rules',
-                \E_USER_WARNING
-            );
-
-            return false;
-        }
-
-        if ($transliterator === '') {
-            \trigger_error(
-                'transliterator_transliterate(): polyfill received empty transliterator ID',
-                \E_USER_WARNING
-            );
-
-            return false;
-        }
-
-        $unsupportedStep = null;
-        $steps = self::parseSteps($transliterator, $unsupportedStep);
-        if ($unsupportedStep !== null) {
-            \trigger_error(
-                'transliterator_transliterate(): ' . self::unsupportedStepMessage($unsupportedStep),
-                \E_USER_WARNING
-            );
-
-            return false;
-        }
-
-        if ($start !== 0 || $end !== -1) {
-            return self::transliterateSlice($steps, $string, $start, $end);
-        }
-
-        return self::applyPipeline($steps, $string);
+        return self::run($transliterator, $string, $start, $end, false);
     }
 
     /**
-     * Returns the first step of a normalized, non-empty transliterator ID that this polyfill does not support,
-     * or null if every step is supported.
+     * The body of transliterator_transliterate() and \Transliterator::transliterate().
      *
-     * @internal used by Transliterator::create() to reject unsupported IDs up front, like transliterator_create()
-     */
-    public static function findUnsupportedStep(string $normalizedId): ?string
-    {
-        $unsupportedStep = null;
-        self::parseSteps($normalizedId, $unsupportedStep);
-
-        return $unsupportedStep;
-    }
-
-    /**
      * @internal
-     */
-    public static function unsupportedStepMessage(string $step): string
-    {
-        return \sprintf(
-            'polyfill does not support transliterator step "%s". Supported: %s',
-            $step,
-            \implode(', ', self::SUPPORTED_STEPS) . ', limited <language>-ASCII and <language>-Latin[/BGN] aliases'
-        );
-    }
-
-    /**
-     * @param string      $normalizedId    a non-empty ID, normalized by TransliteratorId::normalize()
-     * @param string|null $unsupportedStep set to the first unsupported step, if any
      *
-     * @return list<NormalizedStep> the steps, empty if a step is unsupported
+     * @return string|false
      */
-    private static function parseSteps(string $normalizedId, ?string &$unsupportedStep): array
+    public static function run(Transliterator $transliterator, string $string, int $start, int $end, bool $isMethod)
     {
-        $steps = [];
-        foreach (\explode(';', $normalizedId) as $step) {
-            $normalizedStep = self::normalizeStep($step);
-            if ($normalizedStep === null) {
-                $unsupportedStep = $step;
+        $error = self::lastError();
+        $error->reset();
+        if (!self::validateOffsets($start, $end, $isMethod)) {
+            return false;
+        }
+        $own = $transliterator->error();
+        $own->reset();
+        if (!TransliteratorId::isValidUtf8($string)) {
+            $error->set('U_INVALID_CHAR_FOUND', 'String conversion of string to UTF-16 failed');
+            $own->set('U_INVALID_CHAR_FOUND', 'String conversion of string to UTF-16 failed');
 
-                return [];
-            }
-
-            $steps[] = $normalizedStep;
+            return false;
         }
 
-        return $steps;
-    }
+        $text = Text::fromString($string);
+        $length = $text->length();
+        if ($start === 0 && $end === -1) {
+            $transliterator->transliterateText($text, 0, $length);
+        } else {
+            // offsets count UTF-16 code units, as in ext-intl
+            $utf16Length = $length;
+            foreach ($text->cp as $c) {
+                if ($c > 0xFFFF) {
+                    ++$utf16Length;
+                }
+            }
+            if ($start > $utf16Length || $end > $utf16Length) {
+                $message = 'transliterator_transliterate: Neither "start" nor the "end" arguments can exceed the number of UTF-16 code units (in this case, '
+                    . $utf16Length . ')';
+                $error->set('U_ILLEGAL_ARGUMENT_ERROR', $message);
+                $own->set('U_ILLEGAL_ARGUMENT_ERROR', $message);
 
-    /**
-     * @param list<NormalizedStep> $steps
-     */
-    private static function transliterateSlice(array $steps, string $string, int $start, int $end): string
-    {
-        \preg_match_all(self::CODEPOINT_SPLIT_PATTERN, $string, $matches);
-        $codepoints = $matches[0];
-        $len = \count($codepoints);
-
-        $effectiveStart = \max(0, \min($start, $len));
-        $effectiveEnd = ($end < 0) ? $len : \min($end, $len);
-
-        if ($effectiveStart >= $effectiveEnd) {
-            return $string;
+                return false;
+            }
+            $startIndex = self::splitAt($text, $start);
+            $limit = $end === -1 ? $text->length() : self::splitAt($text, $end);
+            $transliterator->transliterateText($text, $startIndex, $limit);
         }
 
-        $prefix = \implode('', \array_slice($codepoints, 0, $effectiveStart));
-        $middle = \implode('', \array_slice($codepoints, $effectiveStart, $effectiveEnd - $effectiveStart));
-        $suffix = \implode('', \array_slice($codepoints, $effectiveEnd));
+        $result = self::toUtf8($text->cp);
+        if ($result === null) {
+            $error->set('U_INVALID_CHAR_FOUND', 'Error converting value to UTF-8');
+            $own->set('U_INVALID_CHAR_FOUND', 'Error converting value to UTF-8');
 
-        return $prefix . self::applyPipeline($steps, $middle) . $suffix;
-    }
-
-    /**
-     * @param list<NormalizedStep> $steps
-     */
-    private static function applyPipeline(array $steps, string $string): string
-    {
-        $result = $string;
-
-        foreach ($steps as $step) {
-            switch ($step['type']) {
-                case 'language':
-                    /** @phpstan-var SupportedLanguageAlias $language */
-                    $language = $step['value'];
-                    $result = self::applyLanguageStep($result, $language);
-
-                    break;
-
-                case 'step':
-                    switch ($step['value']) {
-                        case 'NFC':
-                        case 'NFD':
-                        case 'NFKC':
-                        case 'NFKD':
-                            $result = self::applyNormalization($result, $step['value']);
-
-                            break;
-
-                        case '[:Nonspacing Mark:] Remove':
-                            $result = self::removeNonspacingMarks($result);
-
-                            break;
-
-                        case 'Any-Latin':
-                        case 'Latin-ASCII':
-                        case 'Any-ASCII':
-                            $result = ASCII::to_transliterate($result, null, false);
-
-                            break;
-
-                        case 'Any-Upper':
-                            $result = self::toUpper($result);
-
-                            break;
-
-                        case 'Any-Lower':
-                            $result = self::toLower($result);
-
-                            break;
-                    }
-
-                    break;
-            }
+            return false;
         }
 
         return $result;
     }
 
-    private static function applyNormalization(string $string, string $form): string
+    /**
+     * Like intl_get_error_code(): the ICU error code of the last call to this polyfill (0: none).
+     */
+    public static function getErrorCode(): int
     {
-        if (!\class_exists('Normalizer', true)) {
-            return $string;
-        }
-
-        switch ($form) {
-            case 'NFC':
-                $normalized = \Normalizer::normalize($string, \Normalizer::FORM_C);
-
-                break;
-
-            case 'NFD':
-                $normalized = \Normalizer::normalize($string, \Normalizer::FORM_D);
-
-                break;
-
-            case 'NFKC':
-                $normalized = \Normalizer::normalize($string, \Normalizer::FORM_KC);
-
-                break;
-
-            case 'NFKD':
-                $normalized = \Normalizer::normalize($string, \Normalizer::FORM_KD);
-
-                break;
-
-            default:
-                return $string;
-        }
-
-        return ($normalized !== false) ? $normalized : $string;
+        return self::lastError()->code;
     }
 
-    private static function removeNonspacingMarks(string $string): string
+    /**
+     * Like intl_get_error_message(): the error message of the last call to this polyfill ("U_ZERO_ERROR": none).
+     */
+    public static function getErrorMessage(): string
     {
-        $result = \preg_replace(self::NONSPACING_MARK_PATTERN, '', $string);
-
-        return ($result !== null) ? $result : $string;
+        return self::lastError()->getMessage();
     }
 
-    private static function validateOffsets(int $start, int $end): bool
+    /**
+     * @internal
+     */
+    public static function lastError(): IntlError
     {
-        if ($start < 0) {
-            return self::failForInvalidOffsets('Argument #3 ($start) must be greater than or equal to 0');
+        if (self::$lastError === null) {
+            self::$lastError = new IntlError();
         }
 
+        return self::$lastError;
+    }
+
+    /**
+     * @return Transliterator|null
+     */
+    private static function fromId(string $id)
+    {
+        $error = self::lastError();
+        if (!\array_key_exists($id, self::$cache)) {
+            if (\count(self::$cache) >= 100) {
+                self::$cache = [];
+            }
+            self::$cache[$id] = Transliterator::create($id) ?? [$error->code, $error->message];
+        }
+        $cached = self::$cache[$id];
+        if ($cached instanceof Transliterator) {
+            return $cached;
+        }
+        $error->code = $cached[0];
+        $error->message = $cached[1];
+        \trigger_error(
+            'transliterator_transliterate(): Could not create transliterator with ID "' . $id . '" (' . $error->getMessage() . ')',
+            \E_USER_WARNING
+        );
+
+        return null;
+    }
+
+    /**
+     * The code point index of a UTF-16 offset. ICU works on UTF-16, so an offset inside a surrogate pair splits
+     * the pair into its two surrogates, which the transliterators then see as two code points.
+     */
+    private static function splitAt(Text $text, int $utf16Offset): int
+    {
+        $units = 0;
+        foreach ($text->cp as $i => $c) {
+            if ($units === $utf16Offset) {
+                return $i;
+            }
+            if ($c > 0xFFFF && $units + 1 === $utf16Offset) {
+                $c -= 0x10000;
+                \array_splice($text->cp, $i, 1, [0xD800 | ($c >> 10), 0xDC00 | ($c & 0x3FF)]);
+
+                return $i + 1;
+            }
+            $units += $c > 0xFFFF ? 2 : 1;
+        }
+
+        return $text->length();
+    }
+
+    /**
+     * UTF-8 of the transliterated code points: surrogate pairs join again, a lone surrogate does not convert.
+     *
+     * @param list<int> $codePoints
+     */
+    private static function toUtf8(array $codePoints): ?string
+    {
+        if ($codePoints === []) {
+            return '';
+        }
+        if (\max($codePoints) < 0x80) {
+            return \pack('C*', ...$codePoints);
+        }
+        if (\function_exists('mb_convert_encoding')) {
+            $utf32 = \pack('N*', ...$codePoints);
+            // false for a surrogate: a pair has to be joined below, a lone one is an error
+            if (\mb_check_encoding($utf32, 'UTF-32BE')) {
+                return (string) \mb_convert_encoding($utf32, 'UTF-8', 'UTF-32BE');
+            }
+        }
+        $out = '';
+        $count = \count($codePoints);
+        for ($i = 0; $i < $count; ++$i) {
+            $c = $codePoints[$i];
+            if ($c < 0x80) {
+                $out .= \chr($c);
+
+                continue;
+            }
+            if ($c >= 0xD800 && $c <= 0xDFFF) {
+                $next = $codePoints[$i + 1] ?? 0;
+                if ($c > 0xDBFF || $next < 0xDC00 || $next > 0xDFFF) {
+                    return null;
+                }
+                $c = 0x10000 + (($c - 0xD800) << 10) + ($next - 0xDC00);
+                ++$i;
+            }
+            $out .= Utf8::chr($c);
+        }
+
+        return $out;
+    }
+
+    /**
+     * ext-intl's checks, in its order: PHP 8 throws a ValueError; PHP 7 returned false with U_ILLEGAL_ARGUMENT_ERROR.
+     */
+    private static function validateOffsets(int $start, int $end, bool $isMethod): bool
+    {
+        $function = $isMethod ? 'Transliterator::transliterate()' : 'transliterator_transliterate()';
+        $startArg = $isMethod ? 2 : 3;
         if ($end < -1) {
-            return self::failForInvalidOffsets('Argument #4 ($end) must be greater than or equal to -1');
+            return self::failForInvalidOffsets(
+                $function . ': Argument #' . ($startArg + 1) . ' ($end) must be greater than or equal to -1',
+                'transliterator_transliterate: "end" argument should be either non-negative or -1'
+            );
         }
-
-        if ($end !== -1 && $start > $end) {
-            return self::failForInvalidOffsets('Argument #3 ($start) must be less than or equal to argument #4 ($end)');
+        if ($start < 0 || ($end !== -1 && $start > $end)) {
+            return self::failForInvalidOffsets(
+                $function . ': Argument #' . $startArg . ' ($start) must be '
+                . ($start < 0 ? 'greater than or equal to 0' : 'less than or equal to argument #' . ($startArg + 1) . ' ($end)'),
+                'transliterator_transliterate: "start" argument should be non-negative and not bigger than "end" (if defined)'
+            );
         }
 
         return true;
     }
 
-    private static function failForInvalidOffsets(string $message): bool
+    private static function failForInvalidOffsets(string $valueError, string $php7Message): bool
     {
-        $message = 'transliterator_transliterate(): ' . $message;
-
         if (\PHP_VERSION_ID >= 80000) {
-            throw new \ValueError($message);
+            throw new \ValueError($valueError);
         }
-
-        \trigger_error($message, \E_USER_WARNING);
+        self::lastError()->set('U_ILLEGAL_ARGUMENT_ERROR', $php7Message);
 
         return false;
-    }
-
-    /**
-     * @phpstan-param SupportedLanguageAlias $language
-     */
-    private static function applyLanguageStep(string $string, string $language): string
-    {
-        switch ($language) {
-            case 'de':
-                return self::applyGermanAsciiAlias($string, true);
-
-            case 'de_at':
-            case 'de_ch':
-                return self::applyGermanAsciiAlias($string, false);
-        }
-
-        return ASCII::to_ascii($string, $language);
-    }
-
-    private static function applyGermanAsciiAlias(string $string, bool $expandUmlauts): string
-    {
-        if ($expandUmlauts) {
-            $string = \preg_replace_callback(
-                self::TITLECASE_UMLAUT_PATTERN,
-                static function (array $matches): string {
-                    switch ($matches[0]) {
-                        case 'Ä':
-                            return 'Ae';
-                        case 'Ö':
-                            return 'Oe';
-                        case 'Ü':
-                            return 'Ue';
-                    }
-
-                    return $matches[0];
-                },
-                $string
-            ) ?? $string;
-
-            $string = \strtr($string, [
-                'Ä' => 'AE',
-                'Ö' => 'OE',
-                'Ü' => 'UE',
-                'ä' => 'ae',
-                'ö' => 'oe',
-                'ü' => 'ue',
-                'ß' => 'ss',
-            ]);
-        } else {
-            $string = \strtr($string, [
-                'Ä' => 'A',
-                'Ö' => 'O',
-                'Ü' => 'U',
-                'ä' => 'a',
-                'ö' => 'o',
-                'ü' => 'u',
-                'ß' => 'ss',
-            ]);
-        }
-
-        return ASCII::to_transliterate($string, null, false);
-    }
-
-    /**
-     * @return NormalizedStep|null
-     */
-    private static function normalizeStep(string $step): ?array
-    {
-        if (self::isNonspacingMarkRemovalStep($step)) {
-            return ['type' => 'step', 'value' => '[:Nonspacing Mark:] Remove'];
-        }
-
-        foreach (self::SUPPORTED_STEPS as $supportedStep) {
-            if (\strcasecmp($step, $supportedStep) === 0) {
-                return ['type' => 'step', 'value' => $supportedStep];
-            }
-        }
-
-        if (\preg_match('/^([a-z_]+)-ascii$/i', $step, $matches) === 1) {
-            $language = self::resolveLanguageAlias($matches[1]);
-            if ($language !== null) {
-                return ['type' => 'language', 'value' => $language];
-            }
-        }
-
-        if (\preg_match('/^([a-z_]+)-latin(?:\/bgn)?$/i', $step, $matches) === 1) {
-            $language = self::resolveLanguageAlias($matches[1]);
-            if ($language !== null) {
-                return ['type' => 'language', 'value' => $language];
-            }
-        }
-
-        return null;
-    }
-
-    private static function isNonspacingMarkRemovalStep(string $step): bool
-    {
-        $normalized = \str_replace(['[', ']', ':', ' '], '', \strtolower($step));
-
-        return $normalized === 'nonspacingmarkremove';
-    }
-
-    /**
-     * @phpstan-return SupportedLanguageAlias|null
-     */
-    private static function resolveLanguageAlias(string $language): ?string
-    {
-        $language = \strtolower($language);
-
-        return self::LANGUAGE_STEP_ALIASES[$language] ?? null;
-    }
-
-    private static function toUpper(string $string): string
-    {
-        if (\function_exists('mb_strtoupper')) {
-            return \mb_strtoupper($string, 'UTF-8');
-        }
-
-        return \strtoupper($string);
-    }
-
-    private static function toLower(string $string): string
-    {
-        if (\function_exists('mb_strtolower')) {
-            return \mb_strtolower($string, 'UTF-8');
-        }
-
-        return \strtolower($string);
     }
 }

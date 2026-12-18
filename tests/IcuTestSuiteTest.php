@@ -43,6 +43,19 @@ final class IcuTestSuiteTest extends \PHPUnit\Framework\TestCase
         );
     }
 
+    public function testOnlyTheDictionaryWordBreakVectorsNeedExtIntl(): void
+    {
+        $needIntl = [];
+        foreach (IcuTestSuite::vectors() as $index => $vector) {
+            if (IcuTestSuite::needsIntl($vector)) {
+                $needIntl[] = $index;
+            }
+        }
+
+        // without ext-intl, IcuTestSuite::failures() leaves out the Thai Any-Latin vector: ICU breaks its words
+        static::assertSame(\class_exists(\IntlBreakIterator::class) ? [] : [471], $needIntl);
+    }
+
     public function testTheVectorsMatchTheInstalledIcu(): void
     {
         if (!\extension_loaded('intl')) {

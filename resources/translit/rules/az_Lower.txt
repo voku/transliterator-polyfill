@@ -1,0 +1,1 @@
+İ→i;I([^[:ccc=Not_Reordered:][:ccc=Above:]]*)̇ → i$1 ;I→ı ;::Any-Lower();

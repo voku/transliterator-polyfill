@@ -70,12 +70,29 @@ final class IcuTestSuite
     {
         $failures = [];
         foreach (self::vectors() as $index => $vector) {
+            if (self::needsIntl($vector)) {
+                continue;
+            }
             if (self::run($vector) !== $vector['expected']) {
                 $failures[] = $index;
             }
         }
 
         return $failures;
+    }
+
+    /**
+     * Whether a vector cannot pass in this PHP: ICU breaks Thai, Lao, Khmer and Burmese words with dictionaries,
+     * which the polyfill takes from ext-intl's BreakIterator, so without ext-intl those words are not broken.
+     *
+     * @param array<string, mixed> $vector
+     */
+    public static function needsIntl(array $vector): bool
+    {
+        return !\class_exists(\IntlBreakIterator::class)
+            // the Thai, Lao, Myanmar and Khmer blocks (\p{Thai} also matches Script_Extensions in newer PCRE2)
+            && \preg_match('/[\x{0E00}-\x{0EFF}\x{1000}-\x{109F}\x{1780}-\x{17FF}\x{19E0}-\x{19FF}\x{A9E0}-\x{A9FF}\x{AA60}-\x{AA7F}]/u', (string) $vector['input']) === 1
+            && \preg_match('/latin|break/i', (string) $vector['spec']) === 1;
     }
 
     /**
