@@ -196,9 +196,9 @@ final class UnicodeSet implements Matcher
             $nested = null;
             if (self::startsAt($chars, $pos)) {
                 $nested = self::parse($chars, $pos, $variables);
-            } elseif ($c === '$' && Pattern::isIdentifierStart($chars[$pos + 1] ?? '')) {
+            } elseif ($c === '$' && $variables !== null && Pattern::isIdentifierStart($chars[$pos + 1] ?? '', true)) {
                 $name = Pattern::readIdentifier($chars, $pos);
-                $value = $variables !== null ? $variables($name) : null;
+                $value = $variables($name);
                 if ($value === null) {
                     throw new \InvalidArgumentException('undefined variable "$' . $name . '"');
                 }
@@ -277,12 +277,20 @@ final class UnicodeSet implements Matcher
             }
 
             if ($c === '$') {
-                // "$" not followed by a name: the end-of-text anchor
-                ++$pos;
-                $addPending();
-                $pending = self::ETHER;
-                $first = false;
-                continue;
+                // "$]" is the end-of-text anchor; any other "$" not followed by a variable name is literal
+                // without variables (filters in IDs) and an error in rules, like UnicodeSet::applyPattern()
+                $next = $pos + 1;
+                Pattern::skipWhitespace($chars, $next);
+                if (($chars[$next] ?? '') === ']' && $operator === null) {
+                    $pos = $next;
+                    $addPending();
+                    $pending = self::ETHER;
+                    $first = false;
+                    continue;
+                }
+                if ($variables !== null) {
+                    throw new \InvalidArgumentException('unquoted "$" at offset ' . $pos);
+                }
             }
 
             if ($operator !== null) {

@@ -30,18 +30,50 @@ final class Pattern
             || $char === "\u{85}" || $char === "\u{200E}" || $char === "\u{200F}" || $char === "\u{2028}" || $char === "\u{2029}";
     }
 
-    public static function isIdentifierStart(string $char): bool
-    {
-        return $char !== '' && \preg_match('/^[\p{L}\p{Nl}]$/u', $char) === 1;
-    }
+    /** @var UnicodeSet|null */
+    private static $identifierStart;
 
-    public static function isIdentifierPart(string $char): bool
+    /** @var UnicodeSet|null */
+    private static $identifierPart;
+
+    /**
+     * u_isIDStart(): since ICU 74 the same as the ID_Start property.
+     *
+     * Rule variables are read one UTF-16 code unit at a time (ParseData::parseReference() uses charAt()), so
+     * a supplementary character never starts or continues one there: pass $bmpOnly for them. IDs are read by
+     * code point (ICU_Utility::parseUnicodeIdentifier()).
+     */
+    public static function isIdentifierStart(string $char, bool $bmpOnly = false): bool
     {
-        return $char !== '' && \preg_match('/^[\p{L}\p{Nl}\p{Mn}\p{Mc}\p{Nd}\p{Pc}\p{Cf}]$/u', $char) === 1;
+        if ($char === '') {
+            return false;
+        }
+        if (self::$identifierStart === null) {
+            self::$identifierStart = UnicodeSet::fromPattern('[:ID_Start:]');
+        }
+        $c = Utf8::ord($char);
+
+        return ($bmpOnly === false || $c <= 0xFFFF) && self::$identifierStart->contains($c);
     }
 
     /**
-     * Reads "$name" at $pos (pointing at "$") and returns the name.
+     * u_isIDPart(): since ICU 74 the same as the ID_Continue property, see isIdentifierStart().
+     */
+    public static function isIdentifierPart(string $char, bool $bmpOnly = false): bool
+    {
+        if ($char === '') {
+            return false;
+        }
+        if (self::$identifierPart === null) {
+            self::$identifierPart = UnicodeSet::fromPattern('[:ID_Continue:]');
+        }
+        $c = Utf8::ord($char);
+
+        return ($bmpOnly === false || $c <= 0xFFFF) && self::$identifierPart->contains($c);
+    }
+
+    /**
+     * Reads "$name" at $pos (pointing at "$") and returns the name (BMP only, see isIdentifierStart()).
      *
      * @param list<string> $chars
      */
@@ -49,7 +81,7 @@ final class Pattern
     {
         ++$pos;
         $name = '';
-        while (isset($chars[$pos]) && self::isIdentifierPart($chars[$pos])) {
+        while (isset($chars[$pos]) && self::isIdentifierPart($chars[$pos], true)) {
             $name .= $chars[$pos++];
         }
 

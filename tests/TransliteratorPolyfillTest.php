@@ -59,10 +59,12 @@ final class TransliteratorPolyfillTest extends \PHPUnit\Framework\TestCase
             return;
         }
 
+        // PHP 7: false and U_ILLEGAL_ARGUMENT_ERROR, without a warning
         $captured = self::transliterateCapturingWarning('Latin-ASCII', 'café', $start, $end);
 
         static::assertFalse($captured['result']);
-        static::assertNotNull($captured['warning']);
+        static::assertNull($captured['warning']);
+        static::assertSame(1, TransliteratorPolyfill::getErrorCode());
     }
 
     // ─── Happy-path transliteration tests ───────────────────────────────

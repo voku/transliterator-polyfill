@@ -213,7 +213,7 @@ final class RuleHalf
                     } else {
                         $name = '';
                         $i = $pos;
-                        while ($i < $limit && ($i === $pos ? Pattern::isIdentifierStart($rule[$i]) : Pattern::isIdentifierPart($rule[$i]))) {
+                        while ($i < $limit && ($i === $pos ? Pattern::isIdentifierStart($rule[$i], true) : Pattern::isIdentifierPart($rule[$i], true))) {
                             $name .= $rule[$i++];
                         }
                         if ($name === '') {

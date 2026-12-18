@@ -90,7 +90,8 @@ final class IcuTestSuite
     public static function needsIntl(array $vector): bool
     {
         return !\class_exists(\IntlBreakIterator::class)
-            && \preg_match('/[\p{Thai}\p{Lao}\p{Khmer}\p{Myanmar}]/u', (string) $vector['input']) === 1
+            // the Thai, Lao, Myanmar and Khmer blocks (\p{Thai} also matches Script_Extensions in newer PCRE2)
+            && \preg_match('/[\x{0E00}-\x{0EFF}\x{1000}-\x{109F}\x{1780}-\x{17FF}\x{19E0}-\x{19FF}\x{A9E0}-\x{A9FF}\x{AA60}-\x{AA7F}]/u', (string) $vector['input']) === 1
             && \preg_match('/latin|break/i', (string) $vector['spec']) === 1;
     }
 

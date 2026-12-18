@@ -140,7 +140,7 @@ jobs:
       - name: Execute extension-mode contracts
         run: |
           if [[ "${{ matrix.mbstring }}" == "0" ]]; then
-            php -r 'require "vendor/autoload.php"; if (function_exists("mb_strtoupper")) { fwrite(STDERR, "mbstring unexpectedly loaded\n"); exit(1); } $upper = \Voku\Transliterator\TransliteratorPolyfill::transliterate("Any-Upper", "ä"); if ($upper !== "ä") { fwrite(STDERR, "No-mbstring fallback failed\n"); exit(1); } $input = "e\u{0301}"; $expected = class_exists("Normalizer", true) ? "é" : $input; if (\Voku\Transliterator\TransliteratorPolyfill::transliterate("NFC", $input) !== $expected) { fwrite(STDERR, "Normalizer fallback failed\n"); exit(1); } echo "No-mbstring runtime contract passed\n";'
+            php -r 'require "vendor/autoload.php"; if (function_exists("mb_strtoupper")) { fwrite(STDERR, "mbstring unexpectedly loaded\n"); exit(1); } if (\Voku\Transliterator\TransliteratorPolyfill::transliterate("Any-Upper", "äß") !== "ÄSS") { fwrite(STDERR, "Any-Upper without mbstring failed\n"); exit(1); } if (\Voku\Transliterator\TransliteratorPolyfill::transliterate("NFC", "e\u{0301}") !== "é") { fwrite(STDERR, "NFC without mbstring failed\n"); exit(1); } echo "No-mbstring runtime contract passed\n";'
             php tests/tools/check-conformance.php
           else
             php vendor/bin/phpunit --configuration phpunit.xml

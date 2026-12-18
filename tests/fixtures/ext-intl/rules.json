@@ -71,6 +71,17 @@
     {"rules":"' ' > x; ' ' > y;","error":[65557,"transliterator_create_from_rules: unable to create ICU transliterator from rules (parse error after \"' ' > x;\", before or at \"' ' > y;\"): U_RULE_MASK_ERROR"]},
     {"rules":"[\\p{L}] > x; a > y;","forward":"``xxx ``xxx ``xxxx xxx xxx xxx x x","reverse":"``akk ``bkk ``aooy abc xab ABC a b"},
     {"rules":"a <> b; a > c;","error":[65557,"transliterator_create_from_rules: unable to create ICU transliterator from rules (parse error after \"a > b;\", before or at \"a > c;\"): U_RULE_MASK_ERROR"]},
-    {"rules":"a > b; b < a;","forward":"``bkk ``bkk ``booy bbc xbb ABC b b","reverse":"``bkk ``bkk ``booy bbc xbb ABC b b"}
+    {"rules":"a > b; b < a;","forward":"``bkk ``bkk ``booy bbc xbb ABC b b","reverse":"``bkk ``bkk ``booy bbc xbb ABC b b"},
+    {"rules":"$a‍b = a; $a‍b > z;","forward":"``zkk ``bkk ``zooy zbc xzb ABC z b","reverse":"``akk ``bkk ``aooy abc xab ABC a b"},
+    {"rules":"$a­b = a; $a­b > z;","error":[65541,"transliterator_create_from_rules: unable to create ICU transliterator from rules (parse error at offset 0, before or at \"$a­b = a; $a­b \"): U_MALFORMED_VARIABLE_DEFINITION"]},
+    {"rules":"$a\u0001b = a; $a\u0001b > z;","error":[65541,"transliterator_create_from_rules: unable to create ICU transliterator from rules (parse error at offset 0, before or at \"$a\u0001b = a; $a\u0001b \"): U_MALFORMED_VARIABLE_DEFINITION"]},
+    {"rules":"$𞓐 = a; $𞓐 > z;","error":[65542,"transliterator_create_from_rules: unable to create ICU transliterator from rules (parse error at offset 0, before or at \"$𞓐 = a; $𞓐 > \"): U_MALFORMED_VARIABLE_REFERENCE"]},
+    {"rules":"$a𞓐 = a; $a𞓐 > z;","error":[65541,"transliterator_create_from_rules: unable to create ICU transliterator from rules (parse error at offset 0, before or at \"$a𞓐 = a; $a𞓐 \"): U_MALFORMED_VARIABLE_DEFINITION"]},
+    {"rules":"$ab_1 = a; $ab_1 > z;","forward":"``zkk ``bkk ``zooy zbc xzb ABC z b","reverse":"``akk ``bkk ``aooy abc xab ABC a b"},
+    {"rules":"$v = [ab]; [$v$] > Z;","forward":"``Zkk ``Zkk ``Zooy ZZc xZZ ABC Z Z","reverse":"``akk ``bkk ``aooy abc xab ABC a b"},
+    {"rules":"[a$] > z;","forward":"``zkk ``bkk ``zooy zbc xzb ABC z b","reverse":"``akk ``bkk ``aooy abc xab ABC a b"},
+    {"rules":"$v = a; [$_v] > z;","error":[65538,"transliterator_create_from_rules: unable to create ICU transliterator from rules (parse error at offset 8, after \"$v = a; \", before or at \"[$_v] > z;\"): U_MALFORMED_SET"]},
+    {"rules":"::[$x-z] Any-Upper;","forward":"``akk ``bkk ``aooY abc Xab ABC a b","reverse":"``akk ``bkk ``aooy abc xab ABC a b"},
+    {"rules":"::[a$] Any-Upper;","forward":"``Akk ``bkk ``Aooy Abc xAb ABC A b","reverse":"``akk ``bkk ``aooy abc xab ABC a b"}
   ]
 }

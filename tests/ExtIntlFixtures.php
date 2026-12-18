@@ -74,6 +74,10 @@ final class ExtIntlFixtures
         '&Any-Upper(a) > 1; b > 2; b > 3;', 'a > |@@b; a > c;', '𝔸 > b; 𝔸 > c;',
         '𝔸𝔸𝔸𝔸𝔸𝔸𝔸𝔸 > b; 𝔸𝔸𝔸𝔸𝔸𝔸𝔸𝔸 > c;', "\\' > \\'; \\' > b;", "' ' > x; ' ' > y;", '[\p{L}] > x; a > y;',
         'a <> b; a > c;', 'a > b; b < a;',
+        // variable names: ID_Start/ID_Continue, read by UTF-16 code unit; "$" in sets
+        "\$a\u{200D}b = a; \$a\u{200D}b > z;", "\$a\u{AD}b = a; \$a\u{AD}b > z;", "\$a\u{1}b = a; \$a\u{1}b > z;",
+        "\$\u{1E4D0} = a; \$\u{1E4D0} > z;", "\$a\u{1E4D0} = a; \$a\u{1E4D0} > z;", '$ab_1 = a; $ab_1 > z;',
+        '$v = [ab]; [$v$] > Z;', '[a$] > z;', '$v = a; [$_v] > z;', '::[$x-z] Any-Upper;', '::[a$] Any-Upper;',
     ];
 
     private const RULES_SAMPLE = '``akk ``bkk ``aooy abc xab ABC a b';
