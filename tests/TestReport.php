@@ -59,6 +59,11 @@ final class TestReport
             IcuErrorTest::CASES,
             IcuErrorTest::CASES,
         ];
+        $rows[] = [
+            'ICU 74.2 rule errors: ' . self::number(IcuRuleErrorTest::CASES) . ' random rule texts from pieces of rule syntax, ' . self::number(IcuRuleErrorTest::REJECTED) . ' of them malformed, with the error ext-intl reports, its offset and context ([rules](tests/fixtures/icu-rule-errors/README.md))',
+            IcuRuleErrorTest::CASES,
+            IcuRuleErrorTest::CASES,
+        ];
         $properties = IcuProperties::recorded();
         $rows[] = [
             'ICU 74 Unicode property sets: every property and value as `[:name=value:]` (Age, Numeric_Value, Script_Extensions and `\\N{name}` included) and forms ICU rejects ([sets](tests/fixtures/icu-properties/README.md))',

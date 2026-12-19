@@ -8,6 +8,12 @@
   ([#3](https://github.com/voku/transliterator-polyfill/issues/3)). With ext-intl it does nothing; it never replaces
   a function or class that exists. `tests/tools/check-global-bootstrap.php` checks it in a process of its own, in CI
   also without ext-intl and without mbstring.
+- Rule errors are ICU's: `createFromRules()` reports the error ICU reports, with its offset and context, also for
+  rule texts with several errors. Like ICU, the parser goes on after some errors and reports the last one it meets
+  (`(+a) > b;` is `U_ILLEGAL_CHARACTER` now, not `U_MISPLACED_QUANTIFIER`); `&` in a set only after a set and `^`
+  only right after `[` (else `U_MALFORMED_SET`), `\c` at the end of the rules is `c`.
+  `tests/tools/generate-icu-rule-error-fixtures.php` records 3,000 random rule texts with ext-intl's errors
+  (`IcuRuleErrorTest`, 2,846 of them malformed).
 
 ## 0.3.0 (2026-12-19)
 

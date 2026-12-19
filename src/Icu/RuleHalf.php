@@ -57,7 +57,7 @@ final class RuleHalf
         $this->text = [];
         $pos = $this->parseSection($rule, $pos, $limit, $this->text, ')', false);
         if ($this->cursorOffset > 0 && $this->cursor !== $this->cursorOffsetPos) {
-            throw new RuleSyntaxException('U_MISPLACED_CURSOR_OFFSET', 'misplaced cursor offset', $start);
+            return $this->parser->syntaxError('U_MISPLACED_CURSOR_OFFSET', 'misplaced cursor offset', $start);
         }
 
         return $pos;
@@ -66,26 +66,17 @@ final class RuleHalf
     /**
      * Parses up to an operator, ";" or (in a segment) ")", appending code points and stand-ins to $buf.
      *
+     * As ICU's RuleHalf::parseSection(), an error goes to the parser's status (see RuleParser::syntaxError()) and
+     * returns the start of this section; a caller goes on parsing from there, and the last error is the one that
+     * counts.
+     *
      * @param list<string> $rule
      * @param list<int>    $buf
      */
     private function parseSection(array $rule, int $pos, int $limit, array &$buf, string $illegal, bool $isSegment): int
     {
-        try {
-            return $this->doParseSection($rule, $pos, $limit, $buf, $illegal, $isSegment);
-        } catch (RuleSyntaxException $e) {
-            // ICU reports errors at the start of the innermost section
-            throw $e->at($pos);
-        }
-    }
-
-    /**
-     * @param list<string> $rule
-     * @param list<int>    $buf
-     */
-    private function doParseSection(array $rule, int $pos, int $limit, array &$buf, string $illegal, bool $isSegment): int
-    {
         $p = $this->parser;
+        $start = $pos;
         $quoteStart = -1;
         $quoteLimit = -1;
         $varStart = -1;
@@ -99,29 +90,35 @@ final class RuleHalf
             }
             if (\strpos(RuleParser::HALF_ENDERS, $c) !== false) {
                 if ($isSegment) {
-                    throw new RuleSyntaxException('U_UNCLOSED_SEGMENT', 'unclosed segment');
+                    return $p->syntaxError('U_UNCLOSED_SEGMENT', 'unclosed segment', $start);
                 }
                 break;
             }
             if ($this->anchorEnd) {
-                throw new RuleSyntaxException('U_MALFORMED_VARIABLE_REFERENCE', 'text after the end anchor "$"');
+                return $p->syntaxError('U_MALFORMED_VARIABLE_REFERENCE', 'text after the end anchor "$"', $start);
             }
             if (UnicodeSet::startsAt($rule, $pos - 1)) {
                 --$pos;
-                $buf[] = $p->parseSet($rule, $pos);
+                $standIn = $p->parseSet($rule, $pos);
+                if ($standIn === null) {
+                    return $p->syntaxError('U_MALFORMED_SET', 'malformed set', $start);
+                }
+                $buf[] = $standIn;
                 continue;
             }
             if ($c === '\\') {
                 if ($pos === $limit) {
-                    throw new RuleSyntaxException('U_TRAILING_BACKSLASH', 'trailing backslash');
+                    return $p->syntaxError('U_TRAILING_BACKSLASH', 'trailing backslash', $start);
                 }
                 --$pos;
                 try {
                     $escaped = Pattern::readEscape($rule, $pos);
                 } catch (\InvalidArgumentException $e) {
-                    throw new RuleSyntaxException('U_MALFORMED_UNICODE_ESCAPE', $e->getMessage());
+                    return $p->syntaxError('U_MALFORMED_UNICODE_ESCAPE', $e->getMessage(), $start);
                 }
-                $p->checkVariableRange($escaped);
+                if ($p->inVariableRange($escaped)) {
+                    return $p->syntaxError('U_VARIABLE_RANGE_OVERLAP', 'character in the variable range', $start);
+                }
                 $buf[] = $escaped;
                 continue;
             }
@@ -134,7 +131,7 @@ final class RuleHalf
                     $quoteStart = \count($buf);
                     while (true) {
                         if ($iq < 0) {
-                            throw new RuleSyntaxException('U_UNTERMINATED_QUOTE', 'unterminated quote');
+                            return $p->syntaxError('U_UNTERMINATED_QUOTE', 'unterminated quote', $start);
                         }
                         for ($i = $pos; $i < $iq; ++$i) {
                             $buf[] = UTF8::ord($rule[$i]);
@@ -149,16 +146,21 @@ final class RuleHalf
                     }
                     $quoteLimit = \count($buf);
                     for ($i = $quoteStart; $i < $quoteLimit; ++$i) {
-                        $p->checkVariableRange($buf[$i]);
+                        if ($p->inVariableRange($buf[$i])) {
+                            return $p->syntaxError('U_VARIABLE_RANGE_OVERLAP', 'character in the variable range', $start);
+                        }
                     }
                 }
                 continue;
             }
 
             $cp = UTF8::ord($c);
-            $p->checkVariableRange($cp);
+            if ($p->inVariableRange($cp)) {
+                return $p->syntaxError('U_VARIABLE_RANGE_OVERLAP', 'character in the variable range', $start);
+            }
             if (\strpos($illegal, $c) !== false) {
-                throw new RuleSyntaxException('U_ILLEGAL_CHARACTER', 'illegal character "' . $c . '"');
+                // ICU records this error and goes on
+                $p->syntaxError('U_ILLEGAL_CHARACTER', 'illegal character "' . $c . '"', $start);
             }
 
             switch ($c) {
@@ -166,7 +168,7 @@ final class RuleHalf
                     if ($buf === [] && !$this->anchorStart) {
                         $this->anchorStart = true;
                     } else {
-                        throw new RuleSyntaxException('U_MISPLACED_ANCHOR_START', 'misplaced "^"');
+                        return $p->syntaxError('U_MISPLACED_ANCHOR_START', 'misplaced "^"', $start);
                     }
                     break;
 
@@ -185,11 +187,11 @@ final class RuleHalf
                     $iref = $pos;
                     $single = IdParser::parseFilterId($rule, $iref);
                     if ($single === null || !IdParser::parseChar($rule, $iref, '(')) {
-                        throw new RuleSyntaxException('U_INVALID_FUNCTION', 'invalid function');
+                        return $p->syntaxError('U_INVALID_FUNCTION', 'invalid function', $start);
                     }
                     $t = $p->createFunction($single);
                     if ($t === null) {
-                        throw new RuleSyntaxException('U_INVALID_FUNCTION', 'invalid function "' . $single->canonId . '"');
+                        return $p->syntaxError('U_INVALID_FUNCTION', 'invalid function "' . $single->canonId . '"', $start);
                     }
                     $bufSegStart = \count($buf);
                     $pos = $this->parseSection($rule, $iref, $limit, $buf, '^(.*+?{}|@', true);
@@ -238,7 +240,7 @@ final class RuleHalf
                 case '+':
                 case '?':
                     if ($isSegment && \count($buf) === $bufStart) {
-                        throw new RuleSyntaxException('U_MISPLACED_QUANTIFIER', 'misplaced quantifier');
+                        return $p->syntaxError('U_MISPLACED_QUANTIFIER', 'misplaced quantifier', $start);
                     }
                     if (\count($buf) === $quoteLimit) {
                         $qstart = $quoteStart;
@@ -271,21 +273,21 @@ final class RuleHalf
 
                 case '{':
                     if ($this->ante >= 0) {
-                        throw new RuleSyntaxException('U_MULTIPLE_ANTE_CONTEXTS', 'more than one ante context');
+                        return $p->syntaxError('U_MULTIPLE_ANTE_CONTEXTS', 'more than one ante context', $start);
                     }
                     $this->ante = \count($buf);
                     break;
 
                 case '}':
                     if ($this->post >= 0) {
-                        throw new RuleSyntaxException('U_MULTIPLE_POST_CONTEXTS', 'more than one post context');
+                        return $p->syntaxError('U_MULTIPLE_POST_CONTEXTS', 'more than one post context', $start);
                     }
                     $this->post = \count($buf);
                     break;
 
                 case '|':
                     if ($this->cursor >= 0) {
-                        throw new RuleSyntaxException('U_MULTIPLE_CURSORS', 'more than one cursor');
+                        return $p->syntaxError('U_MULTIPLE_CURSORS', 'more than one cursor', $start);
                     }
                     $this->cursor = \count($buf);
                     break;
@@ -293,12 +295,12 @@ final class RuleHalf
                 case '@':
                     if ($this->cursorOffset < 0) {
                         if ($buf !== []) {
-                            throw new RuleSyntaxException('U_MISPLACED_CURSOR_OFFSET', 'misplaced cursor offset');
+                            return $p->syntaxError('U_MISPLACED_CURSOR_OFFSET', 'misplaced cursor offset', $start);
                         }
                         --$this->cursorOffset;
                     } elseif ($this->cursorOffset > 0) {
                         if (\count($buf) !== $this->cursorOffsetPos || $this->cursor >= 0) {
-                            throw new RuleSyntaxException('U_MISPLACED_CURSOR_OFFSET', 'misplaced cursor offset');
+                            return $p->syntaxError('U_MISPLACED_CURSOR_OFFSET', 'misplaced cursor offset', $start);
                         }
                         ++$this->cursorOffset;
                     } elseif ($this->cursor === 0 && $buf === []) {
@@ -307,14 +309,14 @@ final class RuleHalf
                         $this->cursorOffsetPos = \count($buf);
                         $this->cursorOffset = 1;
                     } else {
-                        throw new RuleSyntaxException('U_MISPLACED_CURSOR_OFFSET', 'misplaced cursor offset');
+                        return $p->syntaxError('U_MISPLACED_CURSOR_OFFSET', 'misplaced cursor offset', $start);
                     }
                     break;
 
                 default:
                     // unquoted ASCII punctuation is reserved
                     if ($cp >= 0x21 && $cp <= 0x7E && !(($cp >= 0x30 && $cp <= 0x39) || ($cp >= 0x41 && $cp <= 0x5A) || ($cp >= 0x61 && $cp <= 0x7A))) {
-                        throw new RuleSyntaxException('U_UNQUOTED_SPECIAL', 'unquoted special character "' . $c . '"');
+                        return $p->syntaxError('U_UNQUOTED_SPECIAL', 'unquoted special character "' . $c . '"', $start);
                     }
                     $buf[] = $cp;
                     break;

@@ -136,7 +136,8 @@ final class Pattern
                 return 0x0B;
             case 'c':
                 if (!isset($chars[$pos])) {
-                    throw new \InvalidArgumentException('incomplete \c escape');
+                    // u_unescapeAt(): a "\c" at the end is "c"
+                    return 0x63;
                 }
 
                 return UTF8::ord($chars[$pos++]) & 0x1F;

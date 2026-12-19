@@ -125,11 +125,8 @@ As in ext-intl (PHP 8.3):
 - `listIDs()` gives the same IDs as ICU 74, in another order (ICU's comes from a hash table).
 - A `$start` or `$end` inside a surrogate pair: ICU reads the whole code point at either half in most
   transliterators, the polyfill splits the pair, so the result can differ.
-- A rule text with several errors: ICU reports the first error it meets on its way through the rule, which can be
-  another error than the polyfill reports (`(+a) > b;` is `U_ILLEGAL_CHARACTER` in ICU, `U_MISPLACED_QUANTIFIER`
-  here).
-- ICU 74 crashes on `x > &Any-Upper($1); (ab) > &Any-Upper($1);`; the polyfill returns `null` with
-  `U_INTERNAL_TRANSLITERATOR_ERROR`.
+- ICU 74 crashes on rules like `x > &Any-Upper($1);` (a segment reference in a function call without a segment);
+  the polyfill returns `null` with `U_UNDEFINED_SEGMENT_REFERENCE`, the error ICU sets before it crashes.
 
 ## Performance
 
@@ -182,6 +179,7 @@ not (`php tests/tools/update-test-report.php` rewrites it).
 | ICU4C transliterator tests: `transtst.cpp`, `cpdtrtst.cpp`, `transapi.cpp`, `jamotest.cpp` ([vectors](tests/fixtures/icu-testsuite/README.md)) | 915 | 915 (100 %) |
 | ICU4C round trips: `transrt.cpp`, 92 IDs, each character of their source and target sets and pairs of a sample through the ID and its inverse ([sets and hashes](tests/fixtures/icu-roundtrip/README.md)) | 434,876 | 434,876 (100 %) |
 | ICU4C error tests: `trnserr.cpp`, the cases PHP's API can express (offsets out of bounds, a bogus ID, malformed rules and sets, the inverse of unregistered rules) with ext-intl's errors (`IcuErrorTest`) | 7 | 7 (100 %) |
+| ICU 74.2 rule errors: 3,000 random rule texts from pieces of rule syntax, 2,846 of them malformed, with the error ext-intl reports, its offset and context ([rules](tests/fixtures/icu-rule-errors/README.md)) | 3,000 | 3,000 (100 %) |
 | ICU 74 Unicode property sets: every property and value as `[:name=value:]` (Age, Numeric_Value, Script_Extensions and `\N{name}` included) and forms ICU rejects ([sets](tests/fixtures/icu-properties/README.md)) | 1,934 | 1,934 (100 %) |
 | Unicode CLDR transform test words: all 290 word lists, 296,276 words, each through the ID it was written for and, for IDs that write Latin, as ASCII ([word lists](tests/fixtures/icu-conformance/README.md)) | 392,630 | 392,630 (100 %) |
 | ext-intl (ICU 74.2), recorded output: every ID ICU lists, its inverse and invalid IDs: create(), createInverse() and 3,185 transliterated sample texts ([fixtures](tests/fixtures/ext-intl)) | 1,636 | 1,636 (100 %) |
