@@ -11,9 +11,11 @@
   differ from the uppercase ones stay as data: `resources/unicode/title.php` (1.8 KB) replaces `case.php`
   (53.6 KB). The output does not change (checked for every code point and 440,000 random strings against ext-intl,
   with and without mbstring); on 1 KB of text `Any-Lower` is 1.5–3.2×, `Any-Upper` 2.4–18× and `Any-Title` 1.1–1.8×
-  faster.
+  faster. Where the case mapping of PHP knows a newer Unicode version (PHP 8.4's mbstring: Unicode 16), the code
+  points it maps that Unicode 15.1 does not stay unchanged, as in ICU 74 (`ɤ`, `ƛ`, Cyrillic Tje, Garay, ...): found
+  once per process, about 15 ms; with Unicode 15.1 or older it costs nothing.
 - tests: the ext-intl fixtures get `case`: `Any-Lower` / `Any-Upper` / `Any-Title` of every code point that changes
-  when case mapped, and of text around the final sigma
+  when case mapped, of text around the final sigma, and of Unicode 16's case pairs
 - tests: the environment contract checks `extension_loaded('mbstring')`, because `voku/portable-utf8` brings
   `symfony/polyfill-mbstring`; `Any-Upper` does not need mbstring (`ä` gives `Ä` without it too)
 

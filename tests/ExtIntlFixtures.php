@@ -48,6 +48,13 @@ final class ExtIntlFixtures
     private const CASE_POOL = [0x3A3, 0x3C3, 0x3C2, 0x41, 0x61, 0x391, 0x3B1, 0x3AC, 0x27, 0x2E, 0xB7, 0x301, 0x345,
         0x2BC, 0x200D, 0x20, 0x2D, 0x31, 0x1C5, 0x1C4, 0xDF, 0x130, 0x149, 0xFB00, 0x1FB3, 0x2160, 0x24D0, 0x10570];
 
+    /**
+     * Case pairs that Unicode 16 added: old letters with a new partner (ɤ U+0264 / U+A7CB, ƛ U+019B / U+A7DC) and new
+     * ones (Cyrillic Tje, Latin S with diagonal stroke, Garay)
+     */
+    private const NEWER_CASE_PAIRS = [0x264, 0xA7CB, 0x19B, 0xA7DC, 0x1C89, 0x1C8A, 0xA7CC, 0xA7CD, 0xA7DA, 0xA7DB,
+        0x10D50, 0x10D70, 0x10D65, 0x10D85];
+
     /** The Thai sample: ICU breaks its words with a dictionary, which needs ext-intl */
     private const THAI_SAMPLE = 9;
 
@@ -216,6 +223,13 @@ final class ExtIntlFixtures
                 foreach (\array_chunk($codePoints, 64) as $chunk) {
                     $cases[] = ['codePoints' => $chunk];
                 }
+                // case pairs of Unicode 16, which ICU 74 (Unicode 15.1) does not map, but mbstring of PHP 8.4+ does
+                $cases[] = ['codePoints' => self::NEWER_CASE_PAIRS];
+                $newer = '';
+                foreach (self::NEWER_CASE_PAIRS as $c) {
+                    $newer .= self::chr($c);
+                }
+                $cases[] = ['text' => 'Ab' . $newer . 'ΣΑΣ'];
                 $pool = [];
                 foreach (self::CASE_POOL as $c) {
                     $pool[] = self::chr($c);

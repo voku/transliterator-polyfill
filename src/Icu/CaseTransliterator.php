@@ -42,6 +42,12 @@ final class CaseTransliterator extends BaseTransliterator
     private static $types = [];
 
     /**
+     * @var array<int, true>|null the code points that this PHP's case mapping (mbstring of a newer Unicode version)
+     *                            maps but ICU 74.2 (Unicode 15.1) does not, see newerMappings()
+     */
+    private static $newer;
+
+    /**
      * @param "lower"|"upper"|"title" $mode
      */
     public function __construct(string $id, string $mode)
@@ -91,12 +97,75 @@ final class CaseTransliterator extends BaseTransliterator
     }
 
     /**
-     * Whether the code point is mapped one by one here: the Greek capital sigma (final sigma) and the surrogates,
-     * which are no UTF-8 and map to themselves.
+     * Whether the code point is mapped one by one here: the Greek capital sigma (final sigma); the surrogates, which
+     * are no UTF-8, and the code points of newerMappings(), which map to themselves.
      */
     private static function isSpecial(int $c): bool
     {
-        return $c === 0x3A3 || ($c >= 0xD800 && $c <= 0xDFFF);
+        return $c === 0x3A3 || ($c >= 0xD800 && $c <= 0xDFFF) || isset(self::$newer[$c]);
+    }
+
+    /**
+     * The code points whose case mapping comes from a newer Unicode version than ICU 74.2's 15.1: PHP 8.4's mbstring
+     * (Unicode 16) maps e.g. U+1C89 to U+1C8A and U+0264 to U+A7CB. These are the code points unassigned in Unicode
+     * 15.1 that UTF8::strtolower() / UTF8::strtoupper() map, and their mappings when one maps back to such a code
+     * point. Cased letters are only in planes 0 and 1, so these are the ones checked, once per process.
+     *
+     * @return array<int, true>
+     */
+    private static function newerMappings(): array
+    {
+        // Unicode 16's first case pair of an old letter: every later version has it, Unicode 15.1 and older not
+        if (UTF8::strtoupper("\u{0264}") === "\u{0264}") {
+            return [];
+        }
+
+        $unassigned = [];
+        $chars = [];
+        $ranges = UnicodeProperties::ranges('Cn', null);
+        for ($k = 0, $n = \count($ranges); $k < $n && $ranges[$k] <= 0x1FFFF; $k += 2) {
+            for ($c = $ranges[$k], $last = \min($ranges[$k + 1], 0x1FFFF); $c <= $last; ++$c) {
+                $unassigned[] = $c;
+                // no surrogates, all at least U+0378
+                $chars[] = $c < 0x800
+                    ? \chr(0xC0 | ($c >> 6)) . \chr(0x80 | ($c & 0x3F))
+                    : ($c < 0x10000
+                        ? \chr(0xE0 | ($c >> 12)) . \chr(0x80 | (($c >> 6) & 0x3F)) . \chr(0x80 | ($c & 0x3F))
+                        : \chr(0xF0 | ($c >> 18)) . \chr(0x80 | (($c >> 12) & 0x3F)) . \chr(0x80 | (($c >> 6) & 0x3F)) . \chr(0x80 | ($c & 0x3F)));
+            }
+        }
+        $text = \implode("\n", $chars);
+
+        $newer = [];
+        $targets = [];
+        foreach ([UTF8::strtolower($text), UTF8::strtoupper($text)] as $mapped) {
+            foreach (\explode("\n", $mapped) as $i => $char) {
+                if ($char !== $chars[$i]) {
+                    $newer[$unassigned[$i]] = true;
+                    foreach (UTF8::codepoints($char) as $target) {
+                        $targets[$target] = true;
+                    }
+                }
+            }
+        }
+        if ($newer === []) {
+            return [];
+        }
+
+        // an assigned code point whose new mapping is a code point unassigned in Unicode 15.1 (U+0264 -> U+A7CB)
+        foreach ($targets as $target => $_) {
+            if (isset($newer[$target])) {
+                continue;
+            }
+            $char = Text::char($target);
+            foreach (UTF8::codepoints(UTF8::strtolower($char) . UTF8::strtoupper($char)) as $c) {
+                if (isset($newer[$c])) {
+                    $newer[$target] = true;
+                }
+            }
+        }
+
+        return $newer;
     }
 
     /**
@@ -186,6 +255,9 @@ final class CaseTransliterator extends BaseTransliterator
     {
         if ($pos->start >= $pos->limit) {
             return;
+        }
+        if (self::$newer === null) {
+            self::$newer = self::newerMappings();
         }
 
         $title = $this->mode === 'title';
