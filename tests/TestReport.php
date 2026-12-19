@@ -24,7 +24,6 @@ final class TestReport
      * tests/fixtures/icu-testsuite, and why.
      */
     private const ICU_FILES_NOT_EXTRACTED = [
-        'trnserr.cpp' => 'error tests (invalid IDs, rules and positions) without a transliteration output',
         'reptest.cpp' => 'a custom C++ `Replaceable`, which PHP\'s API has no counterpart for',
     ];
 
@@ -54,6 +53,11 @@ final class TestReport
             'ICU4C round trips: `transrt.cpp`, ' . \count(IcuRoundTrip::tests()) . ' IDs, each character of their source and target sets and pairs of a sample through the ID and its inverse ([sets and hashes](tests/fixtures/icu-roundtrip/README.md))',
             $strings,
             $strings,
+        ];
+        $rows[] = [
+            'ICU4C error tests: `trnserr.cpp`, the cases PHP\'s API can express (offsets out of bounds, a bogus ID, malformed rules and sets, the inverse of unregistered rules) with ext-intl\'s errors (`IcuErrorTest`)',
+            IcuErrorTest::CASES,
+            IcuErrorTest::CASES,
         ];
         $properties = IcuProperties::recorded();
         $rows[] = [

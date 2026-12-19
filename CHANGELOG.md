@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- tests: ICU4C's error tests (`trnserr.cpp`): the 7 cases PHP's API can express give ext-intl's errors
+  (`IcuErrorTest`).
 - Performance: long texts take linear time instead of quadratic. The text is a gap buffer now, so a change in
   length costs only the change and not a copy of the whole text: `Latin-ASCII` on 93,600 characters takes 95 ms
   instead of 14.6 s, on 11,700 characters 12 ms instead of 144 ms, `Greek-Latin` 20 ms instead of 149 ms. Short

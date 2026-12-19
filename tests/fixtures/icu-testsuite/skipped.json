@@ -225,6 +225,6 @@
   "file": "trnserr.cpp",
   "test": "TestTransliteratorErrors/TestUnicodeSetErrors/TestRBTErrors/test23365Initialization/TestCoverage",
   "line": 57,
-  "reason": "error-handling tests only (invalid ids/rules/positions); no transliteration output"
+  "reason": "error-handling cases with a UTransPosition and insertion, registerInstance() / unregister(), UnicodeSet constructors and clone(); the cases PHP can express are in IcuErrorTest"
  }
 ]
