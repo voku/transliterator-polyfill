@@ -13,8 +13,11 @@ use voku\helper\UTF8;
  */
 final class Text
 {
-    /** @var list<int> */
+    /** @var array<int, int> the code points at positions 0 to length() - 1 (replace() writes in place) */
     public $cp;
+
+    /** @var array<int, string> UTF-8 by code point, for toString() */
+    private static $chars = [];
 
     /**
      * @param list<int> $codePoints
@@ -47,10 +50,20 @@ final class Text
     {
         $out = '';
         foreach ($this->cp as $c) {
-            $out .= UTF8::chr($c);
+            $out .= self::$chars[$c] ?? self::cacheChar($c);
         }
 
         return $out;
+    }
+
+    private static function cacheChar(int $c): string
+    {
+        if (\count(self::$chars) >= 0x10000) {
+            self::$chars = [];
+        }
+
+        // "" for what is no code point, as the concatenation of UTF8::chr()'s "null" gave before
+        return self::$chars[$c] = (string) UTF8::chr($c);
     }
 
     public function length(): int
@@ -77,10 +90,18 @@ final class Text
     /**
      * Replaces [$start, $limit) with $replacement.
      *
-     * @param list<int> $replacement
+     * @param array<int, int> $replacement
      */
     public function replace(int $start, int $limit, array $replacement): void
     {
+        // the same length: in place, without array_splice() rebuilding the whole array
+        if (\count($replacement) === $limit - $start) {
+            foreach ($replacement as $c) {
+                $this->cp[$start++] = $c;
+            }
+
+            return;
+        }
         \array_splice($this->cp, $start, $limit - $start, $replacement);
     }
 }

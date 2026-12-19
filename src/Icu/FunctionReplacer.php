@@ -28,7 +28,7 @@ final class FunctionReplacer implements Replacer
         $arg = new Text($this->replacer->produce($text));
         $this->translit->transliterateRange($arg, 0, $arg->length());
 
-        return $arg->cp;
+        return $arg->slice(0, $arg->length());
     }
 
     public function toReplacerPattern(bool $escapeUnprintable = false): string
