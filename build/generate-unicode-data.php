@@ -214,10 +214,11 @@ foreach ($aliases['values'] as &$values) {
 unset($values);
 export('aliases.php', 'property and value aliases (loose names: lower case without spaces, "_" and "-")', $aliases);
 
-// Full case mappings of single code points in the root locale, as ICU's Any-Lower/Any-Upper/Any-Title apply them
-// (the context-dependent final sigma is handled in code).
-$caseMaps = ['lower' => [], 'upper' => [], 'title' => []];
-$lower = \Transliterator::create('Any-Lower');
+// Titlecase mappings of single code points in the root locale, as ICU's Any-Title applies them, where they differ
+// from the uppercase mapping (ǅ, ǈ, "ß" -> "Ss", ligatures, ...). The lower- and uppercase mappings come from
+// voku/portable-utf8 (UTF8::strtolower() / UTF8::strtoupper(): Unicode 15.1 on every PHP version, with or without
+// mbstring), the context-dependent final sigma is handled in code.
+$titleMap = [];
 $upper = \Transliterator::create('Any-Upper');
 $title = \Transliterator::create('Any-Title');
 for ($cp = 0; $cp <= 0x10FFFF; ++$cp) {
@@ -225,14 +226,12 @@ for ($cp = 0; $cp <= 0x10FFFF; ++$cp) {
         continue;
     }
     $char = \IntlChar::chr($cp);
-    foreach (['lower' => $lower, 'upper' => $upper, 'title' => $title] as $kind => $t) {
-        $mapped = $t->transliterate($char);
-        if ($mapped !== $char) {
-            $caseMaps[$kind][$cp] = $mapped;
-        }
+    $titled = $title->transliterate($char);
+    if ($titled !== $upper->transliterate($char)) {
+        $titleMap[$cp] = $titled;
     }
 }
-export('case.php', 'full case mappings in the root locale: lower/upper/title => code point => string', $caseMaps);
+export('title.php', 'titlecase mappings in the root locale where they differ from the uppercase ones: code point => string', $titleMap);
 
 // FCD16 values for Any-FCD / Any-FCC: lead and trail combining class of each code point's canonical decomposition,
 // as (lccc << 8) | tccc, for the code points where they are not both 0.

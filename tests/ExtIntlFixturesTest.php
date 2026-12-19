@@ -9,7 +9,8 @@ use Voku\Transliterator\Transliterator;
 /**
  * The polyfill against ext-intl's recorded output (tests/fixtures/ext-intl, see ExtIntlFixtures): every ID ICU lists
  * and its inverse on text in many scripts, createFromRules() with its parse errors, IDs with a locale as target,
- * character names, and FCD / FCC.
+ * character names, FCD / FCC, and Any-Lower / Any-Upper / Any-Title of every code point that changes when case
+ * mapped and around the final sigma.
  *
  * @internal
  */

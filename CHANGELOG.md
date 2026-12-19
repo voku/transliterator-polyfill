@@ -5,6 +5,20 @@
 - UTF-8 to and from code points now comes from [`voku/portable-utf8`](https://github.com/voku/portable-utf8)
   (`UTF8::codepoints()`, `chr()`, `ord()`, `str_split()`, `strlen()`), which the package now requires; its own
   helper `Icu\Utf8` is gone. The output does not change.
+- `Any-Lower`, `Any-Upper` and `Any-Title` take the lower- and uppercase mappings from `UTF8::strtolower()` /
+  `UTF8::strtoupper()` of `voku/portable-utf8` (now `^7.1.1`, which gives Unicode 15.1 on every PHP version, with or
+  without mbstring, and the same results under any `mb_internal_encoding()`), one call per run of characters instead of one per character. Only the titlecase mappings that
+  differ from the uppercase ones stay as data: `resources/unicode/title.php` (1.8 KB) replaces `case.php`
+  (53.6 KB). The output does not change (checked for every code point and 440,000 random strings against ext-intl,
+  with and without mbstring); on 1 KB of text `Any-Lower` is 1.5–3.2×, `Any-Upper` 2.4–18× and `Any-Title` 1.1–1.8×
+  faster. Where the case mapping of PHP knows a newer Unicode version (PHP 8.4's mbstring: Unicode 16), the code
+  points it maps that Unicode 15.1 does not stay unchanged, as in ICU 74 (`ɤ`, `ƛ`, Cyrillic Tje, Garay, ...): found
+  once per process, about 15 ms; with Unicode 15.1 or older it costs nothing.
+- tests: the ext-intl fixtures get `case`: `Any-Lower` / `Any-Upper` / `Any-Title` of every code point that changes
+  when case mapped, of text around the final sigma, and of Unicode 16's case pairs
+- tests: `CaseInternalEncodingTest` runs the first case transliteration of a process under `ISO-8859-1` as
+  internal encoding (with `PORTABLE_UTF8__DISABLE_AUTO_ENCODING`) and checks the results and the Unicode 16 code
+  points afterwards under UTF-8 (fails with `voku/portable-utf8` 7.1.0 on PHP 8.4)
 - tests: the environment contract checks `extension_loaded('mbstring')`, because `voku/portable-utf8` brings
   `symfony/polyfill-mbstring`; `Any-Upper` does not need mbstring (`ä` gives `Ä` without it too)
 
