@@ -557,4 +557,51 @@ final class TransliteratorPolyfillTest extends \PHPUnit\Framework\TestCase
             static::assertSame($expected, $result, $label);
         }
     }
+
+    /**
+     * ICU 74's results: after "\uD83D\uDE00" joins into one code point, ICU's unescaper steps one UTF-16 unit too far
+     * (over a following supplementary code point and one more), so an escape right after the pair stays as it is.
+     */
+    public function testHexAnyAfterAJoinedSurrogatePair(): void
+    {
+        $cases = [
+            '\uD83D\uDE00\u00E9'               => '😀\u00E9',
+            '\uD83D\uDE00😀\u00E9'              => '😀😀\u00E9',
+            '\uD83D\uDE00😀😀\u0041'             => '😀😀😀\u0041',
+            '\uD83D\uDE00ab\u00E9'             => '😀abé',
+            '\uD83D\uDE00é\u0041'              => '😀éA',
+            '\uD83D\uDE00\\\\u0041'            => '😀\A',
+            '\uD83D\uDE00x'                    => '😀x',
+            '&#xD83D;&#xDE00;&#x41;'           => '😀&#x41;',
+            '\x{D83D}\x{DE00}\x{41}'           => '😀\x{41}',
+            'U+D83DU+DE00U+0041'               => '😀U+0041',
+            // the skipped backslash leaves "uD83D" and a lone low surrogate
+            '\uD83D\uDE00\uD83D\uDE00'         => false,
+            '\uD83D\uDE00\uD83D\uDE00\u0041'   => false,
+        ];
+        foreach ($cases as $input => $expected) {
+            static::assertSame($expected, TransliteratorPolyfill::transliterate('Hex-Any', $input), $input);
+        }
+    }
+
+    /**
+     * ICU 74: an escape above U+10FFFF becomes nothing (no U+FFFD), and the character after it is not unescaped.
+     */
+    public function testHexAnyAboveTheLastCodePoint(): void
+    {
+        $cases = [
+            'U+110000x'              => 'x',
+            '\U00110000x'            => 'x',
+            '&#x110000;x'            => 'x',
+            '&#1114112;x'            => 'x',
+            '\x{110000}x'            => 'x',
+            // "aa" are hex digits too: 0xD83DAA
+            'U+D83Daa\u0041'         => '\u0041',
+            'U+110000\u0041\u0041'   => '\u0041A',
+            'U+10FFFFx'              => "\u{10FFFF}x",
+        ];
+        foreach ($cases as $input => $expected) {
+            static::assertSame($expected, TransliteratorPolyfill::transliterate('Hex-Any', $input), $input);
+        }
+    }
 }

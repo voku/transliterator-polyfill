@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- `Hex-Any` (and its variants) as in ICU 74, checked against ext-intl on 210,000 random strings of escapes:
+  - after an escaped surrogate pair (`\uD83D\uDE00`), ICU steps one UTF-16 unit too far, so an escape right after it
+    stays as it is (`\uD83D\uDE00\u00E9` gives `😀\u00E9`; two such pairs in a row give an error, `false`)
+  - an escape above U+10FFFF (`U+110000`, also `U+D83Daa`: `aa` are hex digits) becomes nothing instead of U+FFFD,
+    and the character after it is not unescaped
+
 ## 0.3.0 (2026-12-19)
 
 - UTF-8 to and from code points now comes from [`voku/portable-utf8`](https://github.com/voku/portable-utf8)
