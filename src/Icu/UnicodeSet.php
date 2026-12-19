@@ -77,7 +77,7 @@ final class UnicodeSet implements Matcher
     }
 
     /**
-     * Whether a set starts at $pos: "[", "\p{", "\P{" or "\N{".
+     * Whether a set starts at $pos: "[", "\p", "\P" or "\N".
      *
      * @param list<string> $chars
      */
@@ -85,13 +85,13 @@ final class UnicodeSet implements Matcher
     {
         $c = $chars[$pos] ?? '';
 
-        // UnicodeSet::resemblesPattern(): "[" needs a character after it, "[:" and "\\p" four
+        // UnicodeSet::resemblesPattern(): "[" needs a character after it, "\\p", "\\P" and "\\N" four more
         return ($c === '[' && isset($chars[$pos + 1]))
-            || ($c === '\\' && isset($chars[$pos + 4]) && ($chars[$pos + 1] === 'p' || $chars[$pos + 1] === 'P'));
+            || ($c === '\\' && isset($chars[$pos + 4]) && ($chars[$pos + 1] === 'p' || $chars[$pos + 1] === 'P' || $chars[$pos + 1] === 'N'));
     }
 
     /**
-     * Parses a set starting at $chars[$pos] ("[", "[:", "\p{" or "\P{") and moves $pos past it.
+     * Parses a set starting at $chars[$pos] ("[", "[:", "\p{", "\P{" or "\N{") and moves $pos past it.
      *
      * @param list<string>                                  $chars
      * @param callable(string): (UnicodeSet|string|null)|null $variables
@@ -468,14 +468,18 @@ final class UnicodeSet implements Matcher
     }
 
     /**
+     * A property set as ICU's UnicodeSet::applyPropertyPattern() reads it: "[:name:]", "[:^name=value:]",
+     * "\p{name}", "\P{name=value}" or "\N{character name}" (the same as "[:na=character name:]").
+     *
      * @param list<string> $chars
      */
     private static function parseProperty(array $chars, int &$pos): self
     {
         $negate = false;
+        $isName = false;
         if ($chars[$pos] === '[') {
-            // [:name:] or [:^name:]
             $pos += 2;
+            Pattern::skipWhitespace($chars, $pos);
             if (($chars[$pos] ?? '') === '^') {
                 $negate = true;
                 ++$pos;
@@ -489,11 +493,12 @@ final class UnicodeSet implements Matcher
             }
             $pos += 2;
         } else {
-            // \p{name} or \P{name}
             $negate = $chars[$pos + 1] === 'P';
+            $isName = $chars[$pos + 1] === 'N';
             $pos += 2;
+            Pattern::skipWhitespace($chars, $pos);
             if (($chars[$pos] ?? '') !== '{') {
-                throw new \InvalidArgumentException('\p must be followed by "{"');
+                throw new \InvalidArgumentException('\\' . $chars[$pos - 1] . ' must be followed by "{"');
             }
             ++$pos;
             $body = '';
@@ -501,19 +506,18 @@ final class UnicodeSet implements Matcher
                 $body .= $chars[$pos++];
             }
             if (!isset($chars[$pos])) {
-                throw new \InvalidArgumentException('unterminated \p{');
+                throw new \InvalidArgumentException('unterminated property');
             }
             ++$pos;
-            if (\strpos($body, '^') === 0) {
-                $negate = !$negate;
-                $body = \substr($body, 1);
-            }
         }
 
-        $parts = \preg_split('/[=≠]/u', $body, 2) ?: [$body];
-        $ranges = UnicodeProperties::ranges(\trim($parts[0]), isset($parts[1]) ? \trim($parts[1]) : null);
-        if (\strpos($body, '≠') !== false) {
-            $negate = !$negate;
+        if ($isName) {
+            $ranges = UnicodeProperties::ranges('na', $body);
+        } else {
+            $equals = \strpos($body, '=');
+            $ranges = $equals === false
+                ? UnicodeProperties::ranges($body, null)
+                : UnicodeProperties::ranges(\substr($body, 0, $equals), \substr($body, $equals + 1));
         }
 
         return new self($negate ? RangeSet::complement($ranges) : $ranges);

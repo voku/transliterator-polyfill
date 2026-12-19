@@ -1,0 +1,554 @@
+[
+    {
+        "id": "Katakana-Hiragana",
+        "source": "[[[:katakana:][\\u30A1-\\u30FA\\u30FC]]-[\\u30FF\\u31F0-\\u31FF]-[:^age=5.2:]]",
+        "target": "[[[[:hiragana:][\\u3040-\\u3094]]-[\\u3095-\\u3096\\u309F-\\u30A0\\U0001F200-\\U0001F2FF]-[:^age=5.2:]][\\u30FC]]",
+        "density": 100
+    },
+    {
+        "id": "Latin-Hiragana",
+        "source": "[a-zA-Z]",
+        "target": "[[[:hiragana:][\\u3040-\\u3094]]-[\\u3095-\\u3096\\u309F-\\u30A0\\U0001F200-\\U0001F2FF]-[:^age=5.2:]]",
+        "density": 100
+    },
+    {
+        "id": "Latin-Katakana",
+        "source": "[a-zA-Z]",
+        "target": "[[[:katakana:][\\u30A1-\\u30FA\\u30FC]]-[\\u30FF\\u31F0-\\u31FF]-[:^age=5.2:]]",
+        "density": 100
+    },
+    {
+        "id": "Latin-Jamo",
+        "source": "[a-zA-Z]",
+        "target": "[\\u1100-\\u1112 \\u1161-\\u1175 \\u11A8-\\u11C2]",
+        "density": 100
+    },
+    {
+        "id": "Latin-Hangul",
+        "source": "[a-zA-Z]",
+        "target": "[\\uAC00-\\uD7A4]",
+        "density": 1
+    },
+    {
+        "id": "Latin-Greek",
+        "source": "[a-zA-Z]",
+        "target": "[\\u003B\\u00B7[[:Greek:]&[:Letter:]]-[\\u1D26-\\u1D2A\\u1D5D-\\u1D61\\u1D66-\\u1D6A\\u03D7-\\u03EF] & [:Age=4.0:]]",
+        "density": 50
+    },
+    {
+        "id": "Latin-Greek/UNGEGN",
+        "source": "[a-zA-Z]",
+        "target": "[\\u003B\\u00B7[[:Greek:]&[:Letter:]]-[\\u1D26-\\u1D2A\\u1D5D-\\u1D61\\u1D66-\\u1D6A\\u03D7-\\u03EF] & [:Age=4.0:]]",
+        "density": 100
+    },
+    {
+        "id": "Latin-el",
+        "source": "[a-zA-Z]",
+        "target": "[\\u003B\\u00B7[[:Greek:]&[:Letter:]]-[\\u1D26-\\u1D2A\\u1D5D-\\u1D61\\u1D66-\\u1D6A\\u03D7-\\u03EF] & [:Age=4.0:]]",
+        "density": 100
+    },
+    {
+        "id": "Latin-Arabic",
+        "source": "[a-zA-Z\\u02BE\\u02BF\\u207F]",
+        "target": "[\\u060C\\u061B\\u061F\\u0621\\u0627-\\u063A\\u0641-\\u0655\\u0660-\\u066C\\u067E\\u0686\\u0698\\u06A4\\u06AD\\u06AF\\u06CB-\\u06CC\\u06F0-\\u06F9]",
+        "density": 100
+    },
+    {
+        "id": "Latin-Hebrew",
+        "source": "[a-zA-Z\\u02BC\\u02BB]",
+        "target": "[[[:hebrew:]-[\\u05BD\\uFB00-\\uFBFF]]&[:Age=4.0:]]",
+        "density": 100
+    },
+    {
+        "id": "Latin-Cyrillic",
+        "source": "[a-zA-Z\\u0110\\u0111\\u02BA\\u02B9]",
+        "target": "[[\\u0400-\\u045F] & [:Age=3.2:]]",
+        "density": 100
+    },
+    {
+        "id": "Latin-Devanagari",
+        "source": "[['.0-9A-Za-z~\\u00C0-\\u00C5\\u00C7-\\u00CF\\u00D1-\\u00D6\\u00D9-\\u00DD\\u00E0-\\u00E5\\u00E7-\\u00EF\\u00F1-\\u00F6\\u00F9-\\u00FD\\u00FF-\\u010F\\u0112-\\u0125\\u0128-\\u0130\\u0134-\\u0137\\u0139-\\u013E\\u0143-\\u0148\\u014C-\\u0151\\u0154-\\u0165\\u0168-\\u017E\\u01A0-\\u01A1\\u01AF-\\u01B0\\u01CD-\\u01DC\\u01DE-\\u01E3\\u01E6-\\u01ED\\u01F0\\u01F4-\\u01F5\\u01F8-\\u01FB\\u0200-\\u021B\\u021E-\\u021F\\u0226-\\u0233\\u0294\\u0303-\\u0304\\u0306\\u0314-\\u0315\\u0325\\u040E\\u0419\\u0439\\u045E\\u04C1-\\u04C2\\u04D0-\\u04D1\\u04D6-\\u04D7\\u04E2-\\u04E3\\u04EE-\\u04EF\\u1E00-\\u1E99\\u1EA0-\\u1EF9\\u1F01\\u1F03\\u1F05\\u1F07\\u1F09\\u1F0B\\u1F0D\\u1F0F\\u1F11\\u1F13\\u1F15\\u1F19\\u1F1B\\u1F1D\\u1F21\\u1F23\\u1F25\\u1F27\\u1F29\\u1F2B\\u1F2D\\u1F2F\\u1F31\\u1F33\\u1F35\\u1F37\\u1F39\\u1F3B\\u1F3D\\u1F3F\\u1F41\\u1F43\\u1F45\\u1F49\\u1F4B\\u1F4D\\u1F51\\u1F53\\u1F55\\u1F57\\u1F59\\u1F5B\\u1F5D\\u1F5F\\u1F61\\u1F63\\u1F65\\u1F67\\u1F69\\u1F6B\\u1F6D\\u1F6F\\u1F81\\u1F83\\u1F85\\u1F87\\u1F89\\u1F8B\\u1F8D\\u1F8F\\u1F91\\u1F93\\u1F95\\u1F97\\u1F99\\u1F9B\\u1F9D\\u1F9F\\u1FA1\\u1FA3\\u1FA5\\u1FA7\\u1FA9\\u1FAB\\u1FAD\\u1FAF-\\u1FB1\\u1FB8-\\u1FB9\\u1FD0-\\u1FD1\\u1FD8-\\u1FD9\\u1FE0-\\u1FE1\\u1FE5\\u1FE8-\\u1FE9\\u1FEC\\u212A-\\u212B\\uE04D\\uE064]-[\\uE000-\\uE080 \\u01E2\\u01E3]& [[:latin:][:mark:]]]",
+        "target": "[[[:Devanagari:][\\u094d][\\u0964\\u0965]]&[:Age=4.1:]-[\\u0970]]",
+        "density": 50
+    },
+    {
+        "id": "BENGALI-DEVANAGARI",
+        "source": "[[:BENGALI:] & [:Age=4.1:]]",
+        "target": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "DEVANAGARI-BENGALI",
+        "source": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "target": "[[:BENGALI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GURMUKHI-DEVANAGARI",
+        "source": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "target": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "DEVANAGARI-GURMUKHI",
+        "source": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "target": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GUJARATI-DEVANAGARI",
+        "source": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "target": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "DEVANAGARI-GUJARATI",
+        "source": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "target": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "ORIYA-DEVANAGARI",
+        "source": "[[:ORIYA:] & [:Age=4.1:]]",
+        "target": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "DEVANAGARI-ORIYA",
+        "source": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "target": "[[:ORIYA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "Tamil-DEVANAGARI",
+        "source": "[[:tamil:] & [:Age=4.1:]]",
+        "target": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "DEVANAGARI-Tamil",
+        "source": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "target": "[[:tamil:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "Telugu-DEVANAGARI",
+        "source": "[[:telugu:] & [:Age=4.1:]]",
+        "target": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "DEVANAGARI-TELUGU",
+        "source": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "target": "[[:TELUGU:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "KANNADA-DEVANAGARI",
+        "source": "[[:KANNADA:] & [:Age=4.1:]]",
+        "target": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "DEVANAGARI-KANNADA",
+        "source": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "target": "[[:KANNADA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "MALAYALAM-DEVANAGARI",
+        "source": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "target": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "DEVANAGARI-MALAYALAM",
+        "source": "[[[:Devanagari:]-[\\u0970]] & [:Age=4.1:]]",
+        "target": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GURMUKHI-BENGALI",
+        "source": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "target": "[[:BENGALI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "BENGALI-GURMUKHI",
+        "source": "[[:BENGALI:] & [:Age=4.1:]]",
+        "target": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GUJARATI-BENGALI",
+        "source": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "target": "[[:BENGALI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "BENGALI-GUJARATI",
+        "source": "[[:BENGALI:] & [:Age=4.1:]]",
+        "target": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "ORIYA-BENGALI",
+        "source": "[[:ORIYA:] & [:Age=4.1:]]",
+        "target": "[[:BENGALI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "BENGALI-ORIYA",
+        "source": "[[:BENGALI:] & [:Age=4.1:]]",
+        "target": "[[:ORIYA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "Tamil-BENGALI",
+        "source": "[[:tamil:] & [:Age=4.1:]]",
+        "target": "[[:BENGALI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "BENGALI-Tamil",
+        "source": "[[:BENGALI:] & [:Age=4.1:]]",
+        "target": "[[:tamil:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "Telugu-BENGALI",
+        "source": "[[:telugu:] & [:Age=4.1:]]",
+        "target": "[[:BENGALI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "BENGALI-TELUGU",
+        "source": "[[:BENGALI:] & [:Age=4.1:]]",
+        "target": "[[:TELUGU:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "KANNADA-BENGALI",
+        "source": "[[:KANNADA:] & [:Age=4.1:]]",
+        "target": "[[:BENGALI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "BENGALI-KANNADA",
+        "source": "[[:BENGALI:] & [:Age=4.1:]]",
+        "target": "[[:KANNADA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "MALAYALAM-BENGALI",
+        "source": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "target": "[[:BENGALI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "BENGALI-MALAYALAM",
+        "source": "[[:BENGALI:] & [:Age=4.1:]]",
+        "target": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GUJARATI-GURMUKHI",
+        "source": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "target": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GURMUKHI-GUJARATI",
+        "source": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "target": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "ORIYA-GURMUKHI",
+        "source": "[[:ORIYA:] & [:Age=4.1:]]",
+        "target": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GURMUKHI-ORIYA",
+        "source": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "target": "[[:ORIYA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "TAMIL-GURMUKHI",
+        "source": "[[:TAMIL:] & [:Age=4.1:]]",
+        "target": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GURMUKHI-TAMIL",
+        "source": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "target": "[[:TAMIL:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "TELUGU-GURMUKHI",
+        "source": "[[:TELUGU:] & [:Age=4.1:]]",
+        "target": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GURMUKHI-TELUGU",
+        "source": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "target": "[[:TELUGU:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "KANNADA-GURMUKHI",
+        "source": "[[:KANNADA:] & [:Age=4.1:]]",
+        "target": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GURMUKHI-KANNADA",
+        "source": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "target": "[[:KANNADA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "MALAYALAM-GURMUKHI",
+        "source": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "target": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GURMUKHI-MALAYALAM",
+        "source": "[[:GURMUKHI:] & [:Age=4.1:]]",
+        "target": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GUJARATI-ORIYA",
+        "source": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "target": "[[:ORIYA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "ORIYA-GUJARATI",
+        "source": "[[:ORIYA:] & [:Age=4.1:]]",
+        "target": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "TAMIL-GUJARATI",
+        "source": "[[:TAMIL:] & [:Age=4.1:]]",
+        "target": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GUJARATI-TAMIL",
+        "source": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "target": "[[:TAMIL:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "TELUGU-GUJARATI",
+        "source": "[[:TELUGU:] & [:Age=4.1:]]",
+        "target": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GUJARATI-TELUGU",
+        "source": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "target": "[[:TELUGU:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "KANNADA-GUJARATI",
+        "source": "[[:KANNADA:] & [:Age=4.1:]]",
+        "target": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GUJARATI-KANNADA",
+        "source": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "target": "[[:KANNADA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "MALAYALAM-GUJARATI",
+        "source": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "target": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "GUJARATI-MALAYALAM",
+        "source": "[[:GUJARATI:] & [:Age=4.1:]]",
+        "target": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "TAMIL-ORIYA",
+        "source": "[[:TAMIL:] & [:Age=4.1:]]",
+        "target": "[[:ORIYA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "ORIYA-TAMIL",
+        "source": "[[:ORIYA:] & [:Age=4.1:]]",
+        "target": "[[:TAMIL:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "TELUGU-ORIYA",
+        "source": "[[:TELUGU:] & [:Age=4.1:]]",
+        "target": "[[:ORIYA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "ORIYA-TELUGU",
+        "source": "[[:ORIYA:] & [:Age=4.1:]]",
+        "target": "[[:TELUGU:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "KANNADA-ORIYA",
+        "source": "[[:KANNADA:] & [:Age=4.1:]]",
+        "target": "[[:ORIYA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "ORIYA-KANNADA",
+        "source": "[[:ORIYA:] & [:Age=4.1:]]",
+        "target": "[[:KANNADA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "MALAYALAM-ORIYA",
+        "source": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "target": "[[:ORIYA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "ORIYA-MALAYALAM",
+        "source": "[[:ORIYA:] & [:Age=4.1:]]",
+        "target": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "TELUGU-TAMIL",
+        "source": "[[:TELUGU:] & [:Age=4.1:]]",
+        "target": "[[:TAMIL:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "TAMIL-TELUGU",
+        "source": "[[:TAMIL:] & [:Age=4.1:]]",
+        "target": "[[:TELUGU:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "KANNADA-TAMIL",
+        "source": "[[:KANNADA:] & [:Age=4.1:]]",
+        "target": "[[:TAMIL:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "TAMIL-KANNADA",
+        "source": "[[:TAMIL:] & [:Age=4.1:]]",
+        "target": "[[:KANNADA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "MALAYALAM-TAMIL",
+        "source": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "target": "[[:TAMIL:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "TAMIL-MALAYALAM",
+        "source": "[[:TAMIL:] & [:Age=4.1:]]",
+        "target": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "KANNADA-TELUGU",
+        "source": "[[:KANNADA:] & [:Age=4.1:]]",
+        "target": "[[:TELUGU:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "TELUGU-KANNADA",
+        "source": "[[:TELUGU:] & [:Age=4.1:]]",
+        "target": "[[:KANNADA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "MALAYALAM-TELUGU",
+        "source": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "target": "[[:TELUGU:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "TELUGU-MALAYALAM",
+        "source": "[[:TELUGU:] & [:Age=4.1:]]",
+        "target": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "MALAYALAM-KANNADA",
+        "source": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "target": "[[:KANNADA:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "KANNADA-MALAYALAM",
+        "source": "[[:KANNADA:] & [:Age=4.1:]]",
+        "target": "[[:MALAYALAM:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "Latin-Bengali",
+        "source": "[[['.0-9A-Za-z~\\u00C0-\\u00C5\\u00C7-\\u00CF\\u00D1-\\u00D6\\u00D9-\\u00DD\\u00E0-\\u00E5\\u00E7-\\u00EF\\u00F1-\\u00F6\\u00F9-\\u00FD\\u00FF-\\u010F\\u0112-\\u0125\\u0128-\\u0130\\u0134-\\u0137\\u0139-\\u013E\\u0143-\\u0148\\u014C-\\u0151\\u0154-\\u0165\\u0168-\\u017E\\u01A0-\\u01A1\\u01AF-\\u01B0\\u01CD-\\u01DC\\u01DE-\\u01E3\\u01E6-\\u01ED\\u01F0\\u01F4-\\u01F5\\u01F8-\\u01FB\\u0200-\\u021B\\u021E-\\u021F\\u0226-\\u0233\\u0294\\u0303-\\u0304\\u0306\\u0314-\\u0315\\u0325\\u040E\\u0419\\u0439\\u045E\\u04C1-\\u04C2\\u04D0-\\u04D1\\u04D6-\\u04D7\\u04E2-\\u04E3\\u04EE-\\u04EF\\u1E00-\\u1E99\\u1EA0-\\u1EF9\\u1F01\\u1F03\\u1F05\\u1F07\\u1F09\\u1F0B\\u1F0D\\u1F0F\\u1F11\\u1F13\\u1F15\\u1F19\\u1F1B\\u1F1D\\u1F21\\u1F23\\u1F25\\u1F27\\u1F29\\u1F2B\\u1F2D\\u1F2F\\u1F31\\u1F33\\u1F35\\u1F37\\u1F39\\u1F3B\\u1F3D\\u1F3F\\u1F41\\u1F43\\u1F45\\u1F49\\u1F4B\\u1F4D\\u1F51\\u1F53\\u1F55\\u1F57\\u1F59\\u1F5B\\u1F5D\\u1F5F\\u1F61\\u1F63\\u1F65\\u1F67\\u1F69\\u1F6B\\u1F6D\\u1F6F\\u1F81\\u1F83\\u1F85\\u1F87\\u1F89\\u1F8B\\u1F8D\\u1F8F\\u1F91\\u1F93\\u1F95\\u1F97\\u1F99\\u1F9B\\u1F9D\\u1F9F\\u1FA1\\u1FA3\\u1FA5\\u1FA7\\u1FA9\\u1FAB\\u1FAD\\u1FAF-\\u1FB1\\u1FB8-\\u1FB9\\u1FD0-\\u1FD1\\u1FD8-\\u1FD9\\u1FE0-\\u1FE1\\u1FE5\\u1FE8-\\u1FE9\\u1FEC\\u212A-\\u212B\\uE04D\\uE064]-[\\uE000-\\uE080 \\u01E2\\u01E3]& [[:latin:][:mark:]]] & [:Age=4.1:]]",
+        "target": "[[[:Bengali:][\\u0964\\u0965]] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "Latin-Gurmukhi",
+        "source": "[[['.0-9A-Za-z~\\u00C0-\\u00C5\\u00C7-\\u00CF\\u00D1-\\u00D6\\u00D9-\\u00DD\\u00E0-\\u00E5\\u00E7-\\u00EF\\u00F1-\\u00F6\\u00F9-\\u00FD\\u00FF-\\u010F\\u0112-\\u0125\\u0128-\\u0130\\u0134-\\u0137\\u0139-\\u013E\\u0143-\\u0148\\u014C-\\u0151\\u0154-\\u0165\\u0168-\\u017E\\u01A0-\\u01A1\\u01AF-\\u01B0\\u01CD-\\u01DC\\u01DE-\\u01E3\\u01E6-\\u01ED\\u01F0\\u01F4-\\u01F5\\u01F8-\\u01FB\\u0200-\\u021B\\u021E-\\u021F\\u0226-\\u0233\\u0294\\u0303-\\u0304\\u0306\\u0314-\\u0315\\u0325\\u040E\\u0419\\u0439\\u045E\\u04C1-\\u04C2\\u04D0-\\u04D1\\u04D6-\\u04D7\\u04E2-\\u04E3\\u04EE-\\u04EF\\u1E00-\\u1E99\\u1EA0-\\u1EF9\\u1F01\\u1F03\\u1F05\\u1F07\\u1F09\\u1F0B\\u1F0D\\u1F0F\\u1F11\\u1F13\\u1F15\\u1F19\\u1F1B\\u1F1D\\u1F21\\u1F23\\u1F25\\u1F27\\u1F29\\u1F2B\\u1F2D\\u1F2F\\u1F31\\u1F33\\u1F35\\u1F37\\u1F39\\u1F3B\\u1F3D\\u1F3F\\u1F41\\u1F43\\u1F45\\u1F49\\u1F4B\\u1F4D\\u1F51\\u1F53\\u1F55\\u1F57\\u1F59\\u1F5B\\u1F5D\\u1F5F\\u1F61\\u1F63\\u1F65\\u1F67\\u1F69\\u1F6B\\u1F6D\\u1F6F\\u1F81\\u1F83\\u1F85\\u1F87\\u1F89\\u1F8B\\u1F8D\\u1F8F\\u1F91\\u1F93\\u1F95\\u1F97\\u1F99\\u1F9B\\u1F9D\\u1F9F\\u1FA1\\u1FA3\\u1FA5\\u1FA7\\u1FA9\\u1FAB\\u1FAD\\u1FAF-\\u1FB1\\u1FB8-\\u1FB9\\u1FD0-\\u1FD1\\u1FD8-\\u1FD9\\u1FE0-\\u1FE1\\u1FE5\\u1FE8-\\u1FE9\\u1FEC\\u212A-\\u212B\\uE04D\\uE064]-[\\uE000-\\uE080 \\u01E2\\u01E3]& [[:latin:][:mark:]]] & [:Age=4.1:]]",
+        "target": "[[[:Gurmukhi:][\\u0964\\u0965]] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "Latin-Gujarati",
+        "source": "[[['.0-9A-Za-z~\\u00C0-\\u00C5\\u00C7-\\u00CF\\u00D1-\\u00D6\\u00D9-\\u00DD\\u00E0-\\u00E5\\u00E7-\\u00EF\\u00F1-\\u00F6\\u00F9-\\u00FD\\u00FF-\\u010F\\u0112-\\u0125\\u0128-\\u0130\\u0134-\\u0137\\u0139-\\u013E\\u0143-\\u0148\\u014C-\\u0151\\u0154-\\u0165\\u0168-\\u017E\\u01A0-\\u01A1\\u01AF-\\u01B0\\u01CD-\\u01DC\\u01DE-\\u01E3\\u01E6-\\u01ED\\u01F0\\u01F4-\\u01F5\\u01F8-\\u01FB\\u0200-\\u021B\\u021E-\\u021F\\u0226-\\u0233\\u0294\\u0303-\\u0304\\u0306\\u0314-\\u0315\\u0325\\u040E\\u0419\\u0439\\u045E\\u04C1-\\u04C2\\u04D0-\\u04D1\\u04D6-\\u04D7\\u04E2-\\u04E3\\u04EE-\\u04EF\\u1E00-\\u1E99\\u1EA0-\\u1EF9\\u1F01\\u1F03\\u1F05\\u1F07\\u1F09\\u1F0B\\u1F0D\\u1F0F\\u1F11\\u1F13\\u1F15\\u1F19\\u1F1B\\u1F1D\\u1F21\\u1F23\\u1F25\\u1F27\\u1F29\\u1F2B\\u1F2D\\u1F2F\\u1F31\\u1F33\\u1F35\\u1F37\\u1F39\\u1F3B\\u1F3D\\u1F3F\\u1F41\\u1F43\\u1F45\\u1F49\\u1F4B\\u1F4D\\u1F51\\u1F53\\u1F55\\u1F57\\u1F59\\u1F5B\\u1F5D\\u1F5F\\u1F61\\u1F63\\u1F65\\u1F67\\u1F69\\u1F6B\\u1F6D\\u1F6F\\u1F81\\u1F83\\u1F85\\u1F87\\u1F89\\u1F8B\\u1F8D\\u1F8F\\u1F91\\u1F93\\u1F95\\u1F97\\u1F99\\u1F9B\\u1F9D\\u1F9F\\u1FA1\\u1FA3\\u1FA5\\u1FA7\\u1FA9\\u1FAB\\u1FAD\\u1FAF-\\u1FB1\\u1FB8-\\u1FB9\\u1FD0-\\u1FD1\\u1FD8-\\u1FD9\\u1FE0-\\u1FE1\\u1FE5\\u1FE8-\\u1FE9\\u1FEC\\u212A-\\u212B\\uE04D\\uE064]-[\\uE000-\\uE080 \\u01E2\\u01E3]& [[:latin:][:mark:]]] & [:Age=4.1:]]",
+        "target": "[[[:Gujarati:][\\u0964\\u0965]] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "Latin-Oriya",
+        "source": "[[['.0-9A-Za-z~\\u00C0-\\u00C5\\u00C7-\\u00CF\\u00D1-\\u00D6\\u00D9-\\u00DD\\u00E0-\\u00E5\\u00E7-\\u00EF\\u00F1-\\u00F6\\u00F9-\\u00FD\\u00FF-\\u010F\\u0112-\\u0125\\u0128-\\u0130\\u0134-\\u0137\\u0139-\\u013E\\u0143-\\u0148\\u014C-\\u0151\\u0154-\\u0165\\u0168-\\u017E\\u01A0-\\u01A1\\u01AF-\\u01B0\\u01CD-\\u01DC\\u01DE-\\u01E3\\u01E6-\\u01ED\\u01F0\\u01F4-\\u01F5\\u01F8-\\u01FB\\u0200-\\u021B\\u021E-\\u021F\\u0226-\\u0233\\u0294\\u0303-\\u0304\\u0306\\u0314-\\u0315\\u0325\\u040E\\u0419\\u0439\\u045E\\u04C1-\\u04C2\\u04D0-\\u04D1\\u04D6-\\u04D7\\u04E2-\\u04E3\\u04EE-\\u04EF\\u1E00-\\u1E99\\u1EA0-\\u1EF9\\u1F01\\u1F03\\u1F05\\u1F07\\u1F09\\u1F0B\\u1F0D\\u1F0F\\u1F11\\u1F13\\u1F15\\u1F19\\u1F1B\\u1F1D\\u1F21\\u1F23\\u1F25\\u1F27\\u1F29\\u1F2B\\u1F2D\\u1F2F\\u1F31\\u1F33\\u1F35\\u1F37\\u1F39\\u1F3B\\u1F3D\\u1F3F\\u1F41\\u1F43\\u1F45\\u1F49\\u1F4B\\u1F4D\\u1F51\\u1F53\\u1F55\\u1F57\\u1F59\\u1F5B\\u1F5D\\u1F5F\\u1F61\\u1F63\\u1F65\\u1F67\\u1F69\\u1F6B\\u1F6D\\u1F6F\\u1F81\\u1F83\\u1F85\\u1F87\\u1F89\\u1F8B\\u1F8D\\u1F8F\\u1F91\\u1F93\\u1F95\\u1F97\\u1F99\\u1F9B\\u1F9D\\u1F9F\\u1FA1\\u1FA3\\u1FA5\\u1FA7\\u1FA9\\u1FAB\\u1FAD\\u1FAF-\\u1FB1\\u1FB8-\\u1FB9\\u1FD0-\\u1FD1\\u1FD8-\\u1FD9\\u1FE0-\\u1FE1\\u1FE5\\u1FE8-\\u1FE9\\u1FEC\\u212A-\\u212B\\uE04D\\uE064]-[\\uE000-\\uE080 \\u01E2\\u01E3]& [[:latin:][:mark:]]] & [:Age=4.1:]]",
+        "target": "[[[:Oriya:][\\u0964\\u0965]] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "Latin-Tamil",
+        "source": "[[['.0-9A-Za-z~\\u00C0-\\u00C5\\u00C7-\\u00CF\\u00D1-\\u00D6\\u00D9-\\u00DD\\u00E0-\\u00E5\\u00E7-\\u00EF\\u00F1-\\u00F6\\u00F9-\\u00FD\\u00FF-\\u010F\\u0112-\\u0125\\u0128-\\u0130\\u0134-\\u0137\\u0139-\\u013E\\u0143-\\u0148\\u014C-\\u0151\\u0154-\\u0165\\u0168-\\u017E\\u01A0-\\u01A1\\u01AF-\\u01B0\\u01CD-\\u01DC\\u01DE-\\u01E3\\u01E6-\\u01ED\\u01F0\\u01F4-\\u01F5\\u01F8-\\u01FB\\u0200-\\u021B\\u021E-\\u021F\\u0226-\\u0233\\u0294\\u0303-\\u0304\\u0306\\u0314-\\u0315\\u0325\\u040E\\u0419\\u0439\\u045E\\u04C1-\\u04C2\\u04D0-\\u04D1\\u04D6-\\u04D7\\u04E2-\\u04E3\\u04EE-\\u04EF\\u1E00-\\u1E99\\u1EA0-\\u1EF9\\u1F01\\u1F03\\u1F05\\u1F07\\u1F09\\u1F0B\\u1F0D\\u1F0F\\u1F11\\u1F13\\u1F15\\u1F19\\u1F1B\\u1F1D\\u1F21\\u1F23\\u1F25\\u1F27\\u1F29\\u1F2B\\u1F2D\\u1F2F\\u1F31\\u1F33\\u1F35\\u1F37\\u1F39\\u1F3B\\u1F3D\\u1F3F\\u1F41\\u1F43\\u1F45\\u1F49\\u1F4B\\u1F4D\\u1F51\\u1F53\\u1F55\\u1F57\\u1F59\\u1F5B\\u1F5D\\u1F5F\\u1F61\\u1F63\\u1F65\\u1F67\\u1F69\\u1F6B\\u1F6D\\u1F6F\\u1F81\\u1F83\\u1F85\\u1F87\\u1F89\\u1F8B\\u1F8D\\u1F8F\\u1F91\\u1F93\\u1F95\\u1F97\\u1F99\\u1F9B\\u1F9D\\u1F9F\\u1FA1\\u1FA3\\u1FA5\\u1FA7\\u1FA9\\u1FAB\\u1FAD\\u1FAF-\\u1FB1\\u1FB8-\\u1FB9\\u1FD0-\\u1FD1\\u1FD8-\\u1FD9\\u1FE0-\\u1FE1\\u1FE5\\u1FE8-\\u1FE9\\u1FEC\\u212A-\\u212B\\uE04D\\uE064]-[\\uE000-\\uE080 \\u01E2\\u01E3]& [[:latin:][:mark:]]] & [:Age=4.1:]]",
+        "target": "[[:Tamil:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "Latin-Telugu",
+        "source": "[[['.0-9A-Za-z~\\u00C0-\\u00C5\\u00C7-\\u00CF\\u00D1-\\u00D6\\u00D9-\\u00DD\\u00E0-\\u00E5\\u00E7-\\u00EF\\u00F1-\\u00F6\\u00F9-\\u00FD\\u00FF-\\u010F\\u0112-\\u0125\\u0128-\\u0130\\u0134-\\u0137\\u0139-\\u013E\\u0143-\\u0148\\u014C-\\u0151\\u0154-\\u0165\\u0168-\\u017E\\u01A0-\\u01A1\\u01AF-\\u01B0\\u01CD-\\u01DC\\u01DE-\\u01E3\\u01E6-\\u01ED\\u01F0\\u01F4-\\u01F5\\u01F8-\\u01FB\\u0200-\\u021B\\u021E-\\u021F\\u0226-\\u0233\\u0294\\u0303-\\u0304\\u0306\\u0314-\\u0315\\u0325\\u040E\\u0419\\u0439\\u045E\\u04C1-\\u04C2\\u04D0-\\u04D1\\u04D6-\\u04D7\\u04E2-\\u04E3\\u04EE-\\u04EF\\u1E00-\\u1E99\\u1EA0-\\u1EF9\\u1F01\\u1F03\\u1F05\\u1F07\\u1F09\\u1F0B\\u1F0D\\u1F0F\\u1F11\\u1F13\\u1F15\\u1F19\\u1F1B\\u1F1D\\u1F21\\u1F23\\u1F25\\u1F27\\u1F29\\u1F2B\\u1F2D\\u1F2F\\u1F31\\u1F33\\u1F35\\u1F37\\u1F39\\u1F3B\\u1F3D\\u1F3F\\u1F41\\u1F43\\u1F45\\u1F49\\u1F4B\\u1F4D\\u1F51\\u1F53\\u1F55\\u1F57\\u1F59\\u1F5B\\u1F5D\\u1F5F\\u1F61\\u1F63\\u1F65\\u1F67\\u1F69\\u1F6B\\u1F6D\\u1F6F\\u1F81\\u1F83\\u1F85\\u1F87\\u1F89\\u1F8B\\u1F8D\\u1F8F\\u1F91\\u1F93\\u1F95\\u1F97\\u1F99\\u1F9B\\u1F9D\\u1F9F\\u1FA1\\u1FA3\\u1FA5\\u1FA7\\u1FA9\\u1FAB\\u1FAD\\u1FAF-\\u1FB1\\u1FB8-\\u1FB9\\u1FD0-\\u1FD1\\u1FD8-\\u1FD9\\u1FE0-\\u1FE1\\u1FE5\\u1FE8-\\u1FE9\\u1FEC\\u212A-\\u212B\\uE04D\\uE064]-[\\uE000-\\uE080 \\u01E2\\u01E3]& [[:latin:][:mark:]]] & [:Age=4.1:]]",
+        "target": "[[:Telugu:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "Latin-Kannada",
+        "source": "[[['.0-9A-Za-z~\\u00C0-\\u00C5\\u00C7-\\u00CF\\u00D1-\\u00D6\\u00D9-\\u00DD\\u00E0-\\u00E5\\u00E7-\\u00EF\\u00F1-\\u00F6\\u00F9-\\u00FD\\u00FF-\\u010F\\u0112-\\u0125\\u0128-\\u0130\\u0134-\\u0137\\u0139-\\u013E\\u0143-\\u0148\\u014C-\\u0151\\u0154-\\u0165\\u0168-\\u017E\\u01A0-\\u01A1\\u01AF-\\u01B0\\u01CD-\\u01DC\\u01DE-\\u01E3\\u01E6-\\u01ED\\u01F0\\u01F4-\\u01F5\\u01F8-\\u01FB\\u0200-\\u021B\\u021E-\\u021F\\u0226-\\u0233\\u0294\\u0303-\\u0304\\u0306\\u0314-\\u0315\\u0325\\u040E\\u0419\\u0439\\u045E\\u04C1-\\u04C2\\u04D0-\\u04D1\\u04D6-\\u04D7\\u04E2-\\u04E3\\u04EE-\\u04EF\\u1E00-\\u1E99\\u1EA0-\\u1EF9\\u1F01\\u1F03\\u1F05\\u1F07\\u1F09\\u1F0B\\u1F0D\\u1F0F\\u1F11\\u1F13\\u1F15\\u1F19\\u1F1B\\u1F1D\\u1F21\\u1F23\\u1F25\\u1F27\\u1F29\\u1F2B\\u1F2D\\u1F2F\\u1F31\\u1F33\\u1F35\\u1F37\\u1F39\\u1F3B\\u1F3D\\u1F3F\\u1F41\\u1F43\\u1F45\\u1F49\\u1F4B\\u1F4D\\u1F51\\u1F53\\u1F55\\u1F57\\u1F59\\u1F5B\\u1F5D\\u1F5F\\u1F61\\u1F63\\u1F65\\u1F67\\u1F69\\u1F6B\\u1F6D\\u1F6F\\u1F81\\u1F83\\u1F85\\u1F87\\u1F89\\u1F8B\\u1F8D\\u1F8F\\u1F91\\u1F93\\u1F95\\u1F97\\u1F99\\u1F9B\\u1F9D\\u1F9F\\u1FA1\\u1FA3\\u1FA5\\u1FA7\\u1FA9\\u1FAB\\u1FAD\\u1FAF-\\u1FB1\\u1FB8-\\u1FB9\\u1FD0-\\u1FD1\\u1FD8-\\u1FD9\\u1FE0-\\u1FE1\\u1FE5\\u1FE8-\\u1FE9\\u1FEC\\u212A-\\u212B\\uE04D\\uE064]-[\\uE000-\\uE080 \\u01E2\\u01E3]& [[:latin:][:mark:]]] & [:Age=4.1:]]",
+        "target": "[[:Kannada:] & [:Age=4.1:]]",
+        "density": 50
+    },
+    {
+        "id": "Latin-Malayalam",
+        "source": "[[['.0-9A-Za-z~\\u00C0-\\u00C5\\u00C7-\\u00CF\\u00D1-\\u00D6\\u00D9-\\u00DD\\u00E0-\\u00E5\\u00E7-\\u00EF\\u00F1-\\u00F6\\u00F9-\\u00FD\\u00FF-\\u010F\\u0112-\\u0125\\u0128-\\u0130\\u0134-\\u0137\\u0139-\\u013E\\u0143-\\u0148\\u014C-\\u0151\\u0154-\\u0165\\u0168-\\u017E\\u01A0-\\u01A1\\u01AF-\\u01B0\\u01CD-\\u01DC\\u01DE-\\u01E3\\u01E6-\\u01ED\\u01F0\\u01F4-\\u01F5\\u01F8-\\u01FB\\u0200-\\u021B\\u021E-\\u021F\\u0226-\\u0233\\u0294\\u0303-\\u0304\\u0306\\u0314-\\u0315\\u0325\\u040E\\u0419\\u0439\\u045E\\u04C1-\\u04C2\\u04D0-\\u04D1\\u04D6-\\u04D7\\u04E2-\\u04E3\\u04EE-\\u04EF\\u1E00-\\u1E99\\u1EA0-\\u1EF9\\u1F01\\u1F03\\u1F05\\u1F07\\u1F09\\u1F0B\\u1F0D\\u1F0F\\u1F11\\u1F13\\u1F15\\u1F19\\u1F1B\\u1F1D\\u1F21\\u1F23\\u1F25\\u1F27\\u1F29\\u1F2B\\u1F2D\\u1F2F\\u1F31\\u1F33\\u1F35\\u1F37\\u1F39\\u1F3B\\u1F3D\\u1F3F\\u1F41\\u1F43\\u1F45\\u1F49\\u1F4B\\u1F4D\\u1F51\\u1F53\\u1F55\\u1F57\\u1F59\\u1F5B\\u1F5D\\u1F5F\\u1F61\\u1F63\\u1F65\\u1F67\\u1F69\\u1F6B\\u1F6D\\u1F6F\\u1F81\\u1F83\\u1F85\\u1F87\\u1F89\\u1F8B\\u1F8D\\u1F8F\\u1F91\\u1F93\\u1F95\\u1F97\\u1F99\\u1F9B\\u1F9D\\u1F9F\\u1FA1\\u1FA3\\u1FA5\\u1FA7\\u1FA9\\u1FAB\\u1FAD\\u1FAF-\\u1FB1\\u1FB8-\\u1FB9\\u1FD0-\\u1FD1\\u1FD8-\\u1FD9\\u1FE0-\\u1FE1\\u1FE5\\u1FE8-\\u1FE9\\u1FEC\\u212A-\\u212B\\uE04D\\uE064]-[\\uE000-\\uE080 \\u01E2\\u01E3]& [[:latin:][:mark:]]] & [:Age=4.1:]]",
+        "target": "[[:Malayalam:] & [:Age=4.1:]]",
+        "density": 50
+    }
+]
