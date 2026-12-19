@@ -15,6 +15,11 @@
   - still slow: a replacement that changes the length (Chinese: `Han-Spacedhan` puts a space after each ideograph,
     `Han-Latin` gives several letters for one) still moves the rest of the text, about 5 µs per character at 200
     characters, 19 µs at 1,500
+- `Hex-Any` (and its variants) as in ICU 74, checked against ext-intl on 210,000 random strings of escapes:
+  - after an escaped surrogate pair (`\uD83D\uDE00`), ICU steps one UTF-16 unit too far, so an escape right after it
+    stays as it is (`\uD83D\uDE00\u00E9` gives `😀\u00E9`; two such pairs in a row give an error, `false`)
+  - an escape above U+10FFFF (`U+110000`, also `U+D83Daa`: `aa` are hex digits) becomes nothing instead of U+FFFD,
+    and the character after it is not unescaped
 
 ## 0.3.0 (2026-12-19)
 

@@ -124,19 +124,29 @@ final class UnescapeTransliterator extends BaseTransliterator
                         continue 2;
                     }
                 }
-                if ($u > 0x10FFFF) {
-                    $u = 0xFFFD;
-                }
                 $replaceStart = $start;
                 $before = $text->cp[$start - 1] ?? -1;
-                if ($u >= 0xDC00 && $u <= 0xDFFF && $before >= 0xD800 && $before <= 0xDBFF && $start > $pos->start) {
+                $joined = $u >= 0xDC00 && $u <= 0xDFFF && $before >= 0xD800 && $before <= 0xDBFF && $start > $pos->start;
+                if ($joined) {
                     // a low surrogate after a high one: one code point, as the UTF-16 text in ICU would hold
                     $u = 0x10000 + (($before - 0xD800) << 10) + ($u - 0xDC00);
                     $replaceStart = $start - 1;
                 }
-                $text->replace($replaceStart, $s, [$u]);
-                $limit -= $s - $replaceStart - 1;
+                // above U+10FFFF: ICU's UnicodeString(UChar32) is empty, and the escape goes away
+                $replacement = $u > 0x10FFFF ? [] : [$u];
+                $text->replace($replaceStart, $s, $replacement);
+                $limit -= $s - $replaceStart - \count($replacement);
                 $start = $replaceStart;
+                if ($joined) {
+                    // ICU stays on the low surrogate and moves on by the length of the code point there, the pair:
+                    // two UTF-16 units, so one too far. It steps into the following text by one unit: over each
+                    // supplementary code point (it lands on its low surrogate, and the same happens again) and then
+                    // over one more code point, so an escape right after the pair stays as it is.
+                    ++$start;
+                    while ($start < $limit && $text->cp[$start] > 0xFFFF) {
+                        ++$start;
+                    }
+                }
                 break;
             }
             if ($start < $limit) {
