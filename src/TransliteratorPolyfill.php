@@ -205,7 +205,7 @@ final class TransliteratorPolyfill
     /**
      * UTF-8 of the transliterated code points: surrogate pairs join again, a lone surrogate does not convert.
      *
-     * @param list<int> $codePoints
+     * @param array<int, int> $codePoints
      */
     private static function toUtf8(array $codePoints): ?string
     {
