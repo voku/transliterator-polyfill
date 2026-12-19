@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- UnicodeSet: every Unicode property ICU 74 has in sets, with ICU's sets: all enumerated properties (Bidi_Class,
+  Line_Break, East_Asian_Width, Indic_Syllabic_Category, Vertical_Orientation, ...), Age (`[:Age=3.2:]`, as
+  `u_versionFromString()` reads the version), Numeric_Value (`[:nv=0.5:]`, as `strtod()` reads the number),
+  Script_Extensions, Name (`[:na=...:]`) and `\N{name}`, and combining classes by number (`[:ccc=2.3e2:]`).
+  `\p{^X}` and `[:X≠Y:]`, which ICU 74 rejects, are rejected now as well; `[:X=:]`, `\p {X}` and `[: ^X:]` are read
+  as ICU reads them. A test compares 1,934 property sets with ICU's (`tests/fixtures/icu-properties`); before, 758 of
+  them were missing or different.
+- tests: ICU4C's round-trip tests (`transrt.cpp`): 92 IDs, 434,876 strings through the ID and its inverse, compared
+  with ICU's results (`tests/fixtures/icu-roundtrip`).
 - README: a table of the test suites the polyfill runs against (ICU4C's own tests, CLDR's test words, ext-intl's
   recorded output), how many of their cases it passes, and what is not checked yet; `TestReportTest` keeps it in step
   with the fixtures (`php tests/tools/update-test-report.php`).

@@ -25,7 +25,6 @@ final class TestReport
      */
     private const ICU_FILES_NOT_EXTRACTED = [
         'trnserr.cpp' => 'error tests (invalid IDs, rules and positions) without a transliteration output',
-        'transrt.cpp' => 'round trips over whole scripts (e.g. Latin-Greek-Latin for every Greek letter)',
         'reptest.cpp' => 'a custom C++ `Replaceable`, which PHP\'s API has no counterpart for',
     ];
 
@@ -43,6 +42,24 @@ final class TestReport
             'ICU4C transliterator tests: ' . self::codeList(\array_keys($files)) . ' ([vectors](tests/fixtures/icu-testsuite/README.md))',
             \count($vectors),
             \count($vectors) - \count(IcuTestSuite::loadBaseline()),
+        ];
+
+        // ICU4C's round trips (transrt.cpp) and Unicode property sets; IcuRoundTripTest and IcuPropertiesTest have no
+        // baseline, every case has to match
+        $strings = 0;
+        foreach (IcuRoundTrip::recorded() as $test) {
+            $strings += $test['strings'];
+        }
+        $rows[] = [
+            'ICU4C round trips: `transrt.cpp`, ' . \count(IcuRoundTrip::tests()) . ' IDs, each character of their source and target sets and pairs of a sample through the ID and its inverse ([sets and hashes](tests/fixtures/icu-roundtrip/README.md))',
+            $strings,
+            $strings,
+        ];
+        $properties = IcuProperties::recorded();
+        $rows[] = [
+            'ICU 74 Unicode property sets: every property and value as `[:name=value:]` (Age, Numeric_Value, Script_Extensions and `\\N{name}` included) and forms ICU rejects ([sets](tests/fixtures/icu-properties/README.md))',
+            \count($properties),
+            \count($properties),
         ];
 
         // CLDR's test words

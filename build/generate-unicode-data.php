@@ -91,13 +91,15 @@ function export(string $file, string $comment, $data): void
     \file_put_contents($GLOBALS['target'] . '/' . $file, $php);
 }
 
-$intProperties = [
-    'gc' => \IntlChar::PROPERTY_GENERAL_CATEGORY,
-    'sc' => \IntlChar::PROPERTY_SCRIPT,
-    'ccc' => \IntlChar::PROPERTY_CANONICAL_COMBINING_CLASS,
-    'blk' => \IntlChar::PROPERTY_BLOCK,
-    'WB' => \IntlChar::PROPERTY_WORD_BREAK,
-];
+// every enumerated property ICU has (Bidi_Class ... Vertical_Orientation): short name => property
+$intProperties = [];
+for ($p = \IntlChar::PROPERTY_INT_START; $p < 0x1100; ++$p) {
+    $short = \IntlChar::getPropertyName($p, \IntlChar::SHORT_PROPERTY_NAME);
+    if ($short === false) {
+        continue;
+    }
+    $intProperties[$short] = $p;
+}
 
 $binaryProperties = [];
 for ($p = \IntlChar::PROPERTY_BINARY_START; $p < \IntlChar::PROPERTY_BINARY_LIMIT; ++$p) {
@@ -109,30 +111,46 @@ for ($p = \IntlChar::PROPERTY_BINARY_START; $p < \IntlChar::PROPERTY_BINARY_LIMI
     $binaryProperties[(string) ($short !== false ? $short : $long)] = $p;
 }
 
-$intValues = \array_fill_keys(\array_keys($intProperties), []);
 $binaryValues = \array_fill_keys(\array_keys($binaryProperties), []);
+$ages = [];
+$numericValues = [];
 
 for ($cp = 0; $cp <= 0x10FFFF; ++$cp) {
-    foreach ($intProperties as $key => $property) {
-        $value = \IntlChar::getIntPropertyValue($cp, $property);
-        // skip the default value of the big properties to keep the data small: it is the complement
-        if ($key === 'blk' && $value === 0) {
-            continue;
-        }
-        $intValues[$key][$cp] = $value;
-    }
     foreach ($binaryProperties as $key => $property) {
         if (\IntlChar::hasBinaryProperty($cp, $property)) {
             $binaryValues[$key][$cp] = 1;
         }
     }
+    $age = (array) \IntlChar::charAge($cp);
+    $packed = ($age[0] << 24) | ($age[1] << 16) | ($age[2] << 8) | $age[3];
+    if ($packed !== 0) {
+        $ages[$cp] = $packed;
+    }
+    $numericValue = \IntlChar::getNumericValue($cp);
+    if ($numericValue !== (float) \IntlChar::NO_NUMERIC_VALUE) {
+        $numericValues[$cp] = \var_export($numericValue, true);
+    }
 }
 
-$aliases = ['properties' => [], 'values' => []];
+$aliases = ['properties' => [], 'values' => [], 'defaults' => []];
 
-// int properties: one file each, keyed by the short value name (ccc by its number)
+// int properties: one file each, keyed by the short value name (the combining classes by their number); the value
+// most code points have is left out (it is the complement of the others, see aliases['defaults'])
 foreach ($intProperties as $key => $property) {
-    $byValue = ranges($intValues[$key]);
+    $isCombiningClass = \in_array($key, ['ccc', 'lccc', 'tccc'], true);
+    $intValues = [];
+    for ($cp = 0; $cp <= 0x10FFFF; ++$cp) {
+        $intValues[$cp] = \IntlChar::getIntPropertyValue($cp, $property);
+    }
+    if ($key === 'sc') {
+        $scriptValues = $intValues;
+    }
+    $counts = \array_count_values($intValues);
+    \arsort($counts);
+    $default = (int) \array_key_first($counts);
+    $byValue = ranges(\array_filter($intValues, static function (int $value) use ($default): bool {
+        return $value !== $default;
+    }));
     $data = [];
     $min = \IntlChar::getIntPropertyMinValue($property);
     $max = \IntlChar::getIntPropertyMaxValue($property);
@@ -146,17 +164,22 @@ foreach ($intProperties as $key => $property) {
                 $names[] = $name;
             }
         }
-        if ($names === [] && $key !== 'ccc') {
+        if ($names === [] && !($isCombiningClass && isset($byValue[$value]))) {
             continue;
         }
-        $valueKey = $key === 'ccc' ? (string) $value : $names[0];
-        $data[$valueKey] = $byValue[$value] ?? [];
+        $valueKey = $isCombiningClass ? (string) $value : $names[0];
+        if ($value === $default) {
+            $aliases['defaults'][$key] = $valueKey;
+        } elseif (isset($byValue[$value])) {
+            $data[$valueKey] = $byValue[$value];
+        }
         foreach ($names as $name) {
             $aliases['values'][$key][loose($name)] = $valueKey;
         }
-        if ($key === 'ccc') {
-            $aliases['values'][$key][(string) $value] = $valueKey;
-        }
+    }
+    if (!isset($aliases['defaults'][$key])) {
+        \fwrite(\STDERR, "the most common value of $key has no name\n");
+        exit(1);
     }
     foreach ([\IntlChar::SHORT_PROPERTY_NAME, \IntlChar::LONG_PROPERTY_NAME] as $choice) {
         $name = \IntlChar::getPropertyName($property, $choice);
@@ -164,7 +187,69 @@ foreach ($intProperties as $key => $property) {
             $aliases['properties'][loose($name)] = $key;
         }
     }
-    export($key . '.php', \IntlChar::getPropertyName($property, \IntlChar::LONG_PROPERTY_NAME) . ': value => code point ranges', $data);
+    export($key . '.php', \IntlChar::getPropertyName($property, \IntlChar::LONG_PROPERTY_NAME) . ': value => code point ranges (without ' . $aliases['defaults'][$key] . ', the complement of the others)', $data);
+}
+
+// Age: (major << 24 | minor << 16 | micro << 8 | build) => the code points assigned in that version
+$ageData = ranges($ages);
+\ksort($ageData);
+export('age.php', 'Age: version as (major << 24) | (minor << 16) | (micro << 8) | build => code point ranges', $ageData);
+
+// Numeric_Value: [value, code point ranges] for each value (without the code points that have none)
+$numericData = [];
+foreach (ranges($numericValues) as $value => $ranges) {
+    $numericData[] = [(float) $value, $ranges];
+}
+\usort($numericData, static function (array $a, array $b): int {
+    return $a[0] <=> $b[0];
+});
+export('nv.php', 'Numeric_Value: list of [value, code point ranges]', $numericData);
+
+// Script_Extensions: the scripts whose set differs from their Script set, as ICU resolves [:scx=X:]
+$everything = '';
+for ($cp = 0; $cp <= 0x10FFFF; ++$cp) {
+    if ($cp < 0xD800 || $cp > 0xDFFF) {
+        $everything .= \IntlChar::chr($cp);
+    }
+}
+$scriptExtensions = [];
+for ($value = 0; $value <= \IntlChar::getIntPropertyMaxValue(\IntlChar::PROPERTY_SCRIPT); ++$value) {
+    $name = \IntlChar::getPropertyValueName(\IntlChar::PROPERTY_SCRIPT, $value, \IntlChar::SHORT_PROPERTY_NAME);
+    if ($name === false) {
+        continue;
+    }
+    $filter = \Transliterator::create('[^[:scx=' . $name . ':]] Any-Remove');
+    if ($filter === null) {
+        \fwrite(\STDERR, "ICU rejects [:scx=$name:]\n");
+        exit(1);
+    }
+    $members = [];
+    foreach (\preg_split('//u', (string) $filter->transliterate($everything), -1, \PREG_SPLIT_NO_EMPTY) ?: [] as $char) {
+        $members[(int) \IntlChar::ord($char)] = 1;
+    }
+    for ($cp = 0xD800; $cp <= 0xDFFF; ++$cp) {
+        // the filter never sees a lone surrogate: they have no Script_Extensions of their own
+        if ($scriptValues[$cp] === $value) {
+            $members[$cp] = 1;
+        }
+    }
+    \ksort($members);
+    $byScript = \array_keys(\array_filter($scriptValues, static function (int $script) use ($value): bool {
+        return $script === $value;
+    }));
+    if (\array_keys($members) !== $byScript) {
+        $scriptExtensions[$name] = ranges($members)[1] ?? [];
+    }
+}
+export('scx.php', 'Script_Extensions: script => code point ranges, for the scripts where they differ from Script', $scriptExtensions);
+foreach (['scx', 'age', 'nv', 'na'] as $short) {
+    $property = \IntlChar::getPropertyEnum($short);
+    foreach ([\IntlChar::SHORT_PROPERTY_NAME, \IntlChar::LONG_PROPERTY_NAME] as $choice) {
+        $name = \IntlChar::getPropertyName($property, $choice);
+        if ($name !== false) {
+            $aliases['properties'][loose($name)] = $short;
+        }
+    }
 }
 
 // the general category groups (L, LC, M, N, P, S, Z, C): value => member categories
@@ -187,6 +272,7 @@ foreach (['L', 'LC', 'M', 'N', 'P', 'S', 'Z', 'C'] as $group) {
 }
 $aliases['gcGroups'] = $groups;
 $aliases['properties']['generalcategorymask'] = 'gc';
+\ksort($aliases['defaults']);
 
 $binaryData = [];
 foreach ($binaryProperties as $key => $property) {
