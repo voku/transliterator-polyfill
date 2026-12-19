@@ -159,6 +159,7 @@ not (`php tests/tools/update-test-report.php` rewrites it).
 | --- | ---: | ---: |
 | ICU4C transliterator tests: `transtst.cpp`, `cpdtrtst.cpp`, `transapi.cpp`, `jamotest.cpp` ([vectors](tests/fixtures/icu-testsuite/README.md)) | 915 | 915 (100 %) |
 | ICU4C round trips: `transrt.cpp`, 92 IDs, each character of their source and target sets and pairs of a sample through the ID and its inverse ([sets and hashes](tests/fixtures/icu-roundtrip/README.md)) | 434,876 | 434,876 (100 %) |
+| ICU4C error tests: `trnserr.cpp`, the cases PHP's API can express (offsets out of bounds, a bogus ID, malformed rules and sets, the inverse of unregistered rules) with ext-intl's errors (`IcuErrorTest`) | 7 | 7 (100 %) |
 | ICU 74 Unicode property sets: every property and value as `[:name=value:]` (Age, Numeric_Value, Script_Extensions and `\N{name}` included) and forms ICU rejects ([sets](tests/fixtures/icu-properties/README.md)) | 1,934 | 1,934 (100 %) |
 | Unicode CLDR transform test words: all 290 word lists, 296,276 words, each through the ID it was written for and, for IDs that write Latin, as ASCII ([word lists](tests/fixtures/icu-conformance/README.md)) | 392,630 | 392,630 (100 %) |
 | ext-intl (ICU 74.2), recorded output: every ID ICU lists, its inverse and invalid IDs: create(), createInverse() and 3,185 transliterated sample texts ([fixtures](tests/fixtures/ext-intl)) | 1,636 | 1,636 (100 %) |
@@ -173,7 +174,6 @@ PHP's own `ext/intl` transliterator tests (PHPT) are ported in `TransliteratorPo
 Not checked:
 
 - 38 ICU4C test cases that PHP's API cannot express (custom C++ filters and transliterators, incremental transliteration, `toRules()`), see [skipped.json](tests/fixtures/icu-testsuite/skipped.json)
-- ICU4C `trnserr.cpp`: error tests (invalid IDs, rules and positions) without a transliteration output
 - ICU4C `reptest.cpp`: a custom C++ `Replaceable`, which PHP's API has no counterpart for
 - 6 of the 290 CLDR word lists through the ID they were written for, which ICU 74 does not have (only through `Any-Latin; Latin-ASCII`)
 <!-- test-report:end -->
