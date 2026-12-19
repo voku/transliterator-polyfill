@@ -99,14 +99,14 @@ final class UnescapeTransliterator extends BaseTransliterator
                     if ($s >= $limit && $i > 0) {
                         continue 2;
                     }
-                    if (($text->cp[$s++] ?? -1) !== $p) {
+                    if (($text->get($s++) ?? -1) !== $p) {
                         continue 2;
                     }
                 }
                 $u = 0;
                 $digitCount = 0;
                 while ($s < $limit) {
-                    $digit = self::digit($text->cp[$s], $radix);
+                    $digit = self::digit($text->at($s), $radix);
                     if ($digit < 0) {
                         break;
                     }
@@ -120,12 +120,12 @@ final class UnescapeTransliterator extends BaseTransliterator
                     continue;
                 }
                 foreach ($suffix as $p) {
-                    if ($s >= $limit || $text->cp[$s++] !== $p) {
+                    if ($s >= $limit || $text->at($s++) !== $p) {
                         continue 2;
                     }
                 }
                 $replaceStart = $start;
-                $before = $text->cp[$start - 1] ?? -1;
+                $before = $text->get($start - 1) ?? -1;
                 $joined = $u >= 0xDC00 && $u <= 0xDFFF && $before >= 0xD800 && $before <= 0xDBFF && $start > $pos->start;
                 if ($joined) {
                     // a low surrogate after a high one: one code point, as the UTF-16 text in ICU would hold
@@ -143,7 +143,7 @@ final class UnescapeTransliterator extends BaseTransliterator
                     // supplementary code point (it lands on its low surrogate, and the same happens again) and then
                     // over one more code point, so an escape right after the pair stays as it is.
                     ++$start;
-                    while ($start < $limit && $text->cp[$start] > 0xFFFF) {
+                    while ($start < $limit && $text->at($start) > 0xFFFF) {
                         ++$start;
                     }
                 }

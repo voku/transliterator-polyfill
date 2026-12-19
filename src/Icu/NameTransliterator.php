@@ -39,9 +39,9 @@ final class NameTransliterator extends BaseTransliterator
         $cursor = $pos->start;
         $limit = $pos->limit;
         while ($cursor < $limit) {
-            $name = Text::fromString('\\N{' . CharNames::name($text->cp[$cursor]) . '}');
+            $name = Text::fromString('\\N{' . CharNames::name($text->at($cursor)) . '}');
             $len = $name->length();
-            $text->replace($cursor, $cursor + 1, $name->cp);
+            $text->replace($cursor, $cursor + 1, $name->codePoints());
             $cursor += $len;
             $limit += $len - 1;
         }
@@ -60,7 +60,7 @@ final class NameTransliterator extends BaseTransliterator
         $name = '';
 
         while ($cursor < $limit) {
-            $c = $text->cp[$cursor];
+            $c = $text->at($cursor);
             if ($mode === 0) {
                 if ($c === 0x5C) {
                     $openPos = $cursor;
@@ -132,7 +132,7 @@ final class NameTransliterator extends BaseTransliterator
         $pattern = [0x5C, 0x4E, -1, 0x7B, -1];
         $p = 0;
         while ($index < $limit) {
-            $c = $text->cp[$index];
+            $c = $text->at($index);
             if ($pattern[$p] === -1) {
                 if (Pattern::isWhitespace(Text::char($c))) {
                     ++$index;

@@ -380,7 +380,7 @@ final class UnicodeSet implements Matcher
                         continue;
                     }
                     for ($i = 0; $i < $n; ++$i) {
-                        if ($text->cp[$offset + $i] !== $trial[$i]) {
+                        if ($text->at($offset + $i) !== $trial[$i]) {
                             continue 2;
                         }
                     }
@@ -390,7 +390,7 @@ final class UnicodeSet implements Matcher
                         continue;
                     }
                     for ($i = 0; $i < $n; ++$i) {
-                        if ($text->cp[$offset - $i] !== $trial[$n - 1 - $i]) {
+                        if ($text->at($offset - $i) !== $trial[$n - 1 - $i]) {
                             continue 2;
                         }
                     }
@@ -400,7 +400,7 @@ final class UnicodeSet implements Matcher
                 return true;
             }
         }
-        if ($this->contains($text->cp[$offset])) {
+        if ($this->contains(($offset < $text->gap ? $text->left[$offset] : $text->right[$text->last - $offset]))) {
             $offset += $forward ? 1 : -1;
 
             return true;

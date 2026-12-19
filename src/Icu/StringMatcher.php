@@ -59,7 +59,7 @@ final class StringMatcher implements Matcher, Replacer
             for ($i = \count($elements) - 1; $i >= 0; --$i) {
                 $e = $elements[$i];
                 if (\is_int($e)) {
-                    if ($cursor > $limit && $e === $text->cp[$cursor]) {
+                    if ($cursor > $limit && $e === ($cursor < $text->gap ? $text->left[$cursor] : $text->right[$text->last - $cursor])) {
                         --$cursor;
                     } else {
                         return false;
@@ -76,7 +76,7 @@ final class StringMatcher implements Matcher, Replacer
         } else {
             foreach ($elements as $e) {
                 if (\is_int($e)) {
-                    if ($cursor < $limit && $e === $text->cp[$cursor]) {
+                    if ($cursor < $limit && $e === ($cursor < $text->gap ? $text->left[$cursor] : $text->right[$text->last - $cursor])) {
                         ++$cursor;
                     } else {
                         return false;

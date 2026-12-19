@@ -96,7 +96,7 @@ final class TransliteratorPolyfill
         } else {
             // offsets count UTF-16 code units, as in ext-intl
             $utf16Length = $length;
-            foreach ($text->cp as $c) {
+            foreach ($text->codePoints() as $c) {
                 if ($c > 0xFFFF) {
                     ++$utf16Length;
                 }
@@ -114,7 +114,7 @@ final class TransliteratorPolyfill
             $transliterator->transliterateText($text, $startIndex, $limit);
         }
 
-        $result = self::toUtf8($text->cp);
+        $result = self::toUtf8($text->codePoints());
         if ($result === null) {
             $error->set('U_INVALID_CHAR_FOUND', 'Error converting value to UTF-8');
             $own->set('U_INVALID_CHAR_FOUND', 'Error converting value to UTF-8');
@@ -186,13 +186,13 @@ final class TransliteratorPolyfill
     private static function splitAt(Text $text, int $utf16Offset): int
     {
         $units = 0;
-        foreach ($text->cp as $i => $c) {
+        foreach ($text->codePoints() as $i => $c) {
             if ($units === $utf16Offset) {
                 return $i;
             }
             if ($c > 0xFFFF && $units + 1 === $utf16Offset) {
                 $c -= 0x10000;
-                \array_splice($text->cp, $i, 1, [0xD800 | ($c >> 10), 0xDC00 | ($c & 0x3FF)]);
+                $text->replace($i, $i + 1, [0xD800 | ($c >> 10), 0xDC00 | ($c & 0x3FF)]);
 
                 return $i + 1;
             }

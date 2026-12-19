@@ -125,6 +125,10 @@ installed:
 | `NFD; [:Nonspacing Mark:] Remove; NFC` | `Crème brûlée à la française` | 17 |
 | `Latin-ASCII` | `déjà vu résumé naïve` | 26 |
 
+The time grows linearly with the length of the text: a text of 93,600 characters (Greek, Cyrillic, Han, Latin
+with accents) takes about 95 ms with `Latin-ASCII` (ext-intl: 66 ms) and 250 ms with `Any-Latin; Latin-ASCII`
+(ext-intl: 490 ms).
+
 If ASCII is all you need, [voku/portable-ascii](https://github.com/voku/portable-ascii)'s tables are 3 to 25 times
 faster, with output that is not always ICU's.
 

@@ -74,7 +74,8 @@ final class RuleSet
      */
     public function transliterate(Text $text, Position $pos): void
     {
-        $c = $text->cp[$pos->start];
+        $start = $pos->start;
+        $c = ($start < $text->gap ? $text->left[$start] : $text->right[$text->last - $start]);
         $rules = $this->byCodePoint[$c] ?? $this->rulesFor($c);
         foreach ($rules as $rule) {
             if ($rule->matchAndReplace($text, $pos)) {

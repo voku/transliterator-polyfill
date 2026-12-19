@@ -56,7 +56,7 @@ final class AnyTransliterator extends BaseTransliterator
             $scriptCode = null;
             $start = $limit;
             while ($start > $textStart) {
-                $s = Scripts::of($text->cp[$start - 1]);
+                $s = Scripts::of($text->at($start - 1));
                 if ($s === Scripts::COMMON || $s === Scripts::INHERITED) {
                     --$start;
                 } else {
@@ -64,7 +64,7 @@ final class AnyTransliterator extends BaseTransliterator
                 }
             }
             while ($limit < $textLimit) {
-                $s = Scripts::of($text->cp[$limit]);
+                $s = Scripts::of($text->at($limit));
                 if ($s !== Scripts::COMMON && $s !== Scripts::INHERITED) {
                     if ($scriptCode === null) {
                         $scriptCode = $s;
