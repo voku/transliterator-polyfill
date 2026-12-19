@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- A cursor inside a rule's output with a segment copy (`$1`) or a function call goes where ICU puts it: ICU records it
+  before it writes the literal text since the last copy, so in `(a) > xc | $1;` the cursor goes before `xc`. Endless
+  rules like this one now stop where ICU stops (`"a"` gives `xc` 6 times + `a`, before 17 times)
+  ([#29](https://github.com/voku/transliterator-polyfill/issues/29)). A random-rule fuzz against ext-intl (6 seeds,
+  about 41,000 texts) shows no difference now.
+
 ## 0.4.0 (2026-12-19)
 
 - `bootstrap-global.php` (opt-in, not loaded by Composer): without ext-intl it defines the global `\Transliterator`

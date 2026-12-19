@@ -431,6 +431,20 @@ final class TransliteratorPolyfillTest extends \PHPUnit\Framework\TestCase
         static::assertSame('xZ xXb', Transliterator::createFromRules('x { a } b > X; a > Z;')->transliterate('xa xab'));
     }
 
+    public function testCursorBeforeASegmentCopyIsWhereIcuPutsIt(): void
+    {
+        // ICU's StringReplacer::replace() records a cursor inside an output with "$n" before it writes the literal
+        // text since the last "$n": in "xc | $1" the cursor goes before "xc", so an endless rule stops after 6
+        // matches (each one costs 3 of ICU's 16 steps per code point), not after 17 (#29)
+        static::assertSame(\str_repeat('xc', 6) . 'a', Transliterator::createFromRules('(a) > xc | $1;')->transliterate('a'));
+        static::assertSame(\str_repeat('xc', 11) . 'ab', Transliterator::createFromRules('{ (a) } b > xc | $1;')->transliterate('ab'));
+        static::assertSame('axy', Transliterator::createFromRules('(a) > $1 x | y;')->transliterate('a'));
+        static::assertSame('xA', Transliterator::createFromRules('(a) > x | &Any-Upper($1);')->transliterate('a'));
+
+        // without "$n" the cursor is after the literal text: 17 matches
+        static::assertSame(\str_repeat('xc', 17) . 'a', Transliterator::createFromRules('a > xc | a;')->transliterate('a'));
+    }
+
     public function testKatakanaHiragana(): void
     {
         static::assertSame('てすと', TransliteratorPolyfill::transliterate('Katakana-Hiragana', 'テスト'));
