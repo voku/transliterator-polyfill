@@ -1,5 +1,21 @@
 # Changelog
 
+## Unreleased
+
+- faster rule-based transliterators and normalization, with the same output (checked for every ID of `listIDs()` on
+  random text, with and without ext-intl). On 1 KB of text `Any-Latin` is 3.2× faster on Russian, 2× on Greek and
+  1.2× on Chinese, `Latin-ASCII` and `NFD; [:Nonspacing Mark:] Remove; NFC` on German 1.3×, short strings 1.3×:
+  - a replacement of the same length writes into the text in place; `array_splice()` rebuilt the whole array for
+    each one, so the time grew with the square of the text length (Russian, per character: 6 µs before and
+    2.7 µs now at 1 KB; 21 µs before at 4 KB)
+  - a rule's output without `$n` and `&Function()` is built once, not on every match
+  - `Any-NFD`, `Any-NFC`, ... normalize the text in one `Normalizer::normalize()` call instead of one per word (the
+    pieces only where `Normalizer` refuses the text, as for a lone surrogate)
+  - converting code points back to UTF-8 inside the engine keeps the UTF-8 of the code points it has seen
+  - still slow: a replacement that changes the length (Chinese: `Han-Spacedhan` puts a space after each ideograph,
+    `Han-Latin` gives several letters for one) still moves the rest of the text, about 5 µs per character at 200
+    characters, 19 µs at 1,500
+
 ## 0.3.0 (2026-12-19)
 
 - UTF-8 to and from code points now comes from [`voku/portable-utf8`](https://github.com/voku/portable-utf8)

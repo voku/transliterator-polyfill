@@ -26,6 +26,12 @@ final class StringReplacer implements Replacer
     /** @var list<int|Replacer>|null */
     private $elements;
 
+    /** @var list<int>|null the output when it has no "$n" and no function call: the same on every match */
+    private $static;
+
+    /** @var int|null the cursor offset into $static */
+    private $staticCursorAt;
+
     /**
      * @param list<int> $output
      */
@@ -44,8 +50,18 @@ final class StringReplacer implements Replacer
     {
         if ($this->elements === null) {
             $this->elements = [];
+            $static = true;
             foreach ($this->output as $c) {
-                $this->elements[] = $this->data->lookupReplacer($c) ?? $c;
+                $e = $this->data->lookupReplacer($c) ?? $c;
+                $this->elements[] = $e;
+                $static = $static && \is_int($e);
+            }
+            if ($static) {
+                // the cursor offset as build() finds it: a cursor inside the output, or at its end
+                $this->static = $this->output;
+                $this->staticCursorAt = $this->cursorPos >= 0 && $this->cursorPos <= \count($this->output)
+                    ? $this->cursorPos
+                    : null;
             }
         }
 
@@ -59,9 +75,15 @@ final class StringReplacer implements Replacer
      */
     private function build(Text $text, ?int &$cursorAt): array
     {
+        $elements = $this->elements();
+        if ($this->static !== null) {
+            $cursorAt = $this->staticCursorAt;
+
+            return $this->static;
+        }
         $out = [];
         $cursorAt = null;
-        foreach ($this->elements() as $i => $e) {
+        foreach ($elements as $i => $e) {
             if ($i === $this->cursorPos) {
                 $cursorAt = \count($out);
             }

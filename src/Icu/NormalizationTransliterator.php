@@ -57,6 +57,47 @@ final class NormalizationTransliterator extends BaseTransliterator
     }
 
     /**
+     * Normalizer::normalize() on the whole slice, in one call, if a character of it can change; if Normalizer
+     * refuses the text (a lone surrogate gives no valid UTF-8), on the pieces around it.
+     *
+     * @param list<int> $slice
+     *
+     * @return list<int>
+     */
+    private function normalize(array $slice): array
+    {
+        $inert = $this->inert();
+        foreach ($slice as $c) {
+            if ($c >= $inert) {
+                $string = (new Text($slice))->toString();
+                $normalized = \Normalizer::normalize($string, $this->form);
+                if (!\is_string($normalized)) {
+                    return $this->normalizePieces($slice);
+                }
+
+                return $normalized === $string ? $slice : UTF8::codepoints($normalized);
+            }
+        }
+
+        return $slice;
+    }
+
+    /**
+     * Below this code point every character is a normalization boundary (quick check "yes", combining class 0).
+     */
+    private function inert(): int
+    {
+        if ($this->form === \Normalizer::FORM_D) {
+            return 0xC0;
+        }
+        if ($this->form === \Normalizer::FORM_C) {
+            return 0x300;
+        }
+
+        return 0xA0;
+    }
+
+    /**
      * Normalizer::normalize() on the pieces that need it. Below U+00C0 (NFD), U+0300 (NFC) and U+00A0 (NFKD,
      * NFKC) every character is a normalization boundary (quick check "yes", combining class 0), so text in between
      * normalizes on its own; for NFC and NFKC a piece starts one character early, with the starter that the
@@ -66,15 +107,9 @@ final class NormalizationTransliterator extends BaseTransliterator
      *
      * @return list<int>
      */
-    private function normalize(array $slice): array
+    private function normalizePieces(array $slice): array
     {
-        if ($this->form === \Normalizer::FORM_D) {
-            $inert = 0xC0;
-        } elseif ($this->form === \Normalizer::FORM_C) {
-            $inert = 0x300;
-        } else {
-            $inert = 0xA0;
-        }
+        $inert = $this->inert();
         $compose = $this->form === \Normalizer::FORM_C || $this->form === \Normalizer::FORM_KC;
 
         $out = [];
