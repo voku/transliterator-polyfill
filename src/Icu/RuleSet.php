@@ -20,11 +20,95 @@ final class RuleSet
     /** @var array<int, list<Rule>> per code point: the rules of its bin that can match it */
     private $byCodePoint = [];
 
+    /**
+     * @var list<int>|null code points some rules need that the rules never insert: when the text lacks one, those
+     *                     rules cannot match (null: not looked at yet)
+     */
+    private $rare;
+
+    /** @var array<int, list<int>> per rule (spl_object_id), the indexes into $rare it needs */
+    private $needs = [];
+
+    /** @var array<int, true> the indexes into $rare of the code points the text never held */
+    private $absent = [];
+
+    /** @var string the indexes in $absent, as a key of $byAbsent */
+    private $absentKey = '';
+
+    /** @var array<string, array<int, list<Rule>>> the candidate rules by code point for each $absentKey seen */
+    private $byAbsent = [];
+
     public function addRule(Rule $rule): void
     {
         $this->rules[] = $rule;
         $this->index = null;
         $this->byCodePoint = [];
+        $this->rare = null;
+        $this->byAbsent = [];
+        $this->absent = [];
+        $this->absentKey = '';
+    }
+
+    /**
+     * Before the rules run over $text: leaves out the rules that need a code point the text never held, as no rule
+     * inserts it (a rule sees only the text).
+     */
+    public function prepare(Text $text): void
+    {
+        if ($this->rare === null) {
+            $this->findRare();
+        }
+        if ($this->rare === []) {
+            return;
+        }
+        $seen = $text->seen ?? $text->seen();
+        $absent = [];
+        $key = '';
+        foreach ($this->rare as $i => $c) {
+            if (!isset($seen[$c])) {
+                $absent[$i] = true;
+                $key .= ',' . $i;
+            }
+        }
+        if ($key !== $this->absentKey) {
+            $this->byAbsent[$this->absentKey] = $this->byCodePoint;
+            $this->byCodePoint = $this->byAbsent[$key] ?? [];
+            $this->absentKey = $key;
+            $this->absent = $absent;
+        }
+    }
+
+    private function findRare(): void
+    {
+        $inserted = [];
+        foreach ($this->rules as $rule) {
+            $out = $rule->insertedCodePoints();
+            if ($out === null) {
+                // a function call can insert any code point
+                $this->rare = [];
+
+                return;
+            }
+            foreach ($out as $c) {
+                $inserted[$c] = true;
+            }
+        }
+        $rare = [];
+        foreach ($this->rules as $rule) {
+            $needs = [];
+            foreach ($rule->requiredCodePoints() as $c) {
+                if (!isset($inserted[$c])) {
+                    if (!isset($rare[$c])) {
+                        $rare[$c] = \count($rare);
+                    }
+                    $needs[$rare[$c]] = $rare[$c];
+                }
+            }
+            if ($needs !== []) {
+                $this->needs[\spl_object_id($rule)] = \array_values($needs);
+            }
+        }
+        $this->rare = \array_keys($rare);
     }
 
     /**
@@ -99,6 +183,13 @@ final class RuleSet
         $rules = [];
         foreach ($this->index[$c & 0xFF] as $rule) {
             if ($rule->mayStartWith($c)) {
+                if ($this->absent !== []) {
+                    foreach ($this->needs[\spl_object_id($rule)] ?? [] as $i) {
+                        if (isset($this->absent[$i])) {
+                            continue 2;
+                        }
+                    }
+                }
                 $rules[] = $rule;
             }
         }

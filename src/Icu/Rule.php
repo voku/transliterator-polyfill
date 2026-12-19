@@ -112,6 +112,38 @@ final class Rule
         return $m === null || $m->mayStartWith($c);
     }
 
+    /**
+     * The code points every match of the rule contains, in its context or its key, but the one it starts with: the
+     * rule is only tried at that one.
+     *
+     * @return list<int>
+     */
+    public function requiredCodePoints(): array
+    {
+        $out = [];
+        foreach ([$this->anteContext, $this->key, $this->postContext] as $m) {
+            if ($m !== null) {
+                foreach ($m->requiredCodePoints() as $c) {
+                    $out[] = $c;
+                }
+            }
+        }
+        $first = $this->key ?? $this->postContext;
+        if ($first !== null && \is_int($start = $first->firstElement())) {
+            $out = \array_values(\array_diff($out, [$start]));
+        }
+
+        return $out;
+    }
+
+    /**
+     * @return list<int>|null see StringReplacer::insertedCodePoints()
+     */
+    public function insertedCodePoints(): ?array
+    {
+        return $this->output->insertedCodePoints();
+    }
+
     public function matchAndReplace(Text $text, Position $pos): bool
     {
         foreach ($this->segments as $segment) {
