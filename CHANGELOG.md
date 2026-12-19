@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- `bootstrap-global.php` (opt-in, not loaded by Composer): without ext-intl it defines the global `\Transliterator`
+  class (an alias of `Voku\Transliterator\Transliterator`), the `transliterator_*()` functions and
+  `intl_get_error_code()` / `intl_get_error_message()` with the polyfill, so code written for ext-intl runs unchanged
+  ([#3](https://github.com/voku/transliterator-polyfill/issues/3)). With ext-intl it does nothing; it never replaces
+  a function or class that exists. `tests/tools/check-global-bootstrap.php` checks it in a process of its own, in CI
+  also without ext-intl and without mbstring.
+
 ## 0.3.0 (2026-12-19)
 
 - tests: ICU4C's error tests (`trnserr.cpp`): the 7 cases PHP's API can express give ext-intl's errors

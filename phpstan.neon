@@ -2,5 +2,6 @@ parameters:
     level: 8
     paths:
         - %currentWorkingDirectory%/src/
+        - %currentWorkingDirectory%/bootstrap-global.php
     bootstrapFiles:
         - %currentWorkingDirectory%/vendor/autoload.php

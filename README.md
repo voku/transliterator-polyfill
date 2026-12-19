@@ -21,9 +21,10 @@ transliteration engine ported to plain PHP, with the transliterator rules of ICU
 - ext-intl's error behaviour: `null` / `false` with ICU's error code and message (including parse errors with
   offset and context), and the same warnings, `ValueError`s and `TypeError`s
 
-The classes live in the `Voku\Transliterator` namespace. The package does **not** define the global
-`transliterator_transliterate()` function or `\Transliterator` class, so it never changes what code that relies on
-ext-intl gets.
+The classes live in the `Voku\Transliterator` namespace. Composer does **not** load a global
+`transliterator_transliterate()` function or `\Transliterator` class, so the package never changes what code that
+relies on ext-intl gets; a project that wants them includes `bootstrap-global.php` (see
+[Global functions](#global-functions-without-ext-intl)).
 
 ## Installation
 
@@ -57,6 +58,27 @@ Transliterator::createFromRules('::Lower; ([aeiou]) > &Any-Upper($1);')->transli
 `TransliteratorPolyfill::transliterate()` is `transliterator_transliterate()`; `TransliteratorPolyfill::getErrorCode()`
 and `getErrorMessage()` are `intl_get_error_code()` and `intl_get_error_message()`. `Transliterator` has the methods
 and the `$id` property of `\Transliterator`. Every result above is what ext-intl returns.
+
+### Global functions without ext-intl
+
+`bootstrap-global.php` defines ext-intl's global API with the polyfill when ext-intl is missing: the class
+`\Transliterator` (an alias of `Voku\Transliterator\Transliterator`), `transliterator_create()`,
+`transliterator_create_from_rules()`, `transliterator_create_inverse()`, `transliterator_list_ids()`,
+`transliterator_transliterate()`, `transliterator_get_error_code()`, `transliterator_get_error_message()`,
+`intl_get_error_code()` and `intl_get_error_message()`. Code written for ext-intl then runs unchanged:
+
+```php
+require __DIR__ . '/vendor/autoload.php';
+require __DIR__ . '/vendor/voku/transliterator-polyfill/bootstrap-global.php';
+
+transliterator_transliterate('Any-Latin; Latin-ASCII', 'Ελληνικά'); // 'Ellenika', with or without ext-intl
+```
+
+The file is opt-in, so that only a project that asks for it gives `function_exists('transliterator_transliterate')`
+to its libraries. With ext-intl loaded it does nothing, and it never replaces a function or class that exists
+(`symfony/polyfill-intl-icu` also defines `intl_get_error_code()` and `intl_get_error_message()`; whichever is loaded
+first is used, and `TransliteratorPolyfill::getErrorCode()` always has the polyfill's errors). `\Transliterator` is
+`final` here, unlike ext-intl's.
 
 To use ext-intl where it is installed and the polyfill only where it is not:
 

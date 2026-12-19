@@ -142,6 +142,7 @@ jobs:
           if [[ "${{ matrix.mbstring }}" == "0" ]]; then
             php -r 'require "vendor/autoload.php"; if (extension_loaded("mbstring")) { fwrite(STDERR, "mbstring unexpectedly loaded\n"); exit(1); } if (\Voku\Transliterator\TransliteratorPolyfill::transliterate("Any-Upper", "äß") !== "ÄSS") { fwrite(STDERR, "Any-Upper without mbstring failed\n"); exit(1); } if (\Voku\Transliterator\TransliteratorPolyfill::transliterate("NFC", "e\u{0301}") !== "é") { fwrite(STDERR, "NFC without mbstring failed\n"); exit(1); } echo "No-mbstring runtime contract passed\n";'
             php tests/tools/check-conformance.php
+            php tests/tools/check-global-bootstrap.php
           else
             php vendor/bin/phpunit --configuration phpunit.xml
           fi
