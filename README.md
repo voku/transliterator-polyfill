@@ -140,7 +140,7 @@ installed:
 | `Any-Latin; Latin-ASCII` | `Hello World` | 8 |
 | `Any-Latin; Latin-ASCII` | `Un été brûlant sur la côte, Größe Ärger` | 42 |
 | `Any-Latin; Latin-ASCII` | `Привет, как дела? Москва` | 50 |
-| `Any-Latin; Latin-ASCII` | `Ελληνικά Αθήνα` | 75 |
+| `Any-Latin; Latin-ASCII` | `Ελληνικά Αθήνα` | 52 |
 | `NFD; [:Nonspacing Mark:] Remove; NFC` | `Crème brûlée à la française` | 17 |
 | `Latin-ASCII` | `déjà vu résumé naïve` | 26 |
 

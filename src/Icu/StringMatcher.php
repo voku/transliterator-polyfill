@@ -54,7 +54,7 @@ final class StringMatcher implements Matcher, Replacer
     public function matches(Text $text, int &$offset, int $limit): bool
     {
         $cursor = $offset;
-        $elements = $this->elements();
+        $elements = $this->elements ?? $this->elements();
         if ($limit < $cursor) {
             for ($i = \count($elements) - 1; $i >= 0; --$i) {
                 $e = $elements[$i];
@@ -91,6 +91,35 @@ final class StringMatcher implements Matcher, Replacer
         $offset = $cursor;
 
         return true;
+    }
+
+    /**
+     * The code points any match contains: the literal ones, also in nested segments (not under a quantifier).
+     *
+     * @return list<int>
+     */
+    public function requiredCodePoints(): array
+    {
+        $out = [];
+        foreach ($this->elements ?? $this->elements() as $e) {
+            if (\is_int($e)) {
+                $out[] = $e;
+            } elseif ($e instanceof self) {
+                foreach ($e->requiredCodePoints() as $c) {
+                    $out[] = $c;
+                }
+            }
+        }
+
+        return $out;
+    }
+
+    /**
+     * @return int|Matcher|null the first code point or matcher of the pattern
+     */
+    public function firstElement()
+    {
+        return ($this->elements ?? $this->elements())[0] ?? null;
     }
 
     public function matchesIndexValue(int $v): bool

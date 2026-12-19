@@ -14,6 +14,11 @@
   only right after `[` (else `U_MALFORMED_SET`), `\c` at the end of the rules is `c`.
   `tests/tools/generate-icu-rule-error-fixtures.php` records 3,000 random rule texts with ext-intl's errors
   (`IcuRuleErrorTest`, 2,846 of them malformed).
+- Performance: a rule that needs a code point the text never held, and that no rule inserts, is not tried
+  (`Greek-Latin`'s rules for the rough breathing and the iota subscript on monotonic Greek, for example): the text
+  keeps the set of code points it held once a rule set asks for it. `Greek-Latin` takes about 40 % fewer instructions
+  on monotonic Greek, `Any-Latin; Latin-ASCII` 30 % fewer on `Ελληνικά Αθήνα`; the matchers read their cached
+  elements and set lookups inline (about 9 % fewer instructions in rule-based transliterators).
 
 ## 0.3.0 (2026-12-19)
 

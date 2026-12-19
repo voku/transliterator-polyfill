@@ -69,13 +69,33 @@ final class StringReplacer implements Replacer
     }
 
     /**
+     * The code points the output can put into the text that were not in it: its literal ones; null when a function
+     * call can give any ("$n" copies code points of the text).
+     *
+     * @return list<int>|null
+     */
+    public function insertedCodePoints(): ?array
+    {
+        $out = [];
+        foreach ($this->elements ?? $this->elements() as $e) {
+            if (\is_int($e)) {
+                $out[] = $e;
+            } elseif (!$e instanceof StringMatcher) {
+                return null;
+            }
+        }
+
+        return $out;
+    }
+
+    /**
      * The output, and in $cursorAt the offset into it where the cursor goes (when the cursor is inside it).
      *
      * @return list<int>
      */
     private function build(Text $text, ?int &$cursorAt): array
     {
-        $elements = $this->elements();
+        $elements = $this->elements ?? $this->elements();
         if ($this->static !== null) {
             $cursorAt = $this->staticCursorAt;
 

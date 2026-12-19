@@ -33,6 +33,12 @@ final class Text
     /** @var int length() - 1 */
     public $last;
 
+    /**
+     * @var array<int, true>|null once seen() was called, every code point the text held since: replace() and set()
+     *                            add to it, nothing takes away
+     */
+    public $seen;
+
     /** @var array<int, string> UTF-8 by code point, for toString() */
     private static $chars = [];
 
@@ -125,6 +131,20 @@ final class Text
     }
 
     /**
+     * The code points of the text, and the ones it held since the first call: a superset of what it holds now.
+     *
+     * @return array<int, true>
+     */
+    public function seen(): array
+    {
+        if ($this->seen === null) {
+            $this->seen = \array_fill_keys($this->left, true) + \array_fill_keys($this->right, true);
+        }
+
+        return $this->seen;
+    }
+
+    /**
      * Sets the code point at $i (inside the text).
      */
     public function set(int $i, int $c): void
@@ -136,6 +156,9 @@ final class Text
             $this->left[$i] = $c;
         } else {
             $this->right[$this->last - $i] = $c;
+        }
+        if ($this->seen !== null) {
+            $this->seen[$c] = true;
         }
     }
 
@@ -187,6 +210,11 @@ final class Text
     {
         if ($start < 0 || $limit < $start || $limit > $this->last + 1) {
             throw new \OutOfRangeException(\sprintf('[%d, %d) is not a range of the text (length %d)', $start, $limit, $this->last + 1));
+        }
+        if ($this->seen !== null) {
+            foreach ($replacement as $c) {
+                $this->seen[$c] = true;
+            }
         }
         // the same length: in place, without moving the gap
         if (\count($replacement) === $limit - $start) {

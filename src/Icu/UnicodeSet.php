@@ -413,7 +413,8 @@ final class UnicodeSet implements Matcher
                 return true;
             }
         }
-        if ($this->contains(($offset < $text->gap ? $text->left[$offset] : $text->right[$text->last - $offset]))) {
+        $c = $offset < $text->gap ? $text->left[$offset] : $text->right[$text->last - $offset];
+        if ($this->cache[$c] ?? $this->contains($c)) {
             $offset += $forward ? 1 : -1;
 
             return true;

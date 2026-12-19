@@ -414,6 +414,23 @@ final class TransliteratorPolyfillTest extends \PHPUnit\Framework\TestCase
         static::assertSame('U_ZERO_ERROR', TransliteratorPolyfill::getErrorMessage());
     }
 
+    public function testRulesThatNeedACodePointTheTextLacks(): void
+    {
+        // a rule that needs a code point the text never held is left out; the word with the rough breathing (U+0314
+        // after NFD) comes after words without it, so the text gains it while the rules run
+        $t = Transliterator::create('Greek-Latin');
+        static::assertSame('Ē pólē, ho lógos', $t->transliterate('Η πόλη, ὁ λόγος'));
+        static::assertSame('kalḗ āi', $t->transliterate('καλή ᾳ'));
+        static::assertSame('Ellēniká', $t->transliterate('Ελληνικά'));
+        static::assertSame('Athē̂nai hē pólis', $t->transliterate('Ἀθῆναι ἡ πόλις'));
+
+        // "b" is in no text, but a rule inserts it
+        static::assertSame('bX X', Transliterator::createFromRules('ab > X; b > Y; a > b;')->transliterate('aab ab'));
+        static::assertSame('Z Z', Transliterator::createFromRules('ab > X; a > Z;')->transliterate('a a'));
+        static::assertSame('Z X', Transliterator::createFromRules('ab > X; a > Z;')->transliterate('a ab'));
+        static::assertSame('xZ xXb', Transliterator::createFromRules('x { a } b > X; a > Z;')->transliterate('xa xab'));
+    }
+
     public function testKatakanaHiragana(): void
     {
         static::assertSame('てすと', TransliteratorPolyfill::transliterate('Katakana-Hiragana', 'テスト'));
