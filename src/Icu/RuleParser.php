@@ -433,12 +433,26 @@ final class RuleParser
     }
 
     /**
-     * The value of "$name" inside a set: its code points and sets, as one set.
+     * The value of "$name" inside a set: text of code points only, which ICU reads in the set as if it stood there
+     * ("[$ka-$ha]" is a range), or else its code points and sets as one set.
+     *
+     * @return UnicodeSet|string|null
      */
-    private function variableAsSet(string $name): ?UnicodeSet
+    private function variableAsSet(string $name)
     {
         if (!isset($this->variableNames[$name])) {
             return null;
+        }
+        $text = '';
+        foreach ($this->variableNames[$name] as $c) {
+            if ($this->data->lookup($c) !== null) {
+                $text = null;
+                break;
+            }
+            $text .= Text::char($c);
+        }
+        if ($text !== null) {
+            return $text;
         }
         $ranges = [];
         $strings = [];

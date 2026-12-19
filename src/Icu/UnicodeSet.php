@@ -167,6 +167,10 @@ final class UnicodeSet implements Matcher
         /** @var string|null $operator "-" or "&" before the next set */
         $operator = null;
         $first = true;
+        /** @var int $shift how much longer $chars got by the text of variables */
+        $shift = 0;
+        /** @var int $substituted the end of the last variable's text: no "$name" inside it */
+        $substituted = 0;
 
         $addPending = static function () use (&$pending, &$ranges): void {
             if ($pending !== null) {
@@ -198,20 +202,11 @@ final class UnicodeSet implements Matcher
             $nested = null;
             if (self::startsAt($chars, $pos)) {
                 $nested = self::parse($chars, $pos, $variables);
-            } elseif ($c === '$' && $variables !== null && Pattern::isIdentifierStart($chars[$pos + 1] ?? '', true)) {
-                $name = Pattern::readIdentifier($chars, $pos);
-                $value = $variables($name);
-                if ($value === null) {
-                    throw new \InvalidArgumentException('undefined variable "$' . $name . '"');
-                }
-                if ($value instanceof self) {
-                    $nested = $value;
-                } else {
-                    $addPending();
-                    foreach (UTF8::codepoints($value) as $cp) {
-                        $ranges = RangeSet::union($ranges, [$cp, $cp]);
-                    }
-                    $first = false;
+            } elseif ($c === '$' && $variables !== null && $pos >= $substituted
+                && Pattern::isIdentifierStart($chars[$pos + 1] ?? '', true)
+            ) {
+                $nested = self::readVariable($chars, $pos, $shift, $substituted, $variables);
+                if ($nested === null) {
                     continue;
                 }
             }
@@ -236,6 +231,15 @@ final class UnicodeSet implements Matcher
             if ($c === '-' && !$first && $operator === null) {
                 ++$pos;
                 Pattern::skipWhitespace($chars, $pos);
+                if ($variables !== null && $pos >= $substituted && ($chars[$pos] ?? '') === '$'
+                    && Pattern::isIdentifierStart($chars[$pos + 1] ?? '', true)
+                ) {
+                    // the text of a variable can end a range; a set after "-" is read again below
+                    $reference = $pos;
+                    if (self::readVariable($chars, $pos, $shift, $substituted, $variables) !== null) {
+                        $pos = $reference;
+                    }
+                }
                 $next = $chars[$pos] ?? '';
                 if ($pending !== null && $next !== ']' && !self::startsAt($chars, $pos) && $next !== '$') {
                     $end = self::readCodePoint($chars, $pos);
@@ -290,7 +294,7 @@ final class UnicodeSet implements Matcher
                     $first = false;
                     continue;
                 }
-                if ($variables !== null) {
+                if ($variables !== null && $pos >= $substituted) {
                     throw new \InvalidArgumentException('unquoted "$" at offset ' . $pos);
                 }
             }
@@ -309,8 +313,37 @@ final class UnicodeSet implements Matcher
             $ranges = RangeSet::complement($ranges);
             $strings = [];
         }
+        // the caller's offset, in $chars without the text of variables
+        $pos -= $shift;
 
         return new self($ranges, $strings);
+    }
+
+    /**
+     * Reads "$name" at $pos: a set is returned (and $pos is after the name); text goes into $chars in place of the
+     * reference, to be read as if it stood there, as ICU's RuleCharacterIterator does (and null is returned).
+     *
+     * @param list<string>                             $chars
+     * @param callable(string): (UnicodeSet|string|null) $variables
+     */
+    private static function readVariable(array &$chars, int &$pos, int &$shift, int &$substituted, callable $variables): ?self
+    {
+        $reference = $pos;
+        $name = Pattern::readIdentifier($chars, $pos);
+        $value = $variables($name);
+        if ($value === null) {
+            throw new \InvalidArgumentException('undefined variable "$' . $name . '"');
+        }
+        if ($value instanceof self) {
+            return $value;
+        }
+        $text = $value === '' ? [] : UTF8::str_split($value);
+        \array_splice($chars, $reference, $pos - $reference, $text);
+        $shift += \count($text) - ($pos - $reference);
+        $pos = $reference;
+        $substituted = $reference + \count($text);
+
+        return null;
     }
 
     public function contains(int $cp): bool

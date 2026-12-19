@@ -238,6 +238,55 @@ final class TransliteratorPolyfillTest extends \PHPUnit\Framework\TestCase
         static::assertSame('Aute einai mia dokime', $result);
     }
 
+    /**
+     * ICU 74: Latin-InterIndic's "$consonants" is "[[$ka-$ha]...]", a range between two variables, so a vowel after
+     * "x" (ka, virama, sa) is a vowel sign.
+     */
+    public function testLatinToIndicVowelAfterX(): void
+    {
+        $cases = [
+            'Xe'        => 'क्सॆ',
+            'xi'        => 'क्सि',
+            'xo'        => 'क्सॊ',
+            ' BbPjaODR' => ' ब्ब्प्जॊद्र्',
+            'kKRkṭCXā'  => 'क्क्र्क्ट्च्क्सा',
+            'cHXEṇseB'  => 'छ्क्सॆण्सॆब्',
+        ];
+        foreach ($cases as $input => $expected) {
+            static::assertSame($expected, TransliteratorPolyfill::transliterate('Latin-Devanagari', $input), $input);
+        }
+    }
+
+    /**
+     * ICU 74: in a set, a variable that holds text is read as if the text stood there; a variable that holds a set
+     * is a set.
+     */
+    public function testVariablesInSets(): void
+    {
+        $text = 'abcdefklmnopqxyz-[ ]';
+        $cases = [
+            "\$a=a;\$z=z;[\$a-\$z] > '_';"               => '________________-[ ]',
+            "\$a=a;\$z=z;[\$a - \$z] > '_';"             => '________________-[ ]',
+            "\$a=a;\$z=z;[^\$a-\$z] > '_';"              => 'abcdefklmnopqxyz____',
+            "\$ab=ab;[\$ab-z] > '_';"                     => '________________-[ ]',
+            "\$d='-';[a\$d z] > '_';"                     => '________________-[ ]',
+            "\$e=;[a\$e b] > '_';"                        => '__cdefklmnopqxyz-[ ]',
+            "\$m=m;\$n=n;\$s=[xy];[\$m-\$n\$s] > '_';"     => 'abcdefkl__opq__z-[ ]',
+            "\$s=[abc];[\$s-[b]] > '_';"                  => '_b_defklmnopqxyz-[ ]',
+            "\$a=a;\$z=z;\$q=[q];[[\$a-\$z]-\$q] > '_';"   => '____________q___-[ ]',
+        ];
+        foreach ($cases as $rules => $expected) {
+            $transliterator = Transliterator::createFromRules($rules);
+            static::assertNotNull($transliterator, $rules);
+            static::assertSame($expected, $transliterator->transliterate($text), $rules);
+        }
+
+        // a set minus a variable that holds text, and a range from "z" to "a", are errors in ICU too
+        static::assertNull(Transliterator::createFromRules("\$a=a;\$s=[c-f];[\$s-\$a] > '_';"));
+        static::assertNull(Transliterator::createFromRules("\$a=a;\$z=z;[\$z-\$a] > x;"));
+        static::assertNull(Transliterator::createFromRules("\$x='[';[\$x] > '_';"));
+    }
+
     public function testCyrillicText(): void
     {
         $result = TransliteratorPolyfill::transliterate(
