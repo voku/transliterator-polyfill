@@ -173,18 +173,8 @@ final class CaseTransliterator extends BaseTransliterator
      */
     private static function mapRun(Text $text, Position $pos, int $start, int $end, bool $lower): int
     {
-        $run = '';
-        $ascii = true;
-        for ($i = $start; $i < $end; ++$i) {
-            $c = ($i < $text->gap ? $text->left[$i] : $text->right[$text->last - $i]);
-            if ($c < 0x80) {
-                $run .= \chr($c);
-            } else {
-                $run .= Text::char($c);
-                $ascii = false;
-            }
-        }
-        if ($ascii) {
+        $run = $text->utf8($start, $end);
+        if (\strlen($run) === $end - $start) {
             // ASCII (e.g. most words in Any-Title): only A-Z / a-z change, and as many bytes come back
             $mapped = $lower
                 ? \strtr($run, self::ASCII_UPPER, self::ASCII_LOWER)
@@ -297,9 +287,15 @@ final class CaseTransliterator extends BaseTransliterator
 
             // a run up to the next special code point, in Any-Title up to and including the next uncased one
             $end = $i;
-            while ($end < $pos->limit && !self::isSpecial(($end < $text->gap ? $text->left[$end] : $text->right[$text->last - $end]))) {
+            $newer = self::$newer;
+            while ($end < $pos->limit) {
+                // isSpecial(), inline
+                $c = $end < $text->gap ? $text->left[$end] : $text->right[$text->last - $end];
+                if ($c === 0x3A3 || ($c >= 0xD800 && $c <= 0xDFFF) || isset($newer[$c])) {
+                    break;
+                }
                 ++$end;
-                if ($title && self::type($text->at($end - 1)) === 0) {
+                if ($title && self::type($c) === 0) {
                     $doTitle = true;
                     break;
                 }

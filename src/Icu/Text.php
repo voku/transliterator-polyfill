@@ -79,6 +79,20 @@ final class Text
         return $out;
     }
 
+    /**
+     * UTF-8 of [$start, $limit).
+     */
+    public function utf8(int $start, int $limit): string
+    {
+        $out = '';
+        for ($i = $start; $i < $limit; ++$i) {
+            $c = $i < $this->gap ? $this->left[$i] : $this->right[$this->last - $i];
+            $out .= self::$chars[$c] ?? self::cacheChar($c);
+        }
+
+        return $out;
+    }
+
     private static function cacheChar(int $c): string
     {
         if (\count(self::$chars) >= 0x10000) {
