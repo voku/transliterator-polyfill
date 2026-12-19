@@ -19,5 +19,8 @@ if ($readme === (string) \file_get_contents(TestReport::README)) {
     exit(0);
 }
 
-\file_put_contents(TestReport::README, $readme);
+if (\file_put_contents(TestReport::README, $readme) !== \strlen($readme)) {
+    \fwrite(\STDERR, "could not write README.md\n");
+    exit(1);
+}
 echo "README.md updated\n";

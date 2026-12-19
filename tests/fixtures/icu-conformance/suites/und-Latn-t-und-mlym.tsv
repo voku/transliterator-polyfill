@@ -3,1698 +3,1698 @@
 #   Unicode License v3, see LICENSE-CLDR.
 # Expected values: ext-intl 8.3.6 with ICU 74.2.
 # icu: 74.2
-# columns: source	Any-Latin; Latin-ASCII
-അകര്ശാനാ	akarsana
-അക്ശൈനീഏ	aksaini'e
-അഗജാ	agaja
-അചിംത	acinta
-അചിത	acita
-അച്ചിന്ദ്ര	accindra
-അഡ്യാദവൈതാ	adyadavaita
-അദഭുതഃ	adabhutah
-അദേന്യ	aden'ya
-അദേല	adela
-അദ്രിതീ	adriti
-അദ്രീഥീ	adrithi
-അദ്രീമാം	adrimam
-അദ്വൈയാ	advaiya
-അധര്ഷ	adharsa
-അധിപാ	adhipa
-അധീരതാ	adhirata
-അധ്യുത	adhyuta
-അനംതാമായാ	anantamaya
-അബരനാ	abarana
-അബിനയ	abinaya
-അബിനാ	abina
-അബീനംദാ	abinanda
-അബീശാ	abisa
-അഭയ	abhaya
-അഭയന	abhayana
-അഭിഗ്ന്യാ	abhign'ya
-അഭിജീതാ	abhijita
-അഭിനിവേശ	abhinivesa
-അഭിമ	abhima
-അഭിമാനീ	abhimani
-അഭിമോദാ	abhimeada
-അഭിരാ	abhira
-അഭിരാത	abhirata
-അഭീരല	abhirala
-അഭീശ്രേയ	abhisreya
-അഭീസുമത	abhisumata
-അഭ്യപ്സീത	abhyapsita
-അഭ്യുദയാ	abhyudaya
-അമൃതാ	amrta
-അലകനംദാ	alakananda
-അലക്ഷാ	alaksa
-അല്കാ	alka
-അശവ	asava
-അശ്നേഇല	asne'ila
-ആകാശലീനാ	akasalina
-ആകൃഥീ	akrthi
-ആക്ഷ്യാ	aksya
-ആചാര്യ	acarya
-ആത്മയ	atmaya
-ആദി	adi
-ആദിമ	adima
-ആദീവ	adiva
-ആധീരേന	adhirena
-ആധ്യാ	adhya
-ആനംദീനീ	anandini
-ആനീകാ	anika
-ആന്തീകാ	antika
-ആന്വീ	anvi
-ആപ്ത	apta
-ആപ്തി	apti
-ആമാംനീ	amanni
-ആമിഷ	amisa
-ആമുക്ഥാ	amuktha
-ആയുസ	ayusa
-ആയോദ	ayeada
-ആരംഭീ	arambhi
-ആരതീ	arati
-ആരസീ	arasi
-ആര്യ	arya
-ആര്യക	aryaka
-ആര്യനാ	aryana
-ആര്യമാനീ	aryamani
-ആലേഃയാ	alehya
-ആവംശ	avansa
-ആവേശ	avesa
-ആശകാ	asaka
-ആശിയാനാ	asiyana
-ആശുതോഷ	asuteasa
-ആശ്മീന	asmina
-ആശ്വിത	asvita
-ആസവ	asava
-ആസ്തിക	astika
-ഇക്ശാനാ	iksana
-ഇജയാ	ijaya
-ഇനീയന	iniyana
-ഇനോദയ	ineadaya
-ഇന്ദരകാന്ത	indarakanta
-ഇന്ദിവാരസ	indivarasa
-ഇന്ദുശിതാലാ	indusitala
-ഇന്ദ്രജാ	indraja
-ഇന്ദ്രതന	indratana
-ഇന്ദ്രദയുമ്ന	indradayumna
-ഇന്ദ്രവദന	indravadana
-ഇന്ദ്രാണീ	indrani
-ഇബ്ബാനീ	ibbani
-ഇയുരേശ	iyuresa
-ഇയേനഗര	iyenagara
-ഇരാജ	iraja
-ഇരിത	irita
-ഇരേശ	iresa
-ഇലിസാ	ilisa
-ഇശിതാ	isita
-ഇശ്വാര്യ	isvarya
-ഇഷ്ടാ	ista
-ഇഷ്ടി	isti
-ഇസാര	isara
-ഇസ്ശും	is'sum
-ഈതന	itana
-ഈതികാ	itika
-ഈരേന്പ്രിത	irenprita
-ഈര്ശീതാ	irsita
-ഈലാക്കീയാ	ilakkiya
-ഈലികാ	ilika
-ഈലേശാ	ilesa
-ഈശാര	isara
-ഈശിക	isika
-ഈശ്വരദത്ത	isvaradatta
-ഈഹാ	iha
-ഉഗ്രസ്രവാസ	ugrasravasa
-ഉജവണീ	ujavani
-ഉജേശാ	ujesa
-ഉജ്ജന	ujjana
-ഉജ്ജവല	ujjavala
-ഉജ്ജവാലാ	ujjavala
-ഉജ്ജ്വലാ /ഉജ്വലാ	ujjvala /ujvala
-ഉജ്ജ്വാലാ	ujjvala
-ഉത്കര്ഷ	utkarsa
-ഉത്കലാ	utkala
-ഉത്തര	uttara
-ഉത്പര	utpara
-ഉത്സര്ഗ	utsarga
-ഉദയ കുമാര	udaya kumara
-ഉദരഥീ	udarathi
-ഉദാന്തികാ	udantika
-ഉദേയ	udeya
-ഉദ്ധാര	ud'dhara
-ഉദ്യത	udyata
-ഉദ്യമീ	udyami
-ഉദ്യോത	udyeata
-ഉധവ	udhava
-ഉപംഗ	upanga
-ഉപദാ	upada
-ഉപാധ്രീതീ	upadhriti
-ഉപ്പാസ	uppasa
-ഉമാ	uma
-ഉമേശ്വര	umesvara
-ഉരിശിതാ	urisita
-ഉര്ജാ	urja
-ഉര്ജീകാ	urjika
-ഉര്ജീതാ	urjita
-ഉര്ദാഹാവ	urdahava
-ഉര്മികാ	urmika
-ഉര്മിമാലാ	urmimala
-ഉര്വീനാഥ	urvinatha
-ഉല്പേശ	ulpesa
-ഉശേന്യ	usen'ya
-ഉഷാശി	usasi
-ഉഷ്മാ	usma
-ഉസരീ	usari
-ഊതരാ	utara
-ഊര്വേശ	urvesa
-ഏകംശീ	ekansi
-ഏകക്ഷരപരാ	ekaksarapara
-ഏകതന	ekatana
-ഏകതാ	ekata
-ഏകാംശ	ekansa
-ഏകാകാന്യ	ekakan'ya
-ഏകാനീ	ekani
-ഏകാപര്നികാ	ekaparnika
-ഏകേസ്വാര	ekesvara
-ഏത്തന	ettana
-ഏധിത	edhita
-ഏമാ	ema
-ഏലനാ	elana
-ഏലാ	ela
-ഏലീലവേംദന	elilavendana
-ഏലീലീ	elili
-ഓഈസീന	o'isina
-ഓജസ്വീ	ojasvi
-ഓജാ	oja
-ഓജീസ	ojisa
-ഓനിശ	onisa
-ഓമപ്രകാശ	omaprakasa
-ഓവീന	ovina
-ഓവൈസ	ovaisa
-കംജ	kanja
-കംജന	kanjana
-കംഠന	kanthana
-കംദര്പ	kandarpa
-കംപനാ	kampana
-കകോന	kakeana
-കതകീ	kataki
-കതേല്യ്ന	katelyna
-കനക	kanaka
-കനദ	kanada
-കനാകംഗീ	kanakangi
-കനീജാ	kanija
-കനീരാ	kanira
-കനീസാ	kanisa
-കനുഷ	kanusa
-കന്വക	kanvaka
-കന്ശീകാ	kansika
-കപാലീന	kapalina
-കപിലാശ്വര	kapilasvara
-കമലാപതി	kamalapati
-കമലിനീ	kamalini
-കമലേക്ഷണ	kamaleksana
-കമ്നാ	kamna
-കരാലാ	karala
-കരീസമാം	karisamam
-കരുനാസ്രീ	karunasri
-കരുപ്പസമ്യ	karuppasamya
-കര്ണ	karna
-കര്തീഗാ	kartiga
-കര്മദീപ	karmadipa
-കര്മാശ	karmasa
-കലരനീ	kalarani
-കലശ	kalasa
-കലാധര	kaladhara
-കലാനിധി	kalanidhi
-കലാപരണ	kalaparana
-കലാപീന	kalapina
-കലാപ്രിയാ	kalapriya
-കലൈസേലവീ	kalaiselavi
-കവന	kavana
-കവിപ  പ്രിയ	kavipa  priya
-കവീനാഥ	kavinatha
-കശ്തീ	kasti
-കാജല	kajala
-കാജീശ	kajisa
-കാദമ്ബരീ	kadambari
-കാധിരോലീ	kadhireali
-കാനീ	kani
-കാന്ജീരാ	kanjira
-കാന്തീ	kanti
-കാമത	kamata
-കാമിഷാ	kamisa
-കാമേശ	kamesa
-കാരുണ്യ പ്രകാശ	karunya prakasa
-കാരൂകാ	karuka
-കാര്നിക	karnika
-കാലിക	kalika
-കാലിപദാ	kalipada
-കാലിയാ	kaliya
-കാലീതാ	kalita
-കാവ്യ ശ്രീ	kavya sri
-കിന്നേരാ	kinnera
-കീഅനാ	ki'ana
-കീജല	kijala
-കീനാരീ	kinari
-കീന്ചനാ	kincana
-കേകലാ	kekala
-കേതന	ketana
-കേനിഷാ	kenisa
-കേളവ്യ	kelavya
-കൈരവീ	kairavi
-കൈലാശ	kailasa
-കോശേല	keasela
-കൌശികാ	kesika
-ഖഗേശ	khagesa
-ഖമീശ	khamisa
-ഖാതീരാവണ	khatiravana
-ഖാത്വന്ഗീന	khatvan'gina
-ഖീലതീ	khilati
-ഖുസീ	khusi
-ഗംഗാ	ganga
-ഗംദേശാ	gandesa
-ഗംധാര	gandhara
-ഗംധാരാ	gandhara
-ഗംധാലീ	gandhali
-ഗഗന	gagana
-ഗജവദന	gajavadana
-ഗജേന്ദ്ര	gajendra
-ഗണക	ganaka
-ഗണനാ പംഡിതന	ganana panditana
-ഗണനാഥ	gananatha
-ഗണ്യാ	ganya
-ഗതി	gati
-ഗനേസന	ganesana
-ഗന്ഗസീരുവന	gan'gasiruvana
-ഗയാലികാ	gayalika
-ഗരിമാ	garima
-ഗരിഷ്ട	garista
-ഗരുല	garula
-ഗാഇശ	ga'isa
-ഗാന്ഗമൈന്ദന	gan'gamaindana
-ഗാമിനീ	gamini
-ഗായത്രീ	gayatri
-ഗായലേ	gayale
-ഗിഅന	gi'ana
-ഗിയാ	giya
-ഗിരിവര	girivara
-ഗീതി	giti
-ഗീതീശാ	gitisa
-ഗുംജാ	gunja
-ഗുനാജാ	gunaja
-ഗുനാരത്നാ	gunaratna
-ഗുനാശേകാര	gunasekara
-ഗുനീന	gunina
-ഗുന്ജീതാ	gunjita
-ഗുപ്തക	guptaka
-ഗുരദയാല	guradayala
-ഗുരദേവ	guradeva
-ഗുരബാനീ	gurabani
-ഗുരമാന	guramana
-ഗുരുത്തമ	guruttama
-ഗുര്നാന്ഡീശ	gurnandisa
-ഗുലമോഹര	gulameahara
-ഗുവീദ	guvida
-ഗൂംജീതാ	gunjita
-ഗൂഹാരീ	guhari
-ഗേനേലിയാ	geneliya
-ഗേശനാ	gesana
-ഗോപാല	geapala
-ഗോപീ നാഥ	geapi natha
-ഗോഭില	geabhila
-ഗോരഖ-നാഥ	gearakha-natha
-ഗൌരവീ	geravi
-ഗൌരീകാംത	gerikanta
-ഗൌരീശ	gerisa
-ഗൌര്പ്രിയാ	gerpriya
-ഗ്രീതേശ	gritesa
-ഗ്രീവാ	griva
-ഗ്രീശ്മീതാ	grismita
-ഗ്രീഷ്മ	grisma
-ഘടോതകത്ചാ	ghateatakatca
-ചംചലാ	cancala
-ചംദേര്ഭാന	canderbhana
-ചംദ്രകാംത	candrakanta
-ചംദ്രകാംതാ	candrakanta
-ചംദ്രചുര	candracura
-ചംദ്രപുശ്പാ	candrapuspa
-ചംദ്രപ്രകാശ	candraprakasa
-ചംദ്രമതി	candramati
-ചംദ്രലേഖാ	candralekha
-ചംദ്രഹാസ	candrahasa
-ചംദ്രാനന	candranana
-ചംദ്രാഭാ	candrabha
-ചംദ്രേശ	candresa
-ചകേശ	cakesa
-ചകോര	cakeara
-ചക്ഷസ	caksasa
-ചതുര	catura
-ചതുരാ	catura
-ചതുര്ഭുജാ	caturbhuja
-ചതുര്വേദീ	caturvedi
-ചത്രീയാ	catriya
-ചന്ദ്രകേതു	candraketu
-ചരണ	carana
-ചരന്യാ	caran'ya
-ചലാമാ	calama
-ചാംദ	canda
-ചാനാസ്യാ	canasya
-ചാനേ	cane
-ചാന്ദനികാ	candanika
-ചാരുന	caruna
-ചാരുവീ	caruvi
-ചാര്മീ	carmi
-ചാര്വീ	carvi
-ചാവ്രിക	cavrika
-ചിത്കലാ	citkala
-ചിത്ത	citta
-ചിത്തപ്രസാദ	cittaprasada
-ചിത്തരംജന	cittaranjana
-ചിത്തരംജനീ	cittaranjani
-ചിത്രകുന്ധാലാ	citrakundhala
-ചിത്രകേതു	citraketu
-ചിത്രഗംധാ	citragandha
-ചിത്രബാനാ	citrabana
-ചിത്രമാലാ	citramala
-ചിത്രര്ത	citrarta
-ചിത്രല	citrala
-ചിത്രലേഖാ	citralekha
-ചിത്രാദീപ	citradipa
-ചിത്രീനീ	citrini
-ചിദംബര	cidambara
-ചിദാനംദാ	cidananda
-ചിനാര	cinara
-ചിന്നാദുരാഈ	cinnadura'i
-ചിമന	cimana
-ചീദാര്ത	cidarta
-ചീന്മയേ	cinmaye
-ചീരുഷ	cirusa
-ചേതന്ദീപ	cetandipa
-ചേതള	cetala
-ചേഥാസാ	cethasa
-ചേമ്മല	cem'mala
-ചേര്വിക	cervika
-ചേലന	celana
-ചേലിയാഁ	celiyaഁ
-ചൈതന്യാ	caitan'ya
-ചൈത്രാ	caitra
-ചൈരാവലീ	cairavali
-ഛായാംക	chayanka
-ജക്ഷ	jaksa
-ജക്ഷാനീ	jaksani
-ജഗതപ്രകാശ	jagataprakasa
-ജഗദഗുരു	jagadaguru
-ജഗദമ്ബാ	jagadamba
-ജഗനമോഹിനീ	jaganameahini
-ജഗന്മയീ	jaganmayi
-ജഗ്വീ	jagvi
-ജഗ്വീര	jagvira
-ജജ്വാല്യാ	jajvalya
-ജടായു	jatayu
-ജനഹിതാ	janahita
-ജനാദേവ	janadeva
-ജനാവ	janava
-ജനിത	janita
-ജമാംദാഗ്ന്യ മഹാദാര്പാ	jamandagn'ya mahadarpa
-ജമ്ബവതപ്രീതി	jambavatapriti
-ജയംത	jayanta
-ജയചംദ	jayacanda
-ജയപാല	jayapala
-ജയമാലാ	jayamala
-ജയശ്രീ	jayasri
-ജയാകീര്തന	jayakirtana
-ജയാകേതന	jayaketana
-ജയാപാദമാം	jayapadamam
-ജയായ	jayaya
-ജയിത	jayita
-ജയേശ	jayesa
-ജലദ	jalada
-ജല്പേശ	jalpesa
-ജശവംത	jasavanta
-ജസീത്താ	jasitta
-ജസ്സീ	jas'si
-ജാനകീ	janaki
-ജാനകീദാസ	janakidasa
-ജാനകീനാഥ	janakinatha
-ജാനകീഭൂഷണ	janakibhusana
-ജാനഹിതാ	janahita
-ജാപക	japaka
-ജായിത്രീ	jayitri
-ജിനേശ്വര	jinesvara
-ജിഹാന	jihana
-ജീതേശ	jitesa
-ജീന്ദാല	jindala
-ജീവനകലാ	jivanakala
-ജീവനീ	jivani
-ജീവന്തീനീ	jivantini
-ജുഷ്ടി	justi
-ജേനീശാ	jenisa
-ജേര്ശീകാ	jersika
-ജൈകാപിശ	jaikapisa
-ജൈചരണ	jaicarana
-ജൈനീശ	jainisa
-ജൈപ്രകാശ	jaiprakasa
-ജൈവംത	jaivanta
-ജൈസല	jaisala
-ജൈഹാസീനീ	jaihasini
-ജോംഫീ	jeamphi
-ജോശനീകാ	jeasanika
-ജോശീതാ	jeasita
-ജ്വാലാ	jvala
-ജ്ഹില	j'hila
-ജ്ഹീണൂക	j'hinuka
-ഝഹനവീ	jhahanavi
-ഝാനീശാ	jhanisa
-ഝാരാ	jhara
-ഝീയാ	jhiya
-ഝേനീശാ	jhenisa
-ഝ്യാനനീ	jhyanani
-ടീംകു	tinku
-ഠുമരീ	thumari
-തക്ശീ	taksi
-തക്ശീല	taksila
-തജജ്ഞ	tajajna
-തനവീ	tanavi
-തനിഷ്ക	taniska
-തനുംജാശ്രീ	tanunjasri
-തനുംശ്കാ	tanunska
-തനോജ	taneaja
-തപസ	tapasa
-തപസ്വിനീ	tapasvini
-തമില  സേല്വീ	tamila  selvi
-തമിശ	tamisa
-തമോഘ്നാ	tameaghna
-തമോനഷ	tameanasa
-തരംജോത	taranjeata
-തരനീ	tarani
-തരലാ	tarala
-തരീനീ	tarini
-തരുശ്രീ	tarusri
-തരൂണീ	taruni
-തവലീന :	tavalina :
-തവിഷാ	tavisa
-തസ്യ	tasya
-താക്ഷ്യാ	taksya
-താജേന്ദര	tajendara
-താനാരുപീ	tanarupi
-താനിയാ	taniya
-താന്വീഥാ	tanvitha
-താപീ	tapi
-താരികാ	tarika
-താരീനീ	tarini
-താരൂശ	tarusa
-താലംക	talanka
-താലീന	talina
-താലേശ	talesa
-താവന	tavana
-താവീശാ	tavisa
-തിതലീ	titali
-തിനാശ	tinasa
-തിലക	tilaka
-തീഈവ്യേശ	ti'ivyesa
-തീര്ഥാ	tirtha
-തീസ്ചാ	tisca
-തുത്തീ	tutti
-തുനാവാ	tunava
-തുന്ഗാര	tun'gara
-തുപമ	tupama
-തുരഗ	turaga
-തുശീഥാ	tusitha
-തൃപേശ	trpesa
-തേജസ	tejasa
-തേജസ്വീ	tejasvi
-തേജസ്വീന	tejasvina
-തേജേനദര	tejenadara
-തേജോമയ	tejeamaya
-തോയേശ	teayesa
-തോശീകാ	teasika
-തൌരുസ	terusa
-ത്രികായാ	trikaya
-ത്രിപുരസുംദരീ	tripurasundari
-ത്രിഭുവന	tribhuvana
-ത്രിമാന	trimana
-ത്രിമൂര്തി	trimurti
-ത്രിവേണീ	triveni
-ത്രിശല	trisala
-ത്രിശലാനാ	trisalana
-ത്രീഝ്യാ	trijhya
-ത്രീതിയാ	tritiya
-ത്രീനേശ	trinesa
-ത്രീപന	tripana
-ത്രീപ്ത	tripta
-ത്രീവീദ	trivida
-ത്വരിതാ	tvarita
-ത്വീശീ	tvisi
-ത്വേസാ	tvesa
-ഥംസീ	thansi
-ഥനീരികാ	thanirika
-ഥാകാപ്പന്സ്വാമീ	thakappansvami
-ഥാരികാ	tharika
-ഥാവനീ	thavani
-ഥീരീശ്കാ	thiriska
-ഥുസീഥാ	thusitha
-ഥ്രേശാ	thresa
-ദംദാപാനീ	dandapani
-ദക്ഷാഹതാ	daksahata
-ദബീത	dabita
-ദബ്ന്ശും	dabnsum
-ദയാദാ	dayada
-ദയാനിതാ	dayanita
-ദരഹാസ	darahasa
-ദര്ശ	darsa
-ദര്ശക	darsaka
-ദര്ശികാ	darsika
-ദര്ശീനീ	darsini
-ദര്സീകാ	darsika
-ദശാഗ്രീവാ ശീരോഹരാ	dasagriva sireahara
-ദശാഗ്രീവാകുലാന്താകാ	dasagrivakulantaka
-ദശാനന	dasanana
-ദഹാ	daha
-ദാനാസ്വീ	danasvi
-ദാനുംശ്രീ	danunsri
-ദാന്ദാകാരാന്യ പുന്യകൃതേ	dandakaran'ya pun'yakrte
-ദാരുല	darula
-ദാഹക	dahaka
-ദികീശംദ	dikisanda
-ദിഗീശാ	digisa
-ദിപംശീ	dipansi
-ദിപശീകീ	dipasiki
-ദിപേംദര	dipendara
-ദിപ്താ	dipta
-ദിബസരീ	dibasari
-ദിവീഥാ	divitha
-ദിവേനാ	divena
-ദീതാ	dita
-ദീനബംധു	dinabandhu
-ദീപഥീ	dipathi
-ദീപപ്രഭാ	dipaprabha
-ദീപമാലാ	dipamala
-ദീപശിഖാ	dipasikha
-ദീപാംജലി	dipanjali
-ദീപാശാ	dipasa
-ദീപിത	dipita
-ദീവാംശ	divansa
-ദേജ	deja
-ദേബജ്യോതീ	debajyeati
-ദേബദാത്താ	debadatta
-ദേബദ്രിതാ	debadrita
-ദേബന്ശീ	debansi
-ദേയ്വയാനാകാന്തന	deyvayanakantana
-ദേവഗര്ഭാ	devagarbha
-ദേവജ്യോതി	devajyeati
-ദേവദാന	devadana
-ദേവന്ദ്ര	devandra
-ദേവമദാനാ	devamadana
-ദേവരാജ	devaraja
-ദേവശ്രീ	devasri
-ദേവാംഗനാ	devangana
-ദേവാംഗീ	devangi
-ദേവാംശു	devansu
-ദേവാദീത്യാ	devaditya
-ദേവാനീ	devani
-ദേവാന്ശാ	devansa
-ദേവാപ്രിയാ	devapriya
-ദേവാമനോഹാരീ	devamaneahari
-ദേവീന	devina
-ദേവീലാല	devilala
-ദേവേന	devena
-ദേവേശീ	devesi
-ദേവ്യഹ്നാന	devyahnana
-ദേശാവംത	desavanta
-ദൈത്യാകുലാന്താകാ	daityakulantaka
-ദൈവ്യാ	daivya
-ധക്ശീന്യ	dhaksin'ya
-ധനസുഖ	dhanasukha
-ധനാജീ	dhanaji
-ധനിഷ്ഠ	dhanistha
-ധനു	dhanu
-ധനുജാ	dhanuja
-ധനേശീ	dhanesi
-ധന്വികാ	dhanvika
-ധരമനിഷ്ഠ	dharamanistha
-ധരാമാം	dharamam
-ധരാഹാസീനീ	dharahasini
-ധരീശ	dharisa
-ധര്മ  ദുത്ത	dharma  dutta
-ധര്മഅധ്യക്ഷ	dharma'adhyaksa
-ധര്മദിത്യ	dharmaditya
-ധര്മദേവ	dharmadeva
-ധര്ശീതാ	dharsita
-ധര്ശീനീ	dharsini
-ധാമീനീ	dhamini
-ധാരാനീ	dharani
-ധിതി	dhiti
-ധിതീ	dhiti
-ധീപ്ത്ഹാ	dhipt'ha
-ധീമാഹീ	dhimahi
-ധീര്ഥാ	dhirtha
-ധേയാംശീ	dheyansi
-ധൈര്യ്യാ	dhairyya
-ധ്യുഥീ	dhyuthi
-ധ്രുമീ	dhrumi
-നംദക	nandaka
-നംദു	nandu
-നക്ശ	naksa
-നക്സത്രരാജാ	naksatraraja
-നഗമാനീ	nagamani
-നടവര	natavara
-നത്രീശാ	natrisa
-നദീപ	nadipa
-നഭാ	nabha
-നഭോമാനീ	nabheamani
-നമന	namana
-നമനാ	namana
-നയന	nayana
-നരേന്ദ്രന	narendrana
-നരേന്ദ്രനാഥ	narendranatha
-നരേശ	naresa
-നവനീത വിലീപ്തംഗാ	navanita viliptanga
-നവമ	navama
-നവരംഗ	navaranga
-നസീബ	nasiba
-നാംബീ	nambi
-നാഗനാഥ	naganatha
-നാഗപാല	nagapala
-നാഗേശ്വരണ	nagesvarana
-നാഗൈഃ	nagaih
-നാതാഭൈരവീ	natabhairavi
-നാതിന	natina
-നാന്ധീനീ	nandhini
-നാന്നാന	nannana
-നാഭിതാ	nabhita
-നാഭേംദു	nabhendu
-നാമത	namata
-നായകീ	nayaki
-നായാനീ	nayani
-നായാനീകാ	nayanika
-നാലിനികാംത	nalinikanta
-നാലീനേശയ	nalinesaya
-നാവീന്യ	navin'ya
-നാവീല	navila
-നാവ്യാ ദുര്ഗാ	navya durga
-നാവ്രീതാ	navrita
-നികാരാ	nikara
-നിഖിതാ	nikhita
-നിഖില	nikhila
-നിജു	niju
-നിധി	nidhi
-നിധിപാ	nidhipa
-നിപാ	nipa
-നിരംജനാ	niranjana
-നിരമഈ	nirama'i
-നിരുപമാ	nirupama
-നിര്മളാ	nirmala
-നിര്മിതി	nirmiti
-നിലാശാ	nilasa
-നിശാനഥീ	nisanathi
-നീഗീഥാ	nigitha
-നീതു	nitu
-നീഥീകാ	nithika
-നീധാ	nidha
-നീധാര്സനാ	nidharsana
-നീമാംലന	nimanlana
-നീരാലികാ	niralika
-നീരൈമാംഥീ	niraimanthi
-നീര്മുകതാ	nirmukata
-നീല മാധവ	nila madhava
-നീലംജന	nilanjana
-നീലക്ഷ	nilaksa
-നീല്ജാ	nilja
-നീശാലീ	nisali
-നീശീതീ	nisiti
-നീശ്മീഥാ	nismitha
-നീസ്ചീഥാ	niscitha
-നീഹാ	niha
-നേമീശാ	nemisa
-നേയ്സാ	neysa
-നേരീശാ	nerisa
-നൈജാ	naija
-നൈരീതീ	nairiti
-നൈവേധീ	naivedhi
-നൌസദ	nesada
-പംകജന	pankajana
-പംചഭൂതാത്മികാ	pancabhutatmika
-പംഥീനീ	panthini
-പഝ്ഹേനീ	pajhheni
-പത്താമ്ബരാപരീധാനാ	pattambaraparidhana
-പത്ര	patra
-പന്ദാലാവാസന	pandalavasana
-പമ്പാ	pampa
-പമ്ഫാ	pampha
-പയാസ	payasa
-പയോധീ	payeadhi
-പരംതാപാ	parantapa
-പരമാംത്മികാ	paramantmika
-പരമാംന്ത്ര	paramanntra
-പരമിലാ	paramila
-പരമേശ്വരീ	paramesvari
-പരമ്വാര്ദാന	paramvardana
-പരവാനീ	paravani
-പരവിംദര	paravindara
-പരാകാഷ	parakasa
-പരാവീ	paravi
-പരിഹാ	pariha
-പര്തീബന	partibana
-പര്ലീ	parli
-പര്വ	parva
-പലാക്ഷ	palaksa
-പലാശീനീ	palasini
-പവന	pavana
-പവനസുത	pavanasuta
-പശുപതി	pasupati
-പഹലാജ	pahalaja
-പാടലാ	patala
-പാന്ദുരംഗാ	panduranga
-പായല	payala
-പാരു	paru
-പാര്ഥിക	parthika
-പാര്ഥീവീ	parthivi
-പാര്ഥോ	parthea
-പാളവീ	palavi
-പാവകീ	pavaki
-പാവനാ	pavana
-പാവാനാ	pavana
-പാഹീ	pahi
-പിവാല	pivala
-പൂജന	pujana
-പൂരതീ	purati
-പൂരികാ	purika
-പൂര്വജാ	purvaja
-പൂര്വികാ	purvika
-പേഖമ	pekhama
-പേത്ചീ	petci
-പേരാരസീ	perarasi
-പ്രകൃഥീ	prakrthi
-പ്രഗന്യാ	pragan'ya
-പ്രഗ്യപരാമിതാ	pragyaparamita
-പ്രജാനാ	prajana
-പ്രനാദാ	pranada
-പ്രനീധാനാ	pranidhana
-പ്രബകരണ	prabakarana
-പ്രഭാകര	prabhakara
-പ്രഭാകരന	prabhakarana
-പ്രഭാത	prabhata
-പ്രഭാവ	prabhava
-പ്രാതീകാ	pratika
-ഫനീ	phani
-ഫനീഭുഷണ	phanibhusana
-ഫാല്ഗുനീ	phalguni
-ഫൂലന	phulana
-ഫ്രാന്ചീസ	phrancisa
-ബംദിശ	bandisa
-ബംധൂല	bandhula
-ബംശീ	bansi
-ബംസീധര	bansidhara
-ബകുലാ	bakula
-ബകൂല	bakula
-ബദ്രീ	badri
-ബനജ	banaja
-ബനവാരീ	banavari
-ബബന	babana
-ബബിശ	babisa
-ബര്ഹന	bar'hana
-ബലബീര	balabira
-ബഹവാസ്യ	bahavasya
-ബാബു	babu
-ബാബുല	babula
-ബാല മുകുന്ദ	bala mukunda
-ബാലധി	baladhi
-ബാലാമോഹന	balameahana
-ബാലാരാജ	balaraja
-ബാലാശംകര	balasankara
-ബാലു	balu
-ബാലേന്ദു	balendu
-ബാസ്കാര	baskara
-ബിനീതാ	binita
-ബീനും	binum
-ബീന്ദുശ്രീ	bindusri
-ബീന്നീകേര	binnikera
-ബീപുല	bipula
-ബീബീന	bibina
-ബീരത	birata
-ബീഹാന	bihana
-ബേനീതാ	benita
-ബേനും	benum
-ബേലുരമീ	belurami
-ബേല്ലീ	belli
-ബൈവാവീ	baivavi
-ബൈസാഖീ	baisakhi
-ബ്രീഥ്ഹീ	brithhi
-ബ്ലേസ്സീ	bles'si
-ഭഗവാന	bhagavana
-ഭദ്രക്ഷ	bhadraksa
-ഭദ്രനിധി	bhadranidhi
-ഭദ്രപ്രിയാ	bhadrapriya
-ഭദ്രിക	bhadrika
-ഭദ്രീശാ	bhadrisa
-ഭവാനീ	bhavani
-ഭവ്യരാജ	bhavyaraja
-ഭാഗവംതീ	bhagavanti
-ഭാദരന	bhadarana
-ഭാനുമിത്ര	bhanumitra
-ഭാരഥീ	bharathi
-ഭാര്ഗവന	bhargavana
-ഭാര്ഗവാ	bhargava
-ഭാര്ഘവീ	bharghavi
-ഭാര്ദ്ദ്വാജ	bharddvaja
-ഭാലേംദ്ര	bhalendra
-ഭാവതീ	bhavati
-ഭാവീഗുരും	bhavigurum
-ഭാവ്യമ	bhavyama
-ഭാശ്വീനീ	bhasvini
-ഭാസു	bhasu
-ഭാസ്കാരീ	bhaskari
-ഭാസ്കേര	bhaskera
-ഭീമശംകര	bhimasankara
-ഭൂദേവ	bhudeva
-ഭൂപത	bhupata
-ഭൂപാല	bhupala
-ഭൂമാ	bhuma
-ഭൂമാം	bhumam
-ഭേരേശ	bheresa
-ഭൈരവീ	bhairavi
-മംഗലമ	mangalama
-മംഗേശ	mangesa
-മംജു  പ്രസന്ന	manju  prasanna
-മംജുനാഥ	manjunatha
-മംജുലാ	manjula
-മംത	manta
-മംതോഷ	manteasa
-മംദിഥാ	manditha
-മംദിരാ	mandira
-മകാലീ	makali
-മകുര	makura
-മഗന	magana
-മണികാംത	manikanta
-മദുരാ	madura
-മധുനിഷാ	madhunisa
-മധുമാംലീ	madhumanli
-മധുരിമാ	madhurima
-മധുവംതീ	madhuvanti
-മനജീത	manajita
-മനപ	manapa
-മനസ്വിന	manasvina
-മനാല്പ	manalpa
-മനീതാ	manita
-മനീഷ	manisa
-മനോജ	maneaja
-മനോരനജനീ	manearanajani
-മനോരിഥാ	manearitha
-മന്നത	mannata
-മന്മായീ	manmayi
-മല്ലികാ	mallika
-മഹംത	mahanta
-മഹാതപസ്വീ	mahatapasvi
-മഹാദുര്ഗാ	mahadurga
-മഹാദേവാ	mahadeva
-മഹാദേവാദീപുജീതാ	mahadevadipujita
-മഹാന്തേശ	mahantesa
-മഹാബാലാ	mahabala
-മഹാസ്വേതാ	mahasveta
-മഹിപതി	mahipati
-മഹിഷാസുരമര്ദിനീ	mahisasuramardini
-മഹീജിത	mahijita
-മഹേംദ്രാ	mahendra
-മഹേശ	mahesa
-മഹേശനീ	mahesani
-മഹേശീ	mahesi
-മാംതിക	mantika
-മാംനീമോഝ്ഹീ	mannimeajhhi
-മാംനുസരീ	mannusari
-മാംന്ക്ഷ	mannksa
-മാംന്ഗീരീ	mann'giri
-മാംന്താവ്യാഹ	manntavyaha
-മാംന്തീകാ	manntika
-മാംന്ദീതാ	manndita
-മാംലാമാംകാല മകാന	manlamankala makana
-മാഇല	ma'ila
-മാനകാ	manaka
-മാനജ	manaja
-മാനശ	manasa
-മാനിക	manika
-മാനീശീന	manisina
-മാനോരിത	manearita
-മാന്കന	mankana
-മാന്ദാവിക	mandavika
-മായാ	maya
-മാര്ഗശീ	margasi
-മാര്ഗീ	margi
-മാര്തംദ	martanda
-മാര്ഥീകാ	marthika
-മാര്യ	marya
-മാര്യാ	marya
-മാര്ഷാ	marsa
-മാലാര്കോഡീ	malarkeadi
-മാലിനീ	malini
-മാല്ലേശാ	mallesa
-മാസൂമ	masuma
-മാസൂമീ	masumi
-മാഹിയാ	mahiya
-മാഹിരാജ	mahiraja
-മാഹുലീ	mahuli
-മിലീ	mili
-മിഹീകാ	mihika
-മീനാ	mina
-മേധ	medha
-മേധീനീ	medhini
-മൈത്രായ	maitraya
-മൌലീശാ	melisa
-മ്യ്ഥിലീ	mythili
-യംശ	yansa
-യക്ഷ	yaksa
-യജും	yajum
-യജുസ	yajusa
-യജ്നേശ	yajnesa
-യഥാര്ഥ	yathartha
-യദുനംദന	yadunandana
-യശസ്വിനീ	yasasvini
-യശാശ്രീ	yasasri
-യശ്ദീപ	yasdipa
-യശ്മിത	yasmita
-യശ്മിതാ	yasmita
-യശ്വാര്ധാനാ	yasvardhana
-യശ്വീന	yasvina
-യശ്വീനീ	yasvini
-യസ്വംഥ	yasvantha
-യാക്സീനീ	yaksini
-യാഗ്നാകായാ	yagnakaya
-യാഗ്നീഥാ	yagnitha
-യാചന	yacana
-യാതീരാജു	yatiraju
-യാദവീ	yadavi
-യാദവേന്ദ്ര	yadavendra
-യാന്തി	yanti
-യാശ്രീഥാ	yasritha
-യാഷ്ക	yaska
-യാസസ്വീ	yasasvi
-യുഗന്തീകാ	yugantika
-യുഗപ	yugapa
-യുഗാന്ധര	yugandhara
-യുതി	yuti
-യുവംശ	yuvansa
-യുവനാഥ	yuvanatha
-യുവല	yuvala
-യുവാഥീ	yuvathi
-യുവാന  സൂര്യ	yuvana  surya
-യുവ്നീക	yuvnika
-യേര്രപ്പാ	yerrappa
-യേശനാ	yesana
-യേശാസ്വീനീ	yesasvini
-യേസസരീ	yesasari
-യോഗദേവാ	yeagadeva
-യോഗരാജ	yeagaraja
-യോഗാനംദ	yeagananda
-യോഗിത	yeagita
-യോഗിതാ	yeagita
-യോഗിഥ	yeagitha
-യോഗേശ്വര	yeagesvara
-യോഗ്ദീപ	yeagdipa
-യോത്ശനാ	yeatsana
-യോനേന്ദ്ര	yeanendra
-യോഹ്ശീനീ	yeahsini
-യൌവാനീ	yevani
-രംഗനാഥ	ranganatha
-രംജന	ranjana
-രംജികാ	ranjika
-രംജീവ	ranjiva
-രഈര്ഥ	ra'irtha
-രക്ത	rakta
-രക്തകമള	raktakamala
-രക്ഷികാ	raksika
-രക്ഷിത	raksita
-രഘവാ	raghava
-രഘവേന്ദര	raghavendara
-രഘുനാഥ	raghunatha
-രജത	rajata
-രജനീശ	rajanisa
-രജനേശ	rajanesa
-രജീത	rajita
-രതന	ratana
-രതാംജലി	ratanjali
-രതീക	ratika
-രതുല	ratula
-രത്നാകര	ratnakara
-രത്നാബലീ	ratnabali
-രഥനാ	rathana
-രന്യ	ran'ya
-രന്വിഥാ	ranvitha
-രബേക	rabeka
-രമാംസ്വമ്യ	ramansvamya
-രമ്ബേശ	rambesa
-രയാന	rayana
-രര്ശ്മീതാ	rarsmita
-രവി കാന്ത	ravi kanta
-രവികാംത	ravikanta
-രവിത	ravita
-രവീജാ	ravija
-രവീനാ	ravina
-രവ്യംകീ	ravyanki
-രശീലാ	rasila
-രസവംത	rasavanta
-രസ്മീന	rasmina
-രാഈ കുമാര	ra'i kumara
-രാഖീ	rakhi
-രാഗാവ	ragava
-രാഗിനീ	ragini
-രാഗേശ	ragesa
-രാഗ്വേദ	ragveda
-രാജക	rajaka
-രാജകന്യാ	rajakan'ya
-രാജഗോപാല	rajageapala
-രാജയവര്ദന	rajayavardana
-രാജാ	raja
-രാജാര്ശീ	rajarsi
-രാജികാ	rajika
-രാജീവ	rajiva
-രാജേംദ്രമോഹന	rajendrameahana
-രാജേശ്വര	rajesvara
-രാജ്യശ്രീ	rajyasri
-രാധാനീ	radhani
-രാനീ	rani
-രാമ  കീന്കാര	rama  kinkara
-രാമഗോപാല	ramageapala
-രാമചന്ദ്രന	ramacandrana
-രാമനാരായണ	ramanarayana
-രാമരാ	ramara
-രാമരാജ	ramaraja
-രാമാംസുഗ്രീവാ	ramansugriva
-രാമാനംദ	ramananda
-രാമാനുജമ	ramanujama
-രാമോജീ	rameaji
-രാഹിത്യ	rahitya
-രാഹീന്യ	rahin'ya
-രാഹുലരാജ	rahularaja
-രിദ്ധി	rid'dhi
-രീചികാ	ricika
-രീതൂ	ritu
-രീഥേകാ	ritheka
-രീദേവ	rideva
-രീധമാം	ridhamam
-രീഭ്യാ	ribhya
-രീശും	risum
-രീശ്മേഥാ	rismetha
-രേഖാ	rekha
-രേത്വിക	retvika
-രേധാ	redha
-രേനാ	rena
-രേനേശ	renesa
-രേമാംനീകാ	remannika
-രേമീ	remi
-രേവാതീ	revati
-രേവീഥാ	revitha
-രേശമീ	resami
-രേശ്വീന	resvina
-രേഹാംശീ	rehansi
-രേഹാനാ	rehana
-രേഹേഈലാ	rehe'ila
-രേഹ്നുഘാ	rehnugha
-രൈവത	raivata
-രൈവതാ	raivata
-ലംഗീത	langita
-ലക്ഷ	laksa
-ലക്ഷാകീ	laksaki
-ലക്ഷിതാ	laksita
-ലക്ഷ്മീകാനതമ	laksmikanatama
-ലജ്ജാ	lajja
-ലജ്ജാകാ	lajjaka
-ലതാ	lata
-ലതേശ	latesa
-ലവപാല	lavapala
-ലവലീന	lavalina
-ലഹരീ	lahari
-ലാക്ശേതാ	lakseta
-ലാജവംതീ	lajavanti
-ലാതീശ	latisa
-ലാനീബന	lanibana
-ലാഭാ	labha
-ലാമ്ബോധാര	lambeadhara
-ലാരീനാ	larina
-ലാര്മികാ	larmika
-ലാര്രാജ	larraja
-ലാര്ശന	larsana
-ലാവനീ	lavani
-ലാവിനാ	lavina
-ലീകേശ	likesa
-ലീത്സാ	litsa
-ലീനാശാ	linasa
-ലീനീത	linita
-ലീപാക്ഷീ	lipaksi
-ലീപ്സീകാ	lipsika
-ലീമനാ	limana
-ലീലാമഈ	lilama'i
-ലീശാംത	lisanta
-ലുസിയാ	lusiya
-ലേഈവീനാ	le'ivina
-ലേഖീശാ	lekhisa
-ലേമാര	lemara
-ലോകനേത്ര	leakanetra
-ലോകാജനാനീ	leakajanani
-ലോകാമാത്രീ	leakamatri
-ലോകീഥാ	leakitha
-ലോകേന്ദ്ര	leakendra
-ലോഗീനീ	leagini
-ലോഗേശ്വരണ	leagesvarana
-ലോചനാ	leacana
-ലോനാ	leana
-ലോമാംകേശ	leamankesa
-ലോഹിത	leahita
-ലോഹിതാശ്വാ	leahitasva
-ലൌക്യ	lekya
-വംദിതാ	vandita
-വംസികൃഷ്ണ	vansikrsna
-വനദ	vanada
-വനമാംഥീ	vanamanthi
-വനസ	vanasa
-വനിനാധ	vaninadha
-വന്ജുല	vanjula
-വപുസ	vapusa
-വയദീശ	vayadisa
-വരലീ	varali
-വരിന	varina
-വരിയാസ	variyasa
-വരുന	varuna
-വരുനികാ	varunika
-വര്ണിത	varnita
-വര്ധമാന	vardhamana
-വര്ധാനീ	vardhani
-വര്ധീമൈനകാപുജീതാ	vardhimainakapujita
-വര്നീശാ	varnisa
-വര്ശനേയാ	varsaneya
-വര്ശീകാ	varsika
-വര്ശീതാ	varsita
-വര്ശീദ	varsida
-വര്ഷനീ	varsani
-വല്ലികാ	vallika
-വസംതാ	vasanta
-വസംതീ	vasanti
-വസീസതാ	vasisata
-വസുമിത്ര	vasumitra
-വസുസേന	vasusena
-വാക്പതി	vakpati
-വാക്ഷു	vaksu
-വാച്യ	vacya
-വാജ്രക്ഷ	vajraksa
-വാതത്മാജ	vatatmaja
-വാത്സല്യ	vatsalya
-വാദിവേലും	vadivelum
-വാനര	vanara
-വാന്ശുല	vansula
-വാമന	vamana
-വാമാംക്ഷീ	vamanksi
-വാമീല	vamila
-വാരനാ	varana
-വാരുനീ	varuni
-വാലാരമാംഥീ	valaramanthi
-വാല്ല്മാംനാലന	vallmannalana
-വാശു	vasu
-വാസുമന	vasumana
-വാഹിനീ	vahini
-വികീശാ	vikisa
-വിക്ഷിത	viksita
-വിജയാലക്ഷ്മീ	vijayalaksmi
-വിജയാശാനഥീ	vijayasanathi
-വിജീതാ	vijita
-വിദിശാ	vidisa
-വിദ്യാ	vidya
-വിദ്യുല	vidyula
-വിധാഥരീ	vidhathari
-വിന്ധുജാ	vindhuja
-വിബാലീ	vibali
-വിഭാവാ	vibhava
-വിഭൂതി	vibhuti
-വിഭൂഷ	vibhusa
-വിയാമര്ശ	viyamarsa
-വിരഗനാപതീ	viraganapati
-വിരഭാദ്രപ്പാ	virabhadrappa
-വിരാജ	viraja
-വിലാശീനീ	vilasini
-വീണാ	vina
-വീണാധാരീ	vinadhari
-വേക്രാംത	vekranta
-വേഗ	vega
-വേഗവാഹീനീ	vegavahini
-വേഗീ	vegi
-വേണു	venu
-വേത്ത്രീ	vettri
-വേത്രിവാല	vetrivala
-വേത്രീവേല	vetrivela
-വേദകാര്തിക	vedakartika
-വേദവല്ലീ	vedavalli
-വേദാ	veda
-വേദാ ശ്രീ	veda sri
-വേധാംത	vedhanta
-വേന്കാത്രമണ	venkatramana
-വേന്തന	ventana
-വേന്നേലാ	vennela
-വേന്മതീ	venmati
-വേലു	velu
-വേഹംത	vehanta
-വൈകുംഠ	vaikuntha
-വൈജീനാഥ	vaijinatha
-വൈദത	vaidata
-വൈദേഹീ	vaidehi
-വൈദ്യുംത	vaidyunta
-വൈധേ	vaidhe
-വൈധ്യാത	vaidhyata
-വൈരാഗ	vairaga
-വൈരോചന	vaireacana
-വൈശാലീ	vaisali
-വൈശ്വീ	vaisvi
-വൈഷ്ണവീ	vaisnavi
-വൈസകാ	vaisaka
-സംക്രാംതി	sankranti
-സംഗമിത്ര	sangamitra
-സംഗമീധീരാ	sangamidhira
-സംചയ	sancaya
-സംചീതീ	sanciti
-സംജേനാ	sanjena
-സംജോലീ	sanjeali
-സംതോക	santeaka
-സംദിപോന	sandipeana
-സംദീപ	sandipa
-സംദേശ	sandesa
-സംധരാ	sandhara
-സംധ്യാ	sandhya
-സംബീതാ	sambita
-സംമീതാ	sammita
-സംയുക്ത	sanyukta
-സംവിധാ	sanvidha
-സംവീഥാ	sanvitha
-സംസ്കൃതി	sanskrti
-സംഹിത	sanhita
-സക്ശീന്യാ	saksin'ya
-സഖ്യാ	sakhya
-സഗന	sagana
-സഗുനാ	saguna
-സചിതാ	sacita
-സചിദാനംദ വിഗ്രഹ	sacidananda vigraha
-സചേതന	sacetana
-സച്ചിദാനംദാ	saccidananda
-സജീത	sajita
-സജീലീ	sajili
-സദഗതി	sadagati
-സദഗുനാ	sadaguna
-സദാശിവ	sadasiva
-സദിശ	sadisa
-സപനാ	sapana
-സപുഷ്പാ	sapuspa
-സപ്താബീ	saptabi
-സപ്തോര്ശീ	saptearsi
-സമജാ	samaja
-സമദര്ശീ	samadarsi
-സമഭ്ദ്ധാ	samabhd'dha
-സമരേശ	samaresa
-സമാംദ്രിതാ	samandrita
-സമാംര്ധ	samanrdha
-സമാജസ	samajasa
-സമാരാസ്യാ	samarasya
-സമിക	samika
-സമിരന	samirana
-സമേംദ്ര	samendra
-സമേശ	samesa
-സമ്പൂര്ണ	sampurna
-സമ്പ്രഥ്യ	samprathya
-സമ്പ്രീതീ	sampriti
-സമ്രാട	samrata
-സമ്രീധ	samridha
-സരസംഗീ	sarasangi
-സലീജ	salija
-സഹര്സീതാ	saharsita
-സഹശ്രദ	sahasrada
-സഹസ്ത്രജീത	sahastrajita
-സഹസ്ത്രബാഹു	sahastrabahu
-സഹീത	sahita
-സഹീരാമ	sahirama
-സഹ്യ	sahya
-സാംജ	sanja
-സാഇ രാമ	sa'i rama
-സാഈനാഥ	sa'inatha
-സാചീ	saci
-സാജന	sajana
-സാദ്രീശീ	sadrisi
-സാദ്വിഥാ	sadvitha
-സാധന	sadhana
-സാധ്യാ	sadhya
-സാനിധ്യ	sanidhya
-സാമംതാ	samanta
-സാമ്ഭാ	sambha
-സാരണീ	sarani
-സാരഥീ	sarathi
-സാരികാ	sarika
-സാലവീ	salavi
-സാലസാ	salasa
-സൈകത	saikata
-സൈനീത്യ	sainitya
-സൈന്ധന്യ	saindhan'ya
-സൈലീ	saili
-സൈഹാര്സന	saiharsana
-ഹംസമാലാ	hansamala
-ഹംസാവാഥ്യ	hansavathya
-ഹനാര്വീന	hanarvina
-ഹനീതാ	hanita
-ഹനുപ	hanupa
-ഹനുമാന	hanumana
-ഹബീതാ	habita
-ഹമസാദീപികാ	hamasadipika
-ഹമസാനംദീനീ	hamasanandini
-ഹമീര	hamira
-ഹരജീത	harajita
-ഹരജീവന	harajivana
-ഹരനാധ	haranadha
-ഹരശും	harasum
-ഹരികിശന	harikisana
-ഹരിഗംഗാ	hariganga
-ഹരിഗോപാല	harigeapala
-ഹരിദാസ	haridasa
-ഹരിദ്വാര	haridvara
-ഹരിപ്രീത	hariprita
-ഹരിമംതീ	harimanti
-ഹരീ	hari
-ഹരേശ്വര	haresvara
-ഹര്മീന	harmina
-ഹര്ഷണ	harsana
-ഹര്സികാ	harsika
-ഹശ്മീതാ	hasmita
-ഹസമുഖ	hasamukha
-ഹസീതാ	hasita
-ഹസ്വീഥാ	hasvitha
-ഹാര്ദീനീ	hardini
-ഹാര്ശീനീ	harsini
-ഹാലിക	halika
-ഹിംഡോള	hindeala
-ഹിംദോലാ	hindeala
-ഹിതാക്ഷീ	hitaksi
-ഹിതീ	hiti
-ഹിഥീക്സാ	hithiksa
-ഹിമാംശു	himansu
-ഹിമാക്ഷ	himaksa
-ഹിമാലയ	himalaya
-ഹിരംയക	hiranyaka
-ഹിരവ	hirava
-ഹിരവാ	hirava
-ഹിരുധായാ	hirudhaya
-ഹിവാ	hiva
-ഹീരാനമാം	hiranamam
-ഹീരാന്യാപ്രകാഈ	hiran'yapraka'i
-ഹീര്നാക്ഷീ	hirnaksi
-ഹുവീശ്കാ	huviska
-ഹൃദയനാഥ	hrdayanatha
-ഹേഈദീ	he'idi
-ഹേജല	hejala
-ഹേതാ	heta
-ഹേതാശ	hetasa
-ഹേത്ശ്രീ	hetsri
-ഹേഥാന്ശ്രീ	hethansri
-ഹേനീത	henita
-ഹേനീല	henila
-ഹേമനാഥ	hemanatha
-ഹേമലതാ	hemalata
-ഹേമാ	hema
-ഹേമാംദ്രികാ	hemandrika
-ഹേമാഗൌരീ	hemageri
-ഹേമാനംദ	hemananda
-ഹേമാലാ	hemala
-ഹേമാവതീ	hemavati
-ഹേമാവാതിനംദന	hemavatinandana
-ഹേമേംദു	hemendu
-ഹേയന	heyana
-ഹേയാംശ	heyansa
-ഹേരീത	herita
-ഹേലീ	heli
-ഹോന്നേശാ	heannesa
-ഹോമാ	heama
-ഹ്രീത്വിക	hritvika
-ഹ്രീദാന്ക്ഷ	hridanksa
-ഹ്രീധാന	hridhana
-ഹ്രീശന	hrisana
-ഹ്രീശാംത	hrisanta
-ഹ്രീഷിത	hrisita
-ഹ്രുദയ	hrudaya
-ഹ്രുശാല	hrusala
-ഹ്രേയാംശ	hreyansa
-ഹ്ര്യ്ദയേശ	hrydayesa
-അസൻഷൻ ദ്വീപ്	asansan dvip
-അന്റോറ	anreara
-യുണൈറ്റഡ് അറബ് എമിറൈറ്റ്‌സ്	yunairrad arab emirairr‌s
-അഫ്‌ഗാനിസ്ഥാൻ	aph‌ganisthan
-ആൻറിഗ്വയും ബർബുഡയും	anrigvayum barbudayum
-ആൻഗ്വില്ല	an'gvilla
-അൽബേനിയ	albeniya
-അർമേനിയ	armeniya
-അംഗോള	angeala
-അൻറാർട്ടിക്ക	anrarttikka
-അർജൻറീന	arjanrina
-അമേരിക്കൻ സമോവ	amerikkan sameava
-ഓസ്ട്രിയ	ostriya
-ഓസ്‌ട്രേലിയ	os‌treliya
-അറൂബ	aruba
-അലൻഡ് ദ്വീപുകൾ	aland dvipukal
-അസർബൈജാൻ	asarbaijan
-ബോസ്നിയയും ഹെർസഗോവിനയും	beasniyayum hersageavinayum
-ബാർബഡോസ്	barbadeas
-ബംഗ്ലാദേശ്	banglades
-ബെൽജിയം	beljiyam
-ബുർക്കിനാ ഫാസോ	burkkina phasea
-ബൾഗേറിയ	balgeriya
-ബഹ്റിൻ	bahrin
-ബറുണ്ടി	barunti
-ബെനിൻ	benin
-സെന്റ് ബാർത്തലമി	senr barttalami
-ബർമുഡ	barmuda
-ബ്രൂണൈ	brunai
-ബൊളീവിയ	bealiviya
-ബൊണെയ്ർ, സിന്റ് യുസ്റ്റേഷ്യസ്, സാബ എന്നിവ	beaneyr, sinr yusrresyas, saba enniva
-ബ്രസീൽ	brasil
-ബഹാമാസ്	bahamas
-ഭൂട്ടാൻ	bhuttan
-ബൗവെട്ട് ദ്വീപ്	bavett dvip
-ബോട്സ്വാന	beatsvana
-ബെലറൂസ്	belarus
-ബെലീസ്	belis
-കാനഡ	kanada
-കോക്കസ് (കീലിംഗ്) ദ്വീപുകൾ	keakkas (kiling) dvipukal
-കോംഗോ - കിൻഷാസ	keangea - kinsasa
-കോംഗോ (DRC)	keangea (DRC)
-സെൻട്രൽ ആഫ്രിക്കൻ റിപ്പബ്ലിക്	sentral aphrikkan rippablik
-കോംഗോ - ബ്രാസവില്ലി	keangea - brasavilli
-കോംഗോ (റിപ്പബ്ലിക്ക്)	keangea (rippablikk)
-സ്വിറ്റ്സർലാൻഡ്	svirrsarland
-കോട്ട് ഡി വാർ	keatt di var
-ഐവറി കോസ്റ്റ്	aivari keasrr
-കുക്ക് ദ്വീപുകൾ	kukk dvipukal
-ചിലി	cili
-കാമറൂൺ	kamarun
-ചൈന	caina
-കൊളംബിയ	kealambiya
-ക്ലിപ്പെർട്ടൻ ദ്വീപ്	klipperttan dvip
-കോസ്റ്ററിക്ക	keasrrarikka
-ക്യൂബ	kyuba
-കേപ്പ് വെർദെ	kepp verde
-കുറാകാവോ	kurakavea
-ക്രിസ്മസ് ദ്വീപ്	krismas dvip
-സൈപ്രസ്	saipras
-ചെക്ക് റിപ്പബ്ലിക്	cekk rippablik
-ജർമനി	jarmani
-ഡീഗോ ഗ്രാഷ്യ	digea grasya
-ദിജിബൗട്ടി	dijibatti
-ഡെൻമാർക്ക്	denmarkk
-ഡൊമിനിക്ക	deaminikka
-ഡൊമിനിക്കൻ റിപ്പബ്ലിക്	deaminikkan rippablik
-അൾജീരിയ	aljiriya
-സെയൂത്ത ആൻഡ് മെലിയ	seyutta and meliya
-ഇക്വഡോർ	ikvadear
-എസ്റ്റോണിയ‍	esrreaniya‍
-ഈജിപ്ത്	ijipt
-പശ്ചിമ സഹാറ	pascima sahara
-എറിത്രിയ	eritriya
-സ്‌പെയിൻ	s‌peyin
-എത്യോപ്യ	etyeapya
-യൂറോപ്യൻ യൂണിയൻ	yureapyan yuniyan
-ഫിൻലാൻഡ്	phinland
-ഫിജി	phiji
-ഫാക്ക്‌ലാന്റ് ദ്വീപുകൾ	phakk‌lanr dvipukal
-ഫോക്ക്‌ലാൻഡ് ദ്വീപുകൾ (ഐലാസ് മാൽവിനാസ്)	pheakk‌land dvipukal (ailas malvinas)
-മൈക്രോനേഷ്യ	maikreanesya
-ഫറോ ദ്വീപുകൾ	pharea dvipukal
-ഫ്രാൻസ്	phrans
-ഗാബൺ	gaban
-യുണൈറ്റഡ് കിംഗ്ഡം	yunairrad kingdam
-ഗ്രനേഡ	graneda
-ജോർജ്ജിയ	jearjjiya
-ഫ്രഞ്ച് ഗയാന	phranc gayana
-ഗേൺസി	gensi
-ഘാന	ghana
-ജിബ്രാൾട്ടർ	jibralttar
-ഗ്രീൻലാൻറ്	grinlanr
-ഗാംബിയ	gambiya
-ഗിനിയ	giniya
-ഗ്വാഡലൂപ്പ്	gvadalupp
-ഇക്വറ്റോറിയൽ ഗിനിയ	ikvarreariyal giniya
-ഗ്രീസ്	gris
-ദക്ഷിണ ജോർജ്ജിയയും ദക്ഷിണ സാൻഡ്‌വിച്ച് ദ്വീപുകളും	daksina jearjjiyayum daksina sand‌vicc dvipukalum
-ഗ്വാട്ടിമാല	gvattimala
-ഗ്വാം	gvam
-ഗിനിയ-ബിസൗ	giniya-bisa
-ഗയാന	gayana
-ഹോങ്കോങ്ങ് (SAR) ചൈന	heankeann (SAR) caina
-ഹോങ്കോങ്ങ്	heankeann
-ഹിയേർഡും മക്‌ഡൊണാൾഡ് ദ്വീപുകളും	hiyerdum mak‌deanald dvipukalum
-ഹോണ്ടുറാസ്	heanturas
-ക്രൊയേഷ്യ	kreayesya
-ഹെയ്തി	heyti
-ഹംഗറി	hangari
-കാനറി ദ്വീപുകൾ	kanari dvipukal
-ഇന്തോനേഷ്യ	inteanesya
-അയർലാൻഡ്	ayarland
-ഇസ്രായേൽ	israyel
-ഐൽ ഓഫ് മാൻ	ail oph man
-ഇന്ത്യ	intya
-ബ്രിട്ടീഷ് ഇന്ത്യൻ മഹാസമുദ്ര പ്രദേശം	brittis intyan mahasamudra pradesam
-ഇറാഖ്	irakh
-ഇറാൻ	iran
-ഐസ്‌ലാന്റ്	ais‌lanr
-ഇറ്റലി	irrali
-ജേഴ്സി	jelsi
-ജമൈക്ക	jamaikka
-ജോർദ്ദാൻ	jearddan
-ജപ്പാൻ	jappan
-കെനിയ	keniya
-കിർഗിസ്ഥാൻ	kirgisthan
-കംബോഡിയ	kambeadiya
-കിരിബാട്ടി	kiribatti
-കോമൊറോസ്	keameareas
-സെന്റ് കിറ്റ്‌സും നെവിസും	senr kirr‌sum nevisum
-ഉത്തരകൊറിയ	uttarakeariya
-ദക്ഷിണകൊറിയ	daksinakeariya
-കുവൈറ്റ്	kuvairr
-കേമാൻ ദ്വീപുകൾ	keman dvipukal
-കസാഖിസ്ഥാൻ	kasakhisthan
-ലാവോസ്	laveas
-ലെബനൻ	lebanan
-സെൻറ് ലൂസിയ	senr lusiya
-ലിച്ചൺസ്റ്റൈൻ	liccansrrain
-ശ്രീലങ്ക	srilanka
-ലൈബീരിയ	laibiriya
-ലെസോതോ	leseatea
-ലിത്വാനിയ	litvaniya
-ലക്സംബർഗ്	laksambarg
-ലാറ്റ്വിയ	larrviya
-ലിബിയ	libiya
-മൊറോക്കൊ	meareakkea
-മൊണാക്കോ	meanakkea
-മൾഡോവ	maldeava
-മോണ്ടെനെഗ്രോ	meantenegrea
-സെൻറ് മാർട്ടിൻ	senr marttin
-മഡഗാസ്കർ	madagaskar
-മാർഷൽ‍‍ ദ്വീപുകൾ	marsal‍‍ dvipukal
-മാസിഡോണിയ	masideaniya
-മാസിഡോണിയ (FYROM)	masideaniya (FYROM)
-മാലി	mali
-മ്യാൻമാർ (ബർമ്മ)	myanmar (barm'ma)
-മംഗോളിയ	mangealiya
-മക്കാവു (SAR) ചൈന	makkavu (SAR) caina
-മക്കാവു	makkavu
-ഉത്തര മറിയാനാ ദ്വീപുകൾ	uttara mariyana dvipukal
-മാർട്ടിനിക്ക്	marttinikk
-മൗറിറ്റാനിയ	marirraniya
-മൊണ്ടെസരത്ത്	meantesaratt
-മാൾട്ട	maltta
-മൗറീഷ്യസ്	marisyas
-മാലിദ്വീപ്	malidvip
-മലാവി	malavi
-മെക്സിക്കോ	meksikkea
-മലേഷ്യ	malesya
-മൊസാംബിക്ക്	measambikk
-നമീബിയ	namibiya
-പുതിയ കാലിഡോണിയ	putiya kalideaniya
-നൈജർ	naijar
-നോർഫോക് ദ്വീപ്	nearpheak dvip
-നൈജീരിയ	naijiriya
-നിക്കരാഗ്വ	nikkaragva
-നെതർലാൻഡ്‌സ്	netarland‌s
-നോർവെ	nearve
-നേപ്പാൾ	neppal
-നൗറു	naru
-ന്യൂയി	n'yuyi
-ന്യൂസിലാൻറ്	n'yusilanr
-ഒമാൻ	oman
-പനാമ	panama
-പെറു	peru
-ഫ്രഞ്ച് പോളിനേഷ്യ	phranc pealinesya
-പാപ്പുവ ന്യൂ ഗിനിയ	pappuva n'yu giniya
-ഫിലിപ്പൈൻസ്	philippains
-പാക്കിസ്ഥാൻ	pakkisthan
-പോളണ്ട്	pealant
-സെന്റ് പിയറിയും മിക്കലണും	senr piyariyum mikkalanum
-പിറ്റ്‌കെയ്‌ൻ ദ്വീപുകൾ	pirr‌key‌n dvipukal
-പ്യൂർട്ടോ റിക്കോ	pyurttea rikkea
-പാലസ്‌തീൻ പ്രദേശങ്ങൾ	palas‌tin pradesannal
-പലസ്‌തീൻ	palas‌tin
-പോർച്ചുഗൽ	pearccugal
-പലാവു	palavu
-പരാഗ്വേ	paragve
-ഖത്തർ	khattar
-ദ്വീപസമൂഹം	dvipasamuham
-റീയൂണിയൻ	riyuniyan
-റൊമാനിയ	reamaniya
-സെർബിയ	serbiya
-റഷ്യ	rasya
-റുവാണ്ട	ruvanta
-സൗദി അറേബ്യ	sadi arebya
-സോളമൻ‍ ദ്വീപുകൾ	sealaman‍ dvipukal
-സെയ്‌ഷെൽസ്	sey‌sels
-സുഡാൻ	sudan
-സ്വീഡൻ	svidan
-സിംഗപ്പുർ	singappur
-സെൻറ് ഹെലീന	senr helina
-സ്ലോവേനിയ	sleaveniya
-സ്വാൽബാഡും ജാൻ മായേനും	svalbadum jan mayenum
-സ്ലോവാക്യ	sleavakya
-സിയെറ ലിയോൺ	siyera liyean
-സാൻ മറിനോ	san marinea
-സെനഗൽ	senagal
-സോമാലിയ	seamaliya
-സുരിനെയിം	surineyim
-ദക്ഷിണ സുഡാൻ	daksina sudan
-സാവോ ടോമും പ്രിൻസിപെയും	savea teamum prinsipeyum
-എൽ സാൽവദോർ	el salvadear
-സിന്റ് മാർട്ടെൻ	sinr martten
-സിറിയ	siriya
-സ്വാസിലാൻറ്	svasilanr
-ട്രസ്റ്റൻ ഡ കൂന	trasrran da kuna
-ടർക്ക്‌സും കെയ്‌ക്കോ ദ്വീപുകളും	tarkk‌sum key‌kkea dvipukalum
-ഛാഡ്	chad
-ഫ്രഞ്ച് ദക്ഷിണ ഭൂപ്രദേശം	phranc daksina bhupradesam
-ടോഗോ	teagea
-തായ്‌ലാൻഡ്	tay‌land
-താജിക്കിസ്ഥാൻ	tajikkisthan
-ടോക്കെലൂ	teakkelu
-തിമോർ-ലെസ്റ്റെ	timear-lesrre
-കിഴക്കൻ തിമോർ	kilakkan timear
-തുർക്ക്മെനിസ്ഥാൻ	turkkmenisthan
-ടുണീഷ്യ	tunisya
-ടോംഗ	teanga
-തുർക്കി	turkki
-ട്രിനിഡാഡും ടുബാഗോയും	trinidadum tubageayum
-ടുവാലു	tuvalu
-തായ്‌വാൻ	tay‌van
-ടാൻസാനിയ	tansaniya
-ഉക്രെയ്‌ൻ	ukrey‌n
-ഉഗാണ്ട	uganta
-അമേരിക്കൻ ഐക്യനാടുകൾ	amerikkan aikyanatukal
-ഉറുഗ്വേ	urugve
-ഉസ്‌ബെക്കിസ്ഥാൻ	us‌bekkisthan
-വത്തിക്കാൻ	vattikkan
-സെന്റ് വിൻസെന്റും ഗ്രനെഡൈൻസും	senr vinsenrum granedainsum
-വെനിസ്വേല	venisvela
-ബ്രിട്ടീഷ് വെർജിൻ ദ്വീപുകൾ	brittis verjin dvipukal
-വിയറ്റ്നാം	viyarrnam
-വന്വാതു	vanvatu
-വാലിസ് ആന്റ് ഫ്യൂച്യുന	valis anr phyucyuna
-സമോവ	sameava
-കൊസോവൊ	keaseavea
-യെമൻ	yeman
-മയോട്ടി	mayeatti
-ദക്ഷിണാഫ്രിക്ക	daksinaphrikka
-സാംബിയ	sambiya
-സിംബാബ്‌വേ	simbab‌ve
-അജ്ഞാത പ്രദേശം	ajnata pradesam
+# columns: source	Malayalam-Latin	Malayalam-Latin; Latin-ASCII	Any-Latin; Latin-ASCII
+അകര്ശാനാ	akarśānā	akarsana	akarsana
+അക്ശൈനീഏ	akśainī'ē	aksaini'e	aksaini'e
+അഗജാ	agajā	agaja	agaja
+അചിംത	acinta	acinta	acinta
+അചിത	acita	acita	acita
+അച്ചിന്ദ്ര	accindra	accindra	accindra
+അഡ്യാദവൈതാ	aḍyādavaitā	adyadavaita	adyadavaita
+അദഭുതഃ	adabhutaḥ	adabhutah	adabhutah
+അദേന്യ	adēn'ya	aden'ya	aden'ya
+അദേല	adēla	adela	adela
+അദ്രിതീ	adritī	adriti	adriti
+അദ്രീഥീ	adrīthī	adrithi	adrithi
+അദ്രീമാം	adrīmāṁ	adrimam	adrimam
+അദ്വൈയാ	advaiyā	advaiya	advaiya
+അധര്ഷ	adharṣa	adharsa	adharsa
+അധിപാ	adhipā	adhipa	adhipa
+അധീരതാ	adhīratā	adhirata	adhirata
+അധ്യുത	adhyuta	adhyuta	adhyuta
+അനംതാമായാ	anantāmāyā	anantamaya	anantamaya
+അബരനാ	abaranā	abarana	abarana
+അബിനയ	abinaya	abinaya	abinaya
+അബിനാ	abinā	abina	abina
+അബീനംദാ	abīnandā	abinanda	abinanda
+അബീശാ	abīśā	abisa	abisa
+അഭയ	abhaya	abhaya	abhaya
+അഭയന	abhayana	abhayana	abhayana
+അഭിഗ്ന്യാ	abhign'yā	abhign'ya	abhign'ya
+അഭിജീതാ	abhijītā	abhijita	abhijita
+അഭിനിവേശ	abhinivēśa	abhinivesa	abhinivesa
+അഭിമ	abhima	abhima	abhima
+അഭിമാനീ	abhimānī	abhimani	abhimani
+അഭിമോദാ	abhimēādā	abhimeada	abhimeada
+അഭിരാ	abhirā	abhira	abhira
+അഭിരാത	abhirāta	abhirata	abhirata
+അഭീരല	abhīrala	abhirala	abhirala
+അഭീശ്രേയ	abhīśrēya	abhisreya	abhisreya
+അഭീസുമത	abhīsumata	abhisumata	abhisumata
+അഭ്യപ്സീത	abhyapsīta	abhyapsita	abhyapsita
+അഭ്യുദയാ	abhyudayā	abhyudaya	abhyudaya
+അമൃതാ	amr̥tā	amrta	amrta
+അലകനംദാ	alakanandā	alakananda	alakananda
+അലക്ഷാ	alakṣā	alaksa	alaksa
+അല്കാ	alkā	alka	alka
+അശവ	aśava	asava	asava
+അശ്നേഇല	aśnē'ila	asne'ila	asne'ila
+ആകാശലീനാ	ākāśalīnā	akasalina	akasalina
+ആകൃഥീ	ākr̥thī	akrthi	akrthi
+ആക്ഷ്യാ	ākṣyā	aksya	aksya
+ആചാര്യ	ācārya	acarya	acarya
+ആത്മയ	ātmaya	atmaya	atmaya
+ആദി	ādi	adi	adi
+ആദിമ	ādima	adima	adima
+ആദീവ	ādīva	adiva	adiva
+ആധീരേന	ādhīrēna	adhirena	adhirena
+ആധ്യാ	ādhyā	adhya	adhya
+ആനംദീനീ	ānandīnī	anandini	anandini
+ആനീകാ	ānīkā	anika	anika
+ആന്തീകാ	āntīkā	antika	antika
+ആന്വീ	ānvī	anvi	anvi
+ആപ്ത	āpta	apta	apta
+ആപ്തി	āpti	apti	apti
+ആമാംനീ	āmānnī	amanni	amanni
+ആമിഷ	āmiṣa	amisa	amisa
+ആമുക്ഥാ	āmukthā	amuktha	amuktha
+ആയുസ	āyusa	ayusa	ayusa
+ആയോദ	āyēāda	ayeada	ayeada
+ആരംഭീ	ārambhī	arambhi	arambhi
+ആരതീ	āratī	arati	arati
+ആരസീ	ārasī	arasi	arasi
+ആര്യ	ārya	arya	arya
+ആര്യക	āryaka	aryaka	aryaka
+ആര്യനാ	āryanā	aryana	aryana
+ആര്യമാനീ	āryamānī	aryamani	aryamani
+ആലേഃയാ	ālēḥyā	alehya	alehya
+ആവംശ	āvanśa	avansa	avansa
+ആവേശ	āvēśa	avesa	avesa
+ആശകാ	āśakā	asaka	asaka
+ആശിയാനാ	āśiyānā	asiyana	asiyana
+ആശുതോഷ	āśutēāṣa	asuteasa	asuteasa
+ആശ്മീന	āśmīna	asmina	asmina
+ആശ്വിത	āśvita	asvita	asvita
+ആസവ	āsava	asava	asava
+ആസ്തിക	āstika	astika	astika
+ഇക്ശാനാ	ikśānā	iksana	iksana
+ഇജയാ	ijayā	ijaya	ijaya
+ഇനീയന	inīyana	iniyana	iniyana
+ഇനോദയ	inēādaya	ineadaya	ineadaya
+ഇന്ദരകാന്ത	indarakānta	indarakanta	indarakanta
+ഇന്ദിവാരസ	indivārasa	indivarasa	indivarasa
+ഇന്ദുശിതാലാ	induśitālā	indusitala	indusitala
+ഇന്ദ്രജാ	indrajā	indraja	indraja
+ഇന്ദ്രതന	indratana	indratana	indratana
+ഇന്ദ്രദയുമ്ന	indradayumna	indradayumna	indradayumna
+ഇന്ദ്രവദന	indravadana	indravadana	indravadana
+ഇന്ദ്രാണീ	indrāṇī	indrani	indrani
+ഇബ്ബാനീ	ibbānī	ibbani	ibbani
+ഇയുരേശ	iyurēśa	iyuresa	iyuresa
+ഇയേനഗര	iyēnagara	iyenagara	iyenagara
+ഇരാജ	irāja	iraja	iraja
+ഇരിത	irita	irita	irita
+ഇരേശ	irēśa	iresa	iresa
+ഇലിസാ	ilisā	ilisa	ilisa
+ഇശിതാ	iśitā	isita	isita
+ഇശ്വാര്യ	iśvārya	isvarya	isvarya
+ഇഷ്ടാ	iṣṭā	ista	ista
+ഇഷ്ടി	iṣṭi	isti	isti
+ഇസാര	isāra	isara	isara
+ഇസ്ശും	is'śuṁ	is'sum	is'sum
+ഈതന	ītana	itana	itana
+ഈതികാ	ītikā	itika	itika
+ഈരേന്പ്രിത	īrēnprita	irenprita	irenprita
+ഈര്ശീതാ	īrśītā	irsita	irsita
+ഈലാക്കീയാ	īlākkīyā	ilakkiya	ilakkiya
+ഈലികാ	īlikā	ilika	ilika
+ഈലേശാ	īlēśā	ilesa	ilesa
+ഈശാര	īśāra	isara	isara
+ഈശിക	īśika	isika	isika
+ഈശ്വരദത്ത	īśvaradatta	isvaradatta	isvaradatta
+ഈഹാ	īhā	iha	iha
+ഉഗ്രസ്രവാസ	ugrasravāsa	ugrasravasa	ugrasravasa
+ഉജവണീ	ujavaṇī	ujavani	ujavani
+ഉജേശാ	ujēśā	ujesa	ujesa
+ഉജ്ജന	ujjana	ujjana	ujjana
+ഉജ്ജവല	ujjavala	ujjavala	ujjavala
+ഉജ്ജവാലാ	ujjavālā	ujjavala	ujjavala
+ഉജ്ജ്വലാ /ഉജ്വലാ	ujjvalā /ujvalā	ujjvala /ujvala	ujjvala /ujvala
+ഉജ്ജ്വാലാ	ujjvālā	ujjvala	ujjvala
+ഉത്കര്ഷ	utkarṣa	utkarsa	utkarsa
+ഉത്കലാ	utkalā	utkala	utkala
+ഉത്തര	uttara	uttara	uttara
+ഉത്പര	utpara	utpara	utpara
+ഉത്സര്ഗ	utsarga	utsarga	utsarga
+ഉദയ കുമാര	udaya kumāra	udaya kumara	udaya kumara
+ഉദരഥീ	udarathī	udarathi	udarathi
+ഉദാന്തികാ	udāntikā	udantika	udantika
+ഉദേയ	udēya	udeya	udeya
+ഉദ്ധാര	ud'dhāra	ud'dhara	ud'dhara
+ഉദ്യത	udyata	udyata	udyata
+ഉദ്യമീ	udyamī	udyami	udyami
+ഉദ്യോത	udyēāta	udyeata	udyeata
+ഉധവ	udhava	udhava	udhava
+ഉപംഗ	upaṅga	upanga	upanga
+ഉപദാ	upadā	upada	upada
+ഉപാധ്രീതീ	upādhrītī	upadhriti	upadhriti
+ഉപ്പാസ	uppāsa	uppasa	uppasa
+ഉമാ	umā	uma	uma
+ഉമേശ്വര	umēśvara	umesvara	umesvara
+ഉരിശിതാ	uriśitā	urisita	urisita
+ഉര്ജാ	urjā	urja	urja
+ഉര്ജീകാ	urjīkā	urjika	urjika
+ഉര്ജീതാ	urjītā	urjita	urjita
+ഉര്ദാഹാവ	urdāhāva	urdahava	urdahava
+ഉര്മികാ	urmikā	urmika	urmika
+ഉര്മിമാലാ	urmimālā	urmimala	urmimala
+ഉര്വീനാഥ	urvīnātha	urvinatha	urvinatha
+ഉല്പേശ	ulpēśa	ulpesa	ulpesa
+ഉശേന്യ	uśēn'ya	usen'ya	usen'ya
+ഉഷാശി	uṣāśi	usasi	usasi
+ഉഷ്മാ	uṣmā	usma	usma
+ഉസരീ	usarī	usari	usari
+ഊതരാ	ūtarā	utara	utara
+ഊര്വേശ	ūrvēśa	urvesa	urvesa
+ഏകംശീ	ēkanśī	ekansi	ekansi
+ഏകക്ഷരപരാ	ēkakṣaraparā	ekaksarapara	ekaksarapara
+ഏകതന	ēkatana	ekatana	ekatana
+ഏകതാ	ēkatā	ekata	ekata
+ഏകാംശ	ēkānśa	ekansa	ekansa
+ഏകാകാന്യ	ēkākān'ya	ekakan'ya	ekakan'ya
+ഏകാനീ	ēkānī	ekani	ekani
+ഏകാപര്നികാ	ēkāparnikā	ekaparnika	ekaparnika
+ഏകേസ്വാര	ēkēsvāra	ekesvara	ekesvara
+ഏത്തന	ēttana	ettana	ettana
+ഏധിത	ēdhita	edhita	edhita
+ഏമാ	ēmā	ema	ema
+ഏലനാ	ēlanā	elana	elana
+ഏലാ	ēlā	ela	ela
+ഏലീലവേംദന	ēlīlavēndana	elilavendana	elilavendana
+ഏലീലീ	ēlīlī	elili	elili
+ഓഈസീന	ō'īsīna	o'isina	o'isina
+ഓജസ്വീ	ōjasvī	ojasvi	ojasvi
+ഓജാ	ōjā	oja	oja
+ഓജീസ	ōjīsa	ojisa	ojisa
+ഓനിശ	ōniśa	onisa	onisa
+ഓമപ്രകാശ	ōmaprakāśa	omaprakasa	omaprakasa
+ഓവീന	ōvīna	ovina	ovina
+ഓവൈസ	ōvaisa	ovaisa	ovaisa
+കംജ	kan̄ja	kanja	kanja
+കംജന	kan̄jana	kanjana	kanjana
+കംഠന	kaṇṭhana	kanthana	kanthana
+കംദര്പ	kandarpa	kandarpa	kandarpa
+കംപനാ	kampanā	kampana	kampana
+കകോന	kakēāna	kakeana	kakeana
+കതകീ	katakī	kataki	kataki
+കതേല്യ്ന	katēlyna	katelyna	katelyna
+കനക	kanaka	kanaka	kanaka
+കനദ	kanada	kanada	kanada
+കനാകംഗീ	kanākaṅgī	kanakangi	kanakangi
+കനീജാ	kanījā	kanija	kanija
+കനീരാ	kanīrā	kanira	kanira
+കനീസാ	kanīsā	kanisa	kanisa
+കനുഷ	kanuṣa	kanusa	kanusa
+കന്വക	kanvaka	kanvaka	kanvaka
+കന്ശീകാ	kanśīkā	kansika	kansika
+കപാലീന	kapālīna	kapalina	kapalina
+കപിലാശ്വര	kapilāśvara	kapilasvara	kapilasvara
+കമലാപതി	kamalāpati	kamalapati	kamalapati
+കമലിനീ	kamalinī	kamalini	kamalini
+കമലേക്ഷണ	kamalēkṣaṇa	kamaleksana	kamaleksana
+കമ്നാ	kamnā	kamna	kamna
+കരാലാ	karālā	karala	karala
+കരീസമാം	karīsamāṁ	karisamam	karisamam
+കരുനാസ്രീ	karunāsrī	karunasri	karunasri
+കരുപ്പസമ്യ	karuppasamya	karuppasamya	karuppasamya
+കര്ണ	karṇa	karna	karna
+കര്തീഗാ	kartīgā	kartiga	kartiga
+കര്മദീപ	karmadīpa	karmadipa	karmadipa
+കര്മാശ	karmāśa	karmasa	karmasa
+കലരനീ	kalaranī	kalarani	kalarani
+കലശ	kalaśa	kalasa	kalasa
+കലാധര	kalādhara	kaladhara	kaladhara
+കലാനിധി	kalānidhi	kalanidhi	kalanidhi
+കലാപരണ	kalāparaṇa	kalaparana	kalaparana
+കലാപീന	kalāpīna	kalapina	kalapina
+കലാപ്രിയാ	kalāpriyā	kalapriya	kalapriya
+കലൈസേലവീ	kalaisēlavī	kalaiselavi	kalaiselavi
+കവന	kavana	kavana	kavana
+കവിപ  പ്രിയ	kavipa  priya	kavipa  priya	kavipa  priya
+കവീനാഥ	kavīnātha	kavinatha	kavinatha
+കശ്തീ	kaśtī	kasti	kasti
+കാജല	kājala	kajala	kajala
+കാജീശ	kājīśa	kajisa	kajisa
+കാദമ്ബരീ	kādambarī	kadambari	kadambari
+കാധിരോലീ	kādhirēālī	kadhireali	kadhireali
+കാനീ	kānī	kani	kani
+കാന്ജീരാ	kānjīrā	kanjira	kanjira
+കാന്തീ	kāntī	kanti	kanti
+കാമത	kāmata	kamata	kamata
+കാമിഷാ	kāmiṣā	kamisa	kamisa
+കാമേശ	kāmēśa	kamesa	kamesa
+കാരുണ്യ പ്രകാശ	kāruṇya prakāśa	karunya prakasa	karunya prakasa
+കാരൂകാ	kārūkā	karuka	karuka
+കാര്നിക	kārnika	karnika	karnika
+കാലിക	kālika	kalika	kalika
+കാലിപദാ	kālipadā	kalipada	kalipada
+കാലിയാ	kāliyā	kaliya	kaliya
+കാലീതാ	kālītā	kalita	kalita
+കാവ്യ ശ്രീ	kāvya śrī	kavya sri	kavya sri
+കിന്നേരാ	kinnērā	kinnera	kinnera
+കീഅനാ	kī'anā	ki'ana	ki'ana
+കീജല	kījala	kijala	kijala
+കീനാരീ	kīnārī	kinari	kinari
+കീന്ചനാ	kīncanā	kincana	kincana
+കേകലാ	kēkalā	kekala	kekala
+കേതന	kētana	ketana	ketana
+കേനിഷാ	kēniṣā	kenisa	kenisa
+കേളവ്യ	kēḷavya	kelavya	kelavya
+കൈരവീ	kairavī	kairavi	kairavi
+കൈലാശ	kailāśa	kailasa	kailasa
+കോശേല	kēāśēla	keasela	keasela
+കൌശികാ	keśikā	kesika	kesika
+ഖഗേശ	khagēśa	khagesa	khagesa
+ഖമീശ	khamīśa	khamisa	khamisa
+ഖാതീരാവണ	khātīrāvaṇa	khatiravana	khatiravana
+ഖാത്വന്ഗീന	khātvan'gīna	khatvan'gina	khatvan'gina
+ഖീലതീ	khīlatī	khilati	khilati
+ഖുസീ	khusī	khusi	khusi
+ഗംഗാ	gaṅgā	ganga	ganga
+ഗംദേശാ	gandēśā	gandesa	gandesa
+ഗംധാര	gandhāra	gandhara	gandhara
+ഗംധാരാ	gandhārā	gandhara	gandhara
+ഗംധാലീ	gandhālī	gandhali	gandhali
+ഗഗന	gagana	gagana	gagana
+ഗജവദന	gajavadana	gajavadana	gajavadana
+ഗജേന്ദ്ര	gajēndra	gajendra	gajendra
+ഗണക	gaṇaka	ganaka	ganaka
+ഗണനാ പംഡിതന	gaṇanā paṇḍitana	ganana panditana	ganana panditana
+ഗണനാഥ	gaṇanātha	gananatha	gananatha
+ഗണ്യാ	gaṇyā	ganya	ganya
+ഗതി	gati	gati	gati
+ഗനേസന	ganēsana	ganesana	ganesana
+ഗന്ഗസീരുവന	gan'gasīruvana	gan'gasiruvana	gan'gasiruvana
+ഗയാലികാ	gayālikā	gayalika	gayalika
+ഗരിമാ	garimā	garima	garima
+ഗരിഷ്ട	gariṣṭa	garista	garista
+ഗരുല	garula	garula	garula
+ഗാഇശ	gā'iśa	ga'isa	ga'isa
+ഗാന്ഗമൈന്ദന	gān'gamaindana	gan'gamaindana	gan'gamaindana
+ഗാമിനീ	gāminī	gamini	gamini
+ഗായത്രീ	gāyatrī	gayatri	gayatri
+ഗായലേ	gāyalē	gayale	gayale
+ഗിഅന	gi'ana	gi'ana	gi'ana
+ഗിയാ	giyā	giya	giya
+ഗിരിവര	girivara	girivara	girivara
+ഗീതി	gīti	giti	giti
+ഗീതീശാ	gītīśā	gitisa	gitisa
+ഗുംജാ	gun̄jā	gunja	gunja
+ഗുനാജാ	gunājā	gunaja	gunaja
+ഗുനാരത്നാ	gunāratnā	gunaratna	gunaratna
+ഗുനാശേകാര	gunāśēkāra	gunasekara	gunasekara
+ഗുനീന	gunīna	gunina	gunina
+ഗുന്ജീതാ	gunjītā	gunjita	gunjita
+ഗുപ്തക	guptaka	guptaka	guptaka
+ഗുരദയാല	guradayāla	guradayala	guradayala
+ഗുരദേവ	guradēva	guradeva	guradeva
+ഗുരബാനീ	gurabānī	gurabani	gurabani
+ഗുരമാന	guramāna	guramana	guramana
+ഗുരുത്തമ	guruttama	guruttama	guruttama
+ഗുര്നാന്ഡീശ	gurnānḍīśa	gurnandisa	gurnandisa
+ഗുലമോഹര	gulamēāhara	gulameahara	gulameahara
+ഗുവീദ	guvīda	guvida	guvida
+ഗൂംജീതാ	gūn̄jītā	gunjita	gunjita
+ഗൂഹാരീ	gūhārī	guhari	guhari
+ഗേനേലിയാ	gēnēliyā	geneliya	geneliya
+ഗേശനാ	gēśanā	gesana	gesana
+ഗോപാല	gēāpāla	geapala	geapala
+ഗോപീ നാഥ	gēāpī nātha	geapi natha	geapi natha
+ഗോഭില	gēābhila	geabhila	geabhila
+ഗോരഖ-നാഥ	gēārakha-nātha	gearakha-natha	gearakha-natha
+ഗൌരവീ	geravī	geravi	geravi
+ഗൌരീകാംത	gerīkānta	gerikanta	gerikanta
+ഗൌരീശ	gerīśa	gerisa	gerisa
+ഗൌര്പ്രിയാ	gerpriyā	gerpriya	gerpriya
+ഗ്രീതേശ	grītēśa	gritesa	gritesa
+ഗ്രീവാ	grīvā	griva	griva
+ഗ്രീശ്മീതാ	grīśmītā	grismita	grismita
+ഗ്രീഷ്മ	grīṣma	grisma	grisma
+ഘടോതകത്ചാ	ghaṭēātakatcā	ghateatakatca	ghateatakatca
+ചംചലാ	can̄calā	cancala	cancala
+ചംദേര്ഭാന	candērbhāna	canderbhana	canderbhana
+ചംദ്രകാംത	candrakānta	candrakanta	candrakanta
+ചംദ്രകാംതാ	candrakāntā	candrakanta	candrakanta
+ചംദ്രചുര	candracura	candracura	candracura
+ചംദ്രപുശ്പാ	candrapuśpā	candrapuspa	candrapuspa
+ചംദ്രപ്രകാശ	candraprakāśa	candraprakasa	candraprakasa
+ചംദ്രമതി	candramati	candramati	candramati
+ചംദ്രലേഖാ	candralēkhā	candralekha	candralekha
+ചംദ്രഹാസ	candrahāsa	candrahasa	candrahasa
+ചംദ്രാനന	candrānana	candranana	candranana
+ചംദ്രാഭാ	candrābhā	candrabha	candrabha
+ചംദ്രേശ	candrēśa	candresa	candresa
+ചകേശ	cakēśa	cakesa	cakesa
+ചകോര	cakēāra	cakeara	cakeara
+ചക്ഷസ	cakṣasa	caksasa	caksasa
+ചതുര	catura	catura	catura
+ചതുരാ	caturā	catura	catura
+ചതുര്ഭുജാ	caturbhujā	caturbhuja	caturbhuja
+ചതുര്വേദീ	caturvēdī	caturvedi	caturvedi
+ചത്രീയാ	catrīyā	catriya	catriya
+ചന്ദ്രകേതു	candrakētu	candraketu	candraketu
+ചരണ	caraṇa	carana	carana
+ചരന്യാ	caran'yā	caran'ya	caran'ya
+ചലാമാ	calāmā	calama	calama
+ചാംദ	cānda	canda	canda
+ചാനാസ്യാ	cānāsyā	canasya	canasya
+ചാനേ	cānē	cane	cane
+ചാന്ദനികാ	cāndanikā	candanika	candanika
+ചാരുന	cāruna	caruna	caruna
+ചാരുവീ	cāruvī	caruvi	caruvi
+ചാര്മീ	cārmī	carmi	carmi
+ചാര്വീ	cārvī	carvi	carvi
+ചാവ്രിക	cāvrika	cavrika	cavrika
+ചിത്കലാ	citkalā	citkala	citkala
+ചിത്ത	citta	citta	citta
+ചിത്തപ്രസാദ	cittaprasāda	cittaprasada	cittaprasada
+ചിത്തരംജന	cittaran̄jana	cittaranjana	cittaranjana
+ചിത്തരംജനീ	cittaran̄janī	cittaranjani	cittaranjani
+ചിത്രകുന്ധാലാ	citrakundhālā	citrakundhala	citrakundhala
+ചിത്രകേതു	citrakētu	citraketu	citraketu
+ചിത്രഗംധാ	citragandhā	citragandha	citragandha
+ചിത്രബാനാ	citrabānā	citrabana	citrabana
+ചിത്രമാലാ	citramālā	citramala	citramala
+ചിത്രര്ത	citrarta	citrarta	citrarta
+ചിത്രല	citrala	citrala	citrala
+ചിത്രലേഖാ	citralēkhā	citralekha	citralekha
+ചിത്രാദീപ	citrādīpa	citradipa	citradipa
+ചിത്രീനീ	citrīnī	citrini	citrini
+ചിദംബര	cidambara	cidambara	cidambara
+ചിദാനംദാ	cidānandā	cidananda	cidananda
+ചിനാര	cināra	cinara	cinara
+ചിന്നാദുരാഈ	cinnādurā'ī	cinnadura'i	cinnadura'i
+ചിമന	cimana	cimana	cimana
+ചീദാര്ത	cīdārta	cidarta	cidarta
+ചീന്മയേ	cīnmayē	cinmaye	cinmaye
+ചീരുഷ	cīruṣa	cirusa	cirusa
+ചേതന്ദീപ	cētandīpa	cetandipa	cetandipa
+ചേതള	cētaḷa	cetala	cetala
+ചേഥാസാ	cēthāsā	cethasa	cethasa
+ചേമ്മല	cēm'mala	cem'mala	cem'mala
+ചേര്വിക	cērvika	cervika	cervika
+ചേലന	cēlana	celana	celana
+ചേലിയാഁ	cēliyāഁ	celiyaഁ	celiyaഁ
+ചൈതന്യാ	caitan'yā	caitan'ya	caitan'ya
+ചൈത്രാ	caitrā	caitra	caitra
+ചൈരാവലീ	cairāvalī	cairavali	cairavali
+ഛായാംക	chāyāṅka	chayanka	chayanka
+ജക്ഷ	jakṣa	jaksa	jaksa
+ജക്ഷാനീ	jakṣānī	jaksani	jaksani
+ജഗതപ്രകാശ	jagataprakāśa	jagataprakasa	jagataprakasa
+ജഗദഗുരു	jagadaguru	jagadaguru	jagadaguru
+ജഗദമ്ബാ	jagadambā	jagadamba	jagadamba
+ജഗനമോഹിനീ	jaganamēāhinī	jaganameahini	jaganameahini
+ജഗന്മയീ	jaganmayī	jaganmayi	jaganmayi
+ജഗ്വീ	jagvī	jagvi	jagvi
+ജഗ്വീര	jagvīra	jagvira	jagvira
+ജജ്വാല്യാ	jajvālyā	jajvalya	jajvalya
+ജടായു	jaṭāyu	jatayu	jatayu
+ജനഹിതാ	janahitā	janahita	janahita
+ജനാദേവ	janādēva	janadeva	janadeva
+ജനാവ	janāva	janava	janava
+ജനിത	janita	janita	janita
+ജമാംദാഗ്ന്യ മഹാദാര്പാ	jamāndāgn'ya mahādārpā	jamandagn'ya mahadarpa	jamandagn'ya mahadarpa
+ജമ്ബവതപ്രീതി	jambavataprīti	jambavatapriti	jambavatapriti
+ജയംത	jayanta	jayanta	jayanta
+ജയചംദ	jayacanda	jayacanda	jayacanda
+ജയപാല	jayapāla	jayapala	jayapala
+ജയമാലാ	jayamālā	jayamala	jayamala
+ജയശ്രീ	jayaśrī	jayasri	jayasri
+ജയാകീര്തന	jayākīrtana	jayakirtana	jayakirtana
+ജയാകേതന	jayākētana	jayaketana	jayaketana
+ജയാപാദമാം	jayāpādamāṁ	jayapadamam	jayapadamam
+ജയായ	jayāya	jayaya	jayaya
+ജയിത	jayita	jayita	jayita
+ജയേശ	jayēśa	jayesa	jayesa
+ജലദ	jalada	jalada	jalada
+ജല്പേശ	jalpēśa	jalpesa	jalpesa
+ജശവംത	jaśavanta	jasavanta	jasavanta
+ജസീത്താ	jasīttā	jasitta	jasitta
+ജസ്സീ	jas'sī	jas'si	jas'si
+ജാനകീ	jānakī	janaki	janaki
+ജാനകീദാസ	jānakīdāsa	janakidasa	janakidasa
+ജാനകീനാഥ	jānakīnātha	janakinatha	janakinatha
+ജാനകീഭൂഷണ	jānakībhūṣaṇa	janakibhusana	janakibhusana
+ജാനഹിതാ	jānahitā	janahita	janahita
+ജാപക	jāpaka	japaka	japaka
+ജായിത്രീ	jāyitrī	jayitri	jayitri
+ജിനേശ്വര	jinēśvara	jinesvara	jinesvara
+ജിഹാന	jihāna	jihana	jihana
+ജീതേശ	jītēśa	jitesa	jitesa
+ജീന്ദാല	jīndāla	jindala	jindala
+ജീവനകലാ	jīvanakalā	jivanakala	jivanakala
+ജീവനീ	jīvanī	jivani	jivani
+ജീവന്തീനീ	jīvantīnī	jivantini	jivantini
+ജുഷ്ടി	juṣṭi	justi	justi
+ജേനീശാ	jēnīśā	jenisa	jenisa
+ജേര്ശീകാ	jērśīkā	jersika	jersika
+ജൈകാപിശ	jaikāpiśa	jaikapisa	jaikapisa
+ജൈചരണ	jaicaraṇa	jaicarana	jaicarana
+ജൈനീശ	jainīśa	jainisa	jainisa
+ജൈപ്രകാശ	jaiprakāśa	jaiprakasa	jaiprakasa
+ജൈവംത	jaivanta	jaivanta	jaivanta
+ജൈസല	jaisala	jaisala	jaisala
+ജൈഹാസീനീ	jaihāsīnī	jaihasini	jaihasini
+ജോംഫീ	jēāmphī	jeamphi	jeamphi
+ജോശനീകാ	jēāśanīkā	jeasanika	jeasanika
+ജോശീതാ	jēāśītā	jeasita	jeasita
+ജ്വാലാ	jvālā	jvala	jvala
+ജ്ഹില	j'hila	j'hila	j'hila
+ജ്ഹീണൂക	j'hīṇūka	j'hinuka	j'hinuka
+ഝഹനവീ	jhahanavī	jhahanavi	jhahanavi
+ഝാനീശാ	jhānīśā	jhanisa	jhanisa
+ഝാരാ	jhārā	jhara	jhara
+ഝീയാ	jhīyā	jhiya	jhiya
+ഝേനീശാ	jhēnīśā	jhenisa	jhenisa
+ഝ്യാനനീ	jhyānanī	jhyanani	jhyanani
+ടീംകു	ṭīṅku	tinku	tinku
+ഠുമരീ	ṭhumarī	thumari	thumari
+തക്ശീ	takśī	taksi	taksi
+തക്ശീല	takśīla	taksila	taksila
+തജജ്ഞ	tajajña	tajajna	tajajna
+തനവീ	tanavī	tanavi	tanavi
+തനിഷ്ക	taniṣka	taniska	taniska
+തനുംജാശ്രീ	tanun̄jāśrī	tanunjasri	tanunjasri
+തനുംശ്കാ	tanunśkā	tanunska	tanunska
+തനോജ	tanēāja	taneaja	taneaja
+തപസ	tapasa	tapasa	tapasa
+തപസ്വിനീ	tapasvinī	tapasvini	tapasvini
+തമില  സേല്വീ	tamila  sēlvī	tamila  selvi	tamila  selvi
+തമിശ	tamiśa	tamisa	tamisa
+തമോഘ്നാ	tamēāghnā	tameaghna	tameaghna
+തമോനഷ	tamēānaṣa	tameanasa	tameanasa
+തരംജോത	taran̄jēāta	taranjeata	taranjeata
+തരനീ	taranī	tarani	tarani
+തരലാ	taralā	tarala	tarala
+തരീനീ	tarīnī	tarini	tarini
+തരുശ്രീ	taruśrī	tarusri	tarusri
+തരൂണീ	tarūṇī	taruni	taruni
+തവലീന :	tavalīna :	tavalina :	tavalina :
+തവിഷാ	taviṣā	tavisa	tavisa
+തസ്യ	tasya	tasya	tasya
+താക്ഷ്യാ	tākṣyā	taksya	taksya
+താജേന്ദര	tājēndara	tajendara	tajendara
+താനാരുപീ	tānārupī	tanarupi	tanarupi
+താനിയാ	tāniyā	taniya	taniya
+താന്വീഥാ	tānvīthā	tanvitha	tanvitha
+താപീ	tāpī	tapi	tapi
+താരികാ	tārikā	tarika	tarika
+താരീനീ	tārīnī	tarini	tarini
+താരൂശ	tārūśa	tarusa	tarusa
+താലംക	tālaṅka	talanka	talanka
+താലീന	tālīna	talina	talina
+താലേശ	tālēśa	talesa	talesa
+താവന	tāvana	tavana	tavana
+താവീശാ	tāvīśā	tavisa	tavisa
+തിതലീ	titalī	titali	titali
+തിനാശ	tināśa	tinasa	tinasa
+തിലക	tilaka	tilaka	tilaka
+തീഈവ്യേശ	tī'īvyēśa	ti'ivyesa	ti'ivyesa
+തീര്ഥാ	tīrthā	tirtha	tirtha
+തീസ്ചാ	tīscā	tisca	tisca
+തുത്തീ	tuttī	tutti	tutti
+തുനാവാ	tunāvā	tunava	tunava
+തുന്ഗാര	tun'gāra	tun'gara	tun'gara
+തുപമ	tupama	tupama	tupama
+തുരഗ	turaga	turaga	turaga
+തുശീഥാ	tuśīthā	tusitha	tusitha
+തൃപേശ	tr̥pēśa	trpesa	trpesa
+തേജസ	tējasa	tejasa	tejasa
+തേജസ്വീ	tējasvī	tejasvi	tejasvi
+തേജസ്വീന	tējasvīna	tejasvina	tejasvina
+തേജേനദര	tējēnadara	tejenadara	tejenadara
+തേജോമയ	tējēāmaya	tejeamaya	tejeamaya
+തോയേശ	tēāyēśa	teayesa	teayesa
+തോശീകാ	tēāśīkā	teasika	teasika
+തൌരുസ	terusa	terusa	terusa
+ത്രികായാ	trikāyā	trikaya	trikaya
+ത്രിപുരസുംദരീ	tripurasundarī	tripurasundari	tripurasundari
+ത്രിഭുവന	tribhuvana	tribhuvana	tribhuvana
+ത്രിമാന	trimāna	trimana	trimana
+ത്രിമൂര്തി	trimūrti	trimurti	trimurti
+ത്രിവേണീ	trivēṇī	triveni	triveni
+ത്രിശല	triśala	trisala	trisala
+ത്രിശലാനാ	triśalānā	trisalana	trisalana
+ത്രീഝ്യാ	trījhyā	trijhya	trijhya
+ത്രീതിയാ	trītiyā	tritiya	tritiya
+ത്രീനേശ	trīnēśa	trinesa	trinesa
+ത്രീപന	trīpana	tripana	tripana
+ത്രീപ്ത	trīpta	tripta	tripta
+ത്രീവീദ	trīvīda	trivida	trivida
+ത്വരിതാ	tvaritā	tvarita	tvarita
+ത്വീശീ	tvīśī	tvisi	tvisi
+ത്വേസാ	tvēsā	tvesa	tvesa
+ഥംസീ	thansī	thansi	thansi
+ഥനീരികാ	thanīrikā	thanirika	thanirika
+ഥാകാപ്പന്സ്വാമീ	thākāppansvāmī	thakappansvami	thakappansvami
+ഥാരികാ	thārikā	tharika	tharika
+ഥാവനീ	thāvanī	thavani	thavani
+ഥീരീശ്കാ	thīrīśkā	thiriska	thiriska
+ഥുസീഥാ	thusīthā	thusitha	thusitha
+ഥ്രേശാ	thrēśā	thresa	thresa
+ദംദാപാനീ	dandāpānī	dandapani	dandapani
+ദക്ഷാഹതാ	dakṣāhatā	daksahata	daksahata
+ദബീത	dabīta	dabita	dabita
+ദബ്ന്ശും	dabnśuṁ	dabnsum	dabnsum
+ദയാദാ	dayādā	dayada	dayada
+ദയാനിതാ	dayānitā	dayanita	dayanita
+ദരഹാസ	darahāsa	darahasa	darahasa
+ദര്ശ	darśa	darsa	darsa
+ദര്ശക	darśaka	darsaka	darsaka
+ദര്ശികാ	darśikā	darsika	darsika
+ദര്ശീനീ	darśīnī	darsini	darsini
+ദര്സീകാ	darsīkā	darsika	darsika
+ദശാഗ്രീവാ ശീരോഹരാ	daśāgrīvā śīrēāharā	dasagriva sireahara	dasagriva sireahara
+ദശാഗ്രീവാകുലാന്താകാ	daśāgrīvākulāntākā	dasagrivakulantaka	dasagrivakulantaka
+ദശാനന	daśānana	dasanana	dasanana
+ദഹാ	dahā	daha	daha
+ദാനാസ്വീ	dānāsvī	danasvi	danasvi
+ദാനുംശ്രീ	dānunśrī	danunsri	danunsri
+ദാന്ദാകാരാന്യ പുന്യകൃതേ	dāndākārān'ya pun'yakr̥tē	dandakaran'ya pun'yakrte	dandakaran'ya pun'yakrte
+ദാരുല	dārula	darula	darula
+ദാഹക	dāhaka	dahaka	dahaka
+ദികീശംദ	dikīśanda	dikisanda	dikisanda
+ദിഗീശാ	digīśā	digisa	digisa
+ദിപംശീ	dipanśī	dipansi	dipansi
+ദിപശീകീ	dipaśīkī	dipasiki	dipasiki
+ദിപേംദര	dipēndara	dipendara	dipendara
+ദിപ്താ	diptā	dipta	dipta
+ദിബസരീ	dibasarī	dibasari	dibasari
+ദിവീഥാ	divīthā	divitha	divitha
+ദിവേനാ	divēnā	divena	divena
+ദീതാ	dītā	dita	dita
+ദീനബംധു	dīnabandhu	dinabandhu	dinabandhu
+ദീപഥീ	dīpathī	dipathi	dipathi
+ദീപപ്രഭാ	dīpaprabhā	dipaprabha	dipaprabha
+ദീപമാലാ	dīpamālā	dipamala	dipamala
+ദീപശിഖാ	dīpaśikhā	dipasikha	dipasikha
+ദീപാംജലി	dīpān̄jali	dipanjali	dipanjali
+ദീപാശാ	dīpāśā	dipasa	dipasa
+ദീപിത	dīpita	dipita	dipita
+ദീവാംശ	dīvānśa	divansa	divansa
+ദേജ	dēja	deja	deja
+ദേബജ്യോതീ	dēbajyēātī	debajyeati	debajyeati
+ദേബദാത്താ	dēbadāttā	debadatta	debadatta
+ദേബദ്രിതാ	dēbadritā	debadrita	debadrita
+ദേബന്ശീ	dēbanśī	debansi	debansi
+ദേയ്വയാനാകാന്തന	dēyvayānākāntana	deyvayanakantana	deyvayanakantana
+ദേവഗര്ഭാ	dēvagarbhā	devagarbha	devagarbha
+ദേവജ്യോതി	dēvajyēāti	devajyeati	devajyeati
+ദേവദാന	dēvadāna	devadana	devadana
+ദേവന്ദ്ര	dēvandra	devandra	devandra
+ദേവമദാനാ	dēvamadānā	devamadana	devamadana
+ദേവരാജ	dēvarāja	devaraja	devaraja
+ദേവശ്രീ	dēvaśrī	devasri	devasri
+ദേവാംഗനാ	dēvāṅganā	devangana	devangana
+ദേവാംഗീ	dēvāṅgī	devangi	devangi
+ദേവാംശു	dēvānśu	devansu	devansu
+ദേവാദീത്യാ	dēvādītyā	devaditya	devaditya
+ദേവാനീ	dēvānī	devani	devani
+ദേവാന്ശാ	dēvānśā	devansa	devansa
+ദേവാപ്രിയാ	dēvāpriyā	devapriya	devapriya
+ദേവാമനോഹാരീ	dēvāmanēāhārī	devamaneahari	devamaneahari
+ദേവീന	dēvīna	devina	devina
+ദേവീലാല	dēvīlāla	devilala	devilala
+ദേവേന	dēvēna	devena	devena
+ദേവേശീ	dēvēśī	devesi	devesi
+ദേവ്യഹ്നാന	dēvyahnāna	devyahnana	devyahnana
+ദേശാവംത	dēśāvanta	desavanta	desavanta
+ദൈത്യാകുലാന്താകാ	daityākulāntākā	daityakulantaka	daityakulantaka
+ദൈവ്യാ	daivyā	daivya	daivya
+ധക്ശീന്യ	dhakśīn'ya	dhaksin'ya	dhaksin'ya
+ധനസുഖ	dhanasukha	dhanasukha	dhanasukha
+ധനാജീ	dhanājī	dhanaji	dhanaji
+ധനിഷ്ഠ	dhaniṣṭha	dhanistha	dhanistha
+ധനു	dhanu	dhanu	dhanu
+ധനുജാ	dhanujā	dhanuja	dhanuja
+ധനേശീ	dhanēśī	dhanesi	dhanesi
+ധന്വികാ	dhanvikā	dhanvika	dhanvika
+ധരമനിഷ്ഠ	dharamaniṣṭha	dharamanistha	dharamanistha
+ധരാമാം	dharāmāṁ	dharamam	dharamam
+ധരാഹാസീനീ	dharāhāsīnī	dharahasini	dharahasini
+ധരീശ	dharīśa	dharisa	dharisa
+ധര്മ  ദുത്ത	dharma  dutta	dharma  dutta	dharma  dutta
+ധര്മഅധ്യക്ഷ	dharma'adhyakṣa	dharma'adhyaksa	dharma'adhyaksa
+ധര്മദിത്യ	dharmaditya	dharmaditya	dharmaditya
+ധര്മദേവ	dharmadēva	dharmadeva	dharmadeva
+ധര്ശീതാ	dharśītā	dharsita	dharsita
+ധര്ശീനീ	dharśīnī	dharsini	dharsini
+ധാമീനീ	dhāmīnī	dhamini	dhamini
+ധാരാനീ	dhārānī	dharani	dharani
+ധിതി	dhiti	dhiti	dhiti
+ധിതീ	dhitī	dhiti	dhiti
+ധീപ്ത്ഹാ	dhīpt'hā	dhipt'ha	dhipt'ha
+ധീമാഹീ	dhīmāhī	dhimahi	dhimahi
+ധീര്ഥാ	dhīrthā	dhirtha	dhirtha
+ധേയാംശീ	dhēyānśī	dheyansi	dheyansi
+ധൈര്യ്യാ	dhairyyā	dhairyya	dhairyya
+ധ്യുഥീ	dhyuthī	dhyuthi	dhyuthi
+ധ്രുമീ	dhrumī	dhrumi	dhrumi
+നംദക	nandaka	nandaka	nandaka
+നംദു	nandu	nandu	nandu
+നക്ശ	nakśa	naksa	naksa
+നക്സത്രരാജാ	naksatrarājā	naksatraraja	naksatraraja
+നഗമാനീ	nagamānī	nagamani	nagamani
+നടവര	naṭavara	natavara	natavara
+നത്രീശാ	natrīśā	natrisa	natrisa
+നദീപ	nadīpa	nadipa	nadipa
+നഭാ	nabhā	nabha	nabha
+നഭോമാനീ	nabhēāmānī	nabheamani	nabheamani
+നമന	namana	namana	namana
+നമനാ	namanā	namana	namana
+നയന	nayana	nayana	nayana
+നരേന്ദ്രന	narēndrana	narendrana	narendrana
+നരേന്ദ്രനാഥ	narēndranātha	narendranatha	narendranatha
+നരേശ	narēśa	naresa	naresa
+നവനീത വിലീപ്തംഗാ	navanīta vilīptaṅgā	navanita viliptanga	navanita viliptanga
+നവമ	navama	navama	navama
+നവരംഗ	navaraṅga	navaranga	navaranga
+നസീബ	nasība	nasiba	nasiba
+നാംബീ	nāmbī	nambi	nambi
+നാഗനാഥ	nāganātha	naganatha	naganatha
+നാഗപാല	nāgapāla	nagapala	nagapala
+നാഗേശ്വരണ	nāgēśvaraṇa	nagesvarana	nagesvarana
+നാഗൈഃ	nāgaiḥ	nagaih	nagaih
+നാതാഭൈരവീ	nātābhairavī	natabhairavi	natabhairavi
+നാതിന	nātina	natina	natina
+നാന്ധീനീ	nāndhīnī	nandhini	nandhini
+നാന്നാന	nānnāna	nannana	nannana
+നാഭിതാ	nābhitā	nabhita	nabhita
+നാഭേംദു	nābhēndu	nabhendu	nabhendu
+നാമത	nāmata	namata	namata
+നായകീ	nāyakī	nayaki	nayaki
+നായാനീ	nāyānī	nayani	nayani
+നായാനീകാ	nāyānīkā	nayanika	nayanika
+നാലിനികാംത	nālinikānta	nalinikanta	nalinikanta
+നാലീനേശയ	nālīnēśaya	nalinesaya	nalinesaya
+നാവീന്യ	nāvīn'ya	navin'ya	navin'ya
+നാവീല	nāvīla	navila	navila
+നാവ്യാ ദുര്ഗാ	nāvyā durgā	navya durga	navya durga
+നാവ്രീതാ	nāvrītā	navrita	navrita
+നികാരാ	nikārā	nikara	nikara
+നിഖിതാ	nikhitā	nikhita	nikhita
+നിഖില	nikhila	nikhila	nikhila
+നിജു	niju	niju	niju
+നിധി	nidhi	nidhi	nidhi
+നിധിപാ	nidhipā	nidhipa	nidhipa
+നിപാ	nipā	nipa	nipa
+നിരംജനാ	niran̄janā	niranjana	niranjana
+നിരമഈ	nirama'ī	nirama'i	nirama'i
+നിരുപമാ	nirupamā	nirupama	nirupama
+നിര്മളാ	nirmaḷā	nirmala	nirmala
+നിര്മിതി	nirmiti	nirmiti	nirmiti
+നിലാശാ	nilāśā	nilasa	nilasa
+നിശാനഥീ	niśānathī	nisanathi	nisanathi
+നീഗീഥാ	nīgīthā	nigitha	nigitha
+നീതു	nītu	nitu	nitu
+നീഥീകാ	nīthīkā	nithika	nithika
+നീധാ	nīdhā	nidha	nidha
+നീധാര്സനാ	nīdhārsanā	nidharsana	nidharsana
+നീമാംലന	nīmānlana	nimanlana	nimanlana
+നീരാലികാ	nīrālikā	niralika	niralika
+നീരൈമാംഥീ	nīraimānthī	niraimanthi	niraimanthi
+നീര്മുകതാ	nīrmukatā	nirmukata	nirmukata
+നീല മാധവ	nīla mādhava	nila madhava	nila madhava
+നീലംജന	nīlan̄jana	nilanjana	nilanjana
+നീലക്ഷ	nīlakṣa	nilaksa	nilaksa
+നീല്ജാ	nīljā	nilja	nilja
+നീശാലീ	nīśālī	nisali	nisali
+നീശീതീ	nīśītī	nisiti	nisiti
+നീശ്മീഥാ	nīśmīthā	nismitha	nismitha
+നീസ്ചീഥാ	nīscīthā	niscitha	niscitha
+നീഹാ	nīhā	niha	niha
+നേമീശാ	nēmīśā	nemisa	nemisa
+നേയ്സാ	nēysā	neysa	neysa
+നേരീശാ	nērīśā	nerisa	nerisa
+നൈജാ	naijā	naija	naija
+നൈരീതീ	nairītī	nairiti	nairiti
+നൈവേധീ	naivēdhī	naivedhi	naivedhi
+നൌസദ	nesada	nesada	nesada
+പംകജന	paṅkajana	pankajana	pankajana
+പംചഭൂതാത്മികാ	pan̄cabhūtātmikā	pancabhutatmika	pancabhutatmika
+പംഥീനീ	panthīnī	panthini	panthini
+പഝ്ഹേനീ	pajhhēnī	pajhheni	pajhheni
+പത്താമ്ബരാപരീധാനാ	pattāmbarāparīdhānā	pattambaraparidhana	pattambaraparidhana
+പത്ര	patra	patra	patra
+പന്ദാലാവാസന	pandālāvāsana	pandalavasana	pandalavasana
+പമ്പാ	pampā	pampa	pampa
+പമ്ഫാ	pamphā	pampha	pampha
+പയാസ	payāsa	payasa	payasa
+പയോധീ	payēādhī	payeadhi	payeadhi
+പരംതാപാ	parantāpā	parantapa	parantapa
+പരമാംത്മികാ	paramāntmikā	paramantmika	paramantmika
+പരമാംന്ത്ര	paramānntra	paramanntra	paramanntra
+പരമിലാ	paramilā	paramila	paramila
+പരമേശ്വരീ	paramēśvarī	paramesvari	paramesvari
+പരമ്വാര്ദാന	paramvārdāna	paramvardana	paramvardana
+പരവാനീ	paravānī	paravani	paravani
+പരവിംദര	paravindara	paravindara	paravindara
+പരാകാഷ	parākāṣa	parakasa	parakasa
+പരാവീ	parāvī	paravi	paravi
+പരിഹാ	parihā	pariha	pariha
+പര്തീബന	partībana	partibana	partibana
+പര്ലീ	parlī	parli	parli
+പര്വ	parva	parva	parva
+പലാക്ഷ	palākṣa	palaksa	palaksa
+പലാശീനീ	palāśīnī	palasini	palasini
+പവന	pavana	pavana	pavana
+പവനസുത	pavanasuta	pavanasuta	pavanasuta
+പശുപതി	paśupati	pasupati	pasupati
+പഹലാജ	pahalāja	pahalaja	pahalaja
+പാടലാ	pāṭalā	patala	patala
+പാന്ദുരംഗാ	pānduraṅgā	panduranga	panduranga
+പായല	pāyala	payala	payala
+പാരു	pāru	paru	paru
+പാര്ഥിക	pārthika	parthika	parthika
+പാര്ഥീവീ	pārthīvī	parthivi	parthivi
+പാര്ഥോ	pārthēā	parthea	parthea
+പാളവീ	pāḷavī	palavi	palavi
+പാവകീ	pāvakī	pavaki	pavaki
+പാവനാ	pāvanā	pavana	pavana
+പാവാനാ	pāvānā	pavana	pavana
+പാഹീ	pāhī	pahi	pahi
+പിവാല	pivāla	pivala	pivala
+പൂജന	pūjana	pujana	pujana
+പൂരതീ	pūratī	purati	purati
+പൂരികാ	pūrikā	purika	purika
+പൂര്വജാ	pūrvajā	purvaja	purvaja
+പൂര്വികാ	pūrvikā	purvika	purvika
+പേഖമ	pēkhama	pekhama	pekhama
+പേത്ചീ	pētcī	petci	petci
+പേരാരസീ	pērārasī	perarasi	perarasi
+പ്രകൃഥീ	prakr̥thī	prakrthi	prakrthi
+പ്രഗന്യാ	pragan'yā	pragan'ya	pragan'ya
+പ്രഗ്യപരാമിതാ	pragyaparāmitā	pragyaparamita	pragyaparamita
+പ്രജാനാ	prajānā	prajana	prajana
+പ്രനാദാ	pranādā	pranada	pranada
+പ്രനീധാനാ	pranīdhānā	pranidhana	pranidhana
+പ്രബകരണ	prabakaraṇa	prabakarana	prabakarana
+പ്രഭാകര	prabhākara	prabhakara	prabhakara
+പ്രഭാകരന	prabhākarana	prabhakarana	prabhakarana
+പ്രഭാത	prabhāta	prabhata	prabhata
+പ്രഭാവ	prabhāva	prabhava	prabhava
+പ്രാതീകാ	prātīkā	pratika	pratika
+ഫനീ	phanī	phani	phani
+ഫനീഭുഷണ	phanībhuṣaṇa	phanibhusana	phanibhusana
+ഫാല്ഗുനീ	phālgunī	phalguni	phalguni
+ഫൂലന	phūlana	phulana	phulana
+ഫ്രാന്ചീസ	phrāncīsa	phrancisa	phrancisa
+ബംദിശ	bandiśa	bandisa	bandisa
+ബംധൂല	bandhūla	bandhula	bandhula
+ബംശീ	banśī	bansi	bansi
+ബംസീധര	bansīdhara	bansidhara	bansidhara
+ബകുലാ	bakulā	bakula	bakula
+ബകൂല	bakūla	bakula	bakula
+ബദ്രീ	badrī	badri	badri
+ബനജ	banaja	banaja	banaja
+ബനവാരീ	banavārī	banavari	banavari
+ബബന	babana	babana	babana
+ബബിശ	babiśa	babisa	babisa
+ബര്ഹന	bar'hana	bar'hana	bar'hana
+ബലബീര	balabīra	balabira	balabira
+ബഹവാസ്യ	bahavāsya	bahavasya	bahavasya
+ബാബു	bābu	babu	babu
+ബാബുല	bābula	babula	babula
+ബാല മുകുന്ദ	bāla mukunda	bala mukunda	bala mukunda
+ബാലധി	bāladhi	baladhi	baladhi
+ബാലാമോഹന	bālāmēāhana	balameahana	balameahana
+ബാലാരാജ	bālārāja	balaraja	balaraja
+ബാലാശംകര	bālāśaṅkara	balasankara	balasankara
+ബാലു	bālu	balu	balu
+ബാലേന്ദു	bālēndu	balendu	balendu
+ബാസ്കാര	bāskāra	baskara	baskara
+ബിനീതാ	binītā	binita	binita
+ബീനും	bīnuṁ	binum	binum
+ബീന്ദുശ്രീ	bīnduśrī	bindusri	bindusri
+ബീന്നീകേര	bīnnīkēra	binnikera	binnikera
+ബീപുല	bīpula	bipula	bipula
+ബീബീന	bībīna	bibina	bibina
+ബീരത	bīrata	birata	birata
+ബീഹാന	bīhāna	bihana	bihana
+ബേനീതാ	bēnītā	benita	benita
+ബേനും	bēnuṁ	benum	benum
+ബേലുരമീ	bēluramī	belurami	belurami
+ബേല്ലീ	bēllī	belli	belli
+ബൈവാവീ	baivāvī	baivavi	baivavi
+ബൈസാഖീ	baisākhī	baisakhi	baisakhi
+ബ്രീഥ്ഹീ	brīthhī	brithhi	brithhi
+ബ്ലേസ്സീ	blēs'sī	bles'si	bles'si
+ഭഗവാന	bhagavāna	bhagavana	bhagavana
+ഭദ്രക്ഷ	bhadrakṣa	bhadraksa	bhadraksa
+ഭദ്രനിധി	bhadranidhi	bhadranidhi	bhadranidhi
+ഭദ്രപ്രിയാ	bhadrapriyā	bhadrapriya	bhadrapriya
+ഭദ്രിക	bhadrika	bhadrika	bhadrika
+ഭദ്രീശാ	bhadrīśā	bhadrisa	bhadrisa
+ഭവാനീ	bhavānī	bhavani	bhavani
+ഭവ്യരാജ	bhavyarāja	bhavyaraja	bhavyaraja
+ഭാഗവംതീ	bhāgavantī	bhagavanti	bhagavanti
+ഭാദരന	bhādarana	bhadarana	bhadarana
+ഭാനുമിത്ര	bhānumitra	bhanumitra	bhanumitra
+ഭാരഥീ	bhārathī	bharathi	bharathi
+ഭാര്ഗവന	bhārgavana	bhargavana	bhargavana
+ഭാര്ഗവാ	bhārgavā	bhargava	bhargava
+ഭാര്ഘവീ	bhārghavī	bharghavi	bharghavi
+ഭാര്ദ്ദ്വാജ	bhārddvāja	bharddvaja	bharddvaja
+ഭാലേംദ്ര	bhālēndra	bhalendra	bhalendra
+ഭാവതീ	bhāvatī	bhavati	bhavati
+ഭാവീഗുരും	bhāvīguruṁ	bhavigurum	bhavigurum
+ഭാവ്യമ	bhāvyama	bhavyama	bhavyama
+ഭാശ്വീനീ	bhāśvīnī	bhasvini	bhasvini
+ഭാസു	bhāsu	bhasu	bhasu
+ഭാസ്കാരീ	bhāskārī	bhaskari	bhaskari
+ഭാസ്കേര	bhāskēra	bhaskera	bhaskera
+ഭീമശംകര	bhīmaśaṅkara	bhimasankara	bhimasankara
+ഭൂദേവ	bhūdēva	bhudeva	bhudeva
+ഭൂപത	bhūpata	bhupata	bhupata
+ഭൂപാല	bhūpāla	bhupala	bhupala
+ഭൂമാ	bhūmā	bhuma	bhuma
+ഭൂമാം	bhūmāṁ	bhumam	bhumam
+ഭേരേശ	bhērēśa	bheresa	bheresa
+ഭൈരവീ	bhairavī	bhairavi	bhairavi
+മംഗലമ	maṅgalama	mangalama	mangalama
+മംഗേശ	maṅgēśa	mangesa	mangesa
+മംജു  പ്രസന്ന	man̄ju  prasanna	manju  prasanna	manju  prasanna
+മംജുനാഥ	man̄junātha	manjunatha	manjunatha
+മംജുലാ	man̄julā	manjula	manjula
+മംത	manta	manta	manta
+മംതോഷ	mantēāṣa	manteasa	manteasa
+മംദിഥാ	mandithā	manditha	manditha
+മംദിരാ	mandirā	mandira	mandira
+മകാലീ	makālī	makali	makali
+മകുര	makura	makura	makura
+മഗന	magana	magana	magana
+മണികാംത	maṇikānta	manikanta	manikanta
+മദുരാ	madurā	madura	madura
+മധുനിഷാ	madhuniṣā	madhunisa	madhunisa
+മധുമാംലീ	madhumānlī	madhumanli	madhumanli
+മധുരിമാ	madhurimā	madhurima	madhurima
+മധുവംതീ	madhuvantī	madhuvanti	madhuvanti
+മനജീത	manajīta	manajita	manajita
+മനപ	manapa	manapa	manapa
+മനസ്വിന	manasvina	manasvina	manasvina
+മനാല്പ	manālpa	manalpa	manalpa
+മനീതാ	manītā	manita	manita
+മനീഷ	manīṣa	manisa	manisa
+മനോജ	manēāja	maneaja	maneaja
+മനോരനജനീ	manēāranajanī	manearanajani	manearanajani
+മനോരിഥാ	manēārithā	manearitha	manearitha
+മന്നത	mannata	mannata	mannata
+മന്മായീ	manmāyī	manmayi	manmayi
+മല്ലികാ	mallikā	mallika	mallika
+മഹംത	mahanta	mahanta	mahanta
+മഹാതപസ്വീ	mahātapasvī	mahatapasvi	mahatapasvi
+മഹാദുര്ഗാ	mahādurgā	mahadurga	mahadurga
+മഹാദേവാ	mahādēvā	mahadeva	mahadeva
+മഹാദേവാദീപുജീതാ	mahādēvādīpujītā	mahadevadipujita	mahadevadipujita
+മഹാന്തേശ	mahāntēśa	mahantesa	mahantesa
+മഹാബാലാ	mahābālā	mahabala	mahabala
+മഹാസ്വേതാ	mahāsvētā	mahasveta	mahasveta
+മഹിപതി	mahipati	mahipati	mahipati
+മഹിഷാസുരമര്ദിനീ	mahiṣāsuramardinī	mahisasuramardini	mahisasuramardini
+മഹീജിത	mahījita	mahijita	mahijita
+മഹേംദ്രാ	mahēndrā	mahendra	mahendra
+മഹേശ	mahēśa	mahesa	mahesa
+മഹേശനീ	mahēśanī	mahesani	mahesani
+മഹേശീ	mahēśī	mahesi	mahesi
+മാംതിക	māntika	mantika	mantika
+മാംനീമോഝ്ഹീ	mānnīmēājhhī	mannimeajhhi	mannimeajhhi
+മാംനുസരീ	mānnusarī	mannusari	mannusari
+മാംന്ക്ഷ	mānnkṣa	mannksa	mannksa
+മാംന്ഗീരീ	mānn'gīrī	mann'giri	mann'giri
+മാംന്താവ്യാഹ	mānntāvyāha	manntavyaha	manntavyaha
+മാംന്തീകാ	mānntīkā	manntika	manntika
+മാംന്ദീതാ	mānndītā	manndita	manndita
+മാംലാമാംകാല മകാന	mānlāmāṅkāla makāna	manlamankala makana	manlamankala makana
+മാഇല	mā'ila	ma'ila	ma'ila
+മാനകാ	mānakā	manaka	manaka
+മാനജ	mānaja	manaja	manaja
+മാനശ	mānaśa	manasa	manasa
+മാനിക	mānika	manika	manika
+മാനീശീന	mānīśīna	manisina	manisina
+മാനോരിത	mānēārita	manearita	manearita
+മാന്കന	mānkana	mankana	mankana
+മാന്ദാവിക	māndāvika	mandavika	mandavika
+മായാ	māyā	maya	maya
+മാര്ഗശീ	mārgaśī	margasi	margasi
+മാര്ഗീ	mārgī	margi	margi
+മാര്തംദ	mārtanda	martanda	martanda
+മാര്ഥീകാ	mārthīkā	marthika	marthika
+മാര്യ	mārya	marya	marya
+മാര്യാ	māryā	marya	marya
+മാര്ഷാ	mārṣā	marsa	marsa
+മാലാര്കോഡീ	mālārkēāḍī	malarkeadi	malarkeadi
+മാലിനീ	mālinī	malini	malini
+മാല്ലേശാ	māllēśā	mallesa	mallesa
+മാസൂമ	māsūma	masuma	masuma
+മാസൂമീ	māsūmī	masumi	masumi
+മാഹിയാ	māhiyā	mahiya	mahiya
+മാഹിരാജ	māhirāja	mahiraja	mahiraja
+മാഹുലീ	māhulī	mahuli	mahuli
+മിലീ	milī	mili	mili
+മിഹീകാ	mihīkā	mihika	mihika
+മീനാ	mīnā	mina	mina
+മേധ	mēdha	medha	medha
+മേധീനീ	mēdhīnī	medhini	medhini
+മൈത്രായ	maitrāya	maitraya	maitraya
+മൌലീശാ	melīśā	melisa	melisa
+മ്യ്ഥിലീ	mythilī	mythili	mythili
+യംശ	yanśa	yansa	yansa
+യക്ഷ	yakṣa	yaksa	yaksa
+യജും	yajuṁ	yajum	yajum
+യജുസ	yajusa	yajusa	yajusa
+യജ്നേശ	yajnēśa	yajnesa	yajnesa
+യഥാര്ഥ	yathārtha	yathartha	yathartha
+യദുനംദന	yadunandana	yadunandana	yadunandana
+യശസ്വിനീ	yaśasvinī	yasasvini	yasasvini
+യശാശ്രീ	yaśāśrī	yasasri	yasasri
+യശ്ദീപ	yaśdīpa	yasdipa	yasdipa
+യശ്മിത	yaśmita	yasmita	yasmita
+യശ്മിതാ	yaśmitā	yasmita	yasmita
+യശ്വാര്ധാനാ	yaśvārdhānā	yasvardhana	yasvardhana
+യശ്വീന	yaśvīna	yasvina	yasvina
+യശ്വീനീ	yaśvīnī	yasvini	yasvini
+യസ്വംഥ	yasvantha	yasvantha	yasvantha
+യാക്സീനീ	yāksīnī	yaksini	yaksini
+യാഗ്നാകായാ	yāgnākāyā	yagnakaya	yagnakaya
+യാഗ്നീഥാ	yāgnīthā	yagnitha	yagnitha
+യാചന	yācana	yacana	yacana
+യാതീരാജു	yātīrāju	yatiraju	yatiraju
+യാദവീ	yādavī	yadavi	yadavi
+യാദവേന്ദ്ര	yādavēndra	yadavendra	yadavendra
+യാന്തി	yānti	yanti	yanti
+യാശ്രീഥാ	yāśrīthā	yasritha	yasritha
+യാഷ്ക	yāṣka	yaska	yaska
+യാസസ്വീ	yāsasvī	yasasvi	yasasvi
+യുഗന്തീകാ	yugantīkā	yugantika	yugantika
+യുഗപ	yugapa	yugapa	yugapa
+യുഗാന്ധര	yugāndhara	yugandhara	yugandhara
+യുതി	yuti	yuti	yuti
+യുവംശ	yuvanśa	yuvansa	yuvansa
+യുവനാഥ	yuvanātha	yuvanatha	yuvanatha
+യുവല	yuvala	yuvala	yuvala
+യുവാഥീ	yuvāthī	yuvathi	yuvathi
+യുവാന  സൂര്യ	yuvāna  sūrya	yuvana  surya	yuvana  surya
+യുവ്നീക	yuvnīka	yuvnika	yuvnika
+യേര്രപ്പാ	yērrappā	yerrappa	yerrappa
+യേശനാ	yēśanā	yesana	yesana
+യേശാസ്വീനീ	yēśāsvīnī	yesasvini	yesasvini
+യേസസരീ	yēsasarī	yesasari	yesasari
+യോഗദേവാ	yēāgadēvā	yeagadeva	yeagadeva
+യോഗരാജ	yēāgarāja	yeagaraja	yeagaraja
+യോഗാനംദ	yēāgānanda	yeagananda	yeagananda
+യോഗിത	yēāgita	yeagita	yeagita
+യോഗിതാ	yēāgitā	yeagita	yeagita
+യോഗിഥ	yēāgitha	yeagitha	yeagitha
+യോഗേശ്വര	yēāgēśvara	yeagesvara	yeagesvara
+യോഗ്ദീപ	yēāgdīpa	yeagdipa	yeagdipa
+യോത്ശനാ	yēātśanā	yeatsana	yeatsana
+യോനേന്ദ്ര	yēānēndra	yeanendra	yeanendra
+യോഹ്ശീനീ	yēāhśīnī	yeahsini	yeahsini
+യൌവാനീ	yevānī	yevani	yevani
+രംഗനാഥ	raṅganātha	ranganatha	ranganatha
+രംജന	ran̄jana	ranjana	ranjana
+രംജികാ	ran̄jikā	ranjika	ranjika
+രംജീവ	ran̄jīva	ranjiva	ranjiva
+രഈര്ഥ	ra'īrtha	ra'irtha	ra'irtha
+രക്ത	rakta	rakta	rakta
+രക്തകമള	raktakamaḷa	raktakamala	raktakamala
+രക്ഷികാ	rakṣikā	raksika	raksika
+രക്ഷിത	rakṣita	raksita	raksita
+രഘവാ	raghavā	raghava	raghava
+രഘവേന്ദര	raghavēndara	raghavendara	raghavendara
+രഘുനാഥ	raghunātha	raghunatha	raghunatha
+രജത	rajata	rajata	rajata
+രജനീശ	rajanīśa	rajanisa	rajanisa
+രജനേശ	rajanēśa	rajanesa	rajanesa
+രജീത	rajīta	rajita	rajita
+രതന	ratana	ratana	ratana
+രതാംജലി	ratān̄jali	ratanjali	ratanjali
+രതീക	ratīka	ratika	ratika
+രതുല	ratula	ratula	ratula
+രത്നാകര	ratnākara	ratnakara	ratnakara
+രത്നാബലീ	ratnābalī	ratnabali	ratnabali
+രഥനാ	rathanā	rathana	rathana
+രന്യ	ran'ya	ran'ya	ran'ya
+രന്വിഥാ	ranvithā	ranvitha	ranvitha
+രബേക	rabēka	rabeka	rabeka
+രമാംസ്വമ്യ	ramānsvamya	ramansvamya	ramansvamya
+രമ്ബേശ	rambēśa	rambesa	rambesa
+രയാന	rayāna	rayana	rayana
+രര്ശ്മീതാ	rarśmītā	rarsmita	rarsmita
+രവി കാന്ത	ravi kānta	ravi kanta	ravi kanta
+രവികാംത	ravikānta	ravikanta	ravikanta
+രവിത	ravita	ravita	ravita
+രവീജാ	ravījā	ravija	ravija
+രവീനാ	ravīnā	ravina	ravina
+രവ്യംകീ	ravyaṅkī	ravyanki	ravyanki
+രശീലാ	raśīlā	rasila	rasila
+രസവംത	rasavanta	rasavanta	rasavanta
+രസ്മീന	rasmīna	rasmina	rasmina
+രാഈ കുമാര	rā'ī kumāra	ra'i kumara	ra'i kumara
+രാഖീ	rākhī	rakhi	rakhi
+രാഗാവ	rāgāva	ragava	ragava
+രാഗിനീ	rāginī	ragini	ragini
+രാഗേശ	rāgēśa	ragesa	ragesa
+രാഗ്വേദ	rāgvēda	ragveda	ragveda
+രാജക	rājaka	rajaka	rajaka
+രാജകന്യാ	rājakan'yā	rajakan'ya	rajakan'ya
+രാജഗോപാല	rājagēāpāla	rajageapala	rajageapala
+രാജയവര്ദന	rājayavardana	rajayavardana	rajayavardana
+രാജാ	rājā	raja	raja
+രാജാര്ശീ	rājārśī	rajarsi	rajarsi
+രാജികാ	rājikā	rajika	rajika
+രാജീവ	rājīva	rajiva	rajiva
+രാജേംദ്രമോഹന	rājēndramēāhana	rajendrameahana	rajendrameahana
+രാജേശ്വര	rājēśvara	rajesvara	rajesvara
+രാജ്യശ്രീ	rājyaśrī	rajyasri	rajyasri
+രാധാനീ	rādhānī	radhani	radhani
+രാനീ	rānī	rani	rani
+രാമ  കീന്കാര	rāma  kīnkāra	rama  kinkara	rama  kinkara
+രാമഗോപാല	rāmagēāpāla	ramageapala	ramageapala
+രാമചന്ദ്രന	rāmacandrana	ramacandrana	ramacandrana
+രാമനാരായണ	rāmanārāyaṇa	ramanarayana	ramanarayana
+രാമരാ	rāmarā	ramara	ramara
+രാമരാജ	rāmarāja	ramaraja	ramaraja
+രാമാംസുഗ്രീവാ	rāmānsugrīvā	ramansugriva	ramansugriva
+രാമാനംദ	rāmānanda	ramananda	ramananda
+രാമാനുജമ	rāmānujama	ramanujama	ramanujama
+രാമോജീ	rāmēājī	rameaji	rameaji
+രാഹിത്യ	rāhitya	rahitya	rahitya
+രാഹീന്യ	rāhīn'ya	rahin'ya	rahin'ya
+രാഹുലരാജ	rāhularāja	rahularaja	rahularaja
+രിദ്ധി	rid'dhi	rid'dhi	rid'dhi
+രീചികാ	rīcikā	ricika	ricika
+രീതൂ	rītū	ritu	ritu
+രീഥേകാ	rīthēkā	ritheka	ritheka
+രീദേവ	rīdēva	rideva	rideva
+രീധമാം	rīdhamāṁ	ridhamam	ridhamam
+രീഭ്യാ	rībhyā	ribhya	ribhya
+രീശും	rīśuṁ	risum	risum
+രീശ്മേഥാ	rīśmēthā	rismetha	rismetha
+രേഖാ	rēkhā	rekha	rekha
+രേത്വിക	rētvika	retvika	retvika
+രേധാ	rēdhā	redha	redha
+രേനാ	rēnā	rena	rena
+രേനേശ	rēnēśa	renesa	renesa
+രേമാംനീകാ	rēmānnīkā	remannika	remannika
+രേമീ	rēmī	remi	remi
+രേവാതീ	rēvātī	revati	revati
+രേവീഥാ	rēvīthā	revitha	revitha
+രേശമീ	rēśamī	resami	resami
+രേശ്വീന	rēśvīna	resvina	resvina
+രേഹാംശീ	rēhānśī	rehansi	rehansi
+രേഹാനാ	rēhānā	rehana	rehana
+രേഹേഈലാ	rēhē'īlā	rehe'ila	rehe'ila
+രേഹ്നുഘാ	rēhnughā	rehnugha	rehnugha
+രൈവത	raivata	raivata	raivata
+രൈവതാ	raivatā	raivata	raivata
+ലംഗീത	laṅgīta	langita	langita
+ലക്ഷ	lakṣa	laksa	laksa
+ലക്ഷാകീ	lakṣākī	laksaki	laksaki
+ലക്ഷിതാ	lakṣitā	laksita	laksita
+ലക്ഷ്മീകാനതമ	lakṣmīkānatama	laksmikanatama	laksmikanatama
+ലജ്ജാ	lajjā	lajja	lajja
+ലജ്ജാകാ	lajjākā	lajjaka	lajjaka
+ലതാ	latā	lata	lata
+ലതേശ	latēśa	latesa	latesa
+ലവപാല	lavapāla	lavapala	lavapala
+ലവലീന	lavalīna	lavalina	lavalina
+ലഹരീ	laharī	lahari	lahari
+ലാക്ശേതാ	lākśētā	lakseta	lakseta
+ലാജവംതീ	lājavantī	lajavanti	lajavanti
+ലാതീശ	lātīśa	latisa	latisa
+ലാനീബന	lānībana	lanibana	lanibana
+ലാഭാ	lābhā	labha	labha
+ലാമ്ബോധാര	lāmbēādhāra	lambeadhara	lambeadhara
+ലാരീനാ	lārīnā	larina	larina
+ലാര്മികാ	lārmikā	larmika	larmika
+ലാര്രാജ	lārrāja	larraja	larraja
+ലാര്ശന	lārśana	larsana	larsana
+ലാവനീ	lāvanī	lavani	lavani
+ലാവിനാ	lāvinā	lavina	lavina
+ലീകേശ	līkēśa	likesa	likesa
+ലീത്സാ	lītsā	litsa	litsa
+ലീനാശാ	līnāśā	linasa	linasa
+ലീനീത	līnīta	linita	linita
+ലീപാക്ഷീ	līpākṣī	lipaksi	lipaksi
+ലീപ്സീകാ	līpsīkā	lipsika	lipsika
+ലീമനാ	līmanā	limana	limana
+ലീലാമഈ	līlāma'ī	lilama'i	lilama'i
+ലീശാംത	līśānta	lisanta	lisanta
+ലുസിയാ	lusiyā	lusiya	lusiya
+ലേഈവീനാ	lē'īvīnā	le'ivina	le'ivina
+ലേഖീശാ	lēkhīśā	lekhisa	lekhisa
+ലേമാര	lēmāra	lemara	lemara
+ലോകനേത്ര	lēākanētra	leakanetra	leakanetra
+ലോകാജനാനീ	lēākājanānī	leakajanani	leakajanani
+ലോകാമാത്രീ	lēākāmātrī	leakamatri	leakamatri
+ലോകീഥാ	lēākīthā	leakitha	leakitha
+ലോകേന്ദ്ര	lēākēndra	leakendra	leakendra
+ലോഗീനീ	lēāgīnī	leagini	leagini
+ലോഗേശ്വരണ	lēāgēśvaraṇa	leagesvarana	leagesvarana
+ലോചനാ	lēācanā	leacana	leacana
+ലോനാ	lēānā	leana	leana
+ലോമാംകേശ	lēāmāṅkēśa	leamankesa	leamankesa
+ലോഹിത	lēāhita	leahita	leahita
+ലോഹിതാശ്വാ	lēāhitāśvā	leahitasva	leahitasva
+ലൌക്യ	lekya	lekya	lekya
+വംദിതാ	vanditā	vandita	vandita
+വംസികൃഷ്ണ	vansikr̥ṣṇa	vansikrsna	vansikrsna
+വനദ	vanada	vanada	vanada
+വനമാംഥീ	vanamānthī	vanamanthi	vanamanthi
+വനസ	vanasa	vanasa	vanasa
+വനിനാധ	vaninādha	vaninadha	vaninadha
+വന്ജുല	vanjula	vanjula	vanjula
+വപുസ	vapusa	vapusa	vapusa
+വയദീശ	vayadīśa	vayadisa	vayadisa
+വരലീ	varalī	varali	varali
+വരിന	varina	varina	varina
+വരിയാസ	variyāsa	variyasa	variyasa
+വരുന	varuna	varuna	varuna
+വരുനികാ	varunikā	varunika	varunika
+വര്ണിത	varṇita	varnita	varnita
+വര്ധമാന	vardhamāna	vardhamana	vardhamana
+വര്ധാനീ	vardhānī	vardhani	vardhani
+വര്ധീമൈനകാപുജീതാ	vardhīmainakāpujītā	vardhimainakapujita	vardhimainakapujita
+വര്നീശാ	varnīśā	varnisa	varnisa
+വര്ശനേയാ	varśanēyā	varsaneya	varsaneya
+വര്ശീകാ	varśīkā	varsika	varsika
+വര്ശീതാ	varśītā	varsita	varsita
+വര്ശീദ	varśīda	varsida	varsida
+വര്ഷനീ	varṣanī	varsani	varsani
+വല്ലികാ	vallikā	vallika	vallika
+വസംതാ	vasantā	vasanta	vasanta
+വസംതീ	vasantī	vasanti	vasanti
+വസീസതാ	vasīsatā	vasisata	vasisata
+വസുമിത്ര	vasumitra	vasumitra	vasumitra
+വസുസേന	vasusēna	vasusena	vasusena
+വാക്പതി	vākpati	vakpati	vakpati
+വാക്ഷു	vākṣu	vaksu	vaksu
+വാച്യ	vācya	vacya	vacya
+വാജ്രക്ഷ	vājrakṣa	vajraksa	vajraksa
+വാതത്മാജ	vātatmāja	vatatmaja	vatatmaja
+വാത്സല്യ	vātsalya	vatsalya	vatsalya
+വാദിവേലും	vādivēluṁ	vadivelum	vadivelum
+വാനര	vānara	vanara	vanara
+വാന്ശുല	vānśula	vansula	vansula
+വാമന	vāmana	vamana	vamana
+വാമാംക്ഷീ	vāmāṅkṣī	vamanksi	vamanksi
+വാമീല	vāmīla	vamila	vamila
+വാരനാ	vāranā	varana	varana
+വാരുനീ	vārunī	varuni	varuni
+വാലാരമാംഥീ	vālāramānthī	valaramanthi	valaramanthi
+വാല്ല്മാംനാലന	vāllmānnālana	vallmannalana	vallmannalana
+വാശു	vāśu	vasu	vasu
+വാസുമന	vāsumana	vasumana	vasumana
+വാഹിനീ	vāhinī	vahini	vahini
+വികീശാ	vikīśā	vikisa	vikisa
+വിക്ഷിത	vikṣita	viksita	viksita
+വിജയാലക്ഷ്മീ	vijayālakṣmī	vijayalaksmi	vijayalaksmi
+വിജയാശാനഥീ	vijayāśānathī	vijayasanathi	vijayasanathi
+വിജീതാ	vijītā	vijita	vijita
+വിദിശാ	vidiśā	vidisa	vidisa
+വിദ്യാ	vidyā	vidya	vidya
+വിദ്യുല	vidyula	vidyula	vidyula
+വിധാഥരീ	vidhātharī	vidhathari	vidhathari
+വിന്ധുജാ	vindhujā	vindhuja	vindhuja
+വിബാലീ	vibālī	vibali	vibali
+വിഭാവാ	vibhāvā	vibhava	vibhava
+വിഭൂതി	vibhūti	vibhuti	vibhuti
+വിഭൂഷ	vibhūṣa	vibhusa	vibhusa
+വിയാമര്ശ	viyāmarśa	viyamarsa	viyamarsa
+വിരഗനാപതീ	viraganāpatī	viraganapati	viraganapati
+വിരഭാദ്രപ്പാ	virabhādrappā	virabhadrappa	virabhadrappa
+വിരാജ	virāja	viraja	viraja
+വിലാശീനീ	vilāśīnī	vilasini	vilasini
+വീണാ	vīṇā	vina	vina
+വീണാധാരീ	vīṇādhārī	vinadhari	vinadhari
+വേക്രാംത	vēkrānta	vekranta	vekranta
+വേഗ	vēga	vega	vega
+വേഗവാഹീനീ	vēgavāhīnī	vegavahini	vegavahini
+വേഗീ	vēgī	vegi	vegi
+വേണു	vēṇu	venu	venu
+വേത്ത്രീ	vēttrī	vettri	vettri
+വേത്രിവാല	vētrivāla	vetrivala	vetrivala
+വേത്രീവേല	vētrīvēla	vetrivela	vetrivela
+വേദകാര്തിക	vēdakārtika	vedakartika	vedakartika
+വേദവല്ലീ	vēdavallī	vedavalli	vedavalli
+വേദാ	vēdā	veda	veda
+വേദാ ശ്രീ	vēdā śrī	veda sri	veda sri
+വേധാംത	vēdhānta	vedhanta	vedhanta
+വേന്കാത്രമണ	vēnkātramaṇa	venkatramana	venkatramana
+വേന്തന	vēntana	ventana	ventana
+വേന്നേലാ	vēnnēlā	vennela	vennela
+വേന്മതീ	vēnmatī	venmati	venmati
+വേലു	vēlu	velu	velu
+വേഹംത	vēhanta	vehanta	vehanta
+വൈകുംഠ	vaikuṇṭha	vaikuntha	vaikuntha
+വൈജീനാഥ	vaijīnātha	vaijinatha	vaijinatha
+വൈദത	vaidata	vaidata	vaidata
+വൈദേഹീ	vaidēhī	vaidehi	vaidehi
+വൈദ്യുംത	vaidyunta	vaidyunta	vaidyunta
+വൈധേ	vaidhē	vaidhe	vaidhe
+വൈധ്യാത	vaidhyāta	vaidhyata	vaidhyata
+വൈരാഗ	vairāga	vairaga	vairaga
+വൈരോചന	vairēācana	vaireacana	vaireacana
+വൈശാലീ	vaiśālī	vaisali	vaisali
+വൈശ്വീ	vaiśvī	vaisvi	vaisvi
+വൈഷ്ണവീ	vaiṣṇavī	vaisnavi	vaisnavi
+വൈസകാ	vaisakā	vaisaka	vaisaka
+സംക്രാംതി	saṅkrānti	sankranti	sankranti
+സംഗമിത്ര	saṅgamitra	sangamitra	sangamitra
+സംഗമീധീരാ	saṅgamīdhīrā	sangamidhira	sangamidhira
+സംചയ	san̄caya	sancaya	sancaya
+സംചീതീ	san̄cītī	sanciti	sanciti
+സംജേനാ	san̄jēnā	sanjena	sanjena
+സംജോലീ	san̄jēālī	sanjeali	sanjeali
+സംതോക	santēāka	santeaka	santeaka
+സംദിപോന	sandipēāna	sandipeana	sandipeana
+സംദീപ	sandīpa	sandipa	sandipa
+സംദേശ	sandēśa	sandesa	sandesa
+സംധരാ	sandharā	sandhara	sandhara
+സംധ്യാ	sandhyā	sandhya	sandhya
+സംബീതാ	sambītā	sambita	sambita
+സംമീതാ	sammītā	sammita	sammita
+സംയുക്ത	sanyukta	sanyukta	sanyukta
+സംവിധാ	sanvidhā	sanvidha	sanvidha
+സംവീഥാ	sanvīthā	sanvitha	sanvitha
+സംസ്കൃതി	sanskr̥ti	sanskrti	sanskrti
+സംഹിത	sanhita	sanhita	sanhita
+സക്ശീന്യാ	sakśīn'yā	saksin'ya	saksin'ya
+സഖ്യാ	sakhyā	sakhya	sakhya
+സഗന	sagana	sagana	sagana
+സഗുനാ	sagunā	saguna	saguna
+സചിതാ	sacitā	sacita	sacita
+സചിദാനംദ വിഗ്രഹ	sacidānanda vigraha	sacidananda vigraha	sacidananda vigraha
+സചേതന	sacētana	sacetana	sacetana
+സച്ചിദാനംദാ	saccidānandā	saccidananda	saccidananda
+സജീത	sajīta	sajita	sajita
+സജീലീ	sajīlī	sajili	sajili
+സദഗതി	sadagati	sadagati	sadagati
+സദഗുനാ	sadagunā	sadaguna	sadaguna
+സദാശിവ	sadāśiva	sadasiva	sadasiva
+സദിശ	sadiśa	sadisa	sadisa
+സപനാ	sapanā	sapana	sapana
+സപുഷ്പാ	sapuṣpā	sapuspa	sapuspa
+സപ്താബീ	saptābī	saptabi	saptabi
+സപ്തോര്ശീ	saptēārśī	saptearsi	saptearsi
+സമജാ	samajā	samaja	samaja
+സമദര്ശീ	samadarśī	samadarsi	samadarsi
+സമഭ്ദ്ധാ	samabhd'dhā	samabhd'dha	samabhd'dha
+സമരേശ	samarēśa	samaresa	samaresa
+സമാംദ്രിതാ	samāndritā	samandrita	samandrita
+സമാംര്ധ	samānrdha	samanrdha	samanrdha
+സമാജസ	samājasa	samajasa	samajasa
+സമാരാസ്യാ	samārāsyā	samarasya	samarasya
+സമിക	samika	samika	samika
+സമിരന	samirana	samirana	samirana
+സമേംദ്ര	samēndra	samendra	samendra
+സമേശ	samēśa	samesa	samesa
+സമ്പൂര്ണ	sampūrṇa	sampurna	sampurna
+സമ്പ്രഥ്യ	samprathya	samprathya	samprathya
+സമ്പ്രീതീ	samprītī	sampriti	sampriti
+സമ്രാട	samrāṭa	samrata	samrata
+സമ്രീധ	samrīdha	samridha	samridha
+സരസംഗീ	sarasaṅgī	sarasangi	sarasangi
+സലീജ	salīja	salija	salija
+സഹര്സീതാ	saharsītā	saharsita	saharsita
+സഹശ്രദ	sahaśrada	sahasrada	sahasrada
+സഹസ്ത്രജീത	sahastrajīta	sahastrajita	sahastrajita
+സഹസ്ത്രബാഹു	sahastrabāhu	sahastrabahu	sahastrabahu
+സഹീത	sahīta	sahita	sahita
+സഹീരാമ	sahīrāma	sahirama	sahirama
+സഹ്യ	sahya	sahya	sahya
+സാംജ	sān̄ja	sanja	sanja
+സാഇ രാമ	sā'i rāma	sa'i rama	sa'i rama
+സാഈനാഥ	sā'īnātha	sa'inatha	sa'inatha
+സാചീ	sācī	saci	saci
+സാജന	sājana	sajana	sajana
+സാദ്രീശീ	sādrīśī	sadrisi	sadrisi
+സാദ്വിഥാ	sādvithā	sadvitha	sadvitha
+സാധന	sādhana	sadhana	sadhana
+സാധ്യാ	sādhyā	sadhya	sadhya
+സാനിധ്യ	sānidhya	sanidhya	sanidhya
+സാമംതാ	sāmantā	samanta	samanta
+സാമ്ഭാ	sāmbhā	sambha	sambha
+സാരണീ	sāraṇī	sarani	sarani
+സാരഥീ	sārathī	sarathi	sarathi
+സാരികാ	sārikā	sarika	sarika
+സാലവീ	sālavī	salavi	salavi
+സാലസാ	sālasā	salasa	salasa
+സൈകത	saikata	saikata	saikata
+സൈനീത്യ	sainītya	sainitya	sainitya
+സൈന്ധന്യ	saindhan'ya	saindhan'ya	saindhan'ya
+സൈലീ	sailī	saili	saili
+സൈഹാര്സന	saihārsana	saiharsana	saiharsana
+ഹംസമാലാ	hansamālā	hansamala	hansamala
+ഹംസാവാഥ്യ	hansāvāthya	hansavathya	hansavathya
+ഹനാര്വീന	hanārvīna	hanarvina	hanarvina
+ഹനീതാ	hanītā	hanita	hanita
+ഹനുപ	hanupa	hanupa	hanupa
+ഹനുമാന	hanumāna	hanumana	hanumana
+ഹബീതാ	habītā	habita	habita
+ഹമസാദീപികാ	hamasādīpikā	hamasadipika	hamasadipika
+ഹമസാനംദീനീ	hamasānandīnī	hamasanandini	hamasanandini
+ഹമീര	hamīra	hamira	hamira
+ഹരജീത	harajīta	harajita	harajita
+ഹരജീവന	harajīvana	harajivana	harajivana
+ഹരനാധ	haranādha	haranadha	haranadha
+ഹരശും	haraśuṁ	harasum	harasum
+ഹരികിശന	harikiśana	harikisana	harikisana
+ഹരിഗംഗാ	harigaṅgā	hariganga	hariganga
+ഹരിഗോപാല	harigēāpāla	harigeapala	harigeapala
+ഹരിദാസ	haridāsa	haridasa	haridasa
+ഹരിദ്വാര	haridvāra	haridvara	haridvara
+ഹരിപ്രീത	hariprīta	hariprita	hariprita
+ഹരിമംതീ	harimantī	harimanti	harimanti
+ഹരീ	harī	hari	hari
+ഹരേശ്വര	harēśvara	haresvara	haresvara
+ഹര്മീന	harmīna	harmina	harmina
+ഹര്ഷണ	harṣaṇa	harsana	harsana
+ഹര്സികാ	harsikā	harsika	harsika
+ഹശ്മീതാ	haśmītā	hasmita	hasmita
+ഹസമുഖ	hasamukha	hasamukha	hasamukha
+ഹസീതാ	hasītā	hasita	hasita
+ഹസ്വീഥാ	hasvīthā	hasvitha	hasvitha
+ഹാര്ദീനീ	hārdīnī	hardini	hardini
+ഹാര്ശീനീ	hārśīnī	harsini	harsini
+ഹാലിക	hālika	halika	halika
+ഹിംഡോള	hiṇḍēāḷa	hindeala	hindeala
+ഹിംദോലാ	hindēālā	hindeala	hindeala
+ഹിതാക്ഷീ	hitākṣī	hitaksi	hitaksi
+ഹിതീ	hitī	hiti	hiti
+ഹിഥീക്സാ	hithīksā	hithiksa	hithiksa
+ഹിമാംശു	himānśu	himansu	himansu
+ഹിമാക്ഷ	himākṣa	himaksa	himaksa
+ഹിമാലയ	himālaya	himalaya	himalaya
+ഹിരംയക	hiranyaka	hiranyaka	hiranyaka
+ഹിരവ	hirava	hirava	hirava
+ഹിരവാ	hiravā	hirava	hirava
+ഹിരുധായാ	hirudhāyā	hirudhaya	hirudhaya
+ഹിവാ	hivā	hiva	hiva
+ഹീരാനമാം	hīrānamāṁ	hiranamam	hiranamam
+ഹീരാന്യാപ്രകാഈ	hīrān'yāprakā'ī	hiran'yapraka'i	hiran'yapraka'i
+ഹീര്നാക്ഷീ	hīrnākṣī	hirnaksi	hirnaksi
+ഹുവീശ്കാ	huvīśkā	huviska	huviska
+ഹൃദയനാഥ	hr̥dayanātha	hrdayanatha	hrdayanatha
+ഹേഈദീ	hē'īdī	he'idi	he'idi
+ഹേജല	hējala	hejala	hejala
+ഹേതാ	hētā	heta	heta
+ഹേതാശ	hētāśa	hetasa	hetasa
+ഹേത്ശ്രീ	hētśrī	hetsri	hetsri
+ഹേഥാന്ശ്രീ	hēthānśrī	hethansri	hethansri
+ഹേനീത	hēnīta	henita	henita
+ഹേനീല	hēnīla	henila	henila
+ഹേമനാഥ	hēmanātha	hemanatha	hemanatha
+ഹേമലതാ	hēmalatā	hemalata	hemalata
+ഹേമാ	hēmā	hema	hema
+ഹേമാംദ്രികാ	hēmāndrikā	hemandrika	hemandrika
+ഹേമാഗൌരീ	hēmāgerī	hemageri	hemageri
+ഹേമാനംദ	hēmānanda	hemananda	hemananda
+ഹേമാലാ	hēmālā	hemala	hemala
+ഹേമാവതീ	hēmāvatī	hemavati	hemavati
+ഹേമാവാതിനംദന	hēmāvātinandana	hemavatinandana	hemavatinandana
+ഹേമേംദു	hēmēndu	hemendu	hemendu
+ഹേയന	hēyana	heyana	heyana
+ഹേയാംശ	hēyānśa	heyansa	heyansa
+ഹേരീത	hērīta	herita	herita
+ഹേലീ	hēlī	heli	heli
+ഹോന്നേശാ	hēānnēśā	heannesa	heannesa
+ഹോമാ	hēāmā	heama	heama
+ഹ്രീത്വിക	hrītvika	hritvika	hritvika
+ഹ്രീദാന്ക്ഷ	hrīdānkṣa	hridanksa	hridanksa
+ഹ്രീധാന	hrīdhāna	hridhana	hridhana
+ഹ്രീശന	hrīśana	hrisana	hrisana
+ഹ്രീശാംത	hrīśānta	hrisanta	hrisanta
+ഹ്രീഷിത	hrīṣita	hrisita	hrisita
+ഹ്രുദയ	hrudaya	hrudaya	hrudaya
+ഹ്രുശാല	hruśāla	hrusala	hrusala
+ഹ്രേയാംശ	hrēyānśa	hreyansa	hreyansa
+ഹ്ര്യ്ദയേശ	hrydayēśa	hrydayesa	hrydayesa
+അസൻഷൻ ദ്വീപ്	asanṣan dvīp	asansan dvip	asansan dvip
+അന്റോറ	anṟēāṟa	anreara	anreara
+യുണൈറ്റഡ് അറബ് എമിറൈറ്റ്‌സ്	yuṇaiṟṟaḍ aṟab emiṟaiṟṟ‌s	yunairrad arab emirairr‌s	yunairrad arab emirairr‌s
+അഫ്‌ഗാനിസ്ഥാൻ	aph‌gānisthān	aph‌ganisthan	aph‌ganisthan
+ആൻറിഗ്വയും ബർബുഡയും	ānṟigvayuṁ barbuḍayuṁ	anrigvayum barbudayum	anrigvayum barbudayum
+ആൻഗ്വില്ല	ān'gvilla	an'gvilla	an'gvilla
+അൽബേനിയ	albēniya	albeniya	albeniya
+അർമേനിയ	armēniya	armeniya	armeniya
+അംഗോള	aṅgēāḷa	angeala	angeala
+അൻറാർട്ടിക്ക	anṟārṭṭikka	anrarttikka	anrarttikka
+അർജൻറീന	arjanṟīna	arjanrina	arjanrina
+അമേരിക്കൻ സമോവ	amērikkan samēāva	amerikkan sameava	amerikkan sameava
+ഓസ്ട്രിയ	ōsṭriya	ostriya	ostriya
+ഓസ്‌ട്രേലിയ	ōs‌ṭrēliya	os‌treliya	os‌treliya
+അറൂബ	aṟūba	aruba	aruba
+അലൻഡ് ദ്വീപുകൾ	alanḍ dvīpukaḷ	aland dvipukal	aland dvipukal
+അസർബൈജാൻ	asarbaijān	asarbaijan	asarbaijan
+ബോസ്നിയയും ഹെർസഗോവിനയും	bēāsniyayuṁ hersagēāvinayuṁ	beasniyayum hersageavinayum	beasniyayum hersageavinayum
+ബാർബഡോസ്	bārbaḍēās	barbadeas	barbadeas
+ബംഗ്ലാദേശ്	baṅglādēś	banglades	banglades
+ബെൽജിയം	beljiyaṁ	beljiyam	beljiyam
+ബുർക്കിനാ ഫാസോ	burkkinā phāsēā	burkkina phasea	burkkina phasea
+ബൾഗേറിയ	baḷgēṟiya	balgeriya	balgeriya
+ബഹ്റിൻ	bahṟin	bahrin	bahrin
+ബറുണ്ടി	baṟuṇṭi	barunti	barunti
+ബെനിൻ	benin	benin	benin
+സെന്റ് ബാർത്തലമി	senṟ bārttalami	senr barttalami	senr barttalami
+ബർമുഡ	barmuḍa	barmuda	barmuda
+ബ്രൂണൈ	brūṇai	brunai	brunai
+ബൊളീവിയ	beāḷīviya	bealiviya	bealiviya
+ബൊണെയ്ർ, സിന്റ് യുസ്റ്റേഷ്യസ്, സാബ എന്നിവ	beāṇeyr, sinṟ yusṟṟēṣyas, sāba enniva	beaneyr, sinr yusrresyas, saba enniva	beaneyr, sinr yusrresyas, saba enniva
+ബ്രസീൽ	brasīl	brasil	brasil
+ബഹാമാസ്	bahāmās	bahamas	bahamas
+ഭൂട്ടാൻ	bhūṭṭān	bhuttan	bhuttan
+ബൗവെട്ട് ദ്വീപ്	baveṭṭ dvīp	bavett dvip	bavett dvip
+ബോട്സ്വാന	bēāṭsvāna	beatsvana	beatsvana
+ബെലറൂസ്	belaṟūs	belarus	belarus
+ബെലീസ്	belīs	belis	belis
+കാനഡ	kānaḍa	kanada	kanada
+കോക്കസ് (കീലിംഗ്) ദ്വീപുകൾ	kēākkas (kīliṅg) dvīpukaḷ	keakkas (kiling) dvipukal	keakkas (kiling) dvipukal
+കോംഗോ - കിൻഷാസ	kēāṅgēā - kinṣāsa	keangea - kinsasa	keangea - kinsasa
+കോംഗോ (DRC)	kēāṅgēā (DRC)	keangea (DRC)	keangea (DRC)
+സെൻട്രൽ ആഫ്രിക്കൻ റിപ്പബ്ലിക്	senṭral āphrikkan ṟippablik	sentral aphrikkan rippablik	sentral aphrikkan rippablik
+കോംഗോ - ബ്രാസവില്ലി	kēāṅgēā - brāsavilli	keangea - brasavilli	keangea - brasavilli
+കോംഗോ (റിപ്പബ്ലിക്ക്)	kēāṅgēā (ṟippablikk)	keangea (rippablikk)	keangea (rippablikk)
+സ്വിറ്റ്സർലാൻഡ്	sviṟṟsarlānḍ	svirrsarland	svirrsarland
+കോട്ട് ഡി വാർ	kēāṭṭ ḍi vār	keatt di var	keatt di var
+ഐവറി കോസ്റ്റ്	aivaṟi kēāsṟṟ	aivari keasrr	aivari keasrr
+കുക്ക് ദ്വീപുകൾ	kukk dvīpukaḷ	kukk dvipukal	kukk dvipukal
+ചിലി	cili	cili	cili
+കാമറൂൺ	kāmaṟūṇ	kamarun	kamarun
+ചൈന	caina	caina	caina
+കൊളംബിയ	keāḷambiya	kealambiya	kealambiya
+ക്ലിപ്പെർട്ടൻ ദ്വീപ്	klipperṭṭan dvīp	klipperttan dvip	klipperttan dvip
+കോസ്റ്ററിക്ക	kēāsṟṟaṟikka	keasrrarikka	keasrrarikka
+ക്യൂബ	kyūba	kyuba	kyuba
+കേപ്പ് വെർദെ	kēpp verde	kepp verde	kepp verde
+കുറാകാവോ	kuṟākāvēā	kurakavea	kurakavea
+ക്രിസ്മസ് ദ്വീപ്	krismas dvīp	krismas dvip	krismas dvip
+സൈപ്രസ്	saipras	saipras	saipras
+ചെക്ക് റിപ്പബ്ലിക്	cekk ṟippablik	cekk rippablik	cekk rippablik
+ജർമനി	jarmani	jarmani	jarmani
+ഡീഗോ ഗ്രാഷ്യ	ḍīgēā grāṣya	digea grasya	digea grasya
+ദിജിബൗട്ടി	dijibaṭṭi	dijibatti	dijibatti
+ഡെൻമാർക്ക്	ḍenmārkk	denmarkk	denmarkk
+ഡൊമിനിക്ക	ḍeāminikka	deaminikka	deaminikka
+ഡൊമിനിക്കൻ റിപ്പബ്ലിക്	ḍeāminikkan ṟippablik	deaminikkan rippablik	deaminikkan rippablik
+അൾജീരിയ	aḷjīriya	aljiriya	aljiriya
+സെയൂത്ത ആൻഡ് മെലിയ	seyūtta ānḍ meliya	seyutta and meliya	seyutta and meliya
+ഇക്വഡോർ	ikvaḍēār	ikvadear	ikvadear
+എസ്റ്റോണിയ‍	esṟṟēāṇiya‍	esrreaniya‍	esrreaniya‍
+ഈജിപ്ത്	ījipt	ijipt	ijipt
+പശ്ചിമ സഹാറ	paścima sahāṟa	pascima sahara	pascima sahara
+എറിത്രിയ	eṟitriya	eritriya	eritriya
+സ്‌പെയിൻ	s‌peyin	s‌peyin	s‌peyin
+എത്യോപ്യ	etyēāpya	etyeapya	etyeapya
+യൂറോപ്യൻ യൂണിയൻ	yūṟēāpyan yūṇiyan	yureapyan yuniyan	yureapyan yuniyan
+ഫിൻലാൻഡ്	phinlānḍ	phinland	phinland
+ഫിജി	phiji	phiji	phiji
+ഫാക്ക്‌ലാന്റ് ദ്വീപുകൾ	phākk‌lānṟ dvīpukaḷ	phakk‌lanr dvipukal	phakk‌lanr dvipukal
+ഫോക്ക്‌ലാൻഡ് ദ്വീപുകൾ (ഐലാസ് മാൽവിനാസ്)	phēākk‌lānḍ dvīpukaḷ (ailās mālvinās)	pheakk‌land dvipukal (ailas malvinas)	pheakk‌land dvipukal (ailas malvinas)
+മൈക്രോനേഷ്യ	maikrēānēṣya	maikreanesya	maikreanesya
+ഫറോ ദ്വീപുകൾ	phaṟēā dvīpukaḷ	pharea dvipukal	pharea dvipukal
+ഫ്രാൻസ്	phrāns	phrans	phrans
+ഗാബൺ	gābaṇ	gaban	gaban
+യുണൈറ്റഡ് കിംഗ്ഡം	yuṇaiṟṟaḍ kiṅgḍaṁ	yunairrad kingdam	yunairrad kingdam
+ഗ്രനേഡ	granēḍa	graneda	graneda
+ജോർജ്ജിയ	jēārjjiya	jearjjiya	jearjjiya
+ഫ്രഞ്ച് ഗയാന	phrañc gayāna	phranc gayana	phranc gayana
+ഗേൺസി	gēṇsi	gensi	gensi
+ഘാന	ghāna	ghana	ghana
+ജിബ്രാൾട്ടർ	jibrāḷṭṭar	jibralttar	jibralttar
+ഗ്രീൻലാൻറ്	grīnlānṟ	grinlanr	grinlanr
+ഗാംബിയ	gāmbiya	gambiya	gambiya
+ഗിനിയ	giniya	giniya	giniya
+ഗ്വാഡലൂപ്പ്	gvāḍalūpp	gvadalupp	gvadalupp
+ഇക്വറ്റോറിയൽ ഗിനിയ	ikvaṟṟēāṟiyal giniya	ikvarreariyal giniya	ikvarreariyal giniya
+ഗ്രീസ്	grīs	gris	gris
+ദക്ഷിണ ജോർജ്ജിയയും ദക്ഷിണ സാൻഡ്‌വിച്ച് ദ്വീപുകളും	dakṣiṇa jēārjjiyayuṁ dakṣiṇa sānḍ‌vicc dvīpukaḷuṁ	daksina jearjjiyayum daksina sand‌vicc dvipukalum	daksina jearjjiyayum daksina sand‌vicc dvipukalum
+ഗ്വാട്ടിമാല	gvāṭṭimāla	gvattimala	gvattimala
+ഗ്വാം	gvāṁ	gvam	gvam
+ഗിനിയ-ബിസൗ	giniya-bisa	giniya-bisa	giniya-bisa
+ഗയാന	gayāna	gayana	gayana
+ഹോങ്കോങ്ങ് (SAR) ചൈന	hēāṅkēāṅṅ (SAR) caina	heankeann (SAR) caina	heankeann (SAR) caina
+ഹോങ്കോങ്ങ്	hēāṅkēāṅṅ	heankeann	heankeann
+ഹിയേർഡും മക്‌ഡൊണാൾഡ് ദ്വീപുകളും	hiyērḍuṁ mak‌ḍeāṇāḷḍ dvīpukaḷuṁ	hiyerdum mak‌deanald dvipukalum	hiyerdum mak‌deanald dvipukalum
+ഹോണ്ടുറാസ്	hēāṇṭuṟās	heanturas	heanturas
+ക്രൊയേഷ്യ	kreāyēṣya	kreayesya	kreayesya
+ഹെയ്തി	heyti	heyti	heyti
+ഹംഗറി	haṅgaṟi	hangari	hangari
+കാനറി ദ്വീപുകൾ	kānaṟi dvīpukaḷ	kanari dvipukal	kanari dvipukal
+ഇന്തോനേഷ്യ	intēānēṣya	inteanesya	inteanesya
+അയർലാൻഡ്	ayarlānḍ	ayarland	ayarland
+ഇസ്രായേൽ	isrāyēl	israyel	israyel
+ഐൽ ഓഫ് മാൻ	ail ōph mān	ail oph man	ail oph man
+ഇന്ത്യ	intya	intya	intya
+ബ്രിട്ടീഷ് ഇന്ത്യൻ മഹാസമുദ്ര പ്രദേശം	briṭṭīṣ intyan mahāsamudra pradēśaṁ	brittis intyan mahasamudra pradesam	brittis intyan mahasamudra pradesam
+ഇറാഖ്	iṟākh	irakh	irakh
+ഇറാൻ	iṟān	iran	iran
+ഐസ്‌ലാന്റ്	ais‌lānṟ	ais‌lanr	ais‌lanr
+ഇറ്റലി	iṟṟali	irrali	irrali
+ജേഴ്സി	jēḻsi	jelsi	jelsi
+ജമൈക്ക	jamaikka	jamaikka	jamaikka
+ജോർദ്ദാൻ	jēārddān	jearddan	jearddan
+ജപ്പാൻ	jappān	jappan	jappan
+കെനിയ	keniya	keniya	keniya
+കിർഗിസ്ഥാൻ	kirgisthān	kirgisthan	kirgisthan
+കംബോഡിയ	kambēāḍiya	kambeadiya	kambeadiya
+കിരിബാട്ടി	kiribāṭṭi	kiribatti	kiribatti
+കോമൊറോസ്	kēāmeāṟēās	keameareas	keameareas
+സെന്റ് കിറ്റ്‌സും നെവിസും	senṟ kiṟṟ‌suṁ nevisuṁ	senr kirr‌sum nevisum	senr kirr‌sum nevisum
+ഉത്തരകൊറിയ	uttarakeāṟiya	uttarakeariya	uttarakeariya
+ദക്ഷിണകൊറിയ	dakṣiṇakeāṟiya	daksinakeariya	daksinakeariya
+കുവൈറ്റ്	kuvaiṟṟ	kuvairr	kuvairr
+കേമാൻ ദ്വീപുകൾ	kēmān dvīpukaḷ	keman dvipukal	keman dvipukal
+കസാഖിസ്ഥാൻ	kasākhisthān	kasakhisthan	kasakhisthan
+ലാവോസ്	lāvēās	laveas	laveas
+ലെബനൻ	lebanan	lebanan	lebanan
+സെൻറ് ലൂസിയ	senṟ lūsiya	senr lusiya	senr lusiya
+ലിച്ചൺസ്റ്റൈൻ	liccaṇsṟṟain	liccansrrain	liccansrrain
+ശ്രീലങ്ക	śrīlaṅka	srilanka	srilanka
+ലൈബീരിയ	laibīriya	laibiriya	laibiriya
+ലെസോതോ	lesēātēā	leseatea	leseatea
+ലിത്വാനിയ	litvāniya	litvaniya	litvaniya
+ലക്സംബർഗ്	laksambarg	laksambarg	laksambarg
+ലാറ്റ്വിയ	lāṟṟviya	larrviya	larrviya
+ലിബിയ	libiya	libiya	libiya
+മൊറോക്കൊ	meāṟēākkeā	meareakkea	meareakkea
+മൊണാക്കോ	meāṇākkēā	meanakkea	meanakkea
+മൾഡോവ	maḷḍēāva	maldeava	maldeava
+മോണ്ടെനെഗ്രോ	mēāṇṭenegrēā	meantenegrea	meantenegrea
+സെൻറ് മാർട്ടിൻ	senṟ mārṭṭin	senr marttin	senr marttin
+മഡഗാസ്കർ	maḍagāskar	madagaskar	madagaskar
+മാർഷൽ‍‍ ദ്വീപുകൾ	mārṣal‍‍ dvīpukaḷ	marsal‍‍ dvipukal	marsal‍‍ dvipukal
+മാസിഡോണിയ	māsiḍēāṇiya	masideaniya	masideaniya
+മാസിഡോണിയ (FYROM)	māsiḍēāṇiya (FYROM)	masideaniya (FYROM)	masideaniya (FYROM)
+മാലി	māli	mali	mali
+മ്യാൻമാർ (ബർമ്മ)	myānmār (barm'ma)	myanmar (barm'ma)	myanmar (barm'ma)
+മംഗോളിയ	maṅgēāḷiya	mangealiya	mangealiya
+മക്കാവു (SAR) ചൈന	makkāvu (SAR) caina	makkavu (SAR) caina	makkavu (SAR) caina
+മക്കാവു	makkāvu	makkavu	makkavu
+ഉത്തര മറിയാനാ ദ്വീപുകൾ	uttara maṟiyānā dvīpukaḷ	uttara mariyana dvipukal	uttara mariyana dvipukal
+മാർട്ടിനിക്ക്	mārṭṭinikk	marttinikk	marttinikk
+മൗറിറ്റാനിയ	maṟiṟṟāniya	marirraniya	marirraniya
+മൊണ്ടെസരത്ത്	meāṇṭesaratt	meantesaratt	meantesaratt
+മാൾട്ട	māḷṭṭa	maltta	maltta
+മൗറീഷ്യസ്	maṟīṣyas	marisyas	marisyas
+മാലിദ്വീപ്	mālidvīp	malidvip	malidvip
+മലാവി	malāvi	malavi	malavi
+മെക്സിക്കോ	meksikkēā	meksikkea	meksikkea
+മലേഷ്യ	malēṣya	malesya	malesya
+മൊസാംബിക്ക്	meāsāmbikk	measambikk	measambikk
+നമീബിയ	namībiya	namibiya	namibiya
+പുതിയ കാലിഡോണിയ	putiya kāliḍēāṇiya	putiya kalideaniya	putiya kalideaniya
+നൈജർ	naijar	naijar	naijar
+നോർഫോക് ദ്വീപ്	nēārphēāk dvīp	nearpheak dvip	nearpheak dvip
+നൈജീരിയ	naijīriya	naijiriya	naijiriya
+നിക്കരാഗ്വ	nikkarāgva	nikkaragva	nikkaragva
+നെതർലാൻഡ്‌സ്	netarlānḍ‌s	netarland‌s	netarland‌s
+നോർവെ	nēārve	nearve	nearve
+നേപ്പാൾ	nēppāḷ	neppal	neppal
+നൗറു	naṟu	naru	naru
+ന്യൂയി	n'yūyi	n'yuyi	n'yuyi
+ന്യൂസിലാൻറ്	n'yūsilānṟ	n'yusilanr	n'yusilanr
+ഒമാൻ	omān	oman	oman
+പനാമ	panāma	panama	panama
+പെറു	peṟu	peru	peru
+ഫ്രഞ്ച് പോളിനേഷ്യ	phrañc pēāḷinēṣya	phranc pealinesya	phranc pealinesya
+പാപ്പുവ ന്യൂ ഗിനിയ	pāppuva n'yū giniya	pappuva n'yu giniya	pappuva n'yu giniya
+ഫിലിപ്പൈൻസ്	philippains	philippains	philippains
+പാക്കിസ്ഥാൻ	pākkisthān	pakkisthan	pakkisthan
+പോളണ്ട്	pēāḷaṇṭ	pealant	pealant
+സെന്റ് പിയറിയും മിക്കലണും	senṟ piyaṟiyuṁ mikkalaṇuṁ	senr piyariyum mikkalanum	senr piyariyum mikkalanum
+പിറ്റ്‌കെയ്‌ൻ ദ്വീപുകൾ	piṟṟ‌key‌n dvīpukaḷ	pirr‌key‌n dvipukal	pirr‌key‌n dvipukal
+പ്യൂർട്ടോ റിക്കോ	pyūrṭṭēā ṟikkēā	pyurttea rikkea	pyurttea rikkea
+പാലസ്‌തീൻ പ്രദേശങ്ങൾ	pālas‌tīn pradēśaṅṅaḷ	palas‌tin pradesannal	palas‌tin pradesannal
+പലസ്‌തീൻ	palas‌tīn	palas‌tin	palas‌tin
+പോർച്ചുഗൽ	pēārccugal	pearccugal	pearccugal
+പലാവു	palāvu	palavu	palavu
+പരാഗ്വേ	parāgvē	paragve	paragve
+ഖത്തർ	khattar	khattar	khattar
+ദ്വീപസമൂഹം	dvīpasamūhaṁ	dvipasamuham	dvipasamuham
+റീയൂണിയൻ	ṟīyūṇiyan	riyuniyan	riyuniyan
+റൊമാനിയ	ṟeāmāniya	reamaniya	reamaniya
+സെർബിയ	serbiya	serbiya	serbiya
+റഷ്യ	ṟaṣya	rasya	rasya
+റുവാണ്ട	ṟuvāṇṭa	ruvanta	ruvanta
+സൗദി അറേബ്യ	sadi aṟēbya	sadi arebya	sadi arebya
+സോളമൻ‍ ദ്വീപുകൾ	sēāḷaman‍ dvīpukaḷ	sealaman‍ dvipukal	sealaman‍ dvipukal
+സെയ്‌ഷെൽസ്	sey‌ṣels	sey‌sels	sey‌sels
+സുഡാൻ	suḍān	sudan	sudan
+സ്വീഡൻ	svīḍan	svidan	svidan
+സിംഗപ്പുർ	siṅgappur	singappur	singappur
+സെൻറ് ഹെലീന	senṟ helīna	senr helina	senr helina
+സ്ലോവേനിയ	slēāvēniya	sleaveniya	sleaveniya
+സ്വാൽബാഡും ജാൻ മായേനും	svālbāḍuṁ jān māyēnuṁ	svalbadum jan mayenum	svalbadum jan mayenum
+സ്ലോവാക്യ	slēāvākya	sleavakya	sleavakya
+സിയെറ ലിയോൺ	siyeṟa liyēāṇ	siyera liyean	siyera liyean
+സാൻ മറിനോ	sān maṟinēā	san marinea	san marinea
+സെനഗൽ	senagal	senagal	senagal
+സോമാലിയ	sēāmāliya	seamaliya	seamaliya
+സുരിനെയിം	surineyiṁ	surineyim	surineyim
+ദക്ഷിണ സുഡാൻ	dakṣiṇa suḍān	daksina sudan	daksina sudan
+സാവോ ടോമും പ്രിൻസിപെയും	sāvēā ṭēāmuṁ prinsipeyuṁ	savea teamum prinsipeyum	savea teamum prinsipeyum
+എൽ സാൽവദോർ	el sālvadēār	el salvadear	el salvadear
+സിന്റ് മാർട്ടെൻ	sinṟ mārṭṭen	sinr martten	sinr martten
+സിറിയ	siṟiya	siriya	siriya
+സ്വാസിലാൻറ്	svāsilānṟ	svasilanr	svasilanr
+ട്രസ്റ്റൻ ഡ കൂന	ṭrasṟṟan ḍa kūna	trasrran da kuna	trasrran da kuna
+ടർക്ക്‌സും കെയ്‌ക്കോ ദ്വീപുകളും	ṭarkk‌suṁ key‌kkēā dvīpukaḷuṁ	tarkk‌sum key‌kkea dvipukalum	tarkk‌sum key‌kkea dvipukalum
+ഛാഡ്	chāḍ	chad	chad
+ഫ്രഞ്ച് ദക്ഷിണ ഭൂപ്രദേശം	phrañc dakṣiṇa bhūpradēśaṁ	phranc daksina bhupradesam	phranc daksina bhupradesam
+ടോഗോ	ṭēāgēā	teagea	teagea
+തായ്‌ലാൻഡ്	tāy‌lānḍ	tay‌land	tay‌land
+താജിക്കിസ്ഥാൻ	tājikkisthān	tajikkisthan	tajikkisthan
+ടോക്കെലൂ	ṭēākkelū	teakkelu	teakkelu
+തിമോർ-ലെസ്റ്റെ	timēār-lesṟṟe	timear-lesrre	timear-lesrre
+കിഴക്കൻ തിമോർ	kiḻakkan timēār	kilakkan timear	kilakkan timear
+തുർക്ക്മെനിസ്ഥാൻ	turkkmenisthān	turkkmenisthan	turkkmenisthan
+ടുണീഷ്യ	ṭuṇīṣya	tunisya	tunisya
+ടോംഗ	ṭēāṅga	teanga	teanga
+തുർക്കി	turkki	turkki	turkki
+ട്രിനിഡാഡും ടുബാഗോയും	ṭriniḍāḍuṁ ṭubāgēāyuṁ	trinidadum tubageayum	trinidadum tubageayum
+ടുവാലു	ṭuvālu	tuvalu	tuvalu
+തായ്‌വാൻ	tāy‌vān	tay‌van	tay‌van
+ടാൻസാനിയ	ṭānsāniya	tansaniya	tansaniya
+ഉക്രെയ്‌ൻ	ukrey‌n	ukrey‌n	ukrey‌n
+ഉഗാണ്ട	ugāṇṭa	uganta	uganta
+അമേരിക്കൻ ഐക്യനാടുകൾ	amērikkan aikyanāṭukaḷ	amerikkan aikyanatukal	amerikkan aikyanatukal
+ഉറുഗ്വേ	uṟugvē	urugve	urugve
+ഉസ്‌ബെക്കിസ്ഥാൻ	us‌bekkisthān	us‌bekkisthan	us‌bekkisthan
+വത്തിക്കാൻ	vattikkān	vattikkan	vattikkan
+സെന്റ് വിൻസെന്റും ഗ്രനെഡൈൻസും	senṟ vinsenṟuṁ graneḍainsuṁ	senr vinsenrum granedainsum	senr vinsenrum granedainsum
+വെനിസ്വേല	venisvēla	venisvela	venisvela
+ബ്രിട്ടീഷ് വെർജിൻ ദ്വീപുകൾ	briṭṭīṣ verjin dvīpukaḷ	brittis verjin dvipukal	brittis verjin dvipukal
+വിയറ്റ്നാം	viyaṟṟnāṁ	viyarrnam	viyarrnam
+വന്വാതു	vanvātu	vanvatu	vanvatu
+വാലിസ് ആന്റ് ഫ്യൂച്യുന	vālis ānṟ phyūcyuna	valis anr phyucyuna	valis anr phyucyuna
+സമോവ	samēāva	sameava	sameava
+കൊസോവൊ	keāsēāveā	keaseavea	keaseavea
+യെമൻ	yeman	yeman	yeman
+മയോട്ടി	mayēāṭṭi	mayeatti	mayeatti
+ദക്ഷിണാഫ്രിക്ക	dakṣiṇāphrikka	daksinaphrikka	daksinaphrikka
+സാംബിയ	sāmbiya	sambiya	sambiya
+സിംബാബ്‌വേ	simbāb‌vē	simbab‌ve	simbab‌ve
+അജ്ഞാത പ്രദേശം	ajñāta pradēśaṁ	ajnata pradesam	ajnata pradesam

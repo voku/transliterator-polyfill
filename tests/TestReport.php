@@ -59,12 +59,13 @@ final class TestReport
             if ($suite['ids'] === ['Any-Latin; Latin-ASCII']) {
                 ++$anyLatinOnly;
             }
-            foreach ($baseline[$name] ?? [] as $lines) {
-                $failing += \count($lines);
+            // only the IDs the word list has: a stale baseline entry is no failing word
+            foreach ($suite['ids'] as $id) {
+                $failing += \count($baseline[$name][$id] ?? []);
             }
         }
         $rows[] = [
-            'Unicode CLDR transform test words: ' . \count($suites) . ' word lists, ' . self::number($words) . ' words, each through 1 to 3 IDs ([word lists](tests/fixtures/icu-conformance/README.md))',
+            'Unicode CLDR transform test words: all ' . \count($suites) . ' word lists, ' . self::number($words) . ' words, each through the ID it was written for and, for IDs that write Latin, as ASCII ([word lists](tests/fixtures/icu-conformance/README.md))',
             $comparisons,
             $comparisons - $failing,
         ];
@@ -108,7 +109,7 @@ final class TestReport
         foreach (self::ICU_FILES_NOT_EXTRACTED as $file => $what) {
             $markdown .= '- ICU4C `' . $file . '`: ' . $what . "\n";
         }
-        $markdown .= '- ' . $anyLatinOnly . ' of the ' . \count($suites) . ' CLDR word lists only through `Any-Latin; Latin-ASCII`, not through the ID they were written for' . "\n";
+        $markdown .= '- ' . $anyLatinOnly . ' of the ' . \count($suites) . ' CLDR word lists through the ID they were written for, which ICU 74 does not have (only through `Any-Latin; Latin-ASCII`)' . "\n";
 
         return $markdown;
     }

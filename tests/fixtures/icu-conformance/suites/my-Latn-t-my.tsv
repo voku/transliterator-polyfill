@@ -3,638 +3,638 @@
 #   Unicode License v3, see LICENSE-CLDR.
 # Expected values: ext-intl 8.3.6 with ICU 74.2.
 # icu: 74.2
-# columns: source	Any-Latin; Latin-ASCII
-ကို	ko
-စေ	hcay
-များ	myarr
-သည်	sai
-ခွင့်	hkwng
-နှင့်	nhang
-ရ	r
-ရှိ	shi
-ဖြစ်	hpyit
-ခြင်း	hkyinn
-နိုင်	nine
-သော	saw
-ည့်	eet
-လူ	luu
-မ	m
-တွင်	twin
-သ	s
-လည်းကောင်း	laeekaungg
-စွာ	hcwar
-တိုင်း	tine
-အခွင့်အရေး	aahkwngaarayy
-ရန်	raan
-လွတ်လပ်	lwatlaut
-တို့	thoet
-အပိုဒ်	aapod
-သော်လည်းကောင်း	sawlaeekaungg
-မိမိ	mimi
-မှု	mhu
-မည်	mai
-နိုင်ငံ	ninengan
-ရေး	rayy
-က	k
-ခံ	hkan
-ဖြင့်	hpyang
-မှ	mha
-ပြု	pyu
-ဥပဒေ	upaday
-တစ်	tait
-ထို	hto
-အတွက်	aatwat
-ခံစား	hkanhcarr
-တူညီ	tuunye
-အဖွဲ့	aahpwal
-ဆိုင်ရာ	sinerar
-လူ့	lhu
-အားဖြင့်	aarrhpyang
-ကုလသမဂ္ဂ	kulasamagg
-သို့တည်းမဟုတ်	shoettaeemahote
-အခြား	aahkyarr
-ကြ	kya
-ဆောင်ရွက်	saungrwat
-ထား	htarr
-န့်	ant
-ပါဝင်	parwain
-ပိုင်	pine
-ပြည်	pyi
-ဝင်	wain
-အခြေခံ	aahkyayhkan
-အပြင်	aapyin
-ကြေညာစာတမ်း	kyaynyarhcartam
-ပေး	payy
-အခါ	aahkar
-အရ	aar
-ခပ်သိမ်း	hkautsaim
-ပြစ်မှု	pyitmhu
-ပြီး	pyee
-မျှ	myaha
-လည်း	laee
-လွတ်လပ်ခွင့်	lwatlauthkwng
-သူ	suu
-ကာ	kar
-ကြီး	kyee
-နယ်မြေ	naalmyay
-နေထိုင်	nayhtine
-ပညာ	panyar
-ဘဲ	bhell
-မည်သူ	maisuu
-ရယူ	rayuu
-သောကြောင့်	sawkyawwng
-ဟု	hu
-အ	a
-အဆိုပါ	aasopar
-ကိုးကွယ်	koekwal
-ကြေညာ	kyaynyar
-ကွယ်	kwal
-ခု	hku
-ခွဲခြား	hkwalhkyarr
-ဂုဏ်သိက္ခာ	gunsikhkar
-တ	t
-တကွ	takw
-တို့သည်	thoetsai
-ထို့ပြင်	hthoetpyin
-မိသားစု	misarrhcu
-ရရှိ	rashi
-ရာ	rar
-ရောက်	rout
-လိုက်	lite
-အခွင့်	aahkwng
-အဆင့်အတန်း	aasangaataann
-အလုပ်	aalote
-ဦး	u
-ကျင့်သုံး	kyangsone
-ကြောင့်	kyawwng
-တိုင်းပြည်	tinepyi
-တိုးတက်	toetaat
-နည်း	naee
-နိုင်ငံရေး	ninenganrayy
-ပြ	pya
-ဘာသာ	bharsar
-ဘာ့	bhar
-မဟုတ်	mahote
-မ္	m
-မျှတ	myahat
-လာ	lar
-လူမှု	luumhu
-လေးစား	layyhcarr
-လျှင်	shin
-အပြည်	aapyi
-အမှု	aamhu
-အရေး	aarayy
-အားလုံး	aarrlone
-အေးချမ်း	aayyhkyam
-ဤ	i
-ခံယူ	hkanyuu
-ချက်	hkyet
-ငှာ	nghar
-စောင့်ရှောက်	hcawngshout
-ဆက်ဆံ	saatsan
-ဆန္ဒ	sand
-တရား	tararr
-ထိုက်	htite
-နိုင်ငံသားအဖြစ်	ninengansarraahpyit
-နေ	nay
-ပါ	par
-ဖော်ပြ	hpawpya
-ဖြစ်သည်	hpyitsai
-ယုံကြည်	yonekyi
-ယောက်	yout
-ရိုသေ	rosay
-ရှေ့မှောက်	shaemhaout
-လိုအပ်	loaaut
-လုပ်	lote
-လုံး	lone
-လူအ	luua
-သက်ဝင်	saatwain
-သုံးစွဲ	sonehcwal
-သူများ	suumyarr
-အကြောင်း	aakyaungg
-အချင်းချင်း	aahkyinnhkyinn
-အစည်း	aahcaee
-အဖြစ်	aahpyit
-အား	aarr
-အောင်	aaung
-ကလေး	kalayy
-ကိုယ်တိုင်	kotine
-ကြား	kyarr
-ခဲ့	hkae
-ချိုး	hkyoe
-ဂုဏ်	gun
-စစ်ဆေး	hcaitsayy
-စရိုက်	hcarite
-စိတ်	hcate
-စိတ်ချ	hcatehkya
-စီရင်	hcerain
-ညီလာခံ	nyelarhkan
-ညှဉ်းပန်း	nyhainpaann
-ထိမ်းမြား	htaimmyarr
-ထိုသို့	htoshoet
-ဒေသ	days
-ပညာသင်	panyarsain
-ပိုင်းခြား	pinehkyarr
-ပိုမို	pomo
-မိန်းမ	meinm
-မူလ	muul
-မဲ	mell
-ယူဆ	yuus
-ရည်ရွယ်	rairwal
-ရာတွင်	rartwin
-ရွေးချယ်	rwayhkyaal
-လက္ခဏာ	lakhkanar
-လို့	lhoet
-လုံခြုံ	lonehkyuan
-လူမှုရေး	luumhurayy
-လူ့အဖွဲ့အစည်း	lhuaahpwalaahcaee
-သင့်	sang
-သင်ကြား	sainkyarr
-သတ်	saat
-သဘောတရား	sabhawtararr
-သာ	sar
-အကာအကွယ်	aakaraakwal
-အကျိုး	aakyoe
-အချိန်	aahkyane
-အခြေအနေ	aahkyayaanay
-အတိုင်း	aatine
-အတွင်း	aatwin
-အပြစ်ဒဏ်	aapyitdan
-အရာ	aarar
-အသက်မွေး	aasaatmway
-အာဏာပိုင်	aarnarpine
-အားပေး	aarrpayy
-အုပ်ချုပ်	aotehkyaote
-ကင်းလွတ်	kainnlwat
-ကာလ	karl
-ကိုယ်ပိုင်	kopine
-ကျယ်	kyaal
-ကြမ်းကြုတ်	kyamkyuat
-ကြားနာ	kyarrnar
-ချင်း	hkyinn
-ချုပ်ချယ်	hkyaotehkyaal
-ငံ	ngan
-ငြိမ်းချမ်း	ngyaaimhkyam
-စဉ်	hcain
-စနစ်	hcanait
-စာတမ်း	hcartam
-စာသား	hcarsarr
-စား	hcarr
-စေခိုင်း	hcayhkine
-စောင့်စည်း	hcawnghcaee
-စွ	hcw
-စွက်ဖက်	hcwathpaat
-ဆိုင်	sine
-ဆောင်	saung
-ဉာဏ်	nyarn
-ညီ	nye
-တင်	tain
-တစ်နိုင်	taitnine
-တတ်	taat
-တန်း	taann
-တရားစွဲဆိုခြင်း	tararrhcwalsohkyinn
-တရားရုံး	tararrrone
-တာဝန်	tarwaan
-တော်	taw
-ထင်မြင်	htainmyin
-ထင်ရှား	htainsharr
-ထပ်မံ	htautman
-ထိ	hti
-ထိန်းသိမ်း	hteinsaim
-နယ်နိမိတ်	naalnimate
-နေအိမ်	nayaain
-နောက်	nout
-နှစ်	nhait
-နှိပ်စက်	nhaiuthcaat
-ပစ္စည်းဥစ္စာ	pahchcaeeuhchcar
-ပိုင်ဆိုင်	pinesine
-ပုတ်ခတ်	potehkaat
-ပေါင်းသင်း	paunggsainn
-ပေါ်ပေါက်	pawpout
-ပျက်စီး	pyethcee
-ပျော်	pyaw
-ပြင်	pyin
-ပြုလုပ်	pyulote
-ပြောင်းလဲ	pyaungglell
-ဖီဆန်	hpesaan
-ဖောက်	hpout
-ဖျက်ဆီး	hpyetsee
-ဖြ	hpya
-ဖြစ်ထွန်း	hpyithtwann
-ဖွင့်	hpwng
-ဖွား	hpwarr
-ဖွဲ့စည်း	hpwalhcaee
-ဖွဲ့စည်းပုံ	hpwalhcaeepone
-ဖွံ့ဖြိုး	hpwanhpyaoe
-ဘက်	bhaat
-များသည်	myarrsai
-မျိုးရိုး	myoeroe
-မွေး	mway
-ယဉ်ကျေးမှု	yainkyaayymhu
-ယူ	yuu
-ယူဆချက်	yuusahkyet
-ယောကျာ်း	yawkyaar
-ရက်	raat
-ရက်စက်	raathcaat
-ရင်းနှီး	rainnnhaee
-ရွက်	rwat
-ရွေးကောက်ပွဲ	rwaykoutpwal
-လစာ	lahcar
-လုပ်ကိုင်	lotekine
-လုပ်ငန်း	lotengaann
-လူမျိုး	luumyoe
-လောက	lawk
-လောက်	lout
-လျက်	lyet
-လွှတ်	lwhaat
-ဝ	w
-ဝေငှ	wayngha
-ဝှမ်း	wham
-သန်	saan
-သဘော	sabhaw
-သိပ္ပံ	sippan
-သို့	shoet
-သုခုမပညာ	suhkumapanyar
-သူ့	shu
-သောက်	sout
-ဟ	h
-အကူအညီ	aakuuaanye
-အစည်းအဝေး	aahcaeeaawayy
-အစုံ	aahcone
-အညီအမျှ	aanyeaamyaha
-အတည်ပြု	aataipyu
-အထက်ပါ	aahtaatpar
-အထောက်	aahtout
-အဓိပ္ပာယ်	aadhipparal
-အပံ့	aapan
-အများ	aamyarr
-အလုပ်လက်မဲ့	aalotelaatmae
-အသိအမှတ်ပြု	aasiaamhaatpyu
-အသိုက်အဝန်း	aasiteaawaann
-အာဏာ	aarnar
-အားထုတ်	aarrhtote
-အားလပ်	aarrlaut
-ကတိ	kati
-ကမ္ဘာ	kambhar
-ကိစ္စ	kihchc
-ကိုယ်	ko
-ကိုယ်ကျင့်တရား	kokyangtararr
-ကိုယ်စားလှယ်	kohcarrlhaal
-ကိုယ်အင်္ဂါ	koaaingar
-ကောက်ယူ	koutyuu
-ကောင်းမွန်သော	kaunggmwansaw
-ကဲ့သို့	kaeshoet
-ကျင့်	kyang
-ကျင့်ဝတ်	kyangwaat
-ကျင်	kyin
-ကျင်းပ	kyinnp
-ကျန်း	kyann
-ကျန်းမာရေး	kyannmarrayy
-ကျား	kyarr
-ကျူးလွန်	kyauulwan
-ကျူးလွန်သည်	kyauulwansai
-ကျေးကျွန်	kyaayykyawan
-ကျေးကျွန်အဖြစ်	kyaayykyawanaahpyit
-ကြားသိ	kyarrsi
-ကြိုးပမ်း	kyaoepam
-ကြီးပွား	kyeepwarr
-ကြီးလေးသော	kyeelayysaw
-ကြေညာချက်	kyaynyarhkyet
-ကြောက်ရွံ့	kyawwatrwan
-ကြောင်း	kyaungg
-ကြေးငွေ	kyayngway
-ကြံစည်	kyaanhcai
-ကြံဆ	kyaans
-ကြံဆောင်	kyaansaung
-ကြွေးကြော်	kyawaykyaw
-ကွာရှင်း	kwarshinn
-ခင်မင်	hkainmain
-ခိုလှုံ	hkolhuan
-ခုခံ	hkuhkan
-ချစ်ခင်	hkyithkain
-ချိ	hkyai
-ချိန်	hkyane
-ချို့ငဲ့	hkyahoetngae
-ချီ	hkyae
-ချုပ်	hkyaote
-ချေပ	hkyaayp
-ခြား	hkyarr
-ခွာ	hkwar
-ငယ်	ngaal
-ငြင်းပယ်	ngyinnpaal
-ငွေကြေး	ngwaykyay
-စ	hc
-စကားချီး	hcakarrhkyaee
-စက်မှု	hcaatmhu
-စစ်	hcait
-စပ်လျဉ်း	hcautlyain
-စာပေ	hcarpay
-စာပေးစာယူ	hcarpayyhcaryuu
-စာမျက်နှာ	hcarmyetnhar
-စာသင်ကျောင်း	hcarsainkyaungg
-စိ	hci
-စီ	hce
-စီးပွား	hceepwarr
-စီးပွားရေး	hceepwarrrayy
-စုပေါင်း	hcupaungg
-စုဝေး	hcuwayy
-စေသော	hcaysaw
-စွပ်စွဲ	hcwuthcwal
-စွမ်း	hcwm
-စွဲကိုင်	hcwalkine
-ဆ	s
-ဆင့်ဆို	sangso
-ဆည်းပူး	saeepuu
-ဆန်	saan
-ဆို	so
-ဆီး	see
-ဆုံး	sone
-ဆုံးဖြတ်	sonehpyat
-ဆုံးမ	sonem
-ဆောက်တည်	souttai
-ဆော်	saw
-ဆေးဝါး	sayywarr
-ဆွဲ	swal
-ဇစ်မြစ်	jaitmyit
-ဇာတိ	jarti
-တစ်ခုခု	taithkuhku
-တစ်စု	taithcu
-တစ်ဆင့်	taitsang
-တစ်ရပ်	taitraut
-တည်တံ့	taitan
-တည်း	taee
-တရားစွဲဆို	tararrhcwalso
-တရားလက်လွတ်	tararrlaatlwat
-တားမြစ်	tarrmyit
-တိုင်းသူပြည်သား	tinesuupyisarr
-တိုးတက်မှု	toetaatmhu
-တွေးခေါ်	twayhkaw
-ထက်	htaat
-ထို့	hthoet
-ထုတ်	htote
-ထူထောင်	htuuhtaung
-ထောက်ထား	htouthtarr
-ထွက်	htwat
-ထွန်းကား	htwannkarr
-ဒီ	de
-ဒီဇင်ဘာလ	dejainbharl
-နစ်နာချက်	naitnarhkyet
-နယ်ပယ်	naalpaal
-နား	narr
-နားလည်မှု	narrlaimhu
-နိုင်ငံတကာ	ninengantakar
-နိုင်ထက်စီးနင်း	ninehtaathceenainn
-နောက်ဆုံး	noutsone
-နေ့	nae
-နွယ်	nwal
-နှင်	nhain
-နှစ်သက်	nhaitsaat
-နှစ်ဦးနှစ်	nhaitunhait
-နှလုံးသွင်း	nhaloneswin
-နှိပ်စက်ကလူ	nhaiuthcaatkaluu
-နှောင်	nhaawin
-ပင်	pain
-ပစ္စည်း	pahchcaee
-ပညာရေး	panyarrayy
-ပညာသည်	panyarsai
-ပတ်	paat
-ပတ်သက်	paatsaat
-ပါရှိ	parshi
-ပါသည်	parsai
-ပိတ်	pate
-ပိုင့်	pong
-ပိုင်ဆိုင်ခွင့်	pinesinehkwng
-ပုဂ္ဂိုလ်	puggol
-ပုန်ကန်	ponekaan
-ပူ	puu
-ပူးပေါင်း	puupaungg
-ပေါင်း	paungg
-ပေါ်	paw
-ပေါ်လာ	pawlar
-ပျက်ကွက်	pyetkwat
-ပြစ်	pyit
-ပြည်တွင်း	pyitwin
-ပြည်ပ	pyip
-ပြည်သူပြည်သား	pyisuupyisarr
-ပြဌာန်း	pyahtarann
-ပြန်	pyan
-ပြန်လာ	pyanlar
-ပြသ	pyas
-ပြောဆို	pyawwso
-ပြေး	pyay
-ပွဲ	pwal
-ဖက်စပ်	hpaathcaut
-ဖတ်	hpaat
-ဖန်တီး	hpaantee
-ဖမ်းဆီး	hpamsee
-ဖိစီး	hpihcee
-ဖောက်ဖျက်	hpouthpyet
-ဖျက်သိမ်း	hpyetsaim
-ဖြစ်မြောက်	hpyitmyawwat
-ဖြာ	hpyaar
-ဘဝ	bhaw
-ဘာသာစကား	bharsarhcakarr
-မတတ်	mataat
-မထီလေးစား	mahtelayyhcarr
-မလွှဲသာ	malwhaellsar
-မာ	mar
-မား	marr
-မိခင်	mihkain
-မိဘ	mibh
-မို	mo
-မုဆိုးမ	musoem
-မူ	muu
-မေတ္တာ	mayttar
-မဲ့	mae
-မ့်	m
-မြင့်	myang
-မြင်သာ	myinsar
-မြောက်	myawwat
-မြှင့်	myahang
-မွေ့လျော်	mwaelyaw
-မှန်သော	mhaansaw
-ယခု	yahku
-ယင်းသို့	yainnshoet
-ယေဘူယျ	yaybhuuyya
-ယောက်ျား	youtyarr
-ရည်	rai
-ရည်ရွယ်ချက်	rairwalhkyet
-ရပိုင်ခွင့်	rapinehkwng
-ရပ်	raut
-ရပ်တည်	rauttai
-ရပ်ရွာ	rautrwar
-ရာဇဝင်	rarjawain
-ရေ	ray
-ရွေးကောက်	rwaykout
-ရွှေ့ပြောင်း	shwaepyaungg
-ရှင်	shin
-ရှင်သန်	shinsaan
-ရှင်းလင်း	shinnlainn
-ရှာ	shar
-ရှာမှီး	sharmhaee
-ရှောင်	shawin
-လက်ခံ	laathkan
-လက်ထပ်	laathtaut
-လက်နက်	laatnaat
-လက်မှုပညာ	laatmhupanyar
-လက်ဦး	laatu
-လင်မယား	lainmayarr
-လမ်း	lam
-လမ်းများ	lammyarr
-လို	lo
-လိုက်စား	litehcarr
-လိုလားချက်	lolarrhkyet
-လုပ်ရပ်	loteraut
-လူမျိုးစု	luumyoehcu
-လူမှုဆက်ဆံရေး	luumhusaatsanrayy
-လူသား	luusarr
-လူအား	luuaarr
-လျော်ကန်	lyawkaan
-လျှို့ဝှက်	shhoetwhaat
-လျှောက်	shout
-လွတ်ကင်း	lwatkainn
-လှန်	lhaan
-လှုံ	lhuan
-ဝတ္တရား	wattararr
-ဝတ်ပြု	waatpyu
-ဝန်ထမ်း	waanhtam
-ဝမ်းစာ	wamhcar
-ဝယ်	waal
-ဝေဖန်	wayhpaan
-သက်ဆိုင်ရာ	saatsinerar
-သက်ရောက်	saatrout
-သက်သာ	saatsar
-သင့်တော်	sangtaw
-သင့်မြတ်	sangmyat
-သင်	sain
-သင်ပြ	sainpya
-သင်ယူ	sainyuu
-သည်းခံ	saeehkan
-သတင်း	satainn
-သတို့သမီး	sathoetsamee
-သတို့သား	sathoetsarr
-သတ်မှတ်	saatmhaat
-သန္နိဋ္ဌာန်ချ	sannithtaranhkya
-သဖြင့်	sahpyang
-သဖွယ်	sahpwal
-သဘာ	sabhar
-သဘာဝကျ	sabharwakya
-သဘောဆန္ဒ	sabhawsand
-သယံဇာတ	sayanjart
-သာယာ	saryar
-သာလျှင်	sarshin
-သား	sarr
-သိတတ်	sitaat
-သိမှတ်	simhaat
-သို့မဟုတ်	shoetmahote
-သွန်သင်	swansain
-သွား	swarr
-သွားလာ	swarrlar
-ဟာ	har
-ဟူ	huu
-ဟူသမျှ	huusamyaha
-ဟူသော	huusaw
-အကိုင်	aakine
-အကျင့်သိက္ခာ	aakyangsikhkar
-အကျိုးကျေးဇူး	aakyoekyaayyjuu
-အကျိုးအမြတ်	aakyoeaamyat
-အကြောင်းပြု	aakyaunggpyu
-အကြောင်းအရာ	aakyaunggaarar
-အခကြေးငွေ	aahkakyayngway
-အခင်း	aahkainn
-အခမဲ့	aahkamae
-အချုပ်အခြာ	aahkyaoteaahkyaar
-အခြေပြု	aahkyaypyu
-အင်အား	aainaarr
-အစဉ်	aahcain
-အစည်းအရုံး	aahcaeeaarone
-အစာ	aahcar
-အစား	aahcarr
-အစိုးရ	aahcoer
-အစေအပါး	aahcayaaparr
-အဆင့်	aasang
-အဆုံးအဖြတ်	aasoneaahpyat
-အတင်းအကျပ်	aatainnaakyaut
-အတန်း	aataann
-အထက်	aahtaat
-အထက်တန်း	aahtaattaann
-အထိ	aahti
-အထူး	aahtuu
-အထောက်အထား	aahtoutaahtarr
-အထွေထွေ	aahtwayhtway
-အဓမ္မ	aadhamm
-အဓိက	aadhik
-အနည်းဆုံး	aanaeesone
-အနားယူ	aanarryuu
-အနေ	aanay
-အနှောင့်	aanhaawng
-အပြစ်	aapyit
-အပြု	aapyu
-အမျိုး	aamyoe
-အမှတ်	aamhaat
-အမှန်	aamhaan
-အယှက်	aayhaat
-အရည်အချင်း	aaraiaahkyinn
-အရောင်	aaraung
-အရောင်းအဝယ်	aaraunggaawaal
-အရွယ်ရောက်	aarwalrout
-အလားတူ	aalarrtuu
-အလုပ်ခွင်	aalotehkwin
-အလုပ်သမား	aalotesamarr
-အဝ	aaw
-အဝတ်အထည်	aawaataahtai
-အသက်	aasaat
-အသက်အရွယ်	aasaataarwal
-အသင်းအဖွဲ့	aasainnaahpwal
-အသား	aasarr
-အသိ	aasi
-အသီးသီး	aaseesee
-အသုံး	aasone
-အာနိသင်	aarnisain
-အားလျော်စွာ	aarrlyawhcwar
-အိမ်ထောင်	aainhtaung
-အိမ်ထောင်ပြု	aainhtaungpyu
-အိုမင်း	aomainn
-အုတ်မြစ်	aotemyit
-အုပ်စိုး	aotehcoe
-ဥစ္စာ	uhchcar
+# columns: source	Burmese-Latin	Burmese-Latin; Latin-ASCII	Any-Latin; Latin-ASCII
+ကို	ko	ko	ko
+စေ	hcay	hcay	hcay
+များ	myarr	myarr	myarr
+သည်	sai	sai	sai
+ခွင့်	hkwng	hkwng	hkwng
+နှင့်	nhang	nhang	nhang
+ရ	r	r	r
+ရှိ	shi	shi	shi
+ဖြစ်	hpyit	hpyit	hpyit
+ခြင်း	hkyinn	hkyinn	hkyinn
+နိုင်	nine	nine	nine
+သော	saw	saw	saw
+ည့်	eet	eet	eet
+လူ	luu	luu	luu
+မ	m	m	m
+တွင်	twin	twin	twin
+သ	s	s	s
+လည်းကောင်း	laeekaungg	laeekaungg	laeekaungg
+စွာ	hcwar	hcwar	hcwar
+တိုင်း	tine	tine	tine
+အခွင့်အရေး	aahkwngaarayy	aahkwngaarayy	aahkwngaarayy
+ရန်	raan	raan	raan
+လွတ်လပ်	lwatlaut	lwatlaut	lwatlaut
+တို့	thoet	thoet	thoet
+အပိုဒ်	aapod	aapod	aapod
+သော်လည်းကောင်း	sawlaeekaungg	sawlaeekaungg	sawlaeekaungg
+မိမိ	mimi	mimi	mimi
+မှု	mhu	mhu	mhu
+မည်	mai	mai	mai
+နိုင်ငံ	ninengan	ninengan	ninengan
+ရေး	rayy	rayy	rayy
+က	k	k	k
+ခံ	hkan	hkan	hkan
+ဖြင့်	hpyang	hpyang	hpyang
+မှ	mha	mha	mha
+ပြု	pyu	pyu	pyu
+ဥပဒေ	upaday	upaday	upaday
+တစ်	tait	tait	tait
+ထို	hto	hto	hto
+အတွက်	aatwat	aatwat	aatwat
+ခံစား	hkanhcarr	hkanhcarr	hkanhcarr
+တူညီ	tuunye	tuunye	tuunye
+အဖွဲ့	aahpwal	aahpwal	aahpwal
+ဆိုင်ရာ	sinerar	sinerar	sinerar
+လူ့	lhu	lhu	lhu
+အားဖြင့်	aarrhpyang	aarrhpyang	aarrhpyang
+ကုလသမဂ္ဂ	kulasamagg	kulasamagg	kulasamagg
+သို့တည်းမဟုတ်	shoettaeemahote	shoettaeemahote	shoettaeemahote
+အခြား	aahkyarr	aahkyarr	aahkyarr
+ကြ	kya	kya	kya
+ဆောင်ရွက်	saungrwat	saungrwat	saungrwat
+ထား	htarr	htarr	htarr
+န့်	ant	ant	ant
+ပါဝင်	parwain	parwain	parwain
+ပိုင်	pine	pine	pine
+ပြည်	pyi	pyi	pyi
+ဝင်	wain	wain	wain
+အခြေခံ	aahkyayhkan	aahkyayhkan	aahkyayhkan
+အပြင်	aapyin	aapyin	aapyin
+ကြေညာစာတမ်း	kyaynyarhcartam	kyaynyarhcartam	kyaynyarhcartam
+ပေး	payy	payy	payy
+အခါ	aahkar	aahkar	aahkar
+အရ	aar	aar	aar
+ခပ်သိမ်း	hkautsaim	hkautsaim	hkautsaim
+ပြစ်မှု	pyitmhu	pyitmhu	pyitmhu
+ပြီး	pyee	pyee	pyee
+မျှ	myaha	myaha	myaha
+လည်း	laee	laee	laee
+လွတ်လပ်ခွင့်	lwatlauthkwng	lwatlauthkwng	lwatlauthkwng
+သူ	suu	suu	suu
+ကာ	kar	kar	kar
+ကြီး	kyee	kyee	kyee
+နယ်မြေ	naalmyay	naalmyay	naalmyay
+နေထိုင်	nayhtine	nayhtine	nayhtine
+ပညာ	panyar	panyar	panyar
+ဘဲ	bhell	bhell	bhell
+မည်သူ	maisuu	maisuu	maisuu
+ရယူ	rayuu	rayuu	rayuu
+သောကြောင့်	sawkyawwng	sawkyawwng	sawkyawwng
+ဟု	hu	hu	hu
+အ	a	a	a
+အဆိုပါ	aasopar	aasopar	aasopar
+ကိုးကွယ်	koekwal	koekwal	koekwal
+ကြေညာ	kyaynyar	kyaynyar	kyaynyar
+ကွယ်	kwal	kwal	kwal
+ခု	hku	hku	hku
+ခွဲခြား	hkwalhkyarr	hkwalhkyarr	hkwalhkyarr
+ဂုဏ်သိက္ခာ	gunsikhkar	gunsikhkar	gunsikhkar
+တ	t	t	t
+တကွ	takw	takw	takw
+တို့သည်	thoetsai	thoetsai	thoetsai
+ထို့ပြင်	hthoetpyin	hthoetpyin	hthoetpyin
+မိသားစု	misarrhcu	misarrhcu	misarrhcu
+ရရှိ	rashi	rashi	rashi
+ရာ	rar	rar	rar
+ရောက်	rout	rout	rout
+လိုက်	lite	lite	lite
+အခွင့်	aahkwng	aahkwng	aahkwng
+အဆင့်အတန်း	aasangaataann	aasangaataann	aasangaataann
+အလုပ်	aalote	aalote	aalote
+ဦး	u	u	u
+ကျင့်သုံး	kyangsone	kyangsone	kyangsone
+ကြောင့်	kyawwng	kyawwng	kyawwng
+တိုင်းပြည်	tinepyi	tinepyi	tinepyi
+တိုးတက်	toetaat	toetaat	toetaat
+နည်း	naee	naee	naee
+နိုင်ငံရေး	ninenganrayy	ninenganrayy	ninenganrayy
+ပြ	pya	pya	pya
+ဘာသာ	bharsar	bharsar	bharsar
+ဘာ့	bhar	bhar	bhar
+မဟုတ်	mahote	mahote	mahote
+မ္	m	m	m
+မျှတ	myahat	myahat	myahat
+လာ	lar	lar	lar
+လူမှု	luumhu	luumhu	luumhu
+လေးစား	layyhcarr	layyhcarr	layyhcarr
+လျှင်	shin	shin	shin
+အပြည်	aapyi	aapyi	aapyi
+အမှု	aamhu	aamhu	aamhu
+အရေး	aarayy	aarayy	aarayy
+အားလုံး	aarrlone	aarrlone	aarrlone
+အေးချမ်း	aayyhkyam	aayyhkyam	aayyhkyam
+ဤ	i	i	i
+ခံယူ	hkanyuu	hkanyuu	hkanyuu
+ချက်	hkyet	hkyet	hkyet
+ငှာ	nghar	nghar	nghar
+စောင့်ရှောက်	hcawngshout	hcawngshout	hcawngshout
+ဆက်ဆံ	saatsan	saatsan	saatsan
+ဆန္ဒ	sand	sand	sand
+တရား	tararr	tararr	tararr
+ထိုက်	htite	htite	htite
+နိုင်ငံသားအဖြစ်	ninengansarraahpyit	ninengansarraahpyit	ninengansarraahpyit
+နေ	nay	nay	nay
+ပါ	par	par	par
+ဖော်ပြ	hpawpya	hpawpya	hpawpya
+ဖြစ်သည်	hpyitsai	hpyitsai	hpyitsai
+ယုံကြည်	yonekyi	yonekyi	yonekyi
+ယောက်	yout	yout	yout
+ရိုသေ	rosay	rosay	rosay
+ရှေ့မှောက်	shaemhaout	shaemhaout	shaemhaout
+လိုအပ်	loaaut	loaaut	loaaut
+လုပ်	lote	lote	lote
+လုံး	lone	lone	lone
+လူအ	luua	luua	luua
+သက်ဝင်	saatwain	saatwain	saatwain
+သုံးစွဲ	sonehcwal	sonehcwal	sonehcwal
+သူများ	suumyarr	suumyarr	suumyarr
+အကြောင်း	aakyaungg	aakyaungg	aakyaungg
+အချင်းချင်း	aahkyinnhkyinn	aahkyinnhkyinn	aahkyinnhkyinn
+အစည်း	aahcaee	aahcaee	aahcaee
+အဖြစ်	aahpyit	aahpyit	aahpyit
+အား	aarr	aarr	aarr
+အောင်	aaung	aaung	aaung
+ကလေး	kalayy	kalayy	kalayy
+ကိုယ်တိုင်	kotine	kotine	kotine
+ကြား	kyarr	kyarr	kyarr
+ခဲ့	hkae	hkae	hkae
+ချိုး	hkyoe	hkyoe	hkyoe
+ဂုဏ်	gun	gun	gun
+စစ်ဆေး	hcaitsayy	hcaitsayy	hcaitsayy
+စရိုက်	hcarite	hcarite	hcarite
+စိတ်	hcate	hcate	hcate
+စိတ်ချ	hcatehkya	hcatehkya	hcatehkya
+စီရင်	hcerain	hcerain	hcerain
+ညီလာခံ	nyelarhkan	nyelarhkan	nyelarhkan
+ညှဉ်းပန်း	nyhainpaann	nyhainpaann	nyhainpaann
+ထိမ်းမြား	htaimmyarr	htaimmyarr	htaimmyarr
+ထိုသို့	htoshoet	htoshoet	htoshoet
+ဒေသ	days	days	days
+ပညာသင်	panyarsain	panyarsain	panyarsain
+ပိုင်းခြား	pinehkyarr	pinehkyarr	pinehkyarr
+ပိုမို	pomo	pomo	pomo
+မိန်းမ	meinm	meinm	meinm
+မူလ	muul	muul	muul
+မဲ	mell	mell	mell
+ယူဆ	yuus	yuus	yuus
+ရည်ရွယ်	rairwal	rairwal	rairwal
+ရာတွင်	rartwin	rartwin	rartwin
+ရွေးချယ်	rwayhkyaal	rwayhkyaal	rwayhkyaal
+လက္ခဏာ	lakhkanar	lakhkanar	lakhkanar
+လို့	lhoet	lhoet	lhoet
+လုံခြုံ	lonehkyuan	lonehkyuan	lonehkyuan
+လူမှုရေး	luumhurayy	luumhurayy	luumhurayy
+လူ့အဖွဲ့အစည်း	lhuaahpwalaahcaee	lhuaahpwalaahcaee	lhuaahpwalaahcaee
+သင့်	sang	sang	sang
+သင်ကြား	sainkyarr	sainkyarr	sainkyarr
+သတ်	saat	saat	saat
+သဘောတရား	sabhawtararr	sabhawtararr	sabhawtararr
+သာ	sar	sar	sar
+အကာအကွယ်	aakaraakwal	aakaraakwal	aakaraakwal
+အကျိုး	aakyoe	aakyoe	aakyoe
+အချိန်	aahkyane	aahkyane	aahkyane
+အခြေအနေ	aahkyayaanay	aahkyayaanay	aahkyayaanay
+အတိုင်း	aatine	aatine	aatine
+အတွင်း	aatwin	aatwin	aatwin
+အပြစ်ဒဏ်	aapyitdan	aapyitdan	aapyitdan
+အရာ	aarar	aarar	aarar
+အသက်မွေး	aasaatmway	aasaatmway	aasaatmway
+အာဏာပိုင်	aarnarpine	aarnarpine	aarnarpine
+အားပေး	aarrpayy	aarrpayy	aarrpayy
+အုပ်ချုပ်	aotehkyaote	aotehkyaote	aotehkyaote
+ကင်းလွတ်	kainnlwat	kainnlwat	kainnlwat
+ကာလ	karl	karl	karl
+ကိုယ်ပိုင်	kopine	kopine	kopine
+ကျယ်	kyaal	kyaal	kyaal
+ကြမ်းကြုတ်	kyamkyuat	kyamkyuat	kyamkyuat
+ကြားနာ	kyarrnar	kyarrnar	kyarrnar
+ချင်း	hkyinn	hkyinn	hkyinn
+ချုပ်ချယ်	hkyaotehkyaal	hkyaotehkyaal	hkyaotehkyaal
+ငံ	ngan	ngan	ngan
+ငြိမ်းချမ်း	ngyaaimhkyam	ngyaaimhkyam	ngyaaimhkyam
+စဉ်	hcain	hcain	hcain
+စနစ်	hcanait	hcanait	hcanait
+စာတမ်း	hcartam	hcartam	hcartam
+စာသား	hcarsarr	hcarsarr	hcarsarr
+စား	hcarr	hcarr	hcarr
+စေခိုင်း	hcayhkine	hcayhkine	hcayhkine
+စောင့်စည်း	hcawnghcaee	hcawnghcaee	hcawnghcaee
+စွ	hcw	hcw	hcw
+စွက်ဖက်	hcwathpaat	hcwathpaat	hcwathpaat
+ဆိုင်	sine	sine	sine
+ဆောင်	saung	saung	saung
+ဉာဏ်	nyarn	nyarn	nyarn
+ညီ	nye	nye	nye
+တင်	tain	tain	tain
+တစ်နိုင်	taitnine	taitnine	taitnine
+တတ်	taat	taat	taat
+တန်း	taann	taann	taann
+တရားစွဲဆိုခြင်း	tararrhcwalsohkyinn	tararrhcwalsohkyinn	tararrhcwalsohkyinn
+တရားရုံး	tararrrone	tararrrone	tararrrone
+တာဝန်	tarwaan	tarwaan	tarwaan
+တော်	taw	taw	taw
+ထင်မြင်	htainmyin	htainmyin	htainmyin
+ထင်ရှား	htainsharr	htainsharr	htainsharr
+ထပ်မံ	htautman	htautman	htautman
+ထိ	hti	hti	hti
+ထိန်းသိမ်း	hteinsaim	hteinsaim	hteinsaim
+နယ်နိမိတ်	naalnimate	naalnimate	naalnimate
+နေအိမ်	nayaain	nayaain	nayaain
+နောက်	nout	nout	nout
+နှစ်	nhait	nhait	nhait
+နှိပ်စက်	nhaiuthcaat	nhaiuthcaat	nhaiuthcaat
+ပစ္စည်းဥစ္စာ	pahchcaeeuhchcar	pahchcaeeuhchcar	pahchcaeeuhchcar
+ပိုင်ဆိုင်	pinesine	pinesine	pinesine
+ပုတ်ခတ်	potehkaat	potehkaat	potehkaat
+ပေါင်းသင်း	paunggsainn	paunggsainn	paunggsainn
+ပေါ်ပေါက်	pawpout	pawpout	pawpout
+ပျက်စီး	pyethcee	pyethcee	pyethcee
+ပျော်	pyaw	pyaw	pyaw
+ပြင်	pyin	pyin	pyin
+ပြုလုပ်	pyulote	pyulote	pyulote
+ပြောင်းလဲ	pyaungglell	pyaungglell	pyaungglell
+ဖီဆန်	hpesaan	hpesaan	hpesaan
+ဖောက်	hpout	hpout	hpout
+ဖျက်ဆီး	hpyetsee	hpyetsee	hpyetsee
+ဖြ	hpya	hpya	hpya
+ဖြစ်ထွန်း	hpyithtwann	hpyithtwann	hpyithtwann
+ဖွင့်	hpwng	hpwng	hpwng
+ဖွား	hpwarr	hpwarr	hpwarr
+ဖွဲ့စည်း	hpwalhcaee	hpwalhcaee	hpwalhcaee
+ဖွဲ့စည်းပုံ	hpwalhcaeepone	hpwalhcaeepone	hpwalhcaeepone
+ဖွံ့ဖြိုး	hpwanhpyaoe	hpwanhpyaoe	hpwanhpyaoe
+ဘက်	bhaat	bhaat	bhaat
+များသည်	myarrsai	myarrsai	myarrsai
+မျိုးရိုး	myoeroe	myoeroe	myoeroe
+မွေး	mway	mway	mway
+ယဉ်ကျေးမှု	yainkyaayymhu	yainkyaayymhu	yainkyaayymhu
+ယူ	yuu	yuu	yuu
+ယူဆချက်	yuusahkyet	yuusahkyet	yuusahkyet
+ယောကျာ်း	yawkyaar	yawkyaar	yawkyaar
+ရက်	raat	raat	raat
+ရက်စက်	raathcaat	raathcaat	raathcaat
+ရင်းနှီး	rainnnhaee	rainnnhaee	rainnnhaee
+ရွက်	rwat	rwat	rwat
+ရွေးကောက်ပွဲ	rwaykoutpwal	rwaykoutpwal	rwaykoutpwal
+လစာ	lahcar	lahcar	lahcar
+လုပ်ကိုင်	lotekine	lotekine	lotekine
+လုပ်ငန်း	lotengaann	lotengaann	lotengaann
+လူမျိုး	luumyoe	luumyoe	luumyoe
+လောက	lawk	lawk	lawk
+လောက်	lout	lout	lout
+လျက်	lyet	lyet	lyet
+လွှတ်	lwhaat	lwhaat	lwhaat
+ဝ	w	w	w
+ဝေငှ	wayngha	wayngha	wayngha
+ဝှမ်း	wham	wham	wham
+သန်	saan	saan	saan
+သဘော	sabhaw	sabhaw	sabhaw
+သိပ္ပံ	sippan	sippan	sippan
+သို့	shoet	shoet	shoet
+သုခုမပညာ	suhkumapanyar	suhkumapanyar	suhkumapanyar
+သူ့	shu	shu	shu
+သောက်	sout	sout	sout
+ဟ	h	h	h
+အကူအညီ	aakuuaanye	aakuuaanye	aakuuaanye
+အစည်းအဝေး	aahcaeeaawayy	aahcaeeaawayy	aahcaeeaawayy
+အစုံ	aahcone	aahcone	aahcone
+အညီအမျှ	aanyeaamyaha	aanyeaamyaha	aanyeaamyaha
+အတည်ပြု	aataipyu	aataipyu	aataipyu
+အထက်ပါ	aahtaatpar	aahtaatpar	aahtaatpar
+အထောက်	aahtout	aahtout	aahtout
+အဓိပ္ပာယ်	aadhipparal	aadhipparal	aadhipparal
+အပံ့	aapan	aapan	aapan
+အများ	aamyarr	aamyarr	aamyarr
+အလုပ်လက်မဲ့	aalotelaatmae	aalotelaatmae	aalotelaatmae
+အသိအမှတ်ပြု	aasiaamhaatpyu	aasiaamhaatpyu	aasiaamhaatpyu
+အသိုက်အဝန်း	aasiteaawaann	aasiteaawaann	aasiteaawaann
+အာဏာ	aarnar	aarnar	aarnar
+အားထုတ်	aarrhtote	aarrhtote	aarrhtote
+အားလပ်	aarrlaut	aarrlaut	aarrlaut
+ကတိ	kati	kati	kati
+ကမ္ဘာ	kambhar	kambhar	kambhar
+ကိစ္စ	kihchc	kihchc	kihchc
+ကိုယ်	ko	ko	ko
+ကိုယ်ကျင့်တရား	kokyangtararr	kokyangtararr	kokyangtararr
+ကိုယ်စားလှယ်	kohcarrlhaal	kohcarrlhaal	kohcarrlhaal
+ကိုယ်အင်္ဂါ	koaaingar	koaaingar	koaaingar
+ကောက်ယူ	koutyuu	koutyuu	koutyuu
+ကောင်းမွန်သော	kaunggmwansaw	kaunggmwansaw	kaunggmwansaw
+ကဲ့သို့	kaeshoet	kaeshoet	kaeshoet
+ကျင့်	kyang	kyang	kyang
+ကျင့်ဝတ်	kyangwaat	kyangwaat	kyangwaat
+ကျင်	kyin	kyin	kyin
+ကျင်းပ	kyinnp	kyinnp	kyinnp
+ကျန်း	kyann	kyann	kyann
+ကျန်းမာရေး	kyannmarrayy	kyannmarrayy	kyannmarrayy
+ကျား	kyarr	kyarr	kyarr
+ကျူးလွန်	kyauulwan	kyauulwan	kyauulwan
+ကျူးလွန်သည်	kyauulwansai	kyauulwansai	kyauulwansai
+ကျေးကျွန်	kyaayykyawan	kyaayykyawan	kyaayykyawan
+ကျေးကျွန်အဖြစ်	kyaayykyawanaahpyit	kyaayykyawanaahpyit	kyaayykyawanaahpyit
+ကြားသိ	kyarrsi	kyarrsi	kyarrsi
+ကြိုးပမ်း	kyaoepam	kyaoepam	kyaoepam
+ကြီးပွား	kyeepwarr	kyeepwarr	kyeepwarr
+ကြီးလေးသော	kyeelayysaw	kyeelayysaw	kyeelayysaw
+ကြေညာချက်	kyaynyarhkyet	kyaynyarhkyet	kyaynyarhkyet
+ကြောက်ရွံ့	kyawwatrwan	kyawwatrwan	kyawwatrwan
+ကြောင်း	kyaungg	kyaungg	kyaungg
+ကြေးငွေ	kyayngway	kyayngway	kyayngway
+ကြံစည်	kyaanhcai	kyaanhcai	kyaanhcai
+ကြံဆ	kyaans	kyaans	kyaans
+ကြံဆောင်	kyaansaung	kyaansaung	kyaansaung
+ကြွေးကြော်	kyawaykyaw	kyawaykyaw	kyawaykyaw
+ကွာရှင်း	kwarshinn	kwarshinn	kwarshinn
+ခင်မင်	hkainmain	hkainmain	hkainmain
+ခိုလှုံ	hkolhuan	hkolhuan	hkolhuan
+ခုခံ	hkuhkan	hkuhkan	hkuhkan
+ချစ်ခင်	hkyithkain	hkyithkain	hkyithkain
+ချိ	hkyai	hkyai	hkyai
+ချိန်	hkyane	hkyane	hkyane
+ချို့ငဲ့	hkyahoetngae	hkyahoetngae	hkyahoetngae
+ချီ	hkyae	hkyae	hkyae
+ချုပ်	hkyaote	hkyaote	hkyaote
+ချေပ	hkyaayp	hkyaayp	hkyaayp
+ခြား	hkyarr	hkyarr	hkyarr
+ခွာ	hkwar	hkwar	hkwar
+ငယ်	ngaal	ngaal	ngaal
+ငြင်းပယ်	ngyinnpaal	ngyinnpaal	ngyinnpaal
+ငွေကြေး	ngwaykyay	ngwaykyay	ngwaykyay
+စ	hc	hc	hc
+စကားချီး	hcakarrhkyaee	hcakarrhkyaee	hcakarrhkyaee
+စက်မှု	hcaatmhu	hcaatmhu	hcaatmhu
+စစ်	hcait	hcait	hcait
+စပ်လျဉ်း	hcautlyain	hcautlyain	hcautlyain
+စာပေ	hcarpay	hcarpay	hcarpay
+စာပေးစာယူ	hcarpayyhcaryuu	hcarpayyhcaryuu	hcarpayyhcaryuu
+စာမျက်နှာ	hcarmyetnhar	hcarmyetnhar	hcarmyetnhar
+စာသင်ကျောင်း	hcarsainkyaungg	hcarsainkyaungg	hcarsainkyaungg
+စိ	hci	hci	hci
+စီ	hce	hce	hce
+စီးပွား	hceepwarr	hceepwarr	hceepwarr
+စီးပွားရေး	hceepwarrrayy	hceepwarrrayy	hceepwarrrayy
+စုပေါင်း	hcupaungg	hcupaungg	hcupaungg
+စုဝေး	hcuwayy	hcuwayy	hcuwayy
+စေသော	hcaysaw	hcaysaw	hcaysaw
+စွပ်စွဲ	hcwuthcwal	hcwuthcwal	hcwuthcwal
+စွမ်း	hcwm	hcwm	hcwm
+စွဲကိုင်	hcwalkine	hcwalkine	hcwalkine
+ဆ	s	s	s
+ဆင့်ဆို	sangso	sangso	sangso
+ဆည်းပူး	saeepuu	saeepuu	saeepuu
+ဆန်	saan	saan	saan
+ဆို	so	so	so
+ဆီး	see	see	see
+ဆုံး	sone	sone	sone
+ဆုံးဖြတ်	sonehpyat	sonehpyat	sonehpyat
+ဆုံးမ	sonem	sonem	sonem
+ဆောက်တည်	souttai	souttai	souttai
+ဆော်	saw	saw	saw
+ဆေးဝါး	sayywarr	sayywarr	sayywarr
+ဆွဲ	swal	swal	swal
+ဇစ်မြစ်	jaitmyit	jaitmyit	jaitmyit
+ဇာတိ	jarti	jarti	jarti
+တစ်ခုခု	taithkuhku	taithkuhku	taithkuhku
+တစ်စု	taithcu	taithcu	taithcu
+တစ်ဆင့်	taitsang	taitsang	taitsang
+တစ်ရပ်	taitraut	taitraut	taitraut
+တည်တံ့	taitan	taitan	taitan
+တည်း	taee	taee	taee
+တရားစွဲဆို	tararrhcwalso	tararrhcwalso	tararrhcwalso
+တရားလက်လွတ်	tararrlaatlwat	tararrlaatlwat	tararrlaatlwat
+တားမြစ်	tarrmyit	tarrmyit	tarrmyit
+တိုင်းသူပြည်သား	tinesuupyisarr	tinesuupyisarr	tinesuupyisarr
+တိုးတက်မှု	toetaatmhu	toetaatmhu	toetaatmhu
+တွေးခေါ်	twayhkaw	twayhkaw	twayhkaw
+ထက်	htaat	htaat	htaat
+ထို့	hthoet	hthoet	hthoet
+ထုတ်	htote	htote	htote
+ထူထောင်	htuuhtaung	htuuhtaung	htuuhtaung
+ထောက်ထား	htouthtarr	htouthtarr	htouthtarr
+ထွက်	htwat	htwat	htwat
+ထွန်းကား	htwannkarr	htwannkarr	htwannkarr
+ဒီ	de	de	de
+ဒီဇင်ဘာလ	dejainbharl	dejainbharl	dejainbharl
+နစ်နာချက်	naitnarhkyet	naitnarhkyet	naitnarhkyet
+နယ်ပယ်	naalpaal	naalpaal	naalpaal
+နား	narr	narr	narr
+နားလည်မှု	narrlaimhu	narrlaimhu	narrlaimhu
+နိုင်ငံတကာ	ninengantakar	ninengantakar	ninengantakar
+နိုင်ထက်စီးနင်း	ninehtaathceenainn	ninehtaathceenainn	ninehtaathceenainn
+နောက်ဆုံး	noutsone	noutsone	noutsone
+နေ့	nae	nae	nae
+နွယ်	nwal	nwal	nwal
+နှင်	nhain	nhain	nhain
+နှစ်သက်	nhaitsaat	nhaitsaat	nhaitsaat
+နှစ်ဦးနှစ်	nhaitunhait	nhaitunhait	nhaitunhait
+နှလုံးသွင်း	nhaloneswin	nhaloneswin	nhaloneswin
+နှိပ်စက်ကလူ	nhaiuthcaatkaluu	nhaiuthcaatkaluu	nhaiuthcaatkaluu
+နှောင်	nhaawin	nhaawin	nhaawin
+ပင်	pain	pain	pain
+ပစ္စည်း	pahchcaee	pahchcaee	pahchcaee
+ပညာရေး	panyarrayy	panyarrayy	panyarrayy
+ပညာသည်	panyarsai	panyarsai	panyarsai
+ပတ်	paat	paat	paat
+ပတ်သက်	paatsaat	paatsaat	paatsaat
+ပါရှိ	parshi	parshi	parshi
+ပါသည်	parsai	parsai	parsai
+ပိတ်	pate	pate	pate
+ပိုင့်	pong	pong	pong
+ပိုင်ဆိုင်ခွင့်	pinesinehkwng	pinesinehkwng	pinesinehkwng
+ပုဂ္ဂိုလ်	puggol	puggol	puggol
+ပုန်ကန်	ponekaan	ponekaan	ponekaan
+ပူ	puu	puu	puu
+ပူးပေါင်း	puupaungg	puupaungg	puupaungg
+ပေါင်း	paungg	paungg	paungg
+ပေါ်	paw	paw	paw
+ပေါ်လာ	pawlar	pawlar	pawlar
+ပျက်ကွက်	pyetkwat	pyetkwat	pyetkwat
+ပြစ်	pyit	pyit	pyit
+ပြည်တွင်း	pyitwin	pyitwin	pyitwin
+ပြည်ပ	pyip	pyip	pyip
+ပြည်သူပြည်သား	pyisuupyisarr	pyisuupyisarr	pyisuupyisarr
+ပြဌာန်း	pyahtarann	pyahtarann	pyahtarann
+ပြန်	pyan	pyan	pyan
+ပြန်လာ	pyanlar	pyanlar	pyanlar
+ပြသ	pyas	pyas	pyas
+ပြောဆို	pyawwso	pyawwso	pyawwso
+ပြေး	pyay	pyay	pyay
+ပွဲ	pwal	pwal	pwal
+ဖက်စပ်	hpaathcaut	hpaathcaut	hpaathcaut
+ဖတ်	hpaat	hpaat	hpaat
+ဖန်တီး	hpaantee	hpaantee	hpaantee
+ဖမ်းဆီး	hpamsee	hpamsee	hpamsee
+ဖိစီး	hpihcee	hpihcee	hpihcee
+ဖောက်ဖျက်	hpouthpyet	hpouthpyet	hpouthpyet
+ဖျက်သိမ်း	hpyetsaim	hpyetsaim	hpyetsaim
+ဖြစ်မြောက်	hpyitmyawwat	hpyitmyawwat	hpyitmyawwat
+ဖြာ	hpyaar	hpyaar	hpyaar
+ဘဝ	bhaw	bhaw	bhaw
+ဘာသာစကား	bharsarhcakarr	bharsarhcakarr	bharsarhcakarr
+မတတ်	mataat	mataat	mataat
+မထီလေးစား	mahtelayyhcarr	mahtelayyhcarr	mahtelayyhcarr
+မလွှဲသာ	malwhaellsar	malwhaellsar	malwhaellsar
+မာ	mar	mar	mar
+မား	marr	marr	marr
+မိခင်	mihkain	mihkain	mihkain
+မိဘ	mibh	mibh	mibh
+မို	mo	mo	mo
+မုဆိုးမ	musoem	musoem	musoem
+မူ	muu	muu	muu
+မေတ္တာ	mayttar	mayttar	mayttar
+မဲ့	mae	mae	mae
+မ့်	m	m	m
+မြင့်	myang	myang	myang
+မြင်သာ	myinsar	myinsar	myinsar
+မြောက်	myawwat	myawwat	myawwat
+မြှင့်	myahang	myahang	myahang
+မွေ့လျော်	mwaelyaw	mwaelyaw	mwaelyaw
+မှန်သော	mhaansaw	mhaansaw	mhaansaw
+ယခု	yahku	yahku	yahku
+ယင်းသို့	yainnshoet	yainnshoet	yainnshoet
+ယေဘူယျ	yaybhuuyya	yaybhuuyya	yaybhuuyya
+ယောက်ျား	youtyarr	youtyarr	youtyarr
+ရည်	rai	rai	rai
+ရည်ရွယ်ချက်	rairwalhkyet	rairwalhkyet	rairwalhkyet
+ရပိုင်ခွင့်	rapinehkwng	rapinehkwng	rapinehkwng
+ရပ်	raut	raut	raut
+ရပ်တည်	rauttai	rauttai	rauttai
+ရပ်ရွာ	rautrwar	rautrwar	rautrwar
+ရာဇဝင်	rarjawain	rarjawain	rarjawain
+ရေ	ray	ray	ray
+ရွေးကောက်	rwaykout	rwaykout	rwaykout
+ရွှေ့ပြောင်း	shwaepyaungg	shwaepyaungg	shwaepyaungg
+ရှင်	shin	shin	shin
+ရှင်သန်	shinsaan	shinsaan	shinsaan
+ရှင်းလင်း	shinnlainn	shinnlainn	shinnlainn
+ရှာ	shar	shar	shar
+ရှာမှီး	sharmhaee	sharmhaee	sharmhaee
+ရှောင်	shawin	shawin	shawin
+လက်ခံ	laathkan	laathkan	laathkan
+လက်ထပ်	laathtaut	laathtaut	laathtaut
+လက်နက်	laatnaat	laatnaat	laatnaat
+လက်မှုပညာ	laatmhupanyar	laatmhupanyar	laatmhupanyar
+လက်ဦး	laatu	laatu	laatu
+လင်မယား	lainmayarr	lainmayarr	lainmayarr
+လမ်း	lam	lam	lam
+လမ်းများ	lammyarr	lammyarr	lammyarr
+လို	lo	lo	lo
+လိုက်စား	litehcarr	litehcarr	litehcarr
+လိုလားချက်	lolarrhkyet	lolarrhkyet	lolarrhkyet
+လုပ်ရပ်	loteraut	loteraut	loteraut
+လူမျိုးစု	luumyoehcu	luumyoehcu	luumyoehcu
+လူမှုဆက်ဆံရေး	luumhusaatsanrayy	luumhusaatsanrayy	luumhusaatsanrayy
+လူသား	luusarr	luusarr	luusarr
+လူအား	luuaarr	luuaarr	luuaarr
+လျော်ကန်	lyawkaan	lyawkaan	lyawkaan
+လျှို့ဝှက်	shhoetwhaat	shhoetwhaat	shhoetwhaat
+လျှောက်	shout	shout	shout
+လွတ်ကင်း	lwatkainn	lwatkainn	lwatkainn
+လှန်	lhaan	lhaan	lhaan
+လှုံ	lhuan	lhuan	lhuan
+ဝတ္တရား	wattararr	wattararr	wattararr
+ဝတ်ပြု	waatpyu	waatpyu	waatpyu
+ဝန်ထမ်း	waanhtam	waanhtam	waanhtam
+ဝမ်းစာ	wamhcar	wamhcar	wamhcar
+ဝယ်	waal	waal	waal
+ဝေဖန်	wayhpaan	wayhpaan	wayhpaan
+သက်ဆိုင်ရာ	saatsinerar	saatsinerar	saatsinerar
+သက်ရောက်	saatrout	saatrout	saatrout
+သက်သာ	saatsar	saatsar	saatsar
+သင့်တော်	sangtaw	sangtaw	sangtaw
+သင့်မြတ်	sangmyat	sangmyat	sangmyat
+သင်	sain	sain	sain
+သင်ပြ	sainpya	sainpya	sainpya
+သင်ယူ	sainyuu	sainyuu	sainyuu
+သည်းခံ	saeehkan	saeehkan	saeehkan
+သတင်း	satainn	satainn	satainn
+သတို့သမီး	sathoetsamee	sathoetsamee	sathoetsamee
+သတို့သား	sathoetsarr	sathoetsarr	sathoetsarr
+သတ်မှတ်	saatmhaat	saatmhaat	saatmhaat
+သန္နိဋ္ဌာန်ချ	sannithtaranhkya	sannithtaranhkya	sannithtaranhkya
+သဖြင့်	sahpyang	sahpyang	sahpyang
+သဖွယ်	sahpwal	sahpwal	sahpwal
+သဘာ	sabhar	sabhar	sabhar
+သဘာဝကျ	sabharwakya	sabharwakya	sabharwakya
+သဘောဆန္ဒ	sabhawsand	sabhawsand	sabhawsand
+သယံဇာတ	sayanjart	sayanjart	sayanjart
+သာယာ	saryar	saryar	saryar
+သာလျှင်	sarshin	sarshin	sarshin
+သား	sarr	sarr	sarr
+သိတတ်	sitaat	sitaat	sitaat
+သိမှတ်	simhaat	simhaat	simhaat
+သို့မဟုတ်	shoetmahote	shoetmahote	shoetmahote
+သွန်သင်	swansain	swansain	swansain
+သွား	swarr	swarr	swarr
+သွားလာ	swarrlar	swarrlar	swarrlar
+ဟာ	har	har	har
+ဟူ	huu	huu	huu
+ဟူသမျှ	huusamyaha	huusamyaha	huusamyaha
+ဟူသော	huusaw	huusaw	huusaw
+အကိုင်	aakine	aakine	aakine
+အကျင့်သိက္ခာ	aakyangsikhkar	aakyangsikhkar	aakyangsikhkar
+အကျိုးကျေးဇူး	aakyoekyaayyjuu	aakyoekyaayyjuu	aakyoekyaayyjuu
+အကျိုးအမြတ်	aakyoeaamyat	aakyoeaamyat	aakyoeaamyat
+အကြောင်းပြု	aakyaunggpyu	aakyaunggpyu	aakyaunggpyu
+အကြောင်းအရာ	aakyaunggaarar	aakyaunggaarar	aakyaunggaarar
+အခကြေးငွေ	aahkakyayngway	aahkakyayngway	aahkakyayngway
+အခင်း	aahkainn	aahkainn	aahkainn
+အခမဲ့	aahkamae	aahkamae	aahkamae
+အချုပ်အခြာ	aahkyaoteaahkyaar	aahkyaoteaahkyaar	aahkyaoteaahkyaar
+အခြေပြု	aahkyaypyu	aahkyaypyu	aahkyaypyu
+အင်အား	aainaarr	aainaarr	aainaarr
+အစဉ်	aahcain	aahcain	aahcain
+အစည်းအရုံး	aahcaeeaarone	aahcaeeaarone	aahcaeeaarone
+အစာ	aahcar	aahcar	aahcar
+အစား	aahcarr	aahcarr	aahcarr
+အစိုးရ	aahcoer	aahcoer	aahcoer
+အစေအပါး	aahcayaaparr	aahcayaaparr	aahcayaaparr
+အဆင့်	aasang	aasang	aasang
+အဆုံးအဖြတ်	aasoneaahpyat	aasoneaahpyat	aasoneaahpyat
+အတင်းအကျပ်	aatainnaakyaut	aatainnaakyaut	aatainnaakyaut
+အတန်း	aataann	aataann	aataann
+အထက်	aahtaat	aahtaat	aahtaat
+အထက်တန်း	aahtaattaann	aahtaattaann	aahtaattaann
+အထိ	aahti	aahti	aahti
+အထူး	aahtuu	aahtuu	aahtuu
+အထောက်အထား	aahtoutaahtarr	aahtoutaahtarr	aahtoutaahtarr
+အထွေထွေ	aahtwayhtway	aahtwayhtway	aahtwayhtway
+အဓမ္မ	aadhamm	aadhamm	aadhamm
+အဓိက	aadhik	aadhik	aadhik
+အနည်းဆုံး	aanaeesone	aanaeesone	aanaeesone
+အနားယူ	aanarryuu	aanarryuu	aanarryuu
+အနေ	aanay	aanay	aanay
+အနှောင့်	aanhaawng	aanhaawng	aanhaawng
+အပြစ်	aapyit	aapyit	aapyit
+အပြု	aapyu	aapyu	aapyu
+အမျိုး	aamyoe	aamyoe	aamyoe
+အမှတ်	aamhaat	aamhaat	aamhaat
+အမှန်	aamhaan	aamhaan	aamhaan
+အယှက်	aayhaat	aayhaat	aayhaat
+အရည်အချင်း	aaraiaahkyinn	aaraiaahkyinn	aaraiaahkyinn
+အရောင်	aaraung	aaraung	aaraung
+အရောင်းအဝယ်	aaraunggaawaal	aaraunggaawaal	aaraunggaawaal
+အရွယ်ရောက်	aarwalrout	aarwalrout	aarwalrout
+အလားတူ	aalarrtuu	aalarrtuu	aalarrtuu
+အလုပ်ခွင်	aalotehkwin	aalotehkwin	aalotehkwin
+အလုပ်သမား	aalotesamarr	aalotesamarr	aalotesamarr
+အဝ	aaw	aaw	aaw
+အဝတ်အထည်	aawaataahtai	aawaataahtai	aawaataahtai
+အသက်	aasaat	aasaat	aasaat
+အသက်အရွယ်	aasaataarwal	aasaataarwal	aasaataarwal
+အသင်းအဖွဲ့	aasainnaahpwal	aasainnaahpwal	aasainnaahpwal
+အသား	aasarr	aasarr	aasarr
+အသိ	aasi	aasi	aasi
+အသီးသီး	aaseesee	aaseesee	aaseesee
+အသုံး	aasone	aasone	aasone
+အာနိသင်	aarnisain	aarnisain	aarnisain
+အားလျော်စွာ	aarrlyawhcwar	aarrlyawhcwar	aarrlyawhcwar
+အိမ်ထောင်	aainhtaung	aainhtaung	aainhtaung
+အိမ်ထောင်ပြု	aainhtaungpyu	aainhtaungpyu	aainhtaungpyu
+အိုမင်း	aomainn	aomainn	aomainn
+အုတ်မြစ်	aotemyit	aotemyit	aotemyit
+အုပ်စိုး	aotehcoe	aotehcoe	aotehcoe
+ဥစ္စာ	uhchcar	uhchcar	uhchcar

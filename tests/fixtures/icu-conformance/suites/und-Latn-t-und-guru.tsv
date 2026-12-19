@@ -3,1719 +3,1719 @@
 #   Unicode License v3, see LICENSE-CLDR.
 # Expected values: ext-intl 8.3.6 with ICU 74.2.
 # icu: 74.2
-# columns: source	Any-Latin; Latin-ASCII
-ਅਂਗਦ	angada
-ਅਂਗਦ ਦੇਵ	angada deva
-ਅਂਗਾਰਿਕਾ	angarika
-ਅਂਤਰਜੋਤ	antarajota
-ਅਂਤਰਪ੍ਰਿਤ	antaraprita
-ਅਂਤਰਾ	antara
-ਅਕਲਤਟ	akalatata
-ਅਕਲਰੂਪ	akalarupa
-ਅਕਲਸ਼ਰਣ	akalasarana
-ਅਕਲਸੀਮਾਰ	akalasimara
-ਅਕਾਲਜੋਗ	akalajoga
-ਅਕਾਲਦੀਪ	akaladipa
-ਅਕਾਲਪ੍ਰੀਤ	akalaprita
-ਅਕਾਲਬੀਰ	akalabira
-ਅਗਮਜੀਤ	agamajita
-ਅਗਮਜੋਤ	agamajota
-ਅਗਮ੍ਪਾਲ	agampala
-ਅਗਮ੍ਪ੍ਰੀਤ	agamprita
-ਅਜ੍ਮੀਨ੍ਦੇਰ	ajmindera
-ਅਝਾਦਬੀਰ	ajhadabira
-ਅਝੀਝ	ajhijha
-ਅਤੀਨਦੇਰ੍ਜਿਤ	atinaderjita
-ਅਤੀਨ੍ਦੇਰ	atindera
-ਅਤ੍ਤਾਮਜਿਤ	attamajita
-ਅਨਂਤਦੇਵ	anantadeva
-ਅਨਂਤਰ	anantara
-ਅਨਂਤਵੀਰ	anantavira
-ਅਨਂਤ੍ਜੀਤ	anantjita
-ਅਨਾਹਤ	anahata
-ਅਨਿਂਦਿਤਾ	anindita
-ਅਨਿਸ਼ਾ	anisa
-ਅਨੀਲਜੋਤ	anilajota
-ਅਨੀਸ਼੍ਕੋਉਂਰ	anisko'unra
-ਅਨੁਂਜਪਾਲ	anunjapala
-ਅਨੁਂਪਜੋਤ	anumpajota
-ਅਨੁਰਾਧਾ	anuradha
-ਅਨੁਸ਼੍ਕਾ	anuska
-ਅਨੂਪਜੋਤ	anupajota
-ਅਨੂਪਬੀਰ	anupabira
-ਅਨੂਪਲੋਕ	anupaloka
-ਅਪੂਰ੍ਵਾ	apurva
-ਅਪ੍ਰੀਨਦੇਰ	aprinadera
-ਅਬਨੀ	abani
-ਅਬਿਚਾਲ	abicala
-ਅਬਿਨਾਸ਼	abinasa
-ਅਭਿਜੀਤ	abhijita
-ਅਭਿਰੂਪ	abhirupa
-ਅਮਨਜੀਤ	amanajita
-ਅਮਰਜੋਤ	amarajota
-ਅਮਰਤ	amarata
-ਅਮਰਿਂਦਰ	amarindara
-ਅਮਰਿਤ	amarita
-ਅਮਲਜੋਤ	amalajota
-ਅਮਾਨਜੀਵਨ	amanajivana
-ਅਮਾਨੀਨ੍ਦੇਰ	amanindera
-ਅਮਾਨ੍ਰੂਪ	amanrupa
-ਅਮਾਰ੍ਪਾਲ	amarpala
-ਅਮਾਰ੍ਬੀਰ	amarbira
-ਅਮਿਕ	amika
-ਅਮਿਤ	amita
-ਅਮਿਤੋਜ	amitoja
-ਅਮੀਤਪਾਲ	amitapala
-ਅਮੀਤ੍ਬੀਰ	amitbira
-ਅਮੋਲ੍ਰਸ	amolrasa
-ਅਮ੍ਨੀਨ੍ਦੇਰ	amnindera
-ਅਮ੍ਰੀਤਬਾਨ	amritabana
-ਅਮ੍ਰੀਤ੍ਪ੍ਰਿਤ	amritprita
-ਅਮ੍ਰੀਤ੍ਵਾਨੀ	amritvani
-ਅਰਮਾਨੀ	aramani
-ਅਰਵਜੋਤ	aravajota
-ਅਰੀਨਾਜੇਤ	arinajeta
-ਅਰੀਨ੍ਦੇਰ੍ਜੀਤ	arinderjita
-ਅਰੁਨਜੀਤ	arunajita
-ਅਰੁਨਜੋਤ	arunajota
-ਅਰ੍ਚਨਾ	arcana
-ਅਰ੍ਦਮਨ	ardamana
-ਅਰ੍ਨਾਲੀਨ੍ਦੇਰ	arnalindera
-ਅਰ੍ਸ਼੍ਦੀਪ	arsdipa
-ਅਲੋਕ੍ਪਾਲ	alokpala
-ਅਲ੍ਪਨਾ	alpana
-ਅਵਨੀਨਦੇਰ	avaninadera
-ਅਵਿਰ	avira
-ਅਵ੍ਲੀਨ	avlina
-ਅਸਂਖ	asankha
-ਅਸ਼ਮਿਤ	asamita
-ਅਸ਼ਰ੍ਨਾਮ	asarnama
-ਅਸ਼ਰ੍ਪ੍ਰੀਤ	asarprita
-ਅਸ਼ਰ੍ਪ੍ਰੇਮ	asarprema
-ਅਸ਼ਰ੍ਵੀਰ	asarvira
-ਅਸ਼ਿਮਾ	asima
-ਅਸੀਮ	asima
-ਅਸੀਸ	asisa
-ਅਸ੍ਨੇਹ	asneha
-ਆਖਰੀ	akhari
-ਆਤ੍ਮਜਾ	atmaja
-ਆਨਂਦਮਯੀ	anandamayi
-ਆਨਂਦਰੂਪ	anandarupa
-ਆਯਕਾਰ	ayakara
-ਆਯਾਤਪ੍ਰਿਤ	ayataprita
-ਆਯੁਸ਼੍ਮਤਿ	ayusmati
-ਆਰਮਾਨ	aramana
-ਆਰਾਧ	aradha
-ਆਰਾਧਨਾ	aradhana
-ਆਰ੍ਯਨ	aryana
-ਇਂਦਰਬੀਰ	indarabira
-ਇਂਦਿਵਰ	indivara
-ਇਕਪ੍ਰਿਤ	ikaprita
-ਇਕਬਾਲ	ikabala
-ਇਕਰੂਪ	ikarupa
-ਇਕ੍ਪੂਜ	ikpuja
-ਇਕ੍ਮਾਨ	ikmana
-ਇਚ੍ਕਜਿਤ	ickajita
-ਇਨ੍ਦਾਰਤੇਜ	indarateja
-ਇਨ੍ਦਾਰਮਿਤ	indaramita
-ਇਨ੍ਦਾਰ੍ਦੀਪ	indardipa
-ਇਨ੍ਦਾਰ੍ਪ੍ਰਿਤ	indarprita
-ਇਨ੍ਦਾਰ੍ਪ੍ਰੇਮ	indarprema
-ਇਨ੍ਦੇਰ	indera
-ਇਨ੍ਦੇਰਪਲ	inderapala
-ਇਨ੍ਦੇਰਮਾਨ	inderamana
-ਇਨ੍ਦੇਰਹਾਰ੍ਜਿਤ	inderaharjita
-ਇਮਰਾਤ	imarata
-ਈਖ੍ਤਿਅਰ	ikhti'ara
-ਈਨ੍ਦਰ੍ਜੀਏਤ	indarji'eta
-ਈਨ੍ਦੇਰਤੇਕ	inderateka
-ਈਨ੍ਦੇਰਵੀਰ	inderavira
-ਈਬਾਦਤ	ibadata
-ਈਸ਼ਪਾਲ	isapala
-ਈਸ਼ਲੀਨ	isalina
-ਈਸ਼ਾਰਤੇਕ	isarateka
-ਈਸ਼ਾਰਪਾਲ	isarapala
-ਈਸ਼੍ਤ੍ਵਰ੍ਜਿਤ	istvarjita
-ਈਸ਼੍ਪ੍ਰਿਤ	isprita
-ਈਸ਼੍ਵਾਰ੍ਜਿਤ	isvarjita
-ਈਸ਼੍ਵੀਨਦੇਰ	isvinadera
-ਉਖ੍ਤਿਅਰ	ukhti'ara
-ਉਚਪਾਲ	ucapala
-ਉਚਪ੍ਰਿਤ	ucaprita
-ਉਚੀਤਦੀਪ	ucitadipa
-ਉਚੀਤਪ੍ਰਿਤ	ucitaprita
-ਉਚੀਤਬੀਰ	ucitabira
-ਉਚੀਤਰੂਪ	ucitarupa
-ਉਚੀਤਲੋਕ	ucitaloka
-ਉਚੀਤਵਂਤ	ucitavanta
-ਉਜਗਰ੍ਜੋਤ	ujagarjota
-ਉਜਗਰ੍ਦੀਪ	ujagardipa
-ਉਜਗਰ੍ਬੀਰ	ujagarbira
-ਉਜਾਗਰ	ujagara
-ਉਜਾਲਾ	ujala
-ਉਜ੍ਜਲਜੋਤ	ujjalajota
-ਉਤ੍ਤਮ	uttama
-ਉਤ੍ਤਮਪਾਲ	uttamapala
-ਉਤ੍ਤਮਲੀਵ	uttamaliva
-ਉਤ੍ਤਾਮਕਾਰਾਮ	uttamakarama
-ਉਤ੍ਤਾਮਜੋਧ	uttamajodha
-ਉਤ੍ਤਾਮਤਿਰਥ	uttamatiratha
-ਉਤ੍ਤਾਮਤੇਕ	uttamateka
-ਉਤ੍ਤਾਮਦੀਪ	uttamadipa
-ਉਤ੍ਤਾਮਪਦ	uttamapada
-ਉਤ੍ਤਾਮ੍ਰਸ	uttamrasa
-ਉਤ੍ਤਾਮ੍ਰੂਪ	uttamrupa
-ਉਤ੍ਰਕ੍ਸ਼	utraksa
-ਉਦੀਤਦੀਪ	uditadipa
-ਉਦੀਤਪ੍ਰਿਤ	uditaprita
-ਉਦੀਤਬੀਰ	uditabira
-ਉਦੈਬੀਰ	udaibira
-ਉਦੈਭਗਤ	udaibhagata
-ਉਦ੍ਦਾਮਜੀਤ	uddamajita
-ਉਪਕਰਮ	upakarama
-ਉਪਕਿਰਤ	upakirata
-ਉਪਜਿਤ	upajita
-ਉਪਨਿਤ	upanita
-ਉਪੀਨਦੇਰ੍ਪ੍ਰਿਤ	upinaderprita
-ਉਪੇਨ੍ਦੇਰ	upendera
-ਉਮੀਦ	umida
-ਊਤ੍ਤਮ੍ਗਿਆਨ	uttamgi'ana
-ਏਕਂਕਰ	ekankara
-ਏਕਬੀਰ	ekabira
-ਏਕਮ	ekama
-ਏਕਮਪੂਜ	ekamapuja
-ਏਕਮਬੀਰ	ekamabira
-ਏਕਮ੍ਜੋਤ	ekamjota
-ਏਕਮ੍ਰੂਪ	ekamrupa
-ਏਕਾਨਪ੍ਰੀਤ	ekanaprita
-ਏਕ੍ਕਾਮ	ekkama
-ਏਤੀਬਾਰ	etibara
-ਏਤ੍ਤਲੀਨ	ettalina
-ਏਰਸ਼ੀਨ	erasina
-ਏਵੇਨਿਤ	evenita
-ਏਸ਼ਨਾ	esana
-ਏਸ਼੍ਵਰ	esvara
-ਓਨਕਾਰ੍ਜਿਤ	onakarjita
-ਓਨਕਾਰ੍ਜੀਤ	onakarjita
-ਓਨਕਾਰ੍ਪ੍ਰਿਤ	onakarprita
-ਓਮਪ੍ਰਿਤ	omaprita
-ਕਂਵਲ	kanvala
-ਕਂਵਲਜੀਤ	kanvalajita
-ਕਨਵਾਰ੍ਜਾਗਤ	kanavarjagata
-ਕਨਵਾਰ੍ਜਿਤ	kanavarjita
-ਕਨਵਾਰ੍ਪ੍ਰੇਮ	kanavarprema
-ਕਨਵਾਲ੍ਜੋਤ	kanavaljota
-ਕਨਵਾਲ੍ਨੈਨ	kanavalnaina
-ਕਨਵਾਲ੍ਪਾਲ	kanavalpala
-ਕਨਵਾਲ੍ਪ੍ਰੇਮ	kanavalprema
-ਕਨਵਾਲ੍ਬੀਰ	kanavalbira
-ਕਨਵਾਲ੍ਰੂਪ	kanavalrupa
-ਕਨ੍ਚਨ੍ਦੀਪ	kancandipa
-ਕਨ੍ਚਾਨ੍ਪਾਲ	kancanpala
-ਕਨ੍ਵਾਰਪਾਲ	kanvarapala
-ਕਮਾਲ੍ਲਾ	kamalla
-ਕਰਨਦੀਪ	karanadipa
-ਕਰਨਪਾਲ	karanapala
-ਕਰਨਪ੍ਰਿਤ	karanaprita
-ਕਰਨਰੂਪ	karanarupa
-ਕਰਮਪਲ	karamapala
-ਕਰਮਪੁਲ	karamapula
-ਕਰਮ੍ਜੋਤ	karamjota
-ਕਰੁਨ੍ਯਾ	karun'ya
-ਕਲਬੀਰ	kalabira
-ਕਲਾਜੋਤ	kalajota
-ਕਲਾਪ੍ਰੇਮ	kalaprema
-ਕਵਨਿਤ	kavanita
-ਕਵਨੀਰ	kavanira
-ਕਵਾਲ੍ਨਾਨ	kavalnana
-ਕਵਿਰਾਜ	kaviraja
-ਕਸਮ	kasama
-ਕਾਨਵਾਲੀਨ੍ਦੇਰ	kanavalindera
-ਕਾਮਾਂਲਜੋਤ	kamanlajota
-ਕਾਮਾਂਲਮਿਤ	kamanlamita
-ਕਾਮਾਂਲਮੋਹਨ	kamanlamohana
-ਕਾਮਾਂਲ੍ਪਤਿ	kamanlpati
-ਕਾਰਮਨ	karamana
-ਕਾਵਾਲਪ੍ਰਿਤ	kavalaprita
-ਕਿਰਣਜੀਤ	kiranajita
-ਕਿਰਨਰੂਪ	kiranarupa
-ਕਿਰਨਸੁਖ	kiranasukha
-ਕਿਸ਼ੇਨ	kisena
-ਕੁਂਵਰਜੀਤ	kunvarajita
-ਕੁਲ	kula
-ਕੁਲਜੋਤ	kulajota
-ਕੁਲਮਿਤ	kulamita
-ਕੁਲਰਾਤਨ	kularatana
-ਕੁਲਰੂਪ	kularupa
-ਕੁਲਵਂਠ	kulavantha
-ਕੁਸ਼ਪ੍ਰਿਤ	kusaprita
-ਕੇਵਾਲਦੀਪ	kevaladipa
-ਕੇਵਾਲਬੀਰ	kevalabira
-ਕੋਉਰ	ko'ura
-ਕੋਮਾਂਲਜੀਤ	komanlajita
-ਕੋਮਾਂਲਪ੍ਰੇਮ	komanlaprema
-ਕੋਮਾਲਦੀਪ	komaladipa
-ਕੋਮਾਲਮਿਤ	komalamita
-ਕੌਰ	kaura
-ਕ੍ਰਿਸ਼੍ਦੀਪ	krisdipa
-ਕ੍ਸ਼ਾਗਨ	ksagana
-ਕ੍ਸ਼ਾਗਰ	ksagara
-ਕ੍ਸ਼ਿਤਿਜ	ksitija
-ਕ੍ਸ਼੍ਹੀਮ	kshima
-ਖਰਗ	kharaga
-ਖਾਲਾਕ੍ਵੀਰ	khalakvira
-ਖੁਂਸ਼ਜੋਤ	khunsajota
-ਖੁਸ	khusa
-ਖੁਸ਼	khusa
-ਖੁਸ਼ਜੀਤ	khusajita
-ਖੇਮਵਂਤ	khemavanta
-ਗਗਨ	gagana
-ਗਗਨਜੀਵ	gaganajiva
-ਗਗਨਜੋਤ	gaganajota
-ਗਗਨਪ੍ਰਿਤ	gaganaprita
-ਗਗਨਮਿਤ	gaganamita
-ਗਤਲੀਨ	gatalina
-ਗਤਸ਼ਰਣ	gatasarana
-ਗਤਸੀਮਾਰ	gatasimara
-ਗਰੀਨ੍ਦੇਰ	garindera
-ਗਰ੍ਗੋਤ	gargota
-ਗਾਤਨੀਵਾਸ	gatanivasa
-ਗਿਅਨ	gi'ana
-ਗੀਂਜੀਵਨ	ginjivana
-ਗੀਂਰਾਤਨ	ginratana
-ਗੀਂਲੀਨ	ginlina
-ਗੀਅਂਗੀਤ	gi'angita
-ਗੀਅਂਚੇਤਨ	gi'ancetana
-ਗੀਅਂਜੋਤ	gi'anjota
-ਗੀਅਂਪ੍ਰਿਤ	gi'amprita
-ਗੀਅਂਰੂਪ	gi'anrupa
-ਗੀਅਨੀਨਦੇਰ	gi'aninadera
-ਗੀਅਨ੍ਬੀਰ	gi'anbira
-ਗੀਆਨਪ੍ਰਿਤ	gi'anaprita
-ਗੀਆਨਲੀਨ	gi'analina
-ਗੀਤ	gita
-ਗੀਤਲੀਨ	gitalina
-ਗੀਤੀਨਦੇਰ	gitinadera
-ਗੁਣਿਤ	gunita
-ਗੁਨ ਦਾਤ	guna data
-ਗੁਨਕਿਰਤ	gunakirata
-ਗੁਨਜਸ	gunajasa
-ਗੁਨਜਿਤ	gunajita
-ਗੁਨਜੀਵਨ	gunajivana
-ਗੁਨਜੁਨ	gunajuna
-ਗੁਨਜੋਤ	gunajota
-ਗੁਨਪ੍ਰਿਤ	gunaprita
-ਗੁਨਮਿਤ	gunamita
-ਗੁਨਰਾਜ	gunaraja
-ਗੁਨਸ਼ਾਂਤ	gunasanta
-ਗੁਨਾਤਮ	gunatama
-ਗੁਨਿਤਪੁਲ	gunitapula
-ਗੁਨਿਤਪ੍ਰਿਤ	gunitaprita
-ਗੁਨ੍ਰਿਤ	gunrita
-ਗੁਰਕਮਲ਼	gurakamala
-ਗੁਰਗਿਯਨ	guragiyana
-ਗੁਰਜਾਸ	gurajasa
-ਗੁਰਜੀਵਨ	gurajivana
-ਗੁਰਜੋਗ	gurajoga
-ਗੁਰਜੋਤ	gurajota
-ਗੁਰਝੀਲ	gurajhila
-ਗੁਰਤਰਣ	guratarana
-ਗੁਰਤਿਰਥ	guratiratha
-ਗੁਰਦਰ੍ਸ਼ਨ	guradarsana
-ਗੁਰਦਿਤ	guradita
-ਗੁਰਦੀਤ੍ਤਾ	guraditta
-ਗੁਰਦ੍ਵੀਪ	guradvipa
-ਗੁਰਨਾਦ	guranada
-ਗੁਰਨਾਮਾਸ੍ਕਾਰ	guranamaskara
-ਗੁਰਨੀਧ	guranidha
-ਗੁਰਨੀਰ੍ਮਾਲ	guranirmala
-ਗੁਰਨੀਸ਼ਾਨ	guranisana
-ਗੁਰਨ੍ਯਮ	guran'yama
-ਗੁਰਪਰ੍ਵਿਨ	guraparvina
-ਗੁਰਪੀਨਦੇਰ	gurapinadera
-ਗੁਰਪ੍ਰੀਤਮ	gurapritama
-ਗੁਰਬਕ੍ਸ਼	gurabaksa
-ਗੁਰਬਲੀਹਾਰ	gurabalihara
-ਗੁਰਬੀਨ੍ਦੇਰ	gurabindera
-ਗੁਰਬੀਰ	gurabira
-ਗੁਰਭਜਨ	gurabhajana
-ਗੁਰਭਾਗਤ	gurabhagata
-ਗੁਰਮਾਰ	guramara
-ਗੁਰਮਾਹੇਰ	guramahera
-ਗੁਰਮੁਖ	guramukha
-ਗੁਰਮੇਹਾਰ	guramehara
-ਗੁਰਮੈਲ	guramaila
-ਗੁਰਮ੍ਰਿਤ	guramrita
-ਗੁਰਲੋਚਨ	guralocana
-ਗੁਰਵਿਂਦਰ	guravindara
-ਗੁਰਵੀਨ੍ਦੇਰ	guravindera
-ਗੁਰਵੀਰ	guravira
-ਗੁਰਸਨ੍ਦੀਪ	gurasandipa
-ਗੁਰਸ਼ਾਨ	gurasana
-ਗੁਰਸੁਖ	gurasukha
-ਗੁਰਸੇਵ	guraseva
-ਗੁਰਹਾਰ੍ਪਾਲ	guraharpala
-ਗੁਰਿਂਦਰ	gurindara
-ਗੁਰੀਨਦੇਰ੍ਪਾਲ	gurinaderpala
-ਗੁਰੁਕਾਰ	gurukara
-ਗੁਰੁਗੁਲ੍ਝਾਰ	guruguljhara
-ਗੁਰੁਚਰਣ	gurucarana
-ਗੁਰੁਦਰ੍ਸ਼ਨ	gurudarsana
-ਗੁਰੁਦਾਸ	gurudasa
-ਗੁਰੁਦੀਪ	gurudipa
-ਗੁਰੁਪ੍ਰੇਮ	guruprema
-ਗੁਰੁਬੀਰ	gurubira
-ਗੁਰੁਮਾਂਨ੍ਦੀਰ	gurumanndira
-ਗੁਰੁਸੀਮ੍ਰਣ	gurusimrana
-ਗੁਰ੍ਕੀਰਣ	gurkirana
-ਗੁਰ੍ਕੀਰਪਾਲ	gurkirapala
-ਗੁਰ੍ਚਾਰਾਨ੍ਜੋਤ	gurcaranjota
-ਗੁਰ੍ਜਨਪਾਲ	gurjanapala
-ਗੁਰ੍ਜੁ	gurju
-ਗੁਰ੍ਤੇਜ	gurteja
-ਗੁਰ੍ਨੀਵਾਝ	gurnivajha
-ਗੁਰ੍ਨੂਰ	gurnura
-ਗੁਰ੍ਪ੍ਰਿਤੀ	gurpriti
-ਗੁਰ੍ਮੀਤ	gurmita
-ਗੁਰ੍ਮੀਨਦੇਰ	gurminadera
-ਗੁਰ੍ਮੁਖਨੀਹਲ	gurmukhanihala
-ਗੁਰ੍ਸ਼ਣ	gursana
-ਗੁਰ੍ਸ਼ਾਂਤ	gursanta
-ਗੁਰ੍ਸ਼ੀਲ	gursila
-ਗੁਰ੍ਸਾਹੇਬ	gursaheba
-ਗੁਲਦੀਪ	guladipa
-ਗੁਲਵਂਤ	gulavanta
-ਗੁਲਸ਼ਾਨ੍ਰੂਪ	gulasanrupa
-ਗੁਲ੍ਵਾਨ੍ਤਪ੍ਰਿਤ	gulvantaprita
-ਗੁਲ੍ਸ਼ਾਨਪ੍ਰਿਤ	gulsanaprita
-ਗੁਲ੍ਸ਼ਾਨਮਿਤ	gulsanamita
-ਗੋਪਲਪ੍ਰਿਤ	gopalaprita
-ਗੋਬਿਂਦ	gobinda
-ਗੋਬੀਨਦੇਰ	gobinadera
-ਗੋਬੀਨਦੇਰ੍ਜਿਤ	gobinaderjita
-ਗੋਬੀਨ੍ਦਰਾਈ	gobindara'i
-ਗੌਰਵ੍ਪ੍ਰਿਤ	gauravprita
-ਘਮਾਂਨਦ੍ਜਿਤ	ghamannadjita
-ਘਮਾਂਨਦ੍ਪਾਲ	ghamannadpala
-ਚਂਚਲਜਿਤ	cancalajita
-ਚਂਚਲ੍ਪ੍ਰੀਤ	cancalprita
-ਚਂਦਨ	candana
-ਚਂਦਨਦੀਪ	candanadipa
-ਚਮਕੌਰ	camakaura
-ਚਮਨਜਿਤ	camanajita
-ਚਮਨਪ੍ਰਿਤ	camanaprita
-ਚਮਨਰੂਪ	camanarupa
-ਚਰਨਕਾਨ੍ਵਾਲ	caranakanvala
-ਚਰਨਜੋਤ /ਚਰਨਜ੍ਯੋਤ	caranajota /caranajyota
-ਚਰਨਪ੍ਰੇਮ	caranaprema
-ਚਾਂਦ	canda
-ਚਿਤਰਾਮਣ	citaramana
-ਚਿਤਸਰੂਪ	citasarupa
-ਚੀਤਪ੍ਰਿਤ	citaprita
-ਚੇਤਨ੍ਦੀਪ	cetandipa
-ਜਗਜੀਤ	jagajita
-ਜਗਜੀਵ	jagajiva
-ਜਗਜੀਵਨ	jagajivana
-ਜਗਤਜੀਤ	jagatajita
-ਜਗਤਪ੍ਰੇਮ	jagataprema
-ਜਗਤਰਣ	jagatarana
-ਜਗਤਰੂਪ	jagatarupa
-ਜਗਨ	jagana
-ਜਗਪਾਲ	jagapala
-ਜਗਪ੍ਰਿਤ	jagaprita
-ਜਗਪ੍ਰੇਮ	jagaprema
-ਜਗਮਿਤ	jagamita
-ਜਗਮੇਹਾਰ	jagamehara
-ਜਗਮੋਹਨ	jagamohana
-ਜਗਰਾਜ	jagaraja
-ਜਗਰੂਪ	jagarupa
-ਜਗਵੀਨ੍ਦੇਰ	jagavindera
-ਜਗਵੀਰ	jagavira
-ਜਗੀਨਦੇਰ	jaginadera
-ਜਗੀਨ੍ਦੇਰਪਾਲ	jaginderapala
-ਜਗ੍ਵੀਰ	jagvira
-ਜਘ੍ਰ	jaghra
-ਜਤੀਨਦੇਰ੍ਜਿਤ	jatinaderjita
-ਜਤੀਨਦੇਰ੍ਬੀਰ	jatinaderbira
-ਜਤੀਨਦੇਰ੍ਮਿਤ	jatinadermita
-ਜਨਜਿਤ	janajita
-ਜਨਜੋਤ	janajota
-ਜਨਪ੍ਰਿਤ	janaprita
-ਜਨਰਾਜ	janaraja
-ਜਨਿਸ਼	janisa
-ਜਪਜਿਤ	japajita
-ਜਪਧਾਰਾਮ	japadharama
-ਜਪਧਿਰ	japadhira
-ਜਪਨਾਮ	japanama
-ਜਪਸ਼ੇਰ	japasera
-ਜਪੁਜੀ	japuji
-ਜਬਰਜਂਗ	jabarajanga
-ਜਮੀਲ	jamila
-ਜਯਂਸ਼	jayansa
-ਜਯਪਾਲ	jayapala
-ਜਰ੍ਨੈਲ	jarnaila
-ਜਲਿਨ੍ਦ੍ਰ	jalindra
-ਜਲ੍ਬੀਰ	jalbira
-ਜਸਂਜੋਤ	jasanjota
-ਜਸਂਪਾਲ	jasampala
-ਜਸਂਮਿਤ	jasammita
-ਜਸਕੀਰਣ	jasakirana
-ਜਸਗੁਰ੍ਕੀਰ੍ਤਤ	jasagurkirtata
-ਜਸਜੀਨ੍ਦੇਰ	jasajindera
-ਜਸਜੀਵਨ	jasajivana
-ਜਸਜੋਤ	jasajota
-ਜਸਤਰਣ	jasatarana
-ਜਸਨਾਮ	jasanama
-ਜਸਪਾਲ (ਪੁਲ )	jasapala (pula )
-ਜਸਬੀਰ	jasabira
-ਜਸਭੂਪ	jasabhupa
-ਜਸਮਿਂਦਰ	jasamindara
-ਜਸਮੋਹਨ	jasamohana
-ਜਸਰੂਪ	jasarupa
-ਜਸ੍ਕਰਣ	jaskarana
-ਜਸ੍ਕੀਰਿਤ	jaskirita
-ਜਸ੍ਕੀਰ੍ਪਲ	jaskirpala
-ਜਸ੍ਗੁਨ	jasguna
-ਜਸ੍ਮਿਤ	jasmita
-ਜਸ੍ਮੀਨਪ੍ਰਿਤ	jasminaprita
-ਜਸ੍ਰਜਪ੍ਰਿਤ	jasrajaprita
-ਜਸ੍ਸੀ	jas'si
-ਜਾਗ	jaga
-ਜਾਗਰੀਤ	jagarita
-ਜਾਤਵਂਤ	jatavanta
-ਜਾਤਿਨਦੇਰ੍ਦੀਪ	jatinaderdipa
-ਜਾਨਾਕਪ੍ਰਿਤ	janakaprita
-ਜਾਪਮਾਨ	japamana
-ਜਾਸਨਿਤ	jasanita
-ਜਾਸ਼ਾਨਪ੍ਰਿਤ	jasanaprita
-ਜਾਸ੍ਮੀਲ	jasmila
-ਜੀਵਨਦੀਪ ; ਜੀਵਨਦੀਪ ; ਜੀਵਨਦੀਪ	jivanadipa ; jivanadipa ; jivanadipa
-ਜੀਵਨਪਲ	jivanapala
-ਜੀਵਨਪ੍ਰਿਤ	jivanaprita
-ਜੀਵਾਨਬੀਰ	jivanabira
-ਜੁਗਦ	jugada
-ਜੁਪੀਨਦੇਰਦੀਪ	jupinaderadipa
-ਜੁਪੀਨਦੇਰ੍ਬੀਰ	jupinaderbira
-ਜੁਸਜਿਤ	jusajita
-ਜੁਸਪੁਲ	jusapula
-ਜੁਸਮੈਲ	jusamaila
-ਜੇਬਾ	jeba
-ਜੇਸਪਾਲ	jesapala
-ਜੈਕਾਰ	jaikara
-ਜੈਪ੍ਰਜ	jaipraja
-ਜੈਪ੍ਰਤਨ	jaipratana
-ਜੈਬੀਰ	jaibira
-ਜੈਸਂਗਤ	jaisangata
-ਜੈਸੁਖਬੀਰ	jaisukhabira
-ਜੋਗਧੀਆਨ	jogadhi'ana
-ਜੋਗਪ੍ਰਕਾਸ਼	jogaprakasa
-ਜੋਗੀਨਦੇਰ੍ਬੀਰ	joginaderbira
-ਜੋਗੀਨਦੇਰ੍ਮਿਤ	joginadermita
-ਜੋਗੇਨਦੇਰ	jogenadera
-ਜੋਤਪ੍ਰਕਾਸ਼	jotaprakasa
-ਜੋਬਨਰੂਪ	jobanarupa
-ਜੋਹਾਰ	johara
-ਜ੍ਞਾਨਜਿਤ	jnanajita
-ਜ੍ਞਾਨਜੋਤ	jnanajota
-ਜ੍ਞਾਨਪ੍ਰਿਤ	jnanaprita
-ਜ੍ਞਾਨਰੂਪ	jnanarupa
-ਜ੍ਞਾਨਵੀਰ	jnanavira
-ਜ੍ਞਾਨੇਨ੍ਦੇਰ	jnanendera
-ਜ੍ਹਮਕ	j'hamaka
-ਜ੍ਹਾਗਰ	j'hagara
-ਝਈਤੂਨ	jha'ituna
-ਝਹਾਗਨ	jhahagana
-ਝਾਮੀਨਾਹ	jhaminaha
-ਝੀਤੁਨ	jhituna
-ਝੀਲ	jhila
-ਝੁਲਾਖਾ	jhulakha
-ਝੁਲ੍ਫਾ	jhulpha
-ਝੇਬਵਂਤ	jhebavanta
-ਝੋਰਾਵਾਰ	jhoravara
-ਟੇਇਜਿਨ੍ਦੇਰ	te'ijindera
-ਤਕਦੀਰ	takadira
-ਤਖਤ	takhata
-ਤਤਜੋਗ	tatajoga
-ਤਤਬੀਰ	tatabira
-ਤਤਵਿਚਾਰ	tatavicara
-ਤਤ੍ਰਾਤਨ	tatratana
-ਤਦਬੀਰ	tadabira
-ਤਨਦੀਪ	tanadipa
-ਤਨਵੀਰ	tanavira
-ਤਮਨ੍ਪ੍ਰਿਤ	tamanprita
-ਤਰਣਵੀਰ	taranavira
-ਤਰਲੋਚਨ	taralocana
-ਤਰਸੇਮ	tarasema
-ਤਰੁਨਜਿਤ	tarunajita
-ਤਲਵਿਨ	talavina
-ਤਾਜਦਾਰ	tajadara
-ਤਾਜੀਨਦੇਰ੍ਦੀਪ	tajinaderdipa
-ਤਾਜੀਨਦੇਰ੍ਪ੍ਰੇਮ	tajinaderprema
-ਤਾਨੁਪ੍ਰਿਤ	tanuprita
-ਤਾਪਨਪਾਲ	tapanapala
-ਤੀਰਨ /ਤਿਹ੍ਰਣ /ਤੇਯ੍ਰੁਣ	tirana /tihrana /teyruna
-ਤੀਰਾਥ੍ਰਾਮ	tirathrama
-ਤੁਵਿਜਾਤ	tuvijata
-ਤੇਕਜੀਤ	tekajita
-ਤੇਕਦੀਪ	tekadipa
-ਤੇਕਪ੍ਰਿਤ	tekaprita
-ਤੇਕ੍ਪਾਲ	tekpala
-ਤੇਘਬਹਾਦੁਰ	teghabahadura
-ਤੇਜਧਾਰਾਮ	tejadharama
-ਤੇਜਨਾਮ	tejanama
-ਤੇਜਪ੍ਰਤਾਪ	tejapratapa
-ਤੇਜ਼	teza
-ਤੇਜਾਸਵੀਰ	tejasavira
-ਤੇਜੀਨਦੇਰ੍ਜੀਤ	tejinaderjita
-ਤੇਜੀਨਦੇਰ੍ਪਾਲ	tejinaderpala
-ਤੋਤਾਸਿਂਹ	totasinha
-ਤ੍ਰਿਪਲ	tripala
-ਤ੍ਰਿਲੋਚਨ	trilocana
-ਤ੍ਰੀਭਾਵਾਨ	tribhavana
-ਤ੍ਰੀਸ਼ਾਨਜੋਤ	trisanajota
-ਤ੍ਰੀਸ਼ਾਨਦੀਪ	trisanadipa
-ਤ੍ਰੀਸ਼ਾਨਬੀਰ	trisanabira
-ਥਾਕੁਰਨਾਮ	thakuranama
-ਥਾਲਭੂਪ	thalabhupa
-ਥਾਲਰਾਜ	thalaraja
-ਥੀਰਮਾਨ	thiramana
-ਥੀਰ੍ਧੀਆਨ	thirdhi'ana
-ਦਮਨਜਿਤ	damanajita
-ਦਮਨਜੋਤ	damanajota
-ਦਯਾਜੋਤ	dayajota
-ਦਯਾਦੀਪ	dayadipa
-ਦਰਮੀਨ੍ਦੇਰ	daramindera
-ਦਰ੍ਪ੍ਰਿਤ	darprita
-ਦਲਜੋਧ	dalajodha
-ਦਲਬੀਨਦੇਰ	dalabinadera
-ਦਲਬੀਨ੍ਦੇਰ੍ਜਿਤ	dalabinderjita
-ਦਲਰਾਜ	dalaraja
-ਦਲੇਰ	dalera
-ਦਵੀਨ੍ਦੇਰ	davindera
-ਦਿਦਾਰ	didara
-ਦਿਨਤੇਕ	dinateka
-ਦਿਪਲੀਨ	dipalina
-ਦਿਲਜੋਤ	dilajota
-ਦਿਲਨਿਤ	dilanita
-ਦਿਲਪ੍ਰਿਤ	dilaprita
-ਦਿਲਮਿਤ	dilamita
-ਦਿਲਰਿਤ	dilarita
-ਦਿਲਸ਼ਾਨ	dilasana
-ਦਿਲਸ਼ੇਰ	dilasera
-ਦਿਵ੍ਯਜ੍ਯੋਤ	divyajyota
-ਦੀਲਜੀਤ	dilajita
-ਦੀਲਬਾਘ	dilabagha
-ਦੀਲ੍ਜਿਤ	diljita
-ਦੀਵ੍ਯਜੋਤ	divyajota
-ਦੇਵਜੀਤ	devajita
-ਦੇਵਪ੍ਰਿਤ	devaprita
-ਦੇਵਾਤ੍ਮਾ	devatma
-ਦੇਵੀਨ੍ਦੇਰ	devindera
-ਧਰਮਜ੍ਯੋਤ	dharamajyota
-ਧਰਮਪਾਲ	dharamapala
-ਧਰਮਪ੍ਰੀਤ	dharamaprita
-ਧਰਮਲੀਨ	dharamalina
-ਧੀਅਨ੍ਜੋਗ	dhi'anjoga
-ਨਕ੍ਸ਼ਤ੍ਰਾ	naksatra
-ਨਮ੍ਰੀਤਾਬੀਰ	namritabira
-ਨਯਨਦੀਪ	nayanadipa
-ਨਰਿਨ੍ਦਰ	narindara
-ਨਰੇਨ੍ਦ੍ਰ	narendra
-ਨਵਜੀਤ	navajita
-ਨਵਜੀਵਨ	navajivana
-ਨਵਦੀਪ	navadipa
-ਨਵਬੀਰ	navabira
-ਨਵਮਿਤ	navamita
-ਨਵ੍ਜੀਨ੍ਦੇਰ	navjindera
-ਨਾਗਂਦਰ	nagandara
-ਨਾਨਕੀ	nanaki
-ਨਾਨਵੀਰ	nanavira
-ਨਾਨ੍ਦਾਨਜਿਤ	nandanajita
-ਨਾਨ੍ਦਾਨਪ੍ਰਿਤ	nandanaprita
-ਨਾਮਜੀਵ	namajiva
-ਨਾਮਜੋਗ	namajoga
-ਨਾਮਜੋਤ	namajota
-ਨਾਮਜੋਧ	namajodha
-ਨਾਮਧਾਰ	namadhara
-ਨਾਮਧਿਯਨ	namadhiyana
-ਨਾਮਧਿਰ	namadhira
-ਨਾਮਨੀਰ੍ਮਾਲ	namanirmala
-ਨਾਮਨੀਵਾਸ	namanivasa
-ਨਾਮਪ੍ਰਿਤ	namaprita
-ਨਾਮਪ੍ਰੇਮ	namaprema
-ਨਾਮਭਾਗਤ	namabhagata
-ਨਾਮਵਿਚਾਰ	namavicara
-ਨਾਮਸ਼ਰਣ	namasarana
-ਨਾਮਾਂਡੋਲ਼	namandola
-ਨਾਮਾਹਾਰ	namahara
-ਨਾਮੁਤ੍ਤਮ	namuttama
-ਨਾਮ੍ਰਾਤਨ	namratana
-ਨਾਮ੍ਰਿਤਾ	namrita
-ਨਾਮ੍ਰੀਤਾਜੋਤ	namritajota
-ਨਾਮ੍ਰੀਤਾਦੀਪ	namritadipa
-ਨਾਮ੍ਰੀਤਾਪ੍ਰਿਤ	namritaprita
-ਨਾਰ	nara
-ਨਾਰਂਜਨ	naranjana
-ਨਾਰੀਤਪਲ	naritapala
-ਨਾਰੀਨਦੇਰਦੀਪ	narinaderadipa
-ਨਾਰੈਨ	naraina
-ਨਾਵਿਨਜਿਤ	navinajita
-ਨਾਵ੍ਕੀਰਣ	navkirana
-ਨਾਵ੍ਕੀਰਨਜੋਤ	navkiranajota
-ਨਾਵ੍ਪ੍ਰਿਤ	navprita
-ਨਿਮਾਈ	nima'i
-ਨਿਰਂਜਨ	niranjana
-ਨਿਰਂਜਨਾ	niranjana
-ਨਿਰ੍ਮਲਜੀਤ	nirmalajita
-ਨਿਲਾਮਜੋਤ	nilamajota
-ਨਿਲਾਮਪੁਲ	nilamapula
-ਨਿਲਾਮਪ੍ਰਿਤ	nilamaprita
-ਨਿਲਾਮਬੇਰ	nilamabera
-ਨਿਸ਼ਾ	nisa
-ਨਿਹ੍ਚਾਲਤੇਕ	nihcalateka
-ਨਿਹ੍ਚਾਲਮਿਤ	nihcalamita
-ਨੀਤਨਾਮ	nitanama
-ਨੀਨਦੇਰ੍ਬੀਰ	ninaderbira
-ਨੀਮਮਾਂਪ੍ਰਿਤ	nimamamprita
-ਨੀਮਮਾਂਰ੍ਦੀਪ	nimamanrdipa
-ਨੀਮ੍ਮਾਂਰਤਾ	nim'manrata
-ਨੀਮ੍ਰਤ	nimrata
-ਨੀਰਮਾਂਲਦੀਪ	niramanladipa
-ਨੀਰਮਾਂਲਬੀਰ	niramanlabira
-ਨੀਰਮੋਲ	niramola
-ਨੀਰਵੈਰ	niravaira
-ਨੀਰ੍ਭਾਉ	nirbha'u
-ਨੀਰ੍ਮਾਂਲਕਾਰਾਮ	nirmanlakarama
-ਨੀਰ੍ਮਾਂਲਜੀਵ	nirmanlajiva
-ਨੀਰ੍ਮਾਂਲਜੋਤ	nirmanlajota
-ਨੀਰ੍ਮਾਂਲਤੇਕ	nirmanlateka
-ਨੀਰ੍ਮਾਂਲਧਾਰਾਮ	nirmanladharama
-ਨੀਰ੍ਮਾਂਲਪ੍ਰਿਤ	nirmanlaprita
-ਨੀਸ਼ਾਨ੍ਦੀਪ	nisandipa
-ਨੀਹ੍ਚਾਲ੍ਪ੍ਰੇਮ	nihcalprema
-ਨੂਰਦੇਵ	nuradeva
-ਨੂਰਨਿਤ	nuranita
-ਨੂਰਪ੍ਰਿਤ	nuraprita
-ਨੇਕਨਾਮ	nekanama
-ਨੇਕੀਨਦੇਰ	nekinadera
-ਨੇਕ੍ਦੀਪ	nekdipa
-ਨੇਕ੍ਪਾਲ	nekpala
-ਨੇਹ੍ਚਾਲਪ੍ਰਿਤ	nehcalaprita
-ਨੈਨਤਾਰ	nainatara
-ਨੈਨਦੀਪ	nainadipa
-ਨੈਨੀਨਦੇਰ	naininadera
-ਨੋਉਲਖ	no'ulakha
-ਨੌਹਨੀਹਲ	nauhanihala
-ਨ੍ਰੀਪਜੋਤ	nripajota
-ਪਤਵਂਤ	patavanta
-ਪਤਵੀਰ	patavira
-ਪਦਾਮਜਿਤ	padamajita
-ਪਦਾਮਪ੍ਰੇਮ	padamaprema
-ਪਦ੍ਮਸ਼੍ਰੀ	padmasri
-ਪਰਤਾਪ ; ਪਰਤਾਪ	paratapa ; paratapa
-ਪਰਤਾਪੀ	paratapi
-ਪਰਦੀਪ	paradipa
-ਪਰਬੀਨ	parabina
-ਪਰਮਕਮਲ਼	paramakamala
-ਪਰਮਕਿਰਤ	paramakirata
-ਪਰਮਗੁਨ	paramaguna
-ਪਰਮਜਾਪ	paramajapa
-ਪਰਮਜੀਤ ; ਪਰਮਜੀਤ	paramajita ; paramajita
-ਪਰਮਜੁਗਤ	paramajugata
-ਪਰਮਜੋਗ	paramajoga
-ਪਰਮਜੋਧ	paramajodha
-ਪਰਮਠਾਕਰ	paramathakara
-ਪਰਮਤੇਕ	paramateka
-ਪਰਮਦੀਪ	paramadipa
-ਪਰਮਧਾਰਾਮ	paramadharama
-ਪਰਮਧਿਰ	paramadhira
-ਪਰਮਪਾਲ	paramapala
-ਪਰਮਪ੍ਰੇਮ	paramaprema
-ਪਰਮਬੋਧ	paramabodha
-ਪਰਮਯੋਗ	paramayoga
-ਪਰਮਰਂਗ	paramaranga
-ਪਰਮਲੀਨ	paramalina
-ਪਰਮਸ਼ਾਂਤ	paramasanta
-ਪਰਮਸਿਤਾਲ	paramasitala
-ਪਰਮਸੁਖ	paramasukha
-ਪਰਮਸੇਵਕ	paramasevaka
-ਪਰਮਾਧਾਰ	paramadhara
-ਪਰਮਾਰ੍ਥ	paramartha
-ਪਰਮਿਂਦਰ	paramindara
-ਪਰਮੀਤ	paramita
-ਪਰਮ੍ਦਯਾ	paramdaya
-ਪਰਸਂਜੀਤ	parasanjita
-ਪਰਸ਼ੋਤਮ	parasotama
-ਪਰਾਮਨੀਵਾਸ	paramanivasa
-ਪਰੀਦਰ੍ਸ਼ਨ	paridarsana
-ਪਰ੍ਗਤ	pargata
-ਪਰ੍ਵੀਨ੍ਦੇਰ	parvindera
-ਪਲਬੀਨਦੇਰ	palabinadera
-ਪਲਵੀਨ੍ਦੇਰ੍ਪਾਲ	palavinderpala
-ਪਵਾਨਜੋਤ	pavanajota
-ਪਵਾਨਦੀਪ	pavanadipa
-ਪਵਾਨਪ੍ਰਿਤ	pavanaprita
-ਪਵਾਨਵੀਰ	pavanavira
-ਪਵੀਤ	pavita
-ਪਾਰਂਗਤ	parangata
-ਪੁਨੀਤ	punita
-ਪੁਨੀਤਪਾਲ	punitapala
-ਪੁਰਾਨਪ੍ਰੇਮ	puranaprema
-ਪੁਰਾਨ੍ਜੀਤ	puranjita
-ਪੁਸ਼ਪ੍ਰਿਤ	pusaprita
-ਪੁਸ਼੍ਪਿਤਾ	puspita
-ਪੂਰਨਜੀਤ	puranajita
-ਪ੍ਰਗਿਤ	pragita
-ਪ੍ਰਜਨਾ	prajana
-ਪ੍ਰਣਿਤ	pranita
-ਪ੍ਰਨੀਤਾ	pranita
-ਪ੍ਰਫੂਲਦੀਪ	praphuladipa
-ਪ੍ਰਭਕੀਰਤ	prabhakirata
-ਪ੍ਰਭਕੀਰ੍ਪਾਲ	prabhakirpala
-ਪ੍ਰਭਗੀਤ	prabhagita
-ਪ੍ਰਭਚਰਣ	prabhacarana
-ਪ੍ਰਭਚੇਤਨ	prabhacetana
-ਪ੍ਰਭਜਿਤ	prabhajita
-ਪ੍ਰਭਜੀਤ	prabhajita
-ਪ੍ਰਭਜੀਵਨ	prabhajivana
-ਪ੍ਰਭਜੋਗ	prabhajoga
-ਪ੍ਰਭਜੋਤੇ	prabhajote
-ਪ੍ਰਭਜੋਧ	prabhajodha
-ਪ੍ਰਭਤਿਰਥ	prabhatiratha
-ਪ੍ਰਭਦਾਸ	prabhadasa
-ਪ੍ਰਭਧਿਯਨ	prabhadhiyana
-ਪ੍ਰਭਧਿਰਾਜ	prabhadhiraja
-ਪ੍ਰਭਨਾਮ	prabhanama
-ਪ੍ਰਭਨੂਰ	prabhanura
-ਪ੍ਰਭਪਰ੍ਵਾਨ	prabhaparvana
-ਪ੍ਰਭਬੋਧ	prabhabodha
-ਪ੍ਰਭਮਿਤ	prabhamita
-ਪ੍ਰਭਮੇਹਾਰ	prabhamehara
-ਪ੍ਰਭਲੀਨ	prabhalina
-ਪ੍ਰਭਵਿਚਾਰ	prabhavicara
-ਪ੍ਰਭਸਂਗਤ	prabhasangata
-ਪ੍ਰਭਸਿਤਾਲ	prabhasitala
-ਪ੍ਰਭਾਤਕੀਰਣ	prabhatakirana
-ਪ੍ਰਭ੍ਰਮਣ	prabhramana
-ਪ੍ਰਭ੍ਰਾਤਨ	prabhratana
-ਪ੍ਰਭ੍ਰੂਪ	prabhrupa
-ਪ੍ਰਸ਼ਾਰਨਬੀਰ	prasaranabira
-ਪ੍ਰਿਤਮੋਹਨ	pritamohana
-ਪ੍ਰਿਤੀਨ੍ਦੇਰ	pritindera
-ਪ੍ਰਿਤ੍ਵੀਰ	pritvira
-ਪ੍ਰੀਤਪਾਲ	pritapala
-ਪ੍ਰੀਤਮ੍ਹਾਰੀ	pritamhari
-ਪ੍ਰੀਤਾਮਜਿਤ	pritamajita
-ਪ੍ਰੀਥਾਮ੍ਦੀਪ	prithamdipa
-ਪ੍ਰੀਥੀਪਾਲ	prithipala
-ਪ੍ਰੀਥ੍ਵੀਪਾਲ	prithvipala
-ਪ੍ਰੇਮਜਿਤ	premajita
-ਪ੍ਰੇਮਤੇਕ	premateka
-ਪ੍ਰੇਮਪਾਲ	premapala
-ਪ੍ਰੇਮਬਂਸ	premabansa
-ਪ੍ਰੇਮਭਾਗਤ	premabhagata
-ਪ੍ਰੇਮਰਂਗ	premaranga
-ਪ੍ਰੇਮਰਮਣ	premaramana
-ਪ੍ਰੇਮਰਸ	premarasa
-ਪ੍ਰੇਮਲੀਨ	premalina
-ਪ੍ਰੇਮਵਾਂਤ	premavanta
-ਪ੍ਰੇਮਸੀਰੀ	premasiri
-ਪ੍ਰੇਮਸੁਖ	premasukha
-ਪ੍ਰੇਮ੍ਵੀਰ	premvira
-ਫਕੀਰ	phakira
-ਫਤੇਹਕਾਰਾਮ	phatehakarama
-ਫਤੇਹਪ੍ਰਿਤ	phatehaprita
-ਫਤੇਹਬੀਰ	phatehabira
-ਫਤੇਹ੍ਵਂਤ	phatehvanta
-ਫਾਜਲ	phajala
-ਫੁਲਵਂਤ	phulavanta
-ਫੋਜੀਨਦੇਰ	phojinadera
-ਬਂਸਮਿਤ	bansamita
-ਬਕ੍ਸ਼ੀ	baksi
-ਬਚਾਨਬੀਰ	bacanabira
-ਬਚੀਨ੍ਤ	bacinta
-ਬਨੀਤ	banita
-ਬਨੀਨਦੇਰ	baninadera
-ਬਰਿਨ੍ਦ੍ਰ	barindra
-ਬਰੀਨ੍ਦੇਰ	barindera
-ਬਲਤੇਜ	balateja
-ਬਲਦੀਪ	baladipa
-ਬਲਦੇਵ	baladeva
-ਬਲਮੋਹਨ	balamohana
-ਬਲਰਾਜ	balaraja
-ਬਲਵਿਂਦਰ	balavindara
-ਬਲੀਨਦੇਰ	balinadera
-ਬਲੀਹਾਰ	balihara
-ਬਲ੍ਵਿਨ੍ਦ੍ਰ	balvindra
-ਬਲ੍ਵੀਨ੍ਦੇਰ	balvindera
-ਬਹਾਦਰ	bahadara
-ਬਾਲਮਿਤ	balamita
-ਬਿਸ਼ਨਪਾਲ	bisanapala
-ਬਿਸ੍ਮੀਤ	bismita
-ਬੀਨਦੇਰ	binadera
-ਬੀਨਾ	bina
-ਬੀਬੀਨਾਨਾਕੀ	bibinanaki
-ਬੀਮਾਂਲਜੋਤ	bimanlajota
-ਬੀਰੀਨਦਾਰ	birinadara
-ਬੀਸਮਾਧ	bisamadha
-ਬੀਸ਼੍ਮਿਤ	bismita
-ਬੁਜੀ	buji
-ਬੁਧ੍ਪ੍ਰਿਤ	budhprita
-ਬੁਧ੍ਰੂਪ	budhrupa
-ਬੇਂਤ	benta
-ਬੇਨ੍ਨੀ	benni
-ਬੇਬੇ	bebe
-ਬੈਰਾਗੀ	bairagi
-ਬ੍ਰਹਮਜੋਤ	brahamajota
-ਬ੍ਰਹਾਮਲੀਨ	brahamalina
-ਬ੍ਰਹਾਮ੍ਜੀਤ	brahamjita
-ਬ੍ਰਹ੍ਮਲੀਨ	brahmalina
-ਬ੍ਰਹ੍ਮਵੀਰ	brahmavira
-ਬ੍ਰਿਜੇਂਦਰ	brijendara
-ਬ੍ਰੀਜੋਧ	brijodha
-ਭਗਤ	bhagata
-ਭਗਵਾਨ	bhagavana
-ਭਜਨਿਕ	bhajanika
-ਭਰਪੂਰ	bharapura
-ਭਾਘਵੀਨ੍ਦੇਰ	bhaghavindera
-ਭਾਜ੍ਨਾਮ	bhajnama
-ਭਾਜ੍ਨਿਤ	bhajnita
-ਭਾਵਜਿਤ	bhavajita
-ਭਾਵਜੀਨ੍ਦੇਰ	bhavajindera
-ਭਾਵਨਦੀਪ	bhavanadipa
-ਭਾਵਨੀਤ	bhavanita
-ਭਾਵਪਾਲ	bhavapala
-ਭਾਵਪ੍ਰੇਮ	bhavaprema
-ਭਾਵਲੀਨ	bhavalina
-ਭੀਨਦੇਰ੍ਪਾਲ	bhinaderpala
-ਭੁਪੀਨ੍ਦੇਰ	bhupindera
-ਮਂਗਲਾ	mangala
-ਮਂਤੇਕ	manteka
-ਮਜਾਲ	majala
-ਮਣਿਪਾਲ	manipala
-ਮਧੁਪ੍ਰਿਤ	madhuprita
-ਮਧੁਰਬੀਨ	madhurabina
-ਮਧੁਵਂਤ	madhuvanta
-ਮਨਵਂਤ	manavanta
-ਮਰਦੁਲਾ	maradula
-ਮਸ੍ਤਪ੍ਰੇਮ	mastaprema
-ਮਸ੍ਤਾਨ	mastana
-ਮਸ੍ਤੁਕ	mastuka
-ਮਸ੍ਤ੍ਵੀਰ	mastvira
-ਮਹਨਬੀਰ	mahanabira
-ਮਹਾਜਿਤ	mahajita
-ਮਹਾਨਗਿਯਨ	mahanagiyana
-ਮਹਾਨਗੀਤ	mahanagita
-ਮਹਾਨਗੁਨ	mahanaguna
-ਮਹਾਨਜਿਤ	mahanajita
-ਮਹਾਨਜੀਵਨ	mahanajivana
-ਮਹਾਨਜੋਤ	mahanajota
-ਮਹਾਨਤੇਕ	mahanateka
-ਮਹਾਨਤ੍ਰੀਪਾਤ	mahanatripata
-ਮਹਾਨਦੀਪ	mahanadipa
-ਮਹਾਨਪਾਲ	mahanapala
-ਮਹਾਨਪ੍ਰੇਮ	mahanaprema
-ਮਹਾਨਭਗਤ	mahanabhagata
-ਮਹਿਨਦੇਰ੍ਪ੍ਰਿਤ	mahinaderprita
-ਮਹੀਨਗਾ	mahinaga
-ਮਹੀਨਦੇਰ੍ਪਾਲ	mahinaderpala
-ਮਹੇਕਪ੍ਰਿਤ	mahekaprita
-ਮਹੇਨਦੇਰ	mahenadera
-ਮਹੇਰਬਾਨੀ	maherabani
-ਮਹੇਸ਼ੀਨਦੇਰ	mahesinadera
-ਮਾਂਨਕਰਣ	mannakarana
-ਮਾਂਨਗਲ੍ਪ੍ਰਿਤ	mannagalprita
-ਮਾਂਨਵਾਨ੍ਤ੍ਬੀਰ	mannavantbira
-ਮਾਂਨਸੀਰਤ	mannasirata
-ਮਾਂਨਾਵੀਨਦੇਰ	mannavinadera
-ਮਾਂਨਾਸਪ੍ਰੇਮ	mannasaprema
-ਮਾਂਨੀਨਦੇਰ੍ਬੀਰ	manninaderbira
-ਮਾਂਨੋਹਾਰਜੋਤ	mannoharajota
-ਮਾਂਨੋਹਾਰਦੀਪ	mannoharadipa
-ਮਾਂਨੋਹਾਰ੍ਜੀਤ	mannoharjita
-ਮਾਂਨੋਹਾਰ੍ਪਲ	mannoharpala
-ਮਾਂਨ੍ਗਲ੍ਜੀਤ	mann'galjita
-ਮਾਂਨ੍ਗਲ੍ਪ੍ਰੇਮ	mann'galprema
-ਮਾਂਨ੍ਸ਼ਿਤਾਲ	mannsitala
-ਮਾਦਨਬੀਰ	madanabira
-ਮਾਦਾਨਕੀਰ੍ਪਾਲ	madanakirpala
-ਮਾਦਾਨਪਾਲ	madanapala
-ਮਾਨਤੇਜ	manateja
-ਮਾਨਦੇਵ	manadeva
-ਮਾਨਪੁਲ	manapula
-ਮਾਨਬੀਰ	manabira
-ਮਾਨਰਿਤ	manarita
-ਮਾਨਾਸਦੀਪ	manasadipa
-ਮਾਨ੍ਕੀਰਣ	mankirana
-ਮਾਨ੍ਗਲ੍ਜੋਤ	man'galjota
-ਮਾਨ੍ਪ੍ਰੀਯਾ	manpriya
-ਮਾਯ੍ਰਾਯ	mayraya
-ਮਿਤ੍ਰਾ	mitra
-ਮਿਤ੍ਰਾਜ	mitraja
-ਮੀਰਾ	mira
-ਮੁਕੁਂਦਾ	mukunda
-ਮੁਕੁਨਦ੍ਪ੍ਰਿਤ	mukunadprita
-ਮੁਖ੍ਤਯਾਰ	mukhtayara
-ਮੁਦ੍ਰਾ	mudra
-ਮੁਨਦੀਪ	munadipa
-ਮੁਨਲੇਨੇ	munalene
-ਮੇਸ਼	mesa
-ਮੇਹਰ	mehara
-ਮੇਹਾਰਤੇਕ	meharateka
-ਮੇਹਾਰਪਲ	meharapala
-ਮੇਹਾਰਪ੍ਰਿਤ	meharaprita
-ਮੇਹਾਰਭੂਪ	meharabhupa
-ਮੇਹਾਰਮਿਤ	meharamita
-ਮੇਹੇਰ	mehera
-ਮੇਹੇਰਬਾਨੀ	meherabani
-ਮੋਨੀਨ੍ਦੇਰ	monindera
-ਮੋਹਨਤੇਕ	mohanateka
-ਮੋਹਨਮਿਤ	mohanamita
-ਮੋਹਨਲੀਨ	mohanalina
-ਮੋਹਨਵਂਤ	mohanavanta
-ਮੋਹਨਵੀਰ	mohanavira
-ਮੋਹਿਨ੍ਦੇਰਪਾਲ	mohinderapala
-ਮੋਹੇਨਪਲ	mohenapala
-ਮੋਹੇਨਪ੍ਰਿਤ	mohenaprita
-ਯਕਿਨ	yakina
-ਯਸ਼ਜੋਤ	yasajota
-ਯਸ਼ਨੂਰ	yasanura
-ਯਸ਼ਪਾਲ	yasapala
-ਯਸ਼ਵਂਤ	yasavanta
-ਯਸ਼੍ਦੀਪ	yasdipa
-ਯਾਤੀਨਪਾਲ	yatinapala
-ਯਾਦਲੀਨ	yadalina
-ਯਾਦਵੀਰ	yadavira
-ਯਾਦ੍ਬੀਰ	yadbira
-ਯਾਸ੍ਮੀਨੇ	yasmine
-ਯੁਵਰਾਨੀ	yuvarani
-ਯੋਗੇਸ਼ਪਾਲ	yogesapala
-ਰਂਗ ਰਮਨ	ranga ramana
-ਰਂਗਜੋਤ	rangajota
-ਰਂਗਪ੍ਰਿਤ	rangaprita
-ਰਂਗਾਤਮ	rangatama
-ਰਂਗੀਵਨ	rangivana
-ਰਂਜੀਤ	ranjita
-ਰਘੁਜਿਤ	raghujita
-ਰਘੁਬਂਸ	raghubansa
-ਰਚਨਜਿਤ	racanajita
-ਰਚਨਜੋਤ	racanajota
-ਰਚ੍ਪੀਨਦੇਰ੍ਜਿਤ	racpinaderjita
-ਰਜੀਨਦਾਰ	rajinadara
-ਰਣਦੀਪ	ranadipa
-ਰਣਬੀਰ	ranabira
-ਰਤਨ੍ਕਾਰਾਮ	ratankarama
-ਰਤ੍ਤਾਨਜੋਤ	rattanajota
-ਰਤ੍ਤਾਨਦੀਪ	rattanadipa
-ਰਨਗ੍ਰਤ੍ਤੀ	ranagratti
-ਰਨਪ੍ਰਿਤ	ranaprita
-ਰਪੀਨਦੇਰ	rapinadera
-ਰਮਚੇਤਨ	ramacetana
-ਰਮਣੀਕ	ramanika
-ਰਮਨਜਿਤ	ramanajita
-ਰਮਨਦੀਪ	ramanadipa
-ਰਮਨਿਤ	ramanita
-ਰਮਨੀਵਾਸ	ramanivasa
-ਰਮਲੀਨ	ramalina
-ਰਮਾਂਨਜੋਤ	ramannajota
-ਰਮਾਂਨਰੂਪ	ramannarupa
-ਰਮਾਂਨਸੁਖ	ramannasukha
-ਰਮਿਤ	ramita
-ਰਮਿਨਾਜੀਤ	raminajita
-ਰਮੀਨਦੇਰ੍ਜਿਤ	raminaderjita
-ਰਮੀਨਦੇਰ੍ਪਾਲ	raminaderpala
-ਰਮੀਨਦੇਰ੍ਪ੍ਰਿਤ	raminaderprita
-ਰਮੀਨਦੇਰ੍ਬੀਰ	raminaderbira
-ਰਮੇਸ਼ਪਲ	ramesapala
-ਰਮੇਸ਼ਮਿਤ	ramesamita
-ਰਵਜੋਤ	ravajota
-ਰਵਨੀਤ	ravanita
-ਰਵਿਨ੍ਦਰ	ravindara
-ਰਵਿਰਾਜ	raviraja
-ਰਵੀਦੀਪ	ravidipa
-ਰਵੀਨਦੇਰ੍ਦੀਪ	ravinaderdipa
-ਰਵੀਨਦੇਰ੍ਮਿਤ	ravinadermita
-ਰਸਂਜਿਤ	rasanjita
-ਰਸਂਜੋਤ	rasanjota
-ਰਸਂਮਿਤ	rasammita
-ਰਸਗੁਨ	rasaguna
-ਰਸਜੋਤ	rasajota
-ਰਸਧਾਰਮ	rasadharama
-ਰਸਨਂਦ	rasananda
-ਰਸਪ੍ਰਿਤ	rasaprita
-ਰਸਬੀਰ	rasabira
-ਰਸਭਾਗਤ	rasabhagata
-ਰਸਮ	rasama
-ਰਸਮ੍ਰਿਤ	rasamrita
-ਰਸਲੀਨ	rasalina
-ਰਸਵਂਤ	rasavanta
-ਰਸ਼ਾਨ੍ਪ੍ਰਿਤ	rasanprita
-ਰਸੁਤ੍ਤਮ	rasuttama
-ਰਹੁਲਜੀਤ	rahulajita
-ਰਹੁਲਦੀਪ	rahuladipa
-ਰਾਖਨਾਂ	rakhanam
-ਰਾਖਬੀਰ	rakhabira
-ਰਾਜਕਿਰਣ	rajakirana
-ਰਾਜਦੀਪ	rajadipa
-ਰਾਜਨਾਰੀਨ੍ਦ	rajanarinda
-ਰਾਜਪਰਾਮ	rajaparama
-ਰਾਜਪਾਲ	rajapala
-ਰਾਜਪ੍ਰਤਾਪ	rajapratapa
-ਰਾਜਮਂਦਰ	rajamandara
-ਰਾਜਮਿਤ	rajamita
-ਰਾਜਸ਼ਰਣ	rajasarana
-ਰਾਜਸੁਖ	rajasukha
-ਰਾਜਾਨਜਿਤ	rajanajita
-ਰਾਜਾਨਮਿਤ	rajanamita
-ਰਾਜਾਨ੍ਦੀਪ	rajandipa
-ਰਾਤਾਨਗੀਤ	ratanagita
-ਰਾਤਾਨਚੇਤਨ	ratanacetana
-ਰਾਤਾਨਜੀਵਨ	ratanajivana
-ਰਾਤਾਨਪ੍ਰਿਤ	ratanaprita
-ਰਾਤਾਨਮਿਤ	ratanamita
-ਰਾਤਾਨਵਂਤ	ratanavanta
-ਰਾਤਾਨਾਤਮ	ratanatama
-ਰਾਮਦਾਸ	ramadasa
-ਰਾਮਪਾਲ	ramapala
-ਰਾਮਰਂਗ	ramaranga
-ਰਾਮਰਤ੍ਤਨ	ramarattana
-ਰਾਮਸੁਖ	ramasukha
-ਰਾਸਰਮਣ	rasaramana
-ਰਾਸ਼੍ਪਲ	raspala
-ਰਾਸ਼੍ਮੀਨਦੇਰ	rasminadera
-ਰਿਧਿਮਾ	ridhima
-ਰੀਜਕ	rijaka
-ਰੀਤੀਨਦੇਰ	ritinadera
-ਰੀਪਨ੍ਜੋਤ	ripanjota
-ਰੀਪੁਦਮ	ripudama
-ਰੂਂਗ / ਰਂਗ	runga / ranga
-ਰੂਪਦੀਪ	rupadipa
-ਰੂਪਦੇਵ	rupadeva
-ਰੂਪਵਂਤ	rupavanta
-ਰੇਗੇਨਦਰ	regenadara
-ਰੋਸ਼ਨਦੀਪ	rosanadipa
-ਰੌਸ਼ਾਨਪ੍ਰੇਮ	rausanaprema
-ਰੌਸ਼ਾਨਬੀਰ	rausanabira
-ਲਕ੍ਸ਼੍ਮੀ	laksmi
-ਲਖਪ੍ਰਿਤ	lakhaprita
-ਲਖਮਿਤ	lakhamita
-ਲਖਰੂਪ	lakharupa
-ਲਖਵੀਰ	lakhavira
-ਲਵੇਨਿਤ	lavenita
-ਲਾਜਵਂਤ	lajavanta
-ਲਾਵਪ੍ਰਿਤ	lavaprita
-ਲਾਵਿਨਦੀਪ	lavinadipa
-ਲੀਵਗੀਆਨ	livagi'ana
-ਲੀਵਚਿਤ	livacita
-ਲੀਵਚੇਤ	livaceta
-ਲੀਵਜੋਤ	livajota
-ਲੀਵਨਾਮ	livanama
-ਲੀਵਸ਼ਰਣ	livasarana
-ਲੀਵਾਵਤਰ	livavatara
-ਲੋਕਪਾਲ	lokapala
-ਲੋਕਪ੍ਰਿਤ	lokaprita
-ਲੋਕਰੂਪ	lokarupa
-ਲੋਕ੍ਪ੍ਰੇਮ	lokprema
-ਲੋਵਪ੍ਰੇਮ	lovaprema
-ਲੋਵੇਦੀਪ	lovedipa
-ਵਰੀਨਦੇਰ੍ਪਾਲ	varinaderpala
-ਵਰੁਨਜਿਤ	varunajita
-ਵਰੁਨਦੀਪ	varunadipa
-ਵਸਂਤਪ੍ਰਿਤ	vasantaprita
-ਵਸੁਂਧਰਾ	vasundhara
-ਵਾਦਭਾਗ	vadabhaga
-ਵਾਮਾਂਨਜੀਤ	vamannajita
-ਵਾਰੀਨਦੇਰ	varinadera
-ਵਾਸੀਮਬੀਰ	vasimabira
-ਵਾਹੀਦਪ੍ਰਿਤ	vahidaprita
-ਵਾਹੇਗੁਰੁ	vaheguru
-ਵਿਕ੍ਰਮਜੀਤ	vikramajita
-ਵਿਕ੍ਰਮਜੋਤ	vikramajota
-ਵਿਚਾਰ੍ਚੇਤਨ	vicarcetana
-ਵਿਚਾਰ੍ਦੀਪ	vicardipa
-ਵਿਚਾਰ੍ਲੀਨ	vicarlina
-ਵਿਜਯਪ੍ਰਤਾਪ	vijayapratapa
-ਵਿਜਯਪ੍ਰਿਤ	vijayaprita
-ਵਿਜੇਂਦਰ	vijendara
-ਵਿਨਾਯਦੀਪ	vinayadipa
-ਵਿਨਾਯਪੁਲ	vinayapula
-ਵਿਨਾਯ੍ਬਿਰ	vinaybira
-ਵਿਮਾਂਲਜਿਤ	vimanlajita
-ਵਿਮਾਂਲਜੋਤ	vimanlajota
-ਵਿਮਾਂਲਪ੍ਰੇਮ	vimanlaprema
-ਵਿਰੀਨਦਾਰ ; ਵਿਰੀਨਦੇਰ	virinadara ; virinadera
-ਵਿਰੀਨਦੇਰ	virinadera
-ਵਿਸਮਦ	visamada
-ਵਿਸ਼ਾਲਦੀਪ	visaladipa
-ਵਿਸ਼ਾਲਪ੍ਰਿਤ	visalaprita
-ਵਿਸ਼੍ਵਰ੍ਪ੍ਰਿਤ	visvarprita
-ਵਿਸ਼੍ਵਾਤਮ	visvatama
-ਵਿਸਾਹ	visaha
-ਵੀਜਯਮਿਤ	vijayamita
-ਵੀਰ	vira
-ਵੀਰ /ਵੀਰ	vira /vira
-ਵੀਰਪਾਲ	virapala
-ਵੀਵੇਕ੍ਬੀਰ	vivekbira
-ਵੀਸ੍ਰਮਣ	visramana
-ਵੇਰਾਜ	veraja
-ਵੈਭਵ	vaibhava
-ਸਂਗਜਾਪ	sangajapa
-ਸਂਗਤਪ੍ਰਿਤ	sangataprita
-ਸਂਗਤਰੂਪ	sangatarupa
-ਸਂਗਤ੍ਰਸ	sangatrasa
-ਸਂਗੀਤਾ	sangita
-ਸਂਗ੍ਰਾਮ	sangrama
-ਸਂਜੀਤ	sanjita
-ਸਂਜੋਗ	sanjoga
-ਸਂਤਕੀਰੀਨ	santakirina
-ਸਂਤਪ੍ਰਕਾਸ਼	santaprakasa
-ਸਂਤਪ੍ਰੇਮ	santaprema
-ਸਂਤਬੀਰ	santabira
-ਸਂਤੋਖਜੀਤ	santokhajita
-ਸਂਤੋਖਜੋਤ	santokhajota
-ਸਂਤੋਖਪ੍ਰਿਤ	santokhaprita
-ਸਂਤੋਖਬੀਰ	santokhabira
-ਸਂਦੀਪ	sandipa
-ਸਗਲਜੋਤ	sagalajota
-ਸਚਕਿਰਤ	sacakirata
-ਸਚਜੋਗ	sacajoga
-ਸਚਪਾਲ	sacapala
-ਸਚਪ੍ਰਧਾਨ	sacapradhana
-ਸਚਭਾਗਤ	sacabhagata
-ਸਚਮਾਨ	sacamana
-ਸਚਰੂਪ	sacarupa
-ਸਚਵੀਰ	sacavira
-ਸਚਸੁਖ	sacasukha
-ਸਚਸੇਵਕ	sacasevaka
-ਸਚਾਮ੍ਰਿਤ	sacamrita
-ਸਚ੍ਦੀਪ	sacdipa
-ਸਜੀਨਦੇਰ	sajinadera
-ਸਤਕਿਰਤ	satakirata
-ਸਤਕੀਰਤ	satakirata
-ਸਤਕੀਰ੍ਤਨ	satakirtana
-ਸਤਗੁਨ	sataguna
-ਸਤਗੁਰ	satagura
-ਸਤਜੋਤ	satajota
-ਸਤਨਾਮ	satanama
-ਸਤਪਾਲ	satapala
-ਸਤਪ੍ਰਕਾਸ਼	sataprakasa
-ਸਤਪ੍ਰਿਤ	sataprita
-ਸਤਪ੍ਰੇਮ	sataprema
-ਸਤਬਚਨ	satabacana
-ਸਤਮਿਤ	satamita
-ਸਤਰਜਿਤ	satarajita
-ਸਤਰਾਜ	sataraja
-ਸਤਲੀਨ	satalina
-ਸਤਵਂਤ	satavanta
-ਸਤਸਂਗਤ	satasangata
-ਸਤਸਂਤੋਖ	satasantokha
-ਸਤਸਰਂਗ	satasaranga
-ਸਤਸੁਖ	satasukha
-ਸਤੀਨਦੇਰ੍ਜਿਤ	satinaderjita
-ਸਤ੍ਯਜਿਤ	satyajita
-ਸਤ੍ਯਪ੍ਰੇਮ	satyaprema
-ਸਥਿਨ੍ਦਰ	sathindara
-ਸਦਜੀਵਨ	sadajivana
-ਸਦਸੁਖ	sadasukha
-ਸਨਮੁਖ	sanamukha
-ਸਨਾਨਤਨ	sananatana
-ਸਪਨਦੀਪ	sapanadipa
-ਸਪਾਹੀ	sapahi
-ਸਬੂਰੀ	saburi
-ਸਭਾਜੀਤ	sabhajita
-ਸਮਰਜੀਤ	samarajita
-ਸਮਰਣ	samarana
-ਸਮਰਵੀਰ	samaravira
-ਸਮਰ੍ਥ	samartha
-ਸਮਾਂਰਬੀਰ	samanrabira
-ਸਮਾਂਰ੍ਜੋਤ	samanrjota
-ਸਮਾਈ	sama'i
-ਸਮੀਨਦੀਪ	saminadipa
-ਸਮੀਰ	samira
-ਸਰਦਾਰ	saradara
-ਸਰਨਦਾਯਲ	saranadayala
-ਸਰਨਦੀਪ	saranadipa
-ਸਰਨਾਗਤ	saranagata
-ਸਰਬਜੀਤ / ਸਰਬਜੀਤ	sarabajita / sarabajita
-ਸਰਬਨੀਵਾਸ	sarabanivasa
-ਸਰਬਪ੍ਰਿਤ	sarabaprita
-ਸਰਬਸੁਖ	sarabasukha
-ਸਰਬੁਤ੍ਤਮ	sarabuttama
-ਸਰਬ੍ਗਿਆਨ	sarabgi'ana
-ਸਰਬ੍ਜਿਤ	sarabjita
-ਸਰਬ੍ਦਾਯਲ	sarabdayala
-ਸਰਬ੍ਦੀਪ	sarabdipa
-ਸਰਬ੍ਦੇਵ	sarabdeva
-ਸਰਬ੍ਧਾਰਾਮ	sarabdharama
-ਸਰਲਜਿਤ	saralajita
-ਸਰਲਬੀਰ	saralabira
-ਸਰਾਬ੍ਰਜ	sarabraja
-ਸਰੂਪ	sarupa
-ਸਰੂਰ	sarura
-ਸਰ੍ਜਿਤ	sarjita
-ਸਰ੍ਮੀਨਦੇਰ	sarminadera
-ਸਵਾਨਪ੍ਰਿਤ	savanaprita
-ਸਵਾਰਜਦੀਪ	savarajadipa
-ਸਵਾਰਜਬੀਰ	savarajabira
-ਸਵਾਰਨਜੋਤ	savaranajota
-ਸਵਾਰਨਪ੍ਰਿਤ	savaranaprita
-ਸਵੀਤੀਨਦੇਰ	savitinadera
-ਸਵੀਤੋਜ	savitoja
-ਸਵੀਨਦੇਰ	savinadera
-ਸਹੀਲਮਿਤ	sahilamita
-ਸ਼ਯ੍ਮ੍ਸੁਨ੍ਦਾਰ	saymsundara
-ਸ਼ਰਨਪਾਲ	saranapala
-ਸ਼ਰਨਬੀਰ	saranabira
-ਸ਼ਰਨ੍ਜੀਤ੍ਕੌਰ	saranjitkaura
-ਸ਼ਾਂਤਚਿਤ	santacita
-ਸ਼ਾਂਤਦੀਪ	santadipa
-ਸ਼ਾਂਤਪ੍ਰਕਾਸ਼	santaprakasa
-ਸ਼ਾਂਤਪ੍ਰਿਤ	santaprita
-ਸ਼ਾਂਤਬੀਰ	santabira
-ਸ਼ਾਂਤਲੀਨ	santalina
-ਸ਼ਾਨਤ੍ਨੀਵਾਸ	sanatnivasa
-ਸ਼ਾਬਦਚੇਤ	sabadaceta
-ਸ਼ਾਬਦਤੇਕ	sabadateka
-ਸ਼ਾਬਦ੍ਰਾਸ	sabadrasa
-ਸ਼ਾਬਾਦ੍ਦੀਪ	sabaddipa
-ਸ਼ਾਲੀਨ	salina
-ਸ਼ਾਸ਼ੀਪ੍ਰਿਤ	sasiprita
-ਸ਼ਿਵਚਰਣ	sivacarana
-ਸ਼ਿਵ੍ਚਾਰਨ੍ਜੀਤ	sivcaranjita
-ਸ਼ੁਕਾਰਿਯਨ	sukariyana
-ਸ਼ੁਭਦੀਪ	subhadipa
-ਸ਼ੂਰਵੀਰ	suravira
-ਸ਼ੇਰ	sera
-ਸ਼ੇਰਪੁਲ	serapula
-ਸ਼ੇਰਬਹਾਦੁਰ	serabahadura
-ਸ਼ੇਹ੍ਬਾਝ	sehbajha
-ਸਾਕਰਥ	sakaratha
-ਸਾਖ	sakha
-ਸਾਗਰ	sagara
-ਸਾਜ	saja
-ਸਾਤਪੁਲ	satapula
-ਸਾਧਨਾਹ	sadhanaha
-ਸਾਧਿਕਾ	sadhika
-ਸਾਬਰ	sabara
-ਸਾਰ	sara
-ਸਿਂਦਾ	sinda
-ਸਿਓਪਰਿਤ	si'oparita
-ਸਿਤਾਲਜੀਤ	sitalajita
-ਸਿਤਾਲਜੋਤ	sitalajota
-ਸਿਮਰਨ	simarana
-ਸੀਖਲ	sikhala
-ਸੀਮਾਂਰ੍ਜਿਤ	simanrjita
-ਸੀਮਾਂਰ੍ਨਾਮ	simanrnama
-ਸੀਮਾਂਰ੍ਪ੍ਰਿਤ	simanrprita
-ਸੀਮਾਂਰ੍ਲੀਨ	simanrlina
-ਸੀਮ੍ਰਤ	simrata
-ਸੀਮ੍ਰਨਪਾਲ	simranapala
-ਸੀਮ੍ਰਨਪ੍ਰਿਤ	simranaprita
-ਸੀਮ੍ਰਨ੍ਕੌਰ	simrankaura
-ਸੀਮ੍ਰਨ੍ਜੀਤ	simranjita
-ਸੀਮ੍ਰੀਤਾ	simrita
-ਸੀਰਤ	sirata
-ਸੀਰੀਪ੍ਰੀਤਮ	siripritama
-ਸੀਰੀਵੇਦ੍ਯਾ	sirivedya
-ਸੀਰੀਸੀਮ੍ਰਣ	sirisimrana
-ਸੀਰੀਸੇਵਾ	siriseva
-ਸੁਖਚੈਨ	sukhacaina
-ਸੁਖਜੀਵਨ	sukhajivana
-ਸੁਖਜੋਤ	sukhajota
-ਸੁਖਜੋਧ	sukhajodha
-ਸੁਖਦਾਯਲ	sukhadayala
-ਸੁਖਦੀਪ	sukhadipa
-ਸੁਖਦੇਵ	sukhadeva
-ਸੁਖਬੀਰ	sukhabira
-ਸੁਖਮਾਂ	sukhamam
-ਸੁਖਰੂਪ	sukharupa
-ਸੁਖਸਿਤਾਲ	sukhasitala
-ਸੁਖਸੀਮ੍ਰਣ	sukhasimrana
-ਸੁਖਾਨਂਦ	sukhananda
-ਸੁਖਿਤ	sukhita
-ਸੁਖੀਨ	sukhina
-ਸੁਖੀਨ੍ਦੇਰ	sukhindera
-ਸੁਖ੍ਚਾਰਨ੍ਜੀਤ	sukhcaranjita
-ਸੁਖ੍ਜਿਤ	sukhjita
-ਸੁਚਦੀਪ	sucadipa
-ਸੁਚਦੇਵ	sucadeva
-ਸੁਚਮ	sucama
-ਸੁਜਨਰੂਪ	sujanarupa
-ਸੁਜਨ੍ਬੀਰ	sujanbira
-ਸੁਜ੍ਜਨ	sujjana
-ਸੁਧਬੁਧ	sudhabudha
-ਸੁਧਸੁਰਤ	sudhasurata
-ਸੁਭਪ੍ਰਿਤ	subhaprita
-ਸੁਹੇਜਦੀਪ	suhejadipa
-ਸੇਵਾਕਪ੍ਰਿਤ	sevakaprita
-ਸੇਵਾਕਪ੍ਰੇਮ	sevakaprema
-ਸੇਵਾਕਰਣ	sevakarana
-ਸੇਵਾਪ੍ਰੀਤ	sevaprita
-ਸੇਹਜ	sehaja
-ਸੇਹੇਜਬੀਰ	sehejabira
-ਸੈਲੇਸ਼ਦੀਪ	sailesadipa
-ਸੈਹਜ	saihaja
-ਸੈਹਾਜਨੀਵਾਸ	saihajanivasa
-ਸੈਹਾਜਲੀਨ	saihajalina
-ਸੈਹਾਜਾਧਾਰ	saihajadhara
-ਸੋਚੀ	soci
-ਸੋਨਹਨ	sonahana
-ਸੋਭਾਵਂਤ	sobhavanta
-ਸੋਹੀਨਦੇਰ	sohinadera
-ਸੋਹੁਨ	sohuna
-ਸ੍ਵਰ੍ਨ	svarna
-ਹਕਾਮਪ੍ਰਿਤ	hakamaprita
-ਹਨ੍ਸ੍ਪਾਲ	hanspala
-ਹਰਕਾਨ੍ਵਾਲ	harakanvala
-ਹਰਕੀਰਣ	harakirana
-ਹਰਗੀਤ	haragita
-ਹਰਗੁਰ੍ਮਿਤ (ਮਿਤ )	haragurmita (mita )
-ਹਰਗੋਬੀਨ੍ਦ	haragobinda
-ਹਰਚਰਣ	haracarana
-ਹਰਜਪ	harajapa
-ਹਰਜੀ	haraji
-ਹਰਜੀਤ	harajita
-ਹਰਜੀਨ੍ਦੇਰ	harajindera
-ਹਰਜੀਵ	harajiva
-ਹਰਜੁਗਤ	harajugata
-ਹਰਜੋਗ	harajoga
-ਹਰਜੋਧ	harajodha
-ਹਰਜ੍ਯੋਤ	harajyota
-ਹਰਤਿਰਥ	haratiratha
-ਹਰਤੇਜ੍ਪਾਲ	haratejpala
-ਹਰਦਯਾਲ	haradayala
-ਹਰਦਾਸ	haradasa
-ਹਰਦਿਪਾ	haradipa
-ਹਰਦੀਪ	haradipa
-ਹਰਧਨ	haradhana
-ਹਰਨਾਮ	haranama
-ਹਰਨਾਰਾਯਣ	haranarayana
-ਹਰਨਿਤ	haranita
-ਹਰਨੀਰ੍ਮਲ	haranirmala
-ਹਰਨੀਹਲ	haranihala
-ਹਰਪਰ੍ਸਨ੍ਨ	haraparsanna
-ਹਰਪਾਲ	harapala
-ਹਰਪ੍ਰੇਮ੍ਜੀਤ	harapremjita
-ਹਰਬਿਂਦਰ	harabindara
-ਹਰਬਿਰ	harabira
-ਹਰਭਗਤ	harabhagata
-ਹਰਮਨਾਦ	haramanada
-ਹਰਮਾਂਨ੍ਦੇਰ	haramanndera
-ਹਰਮੀਤ	haramita
-ਹਰਮੀਲਨ	haramilana
-ਹਰਮੂਰਤ	haramurata
-ਹਰਰਾਈ	harara'i
-ਹਰਰੂਪ	hararupa
-ਹਰਵਂਤ	haravanta
-ਹਰਵਿਨ	haravina
-ਹਰਸ਼ਰਣ	harasarana
-ਹਰਸਿਤਾਲ	harasitala
-ਹਰਸੀਮ੍ਰਣ	harasimrana
-ਹਰਸੀਮ੍ਰਨ੍ਜੋਤ	harasimranjota
-ਹਰਸੀਮ੍ਰਿਤ	harasimrita
-ਹਰਸੁਖ	harasukha
-ਹਰਾਨੂਪ	haranupa
-ਹਰਾਮ੍ਰੀਤ	haramrita
-ਹਰਿਕੀਰ੍ਤਨ	harikirtana
-ਹਰਿਦਰ੍ਸ਼ਨ	haridarsana
-ਹਰਿਨਾਰਾਯਣ	harinarayana
-ਹਰਿਪ੍ਰੀਤ	hariprita
-ਹਰੀਅਮ੍ਰਿਤ	hari'amrita
-ਹਰੀਸਰੂਪ	harisarupa
-ਹਰੀਸੀਮਾਂਰਣ	harisimanrana
-ਹਰ੍ਕਾਰਾਨ੍ਜੀਤ	harkaranjita
-ਹਰ੍ਕੀਰਨ੍ਜੀਤ	harkiranjita
-ਹਰ੍ਕੀਰਪਾਲ	harkirapala
-ਹਰ੍ਜਸ	harjasa
-ਹਰ੍ਤੇਇਜ	harte'ija
-ਹਰ੍ਨੀਝ	harnijha
-ਹਰ੍ਬਂਸ	harbansa
-ਹਰ੍ਮਾਂਨਜਿਤ	harmannajita
-ਹਰ੍ਮਾਂਨਪਾਲ	harmannapala
-ਹਰ੍ਮੀਨ੍ਦੇਰ	harmindera
-ਹਰ੍ਮੇਂਦ੍ਰ	harmendra
-ਹਰ੍ਸ਼ਰ੍ਧਾ	harsardha
-ਹਰ੍ਸ਼ਵਰ੍ਧਨ	harsavardhana
-ਹਰ੍ਸ਼ਾਗੁਨ	harsaguna
-ਹਰ੍ਸਿਰਤ	harsirata
-ਹਸਨ	hasana
-ਹਾਰਭਾਗ	harabhaga
-ਹਿਤੀਨਦੇਰ	hitinadera
-ਹਿਤੇਨਦੇਰ	hitenadera
-ਹਿਮ੍ਮਤ	him'mata
-ਹਿਰੀਸ਼	hirisa
-ਹੁਅਲੀਨਾ	hu'alina
-ਹੁਕੁਮਪਰਿਤ	hukumaparita
-ਹੂਜਓਏ	huja'o'e
-ਹੇਤ	heta
-ਹੇਤਬੀਰ	hetabira
-ਹੇਮੀਨਦੇਰ	heminadera
-ਹੇਯ੍ਮਾਂਨ੍ਪ੍ਰਿਤ	heymannprita
-ਹੇਰਹੋ	heraho
-ਅਸੈਂਸ਼ਨ ਟਾਪੂ	asainsana tapu
-ਅੰਡੋਰਾ	adora
-ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ	sayukata araba amirata
-ਅਫ਼ਗਾਨਿਸਤਾਨ	afaganisatana
-ਐਂਟੀਗੁਆ ਅਤੇ ਬਾਰਬੁਡਾ	aintigu'a ate barabuda
-ਅੰਗੁਇਲਾ	agu'ila
-ਅਲਬਾਨੀਆ	alabani'a
-ਅਰਮੀਨੀਆ	aramini'a
-ਅੰਗੋਲਾ	agola
-ਅੰਟਾਰਕਟਿਕਾ	atarakatika
-ਅਰਜਨਟੀਨਾ	arajanatina
-ਅਮੈਰੀਕਨ ਸਮੋਆ	amairikana samo'a
-ਆਸਟਰੀਆ	asatari'a
-ਆਸਟ੍ਰੇਲੀਆ	asatreli'a
-ਅਰੂਬਾ	aruba
-ਅਲੈਂਡ ਟਾਪੂ	alainda tapu
-ਅਜ਼ਰਬਾਈਜਾਨ	azaraba'ijana
-ਬੋਸਨੀਆ ਅਤੇ ਹਰਜ਼ੇਗੋਵੀਨਾ	bosani'a ate harazegovina
-ਬਾਰਬਾਡੋਸ	barabadosa
-ਬੰਗਲਾਦੇਸ਼	bagaladesa
-ਬੈਲਜੀਅਮ	bailaji'ama
-ਬੁਰਕੀਨਾ ਫ਼ਾਸੋ	burakina faso
-ਬੁਲਗਾਰੀਆ	bulagari'a
-ਬਹਿਰੀਨ	bahirina
-ਬੁਰੁੰਡੀ	burudi
-ਬੇਨਿਨ	benina
-ਸੇਂਟ ਬਾਰਥੇਲੇਮੀ	senta barathelemi
-ਬਰਮੂਡਾ	baramuda
-ਬਰੂਨੇਈ	barune'i
-ਬੋਲੀਵੀਆ	bolivi'a
-ਕੈਰੇਬੀਆਈ ਨੀਦਰਲੈਂਡ	kairebi'a'i nidaralainda
-ਬ੍ਰਾਜ਼ੀਲ	brazila
-ਬਹਾਮਾਸ	bahamasa
-ਭੂਟਾਨ	bhutana
-ਬੌਵੇਟ ਟਾਪੂ	bauveta tapu
-ਬੋਟਸਵਾਨਾ	botasavana
-ਬੇਲਾਰੂਸ	belarusa
-ਬੇਲੀਜ਼	beliza
-ਕੈਨੇਡਾ	kaineda
-ਕੋਕੋਸ (ਕੀਲਿੰਗ) ਟਾਪੂ	kokosa (kiliga) tapu
-ਕਾਂਗੋ - ਕਿੰਸ਼ਾਸਾ	kango - kisasa
-ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ	kango lokatatari ganaraja
-ਕੇਂਦਰੀ ਅਫ਼ਰੀਕੀ ਗਣਰਾਜ	kendari afariki ganaraja
-ਕਾਂਗੋ - ਬ੍ਰਾਜ਼ਾਵਿਲੇ	kango - brazavile
-ਕਾਂਗੋ ਗਣਰਾਜ	kango ganaraja
-ਸਵਿਟਜ਼ਰਲੈਂਡ	savitazaralainda
-ਕੋਟ ਡੀਵੋਆਰ	kota divo'ara
-ਆਇਵਰੀ ਕੋਸਟ	a'ivari kosata
-ਕੁੱਕ ਟਾਪੂ	kuka tapu
-ਚਿਲੀ	cili
-ਕੈਮਰੂਨ	kaimaruna
-ਚੀਨ	cina
-ਕੋਲੰਬੀਆ	kolabi'a
-ਕਲਿੱਪਰਟਨ ਟਾਪੂ	kaliparatana tapu
-ਕੋਸਟਾ ਰੀਕਾ	kosata rika
-ਕਿਊਬਾ	ki'uba
-ਕੇਪ ਵਰਡੇ	kepa varade
-ਕੁਰਾਕਾਓ	kuraka'o
-ਕ੍ਰਿਸਮਿਸ ਟਾਪੂ	krisamisa tapu
-ਸਾਇਪ੍ਰਸ	sa'iprasa
-ਚੈਕ ਗਣਰਾਜ	caika ganaraja
-ਜਰਮਨੀ	jaramani
-ਡੀਇਗੋ ਗਾਰਸੀਆ	di'igo garasi'a
-ਜ਼ੀਬੂਤੀ	zibuti
-ਡੈਨਮਾਰਕ	dainamaraka
-ਡੋਮੀਨਿਕਾ	dominika
-ਡੋਮੀਨਿਕਾਈ ਗਣਰਾਜ	dominika'i ganaraja
-ਅਲਜੀਰੀਆ	alajiri'a
-ਸਿਓਟਾ ਅਤੇ ਮੇਲਿੱਲਾ	si'ota ate melila
-ਇਕਵੇਡੋਰ	ikavedora
-ਇਸਟੋਨੀਆ	isatoni'a
-ਮਿਸਰ	misara
-ਪੱਛਮੀ ਸਹਾਰਾ	pachami sahara
-ਇਰੀਟ੍ਰਿਆ	iritri'a
-ਸਪੇਨ	sapena
-ਇਥੋਪੀਆ	ithopi'a
-ਯੂਰਪੀ ਯੂਨੀਅਨ	yurapi yuni'ana
-ਫਿਨਲੈਂਡ	phinalainda
-ਫ਼ਿਜੀ	fiji
-ਫ਼ਾਕਲੈਂਡ ਟਾਪੂ	fakalainda tapu
-ਫ਼ਾਕਲੈਂਡ ਟਾਪੂ (ਆਈਲਾਸ ਮਾਲਵਿਨਾਸ)	fakalainda tapu (a'ilasa malavinasa)
-ਮਾਇਕ੍ਰੋਨੇਸ਼ੀਆ	ma'ikronesi'a
-ਫੈਰੋ ਟਾਪੂ	phairo tapu
-ਫ਼ਰਾਂਸ	faransa
-ਗਬੋਨ	gabona
-ਯੂਨਾਈਟਡ ਕਿੰਗਡਮ	yuna'itada kigadama
-ਗ੍ਰੇਨਾਡਾ	grenada
-ਜਾਰਜੀਆ	jaraji'a
-ਫ਼ਰੈਂਚ ਗੁਆਨਾ	farainca gu'ana
-ਗਰਨਜੀ	garanaji
-ਘਾਨਾ	ghana
-ਜਿਬਰਾਲਟਰ	jibaralatara
-ਗ੍ਰੀਨਲੈਂਡ	grinalainda
-ਗੈਂਬੀਆ	gaimbi'a
-ਗਿਨੀ	gini
-ਗੁਆਡੇਲੋਪ	gu'adelopa
-ਭੂ-ਖੰਡੀ ਗਿਨੀ	bhu-khadi gini
-ਗ੍ਰੀਸ	grisa
-ਦੱਖਣੀ ਜਾਰਜੀਆ ਅਤੇ ਦੱਖਣੀ ਸੈਂਡਵਿਚ ਟਾਪੂ	dakhani jaraji'a ate dakhani saindavica tapu
-ਗੁਆਟੇਮਾਲਾ	gu'atemala
-ਗੁਆਮ	gu'ama
-ਗਿਨੀ-ਬਿਸਾਉ	gini-bisa'u
-ਗੁਯਾਨਾ	guyana
-ਹਾਂਗ ਕਾਂਗ ਐਸਏਆਰ ਚੀਨ	hanga kanga aisa'e'ara cina
-ਹਾਂਗ ਕਾਂਗ	hanga kanga
-ਹਰਡ ਤੇ ਮੈਕਡੋਨਾਲਡ ਟਾਪੂ	harada te maikadonalada tapu
-ਹੋਂਡੁਰਸ	hondurasa
-ਕਰੋਏਸ਼ੀਆ	karo'esi'a
-ਹੈਤੀ	haiti
-ਹੰਗਰੀ	hagari
-ਕੇਨਾਰੀ ਟਾਪੂ	kenari tapu
-ਇੰਡੋਨੇਸ਼ੀਆ	idonesi'a
-ਆਇਰਲੈਂਡ	a'iralainda
-ਇਜ਼ਰਾਈਲ	izara'ila
-ਆਇਲ ਆਫ ਮੈਨ	a'ila apha maina
-ਭਾਰਤ	bharata
-ਬਰਤਾਨਵੀ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਪ੍ਰਦੇਸ਼	baratanavi hida mahansagara pradesa
-ਇਰਾਕ	iraka
-ਈਰਾਨ	irana
-ਆਈਸਲੈਂਡ	a'isalainda
-ਇਟਲੀ	itali
-ਜਰਸੀ	jarasi
-ਜਮਾਇਕਾ	jama'ika
-ਜਾਰਡਨ	jaradana
-ਜਪਾਨ	japana
-ਕੀਨੀਆ	kini'a
-ਕਿਰਗਿਜ਼ਸਤਾਨ	kiragizasatana
-ਕੰਬੋਡੀਆ	kabodi'a
-ਕਿਰਬਾਤੀ	kirabati
-ਕੋਮੋਰੋਸ	komorosa
-ਸੈਂਟ ਕਿਟਸ ਐਂਡ ਨੇਵਿਸ	sainta kitasa ainda nevisa
-ਉੱਤਰੀ ਕੋਰੀਆ	utari kori'a
-ਦੱਖਣੀ ਕੋਰੀਆ	dakhani kori'a
-ਕੁਵੈਤ	kuvaita
-ਕੇਮੈਨ ਟਾਪੂ	kemaina tapu
-ਕਜ਼ਾਖਸਤਾਨ	kazakhasatana
-ਲਾਓਸ	la'osa
-ਲੈਬਨਾਨ	laibanana
-ਸੇਂਟ ਲੂਸੀਆ	senta lusi'a
-ਲਿਚੇਂਸਟਾਇਨ	licensata'ina
-ਸ੍ਰੀ ਲੰਕਾ	sri laka
-ਲਾਈਬੀਰੀਆ	la'ibiri'a
-ਲੇਸੋਥੋ	lesotho
-ਲਿਥੁਆਨੀਆ	lithu'ani'a
-ਲਕਜ਼ਮਬਰਗ	lakazamabaraga
-ਲਾਟਵੀਆ	latavi'a
-ਲੀਬੀਆ	libi'a
-ਮੋਰੱਕੋ	morako
-ਮੋਨਾਕੋ	monako
-ਮੋਲਡੋਵਾ	moladova
-ਮੋਂਟੇਨੇਗਰੋ	montenegaro
-ਸੇਂਟ ਮਾਰਟਿਨ	senta maratina
-ਮੈਡਾਗਾਸਕਰ	maidagasakara
-ਮਾਰਸ਼ਲ ਟਾਪੂ	marasala tapu
-ਮੈਕਡੋਨੀਆ	maikadoni'a
-ਮੈਕਡੋਨੀਆ (ਪੂਰਵ ਯੂਗੋਸਲਾਵ ਮੈਕਡੋਨੀਆਈ ਗਣਰਾਜ)	maikadoni'a (purava yugosalava maikadoni'a'i ganaraja)
-ਮਾਲੀ	mali
-ਮਿਆਂਮਾਰ (ਬਰਮਾ)	mi'ammara (barama)
-ਮੰਗੋਲੀਆ	magoli'a
-ਮਕਾਉ ਐਸਏਆਰ ਚੀਨ	maka'u aisa'e'ara cina
-ਮਕਾਉ	maka'u
-ਉੱਤਰੀ ਮਾਰੀਆਨਾ ਟਾਪੂ	utari mari'ana tapu
-ਮਾਰਟੀਨਿਕ	maratinika
-ਮੋਰਿਟਾਨੀਆ	moritani'a
-ਮੋਂਟਸੇਰਾਤ	montaserata
-ਮਾਲਟਾ	malata
-ਮੌਰਿਸ਼ਸ	maurisasa
-ਮਾਲਦੀਵ	maladiva
-ਮਲਾਵੀ	malavi
-ਮੈਕਸੀਕੋ	maikasiko
-ਮਲੇਸ਼ੀਆ	malesi'a
-ਮੋਜ਼ਾਮਬੀਕ	mozamabika
-ਨਾਮੀਬੀਆ	namibi'a
-ਨਿਊ ਕੈਲੇਡੋਨੀਆ	ni'u kailedoni'a
-ਨਾਈਜਰ	na'ijara
-ਨੋਰਫੌਕ ਟਾਪੂ	noraphauka tapu
-ਨਾਈਜੀਰੀਆ	na'ijiri'a
-ਨਿਕਾਰਾਗੁਆ	nikaragu'a
-ਨੀਦਰਲੈਂਡ	nidaralainda
-ਨਾਰਵੇ	narave
-ਨੇਪਾਲ	nepala
-ਨਾਉਰੂ	na'uru
-ਨਿਯੂ	niyu
-ਨਿਊਜ਼ੀਲੈਂਡ	ni'uzilainda
-ਓਮਾਨ	omana
-ਪਨਾਮਾ	panama
-ਪੇਰੂ	peru
-ਫਰੈਂਚ ਪੋਲੀਨੇਸ਼ੀਆ	pharainca polinesi'a
-ਪਾਪੂਆ ਨਿਊ ਗਿਨੀ	papu'a ni'u gini
-ਫਿਲੀਪੀਂਸ	philipinsa
-ਪਾਕਿਸਤਾਨ	pakisatana
-ਪੋਲੈਂਡ	polainda
-ਸੈਂਟ ਪੀਅਰੇ ਐਂਡ ਮਿਕੇਲਨ	sainta pi'are ainda mikelana
-ਪਿਟਕੇਰਨ ਟਾਪੂ	pitakerana tapu
-ਪਿਊਰਟੋ ਰਿਕੋ	pi'urato riko
-ਫਿਲੀਸਤੀਨੀ ਖੇਤਰ	philisatini khetara
-ਫਿਲੀਸਤੀਨ	philisatina
-ਪੁਰਤਗਾਲ	puratagala
-ਪਲਾਉ	pala'u
-ਪੈਰਾਗਵੇ	pairagave
-ਕਤਰ	katara
-ਆਊਟਲਾਇੰਗ ਓਸ਼ੀਨੀਆ	a'utala'iga osini'a
-ਰਿਯੂਨੀਅਨ	riyuni'ana
-ਰੋਮਾਨੀਆ	romani'a
-ਸਰਬੀਆ	sarabi'a
-ਰੂਸ	rusa
-ਰਵਾਂਡਾ	ravanda
-ਸਾਊਦੀ ਅਰਬ	sa'udi araba
-ਸੋਲੋਮਨ ਟਾਪੂ	solomana tapu
-ਸੇਸ਼ਲਸ	sesalasa
-ਸੂਡਾਨ	sudana
-ਸਵੀਡਨ	savidana
-ਸਿੰਗਾਪੁਰ	sigapura
-ਸੇਂਟ ਹੇਲੇਨਾ	senta helena
-ਸਲੋਵੇਨੀਆ	saloveni'a
-ਸਵਾਲਬਰਡ ਅਤੇ ਜਾਨ ਮਾਯੇਨ	savalabarada ate jana mayena
-ਸਲੋਵਾਕੀਆ	salovaki'a
-ਸਿਏਰਾ ਲਿਓਨ	si'era li'ona
-ਸੈਨ ਮਰੀਨੋ	saina marino
-ਸੇਨੇਗਲ	senegala
-ਸੋਮਾਲੀਆ	somali'a
-ਸੂਰੀਨਾਮ	surinama
-ਦੱਖਣੀ ਸੂਡਾਨ	dakhani sudana
-ਸਾਓ ਟੋਮ ਅਤੇ ਪ੍ਰਿੰਸੀਪੇ	sa'o toma ate prisipe
-ਅਲ ਸਲਵਾਡੋਰ	ala salavadora
-ਸਿੰਟ ਮਾਰਟੀਨ	sita maratina
-ਸੀਰੀਆ	siri'a
-ਸਵਾਜ਼ੀਲੈਂਡ	savazilainda
-ਟ੍ਰਿਸਟਾਨ ਦਾ ਕੁੰਹਾ	trisatana da kuha
-ਟੁਰਕਸ ਅਤੇ ਕੈਕੋਸ ਟਾਪੂ	turakasa ate kaikosa tapu
-ਚਾਡ	cada
-ਫਰੈਂਚ ਦੱਖਣੀ ਪ੍ਰਦੇਸ਼	pharainca dakhani pradesa
-ਟੋਗੋ	togo
-ਥਾਈਲੈਂਡ	tha'ilainda
-ਤਾਜਿਕਿਸਤਾਨ	tajikisatana
-ਟੋਕੇਲਾਉ	tokela'u
-ਤਿਮੋਰ-ਲੇਸਤੇ	timora-lesate
-ਪੂਰਬੀ ਤਿਮੋਰ	purabi timora
-ਤੁਰਕਮੇਨਿਸਤਾਨ	turakamenisatana
-ਟਿਊਨੀਸ਼ੀਆ	ti'unisi'a
-ਟੌਂਗਾ	taunga
-ਤੁਰਕੀ	turaki
-ਟ੍ਰਿਨੀਡਾਡ ਅਤੇ ਟੋਬਾਗੋ	trinidada ate tobago
-ਟੁਵਾਲੂ	tuvalu
-ਤਾਇਵਾਨ	ta'ivana
-ਤਨਜ਼ਾਨੀਆ	tanazani'a
-ਯੂਕਰੇਨ	yukarena
-ਯੂਗਾਂਡਾ	yuganda
-ਸੰਯੁਕਤ ਰਾਜ	sayukata raja
-ਉਰੂਗਵੇ	urugave
-ਉਜ਼ਬੇਕਿਸਤਾਨ	uzabekisatana
-ਵੈਟੀਕਨ ਸਿਟੀ	vaitikana siti
-ਸੇਂਟ ਵਿਨਸੈਂਟ ਐਂਡ ਗ੍ਰੇਨਾਡੀਨਸ	senta vinasainta ainda grenadinasa
-ਵੇਨੇਜ਼ੂਏਲਾ	venezu'ela
-ਬ੍ਰਿਟਿਸ਼ ਵਰਜਿਨ ਟਾਪੂ	britisa varajina tapu
-ਯੂ ਐਸ ਵਰਜਿਨ ਟਾਪੂ	yu aisa varajina tapu
-ਵੀਅਤਨਾਮ	vi'atanama
-ਵਾਨੂਆਟੂ	vanu'atu
-ਵਾਲਿਸ ਅਤੇ ਫੂਟੂਨਾ	valisa ate phutuna
-ਸਾਮੋਆ	samo'a
-ਕੋਸੋਵੋ	kosovo
-ਯਮਨ	yamana
-ਮਾਯੋਟੀ	mayoti
-ਦੱਖਣੀ ਅਫਰੀਕਾ	dakhani apharika
-ਜ਼ਾਮਬੀਆ	zamabi'a
-ਜ਼ਿੰਬਾਬਵੇ	zibabave
-ਅਣਪਛਾਤਾ ਖੇਤਰ	anapachata khetara
+# columns: source	Gurmukhi-Latin	Gurmukhi-Latin; Latin-ASCII	Any-Latin; Latin-ASCII
+ਅਂਗਦ	aṅgada	angada	angada
+ਅਂਗਦ ਦੇਵ	aṅgada dēva	angada deva	angada deva
+ਅਂਗਾਰਿਕਾ	aṅgārikā	angarika	angarika
+ਅਂਤਰਜੋਤ	antarajōta	antarajota	antarajota
+ਅਂਤਰਪ੍ਰਿਤ	antaraprita	antaraprita	antaraprita
+ਅਂਤਰਾ	antarā	antara	antara
+ਅਕਲਤਟ	akalataṭa	akalatata	akalatata
+ਅਕਲਰੂਪ	akalarūpa	akalarupa	akalarupa
+ਅਕਲਸ਼ਰਣ	akalaśaraṇa	akalasarana	akalasarana
+ਅਕਲਸੀਮਾਰ	akalasīmāra	akalasimara	akalasimara
+ਅਕਾਲਜੋਗ	akālajōga	akalajoga	akalajoga
+ਅਕਾਲਦੀਪ	akāladīpa	akaladipa	akaladipa
+ਅਕਾਲਪ੍ਰੀਤ	akālaprīta	akalaprita	akalaprita
+ਅਕਾਲਬੀਰ	akālabīra	akalabira	akalabira
+ਅਗਮਜੀਤ	agamajīta	agamajita	agamajita
+ਅਗਮਜੋਤ	agamajōta	agamajota	agamajota
+ਅਗਮ੍ਪਾਲ	agampāla	agampala	agampala
+ਅਗਮ੍ਪ੍ਰੀਤ	agamprīta	agamprita	agamprita
+ਅਜ੍ਮੀਨ੍ਦੇਰ	ajmīndēra	ajmindera	ajmindera
+ਅਝਾਦਬੀਰ	ajhādabīra	ajhadabira	ajhadabira
+ਅਝੀਝ	ajhījha	ajhijha	ajhijha
+ਅਤੀਨਦੇਰ੍ਜਿਤ	atīnadērjita	atinaderjita	atinaderjita
+ਅਤੀਨ੍ਦੇਰ	atīndēra	atindera	atindera
+ਅਤ੍ਤਾਮਜਿਤ	attāmajita	attamajita	attamajita
+ਅਨਂਤਦੇਵ	anantadēva	anantadeva	anantadeva
+ਅਨਂਤਰ	anantara	anantara	anantara
+ਅਨਂਤਵੀਰ	anantavīra	anantavira	anantavira
+ਅਨਂਤ੍ਜੀਤ	anantjīta	anantjita	anantjita
+ਅਨਾਹਤ	anāhata	anahata	anahata
+ਅਨਿਂਦਿਤਾ	aninditā	anindita	anindita
+ਅਨਿਸ਼ਾ	aniśā	anisa	anisa
+ਅਨੀਲਜੋਤ	anīlajōta	anilajota	anilajota
+ਅਨੀਸ਼੍ਕੋਉਂਰ	anīśkō'unra	anisko'unra	anisko'unra
+ਅਨੁਂਜਪਾਲ	anun̄japāla	anunjapala	anunjapala
+ਅਨੁਂਪਜੋਤ	anumpajōta	anumpajota	anumpajota
+ਅਨੁਰਾਧਾ	anurādhā	anuradha	anuradha
+ਅਨੁਸ਼੍ਕਾ	anuśkā	anuska	anuska
+ਅਨੂਪਜੋਤ	anūpajōta	anupajota	anupajota
+ਅਨੂਪਬੀਰ	anūpabīra	anupabira	anupabira
+ਅਨੂਪਲੋਕ	anūpalōka	anupaloka	anupaloka
+ਅਪੂਰ੍ਵਾ	apūrvā	apurva	apurva
+ਅਪ੍ਰੀਨਦੇਰ	aprīnadēra	aprinadera	aprinadera
+ਅਬਨੀ	abanī	abani	abani
+ਅਬਿਚਾਲ	abicāla	abicala	abicala
+ਅਬਿਨਾਸ਼	abināśa	abinasa	abinasa
+ਅਭਿਜੀਤ	abhijīta	abhijita	abhijita
+ਅਭਿਰੂਪ	abhirūpa	abhirupa	abhirupa
+ਅਮਨਜੀਤ	amanajīta	amanajita	amanajita
+ਅਮਰਜੋਤ	amarajōta	amarajota	amarajota
+ਅਮਰਤ	amarata	amarata	amarata
+ਅਮਰਿਂਦਰ	amarindara	amarindara	amarindara
+ਅਮਰਿਤ	amarita	amarita	amarita
+ਅਮਲਜੋਤ	amalajōta	amalajota	amalajota
+ਅਮਾਨਜੀਵਨ	amānajīvana	amanajivana	amanajivana
+ਅਮਾਨੀਨ੍ਦੇਰ	amānīndēra	amanindera	amanindera
+ਅਮਾਨ੍ਰੂਪ	amānrūpa	amanrupa	amanrupa
+ਅਮਾਰ੍ਪਾਲ	amārpāla	amarpala	amarpala
+ਅਮਾਰ੍ਬੀਰ	amārbīra	amarbira	amarbira
+ਅਮਿਕ	amika	amika	amika
+ਅਮਿਤ	amita	amita	amita
+ਅਮਿਤੋਜ	amitōja	amitoja	amitoja
+ਅਮੀਤਪਾਲ	amītapāla	amitapala	amitapala
+ਅਮੀਤ੍ਬੀਰ	amītbīra	amitbira	amitbira
+ਅਮੋਲ੍ਰਸ	amōlrasa	amolrasa	amolrasa
+ਅਮ੍ਨੀਨ੍ਦੇਰ	amnīndēra	amnindera	amnindera
+ਅਮ੍ਰੀਤਬਾਨ	amrītabāna	amritabana	amritabana
+ਅਮ੍ਰੀਤ੍ਪ੍ਰਿਤ	amrītprita	amritprita	amritprita
+ਅਮ੍ਰੀਤ੍ਵਾਨੀ	amrītvānī	amritvani	amritvani
+ਅਰਮਾਨੀ	aramānī	aramani	aramani
+ਅਰਵਜੋਤ	aravajōta	aravajota	aravajota
+ਅਰੀਨਾਜੇਤ	arīnājēta	arinajeta	arinajeta
+ਅਰੀਨ੍ਦੇਰ੍ਜੀਤ	arīndērjīta	arinderjita	arinderjita
+ਅਰੁਨਜੀਤ	arunajīta	arunajita	arunajita
+ਅਰੁਨਜੋਤ	arunajōta	arunajota	arunajota
+ਅਰ੍ਚਨਾ	arcanā	arcana	arcana
+ਅਰ੍ਦਮਨ	ardamana	ardamana	ardamana
+ਅਰ੍ਨਾਲੀਨ੍ਦੇਰ	arnālīndēra	arnalindera	arnalindera
+ਅਰ੍ਸ਼੍ਦੀਪ	arśdīpa	arsdipa	arsdipa
+ਅਲੋਕ੍ਪਾਲ	alōkpāla	alokpala	alokpala
+ਅਲ੍ਪਨਾ	alpanā	alpana	alpana
+ਅਵਨੀਨਦੇਰ	avanīnadēra	avaninadera	avaninadera
+ਅਵਿਰ	avira	avira	avira
+ਅਵ੍ਲੀਨ	avlīna	avlina	avlina
+ਅਸਂਖ	asaṅkha	asankha	asankha
+ਅਸ਼ਮਿਤ	aśamita	asamita	asamita
+ਅਸ਼ਰ੍ਨਾਮ	aśarnāma	asarnama	asarnama
+ਅਸ਼ਰ੍ਪ੍ਰੀਤ	aśarprīta	asarprita	asarprita
+ਅਸ਼ਰ੍ਪ੍ਰੇਮ	aśarprēma	asarprema	asarprema
+ਅਸ਼ਰ੍ਵੀਰ	aśarvīra	asarvira	asarvira
+ਅਸ਼ਿਮਾ	aśimā	asima	asima
+ਅਸੀਮ	asīma	asima	asima
+ਅਸੀਸ	asīsa	asisa	asisa
+ਅਸ੍ਨੇਹ	asnēha	asneha	asneha
+ਆਖਰੀ	ākharī	akhari	akhari
+ਆਤ੍ਮਜਾ	ātmajā	atmaja	atmaja
+ਆਨਂਦਮਯੀ	ānandamayī	anandamayi	anandamayi
+ਆਨਂਦਰੂਪ	ānandarūpa	anandarupa	anandarupa
+ਆਯਕਾਰ	āyakāra	ayakara	ayakara
+ਆਯਾਤਪ੍ਰਿਤ	āyātaprita	ayataprita	ayataprita
+ਆਯੁਸ਼੍ਮਤਿ	āyuśmati	ayusmati	ayusmati
+ਆਰਮਾਨ	āramāna	aramana	aramana
+ਆਰਾਧ	ārādha	aradha	aradha
+ਆਰਾਧਨਾ	ārādhanā	aradhana	aradhana
+ਆਰ੍ਯਨ	āryana	aryana	aryana
+ਇਂਦਰਬੀਰ	indarabīra	indarabira	indarabira
+ਇਂਦਿਵਰ	indivara	indivara	indivara
+ਇਕਪ੍ਰਿਤ	ikaprita	ikaprita	ikaprita
+ਇਕਬਾਲ	ikabāla	ikabala	ikabala
+ਇਕਰੂਪ	ikarūpa	ikarupa	ikarupa
+ਇਕ੍ਪੂਜ	ikpūja	ikpuja	ikpuja
+ਇਕ੍ਮਾਨ	ikmāna	ikmana	ikmana
+ਇਚ੍ਕਜਿਤ	ickajita	ickajita	ickajita
+ਇਨ੍ਦਾਰਤੇਜ	indāratēja	indarateja	indarateja
+ਇਨ੍ਦਾਰਮਿਤ	indāramita	indaramita	indaramita
+ਇਨ੍ਦਾਰ੍ਦੀਪ	indārdīpa	indardipa	indardipa
+ਇਨ੍ਦਾਰ੍ਪ੍ਰਿਤ	indārprita	indarprita	indarprita
+ਇਨ੍ਦਾਰ੍ਪ੍ਰੇਮ	indārprēma	indarprema	indarprema
+ਇਨ੍ਦੇਰ	indēra	indera	indera
+ਇਨ੍ਦੇਰਪਲ	indērapala	inderapala	inderapala
+ਇਨ੍ਦੇਰਮਾਨ	indēramāna	inderamana	inderamana
+ਇਨ੍ਦੇਰਹਾਰ੍ਜਿਤ	indērahārjita	inderaharjita	inderaharjita
+ਇਮਰਾਤ	imarāta	imarata	imarata
+ਈਖ੍ਤਿਅਰ	īkhti'ara	ikhti'ara	ikhti'ara
+ਈਨ੍ਦਰ੍ਜੀਏਤ	īndarjī'ēta	indarji'eta	indarji'eta
+ਈਨ੍ਦੇਰਤੇਕ	īndēratēka	inderateka	inderateka
+ਈਨ੍ਦੇਰਵੀਰ	īndēravīra	inderavira	inderavira
+ਈਬਾਦਤ	ībādata	ibadata	ibadata
+ਈਸ਼ਪਾਲ	īśapāla	isapala	isapala
+ਈਸ਼ਲੀਨ	īśalīna	isalina	isalina
+ਈਸ਼ਾਰਤੇਕ	īśāratēka	isarateka	isarateka
+ਈਸ਼ਾਰਪਾਲ	īśārapāla	isarapala	isarapala
+ਈਸ਼੍ਤ੍ਵਰ੍ਜਿਤ	īśtvarjita	istvarjita	istvarjita
+ਈਸ਼੍ਪ੍ਰਿਤ	īśprita	isprita	isprita
+ਈਸ਼੍ਵਾਰ੍ਜਿਤ	īśvārjita	isvarjita	isvarjita
+ਈਸ਼੍ਵੀਨਦੇਰ	īśvīnadēra	isvinadera	isvinadera
+ਉਖ੍ਤਿਅਰ	ukhti'ara	ukhti'ara	ukhti'ara
+ਉਚਪਾਲ	ucapāla	ucapala	ucapala
+ਉਚਪ੍ਰਿਤ	ucaprita	ucaprita	ucaprita
+ਉਚੀਤਦੀਪ	ucītadīpa	ucitadipa	ucitadipa
+ਉਚੀਤਪ੍ਰਿਤ	ucītaprita	ucitaprita	ucitaprita
+ਉਚੀਤਬੀਰ	ucītabīra	ucitabira	ucitabira
+ਉਚੀਤਰੂਪ	ucītarūpa	ucitarupa	ucitarupa
+ਉਚੀਤਲੋਕ	ucītalōka	ucitaloka	ucitaloka
+ਉਚੀਤਵਂਤ	ucītavanta	ucitavanta	ucitavanta
+ਉਜਗਰ੍ਜੋਤ	ujagarjōta	ujagarjota	ujagarjota
+ਉਜਗਰ੍ਦੀਪ	ujagardīpa	ujagardipa	ujagardipa
+ਉਜਗਰ੍ਬੀਰ	ujagarbīra	ujagarbira	ujagarbira
+ਉਜਾਗਰ	ujāgara	ujagara	ujagara
+ਉਜਾਲਾ	ujālā	ujala	ujala
+ਉਜ੍ਜਲਜੋਤ	ujjalajōta	ujjalajota	ujjalajota
+ਉਤ੍ਤਮ	uttama	uttama	uttama
+ਉਤ੍ਤਮਪਾਲ	uttamapāla	uttamapala	uttamapala
+ਉਤ੍ਤਮਲੀਵ	uttamalīva	uttamaliva	uttamaliva
+ਉਤ੍ਤਾਮਕਾਰਾਮ	uttāmakārāma	uttamakarama	uttamakarama
+ਉਤ੍ਤਾਮਜੋਧ	uttāmajōdha	uttamajodha	uttamajodha
+ਉਤ੍ਤਾਮਤਿਰਥ	uttāmatiratha	uttamatiratha	uttamatiratha
+ਉਤ੍ਤਾਮਤੇਕ	uttāmatēka	uttamateka	uttamateka
+ਉਤ੍ਤਾਮਦੀਪ	uttāmadīpa	uttamadipa	uttamadipa
+ਉਤ੍ਤਾਮਪਦ	uttāmapada	uttamapada	uttamapada
+ਉਤ੍ਤਾਮ੍ਰਸ	uttāmrasa	uttamrasa	uttamrasa
+ਉਤ੍ਤਾਮ੍ਰੂਪ	uttāmrūpa	uttamrupa	uttamrupa
+ਉਤ੍ਰਕ੍ਸ਼	utrakśa	utraksa	utraksa
+ਉਦੀਤਦੀਪ	udītadīpa	uditadipa	uditadipa
+ਉਦੀਤਪ੍ਰਿਤ	udītaprita	uditaprita	uditaprita
+ਉਦੀਤਬੀਰ	udītabīra	uditabira	uditabira
+ਉਦੈਬੀਰ	udaibīra	udaibira	udaibira
+ਉਦੈਭਗਤ	udaibhagata	udaibhagata	udaibhagata
+ਉਦ੍ਦਾਮਜੀਤ	uddāmajīta	uddamajita	uddamajita
+ਉਪਕਰਮ	upakarama	upakarama	upakarama
+ਉਪਕਿਰਤ	upakirata	upakirata	upakirata
+ਉਪਜਿਤ	upajita	upajita	upajita
+ਉਪਨਿਤ	upanita	upanita	upanita
+ਉਪੀਨਦੇਰ੍ਪ੍ਰਿਤ	upīnadērprita	upinaderprita	upinaderprita
+ਉਪੇਨ੍ਦੇਰ	upēndēra	upendera	upendera
+ਉਮੀਦ	umīda	umida	umida
+ਊਤ੍ਤਮ੍ਗਿਆਨ	ūttamgi'āna	uttamgi'ana	uttamgi'ana
+ਏਕਂਕਰ	ēkaṅkara	ekankara	ekankara
+ਏਕਬੀਰ	ēkabīra	ekabira	ekabira
+ਏਕਮ	ēkama	ekama	ekama
+ਏਕਮਪੂਜ	ēkamapūja	ekamapuja	ekamapuja
+ਏਕਮਬੀਰ	ēkamabīra	ekamabira	ekamabira
+ਏਕਮ੍ਜੋਤ	ēkamjōta	ekamjota	ekamjota
+ਏਕਮ੍ਰੂਪ	ēkamrūpa	ekamrupa	ekamrupa
+ਏਕਾਨਪ੍ਰੀਤ	ēkānaprīta	ekanaprita	ekanaprita
+ਏਕ੍ਕਾਮ	ēkkāma	ekkama	ekkama
+ਏਤੀਬਾਰ	ētībāra	etibara	etibara
+ਏਤ੍ਤਲੀਨ	ēttalīna	ettalina	ettalina
+ਏਰਸ਼ੀਨ	ēraśīna	erasina	erasina
+ਏਵੇਨਿਤ	ēvēnita	evenita	evenita
+ਏਸ਼ਨਾ	ēśanā	esana	esana
+ਏਸ਼੍ਵਰ	ēśvara	esvara	esvara
+ਓਨਕਾਰ੍ਜਿਤ	ōnakārjita	onakarjita	onakarjita
+ਓਨਕਾਰ੍ਜੀਤ	ōnakārjīta	onakarjita	onakarjita
+ਓਨਕਾਰ੍ਪ੍ਰਿਤ	ōnakārprita	onakarprita	onakarprita
+ਓਮਪ੍ਰਿਤ	ōmaprita	omaprita	omaprita
+ਕਂਵਲ	kanvala	kanvala	kanvala
+ਕਂਵਲਜੀਤ	kanvalajīta	kanvalajita	kanvalajita
+ਕਨਵਾਰ੍ਜਾਗਤ	kanavārjāgata	kanavarjagata	kanavarjagata
+ਕਨਵਾਰ੍ਜਿਤ	kanavārjita	kanavarjita	kanavarjita
+ਕਨਵਾਰ੍ਪ੍ਰੇਮ	kanavārprēma	kanavarprema	kanavarprema
+ਕਨਵਾਲ੍ਜੋਤ	kanavāljōta	kanavaljota	kanavaljota
+ਕਨਵਾਲ੍ਨੈਨ	kanavālnaina	kanavalnaina	kanavalnaina
+ਕਨਵਾਲ੍ਪਾਲ	kanavālpāla	kanavalpala	kanavalpala
+ਕਨਵਾਲ੍ਪ੍ਰੇਮ	kanavālprēma	kanavalprema	kanavalprema
+ਕਨਵਾਲ੍ਬੀਰ	kanavālbīra	kanavalbira	kanavalbira
+ਕਨਵਾਲ੍ਰੂਪ	kanavālrūpa	kanavalrupa	kanavalrupa
+ਕਨ੍ਚਨ੍ਦੀਪ	kancandīpa	kancandipa	kancandipa
+ਕਨ੍ਚਾਨ੍ਪਾਲ	kancānpāla	kancanpala	kancanpala
+ਕਨ੍ਵਾਰਪਾਲ	kanvārapāla	kanvarapala	kanvarapala
+ਕਮਾਲ੍ਲਾ	kamāllā	kamalla	kamalla
+ਕਰਨਦੀਪ	karanadīpa	karanadipa	karanadipa
+ਕਰਨਪਾਲ	karanapāla	karanapala	karanapala
+ਕਰਨਪ੍ਰਿਤ	karanaprita	karanaprita	karanaprita
+ਕਰਨਰੂਪ	karanarūpa	karanarupa	karanarupa
+ਕਰਮਪਲ	karamapala	karamapala	karamapala
+ਕਰਮਪੁਲ	karamapula	karamapula	karamapula
+ਕਰਮ੍ਜੋਤ	karamjōta	karamjota	karamjota
+ਕਰੁਨ੍ਯਾ	karun'yā	karun'ya	karun'ya
+ਕਲਬੀਰ	kalabīra	kalabira	kalabira
+ਕਲਾਜੋਤ	kalājōta	kalajota	kalajota
+ਕਲਾਪ੍ਰੇਮ	kalāprēma	kalaprema	kalaprema
+ਕਵਨਿਤ	kavanita	kavanita	kavanita
+ਕਵਨੀਰ	kavanīra	kavanira	kavanira
+ਕਵਾਲ੍ਨਾਨ	kavālnāna	kavalnana	kavalnana
+ਕਵਿਰਾਜ	kavirāja	kaviraja	kaviraja
+ਕਸਮ	kasama	kasama	kasama
+ਕਾਨਵਾਲੀਨ੍ਦੇਰ	kānavālīndēra	kanavalindera	kanavalindera
+ਕਾਮਾਂਲਜੋਤ	kāmānlajōta	kamanlajota	kamanlajota
+ਕਾਮਾਂਲਮਿਤ	kāmānlamita	kamanlamita	kamanlamita
+ਕਾਮਾਂਲਮੋਹਨ	kāmānlamōhana	kamanlamohana	kamanlamohana
+ਕਾਮਾਂਲ੍ਪਤਿ	kāmānlpati	kamanlpati	kamanlpati
+ਕਾਰਮਨ	kāramana	karamana	karamana
+ਕਾਵਾਲਪ੍ਰਿਤ	kāvālaprita	kavalaprita	kavalaprita
+ਕਿਰਣਜੀਤ	kiraṇajīta	kiranajita	kiranajita
+ਕਿਰਨਰੂਪ	kiranarūpa	kiranarupa	kiranarupa
+ਕਿਰਨਸੁਖ	kiranasukha	kiranasukha	kiranasukha
+ਕਿਸ਼ੇਨ	kiśēna	kisena	kisena
+ਕੁਂਵਰਜੀਤ	kunvarajīta	kunvarajita	kunvarajita
+ਕੁਲ	kula	kula	kula
+ਕੁਲਜੋਤ	kulajōta	kulajota	kulajota
+ਕੁਲਮਿਤ	kulamita	kulamita	kulamita
+ਕੁਲਰਾਤਨ	kularātana	kularatana	kularatana
+ਕੁਲਰੂਪ	kularūpa	kularupa	kularupa
+ਕੁਲਵਂਠ	kulavaṇṭha	kulavantha	kulavantha
+ਕੁਸ਼ਪ੍ਰਿਤ	kuśaprita	kusaprita	kusaprita
+ਕੇਵਾਲਦੀਪ	kēvāladīpa	kevaladipa	kevaladipa
+ਕੇਵਾਲਬੀਰ	kēvālabīra	kevalabira	kevalabira
+ਕੋਉਰ	kō'ura	ko'ura	ko'ura
+ਕੋਮਾਂਲਜੀਤ	kōmānlajīta	komanlajita	komanlajita
+ਕੋਮਾਂਲਪ੍ਰੇਮ	kōmānlaprēma	komanlaprema	komanlaprema
+ਕੋਮਾਲਦੀਪ	kōmāladīpa	komaladipa	komaladipa
+ਕੋਮਾਲਮਿਤ	kōmālamita	komalamita	komalamita
+ਕੌਰ	kaura	kaura	kaura
+ਕ੍ਰਿਸ਼੍ਦੀਪ	kriśdīpa	krisdipa	krisdipa
+ਕ੍ਸ਼ਾਗਨ	kśāgana	ksagana	ksagana
+ਕ੍ਸ਼ਾਗਰ	kśāgara	ksagara	ksagara
+ਕ੍ਸ਼ਿਤਿਜ	kśitija	ksitija	ksitija
+ਕ੍ਸ਼੍ਹੀਮ	kśhīma	kshima	kshima
+ਖਰਗ	kharaga	kharaga	kharaga
+ਖਾਲਾਕ੍ਵੀਰ	khālākvīra	khalakvira	khalakvira
+ਖੁਂਸ਼ਜੋਤ	khunśajōta	khunsajota	khunsajota
+ਖੁਸ	khusa	khusa	khusa
+ਖੁਸ਼	khuśa	khusa	khusa
+ਖੁਸ਼ਜੀਤ	khuśajīta	khusajita	khusajita
+ਖੇਮਵਂਤ	khēmavanta	khemavanta	khemavanta
+ਗਗਨ	gagana	gagana	gagana
+ਗਗਨਜੀਵ	gaganajīva	gaganajiva	gaganajiva
+ਗਗਨਜੋਤ	gaganajōta	gaganajota	gaganajota
+ਗਗਨਪ੍ਰਿਤ	gaganaprita	gaganaprita	gaganaprita
+ਗਗਨਮਿਤ	gaganamita	gaganamita	gaganamita
+ਗਤਲੀਨ	gatalīna	gatalina	gatalina
+ਗਤਸ਼ਰਣ	gataśaraṇa	gatasarana	gatasarana
+ਗਤਸੀਮਾਰ	gatasīmāra	gatasimara	gatasimara
+ਗਰੀਨ੍ਦੇਰ	garīndēra	garindera	garindera
+ਗਰ੍ਗੋਤ	gargōta	gargota	gargota
+ਗਾਤਨੀਵਾਸ	gātanīvāsa	gatanivasa	gatanivasa
+ਗਿਅਨ	gi'ana	gi'ana	gi'ana
+ਗੀਂਜੀਵਨ	gīn̄jīvana	ginjivana	ginjivana
+ਗੀਂਰਾਤਨ	gīnrātana	ginratana	ginratana
+ਗੀਂਲੀਨ	gīnlīna	ginlina	ginlina
+ਗੀਅਂਗੀਤ	gī'aṅgīta	gi'angita	gi'angita
+ਗੀਅਂਚੇਤਨ	gī'an̄cētana	gi'ancetana	gi'ancetana
+ਗੀਅਂਜੋਤ	gī'an̄jōta	gi'anjota	gi'anjota
+ਗੀਅਂਪ੍ਰਿਤ	gī'amprita	gi'amprita	gi'amprita
+ਗੀਅਂਰੂਪ	gī'anrūpa	gi'anrupa	gi'anrupa
+ਗੀਅਨੀਨਦੇਰ	gī'anīnadēra	gi'aninadera	gi'aninadera
+ਗੀਅਨ੍ਬੀਰ	gī'anbīra	gi'anbira	gi'anbira
+ਗੀਆਨਪ੍ਰਿਤ	gī'ānaprita	gi'anaprita	gi'anaprita
+ਗੀਆਨਲੀਨ	gī'ānalīna	gi'analina	gi'analina
+ਗੀਤ	gīta	gita	gita
+ਗੀਤਲੀਨ	gītalīna	gitalina	gitalina
+ਗੀਤੀਨਦੇਰ	gītīnadēra	gitinadera	gitinadera
+ਗੁਣਿਤ	guṇita	gunita	gunita
+ਗੁਨ ਦਾਤ	guna dāta	guna data	guna data
+ਗੁਨਕਿਰਤ	gunakirata	gunakirata	gunakirata
+ਗੁਨਜਸ	gunajasa	gunajasa	gunajasa
+ਗੁਨਜਿਤ	gunajita	gunajita	gunajita
+ਗੁਨਜੀਵਨ	gunajīvana	gunajivana	gunajivana
+ਗੁਨਜੁਨ	gunajuna	gunajuna	gunajuna
+ਗੁਨਜੋਤ	gunajōta	gunajota	gunajota
+ਗੁਨਪ੍ਰਿਤ	gunaprita	gunaprita	gunaprita
+ਗੁਨਮਿਤ	gunamita	gunamita	gunamita
+ਗੁਨਰਾਜ	gunarāja	gunaraja	gunaraja
+ਗੁਨਸ਼ਾਂਤ	gunaśānta	gunasanta	gunasanta
+ਗੁਨਾਤਮ	gunātama	gunatama	gunatama
+ਗੁਨਿਤਪੁਲ	gunitapula	gunitapula	gunitapula
+ਗੁਨਿਤਪ੍ਰਿਤ	gunitaprita	gunitaprita	gunitaprita
+ਗੁਨ੍ਰਿਤ	gunrita	gunrita	gunrita
+ਗੁਰਕਮਲ਼	gurakamaḻa	gurakamala	gurakamala
+ਗੁਰਗਿਯਨ	guragiyana	guragiyana	guragiyana
+ਗੁਰਜਾਸ	gurajāsa	gurajasa	gurajasa
+ਗੁਰਜੀਵਨ	gurajīvana	gurajivana	gurajivana
+ਗੁਰਜੋਗ	gurajōga	gurajoga	gurajoga
+ਗੁਰਜੋਤ	gurajōta	gurajota	gurajota
+ਗੁਰਝੀਲ	gurajhīla	gurajhila	gurajhila
+ਗੁਰਤਰਣ	gurataraṇa	guratarana	guratarana
+ਗੁਰਤਿਰਥ	guratiratha	guratiratha	guratiratha
+ਗੁਰਦਰ੍ਸ਼ਨ	guradarśana	guradarsana	guradarsana
+ਗੁਰਦਿਤ	guradita	guradita	guradita
+ਗੁਰਦੀਤ੍ਤਾ	guradīttā	guraditta	guraditta
+ਗੁਰਦ੍ਵੀਪ	guradvīpa	guradvipa	guradvipa
+ਗੁਰਨਾਦ	guranāda	guranada	guranada
+ਗੁਰਨਾਮਾਸ੍ਕਾਰ	guranāmāskāra	guranamaskara	guranamaskara
+ਗੁਰਨੀਧ	guranīdha	guranidha	guranidha
+ਗੁਰਨੀਰ੍ਮਾਲ	guranīrmāla	guranirmala	guranirmala
+ਗੁਰਨੀਸ਼ਾਨ	guranīśāna	guranisana	guranisana
+ਗੁਰਨ੍ਯਮ	guran'yama	guran'yama	guran'yama
+ਗੁਰਪਰ੍ਵਿਨ	guraparvina	guraparvina	guraparvina
+ਗੁਰਪੀਨਦੇਰ	gurapīnadēra	gurapinadera	gurapinadera
+ਗੁਰਪ੍ਰੀਤਮ	guraprītama	gurapritama	gurapritama
+ਗੁਰਬਕ੍ਸ਼	gurabakśa	gurabaksa	gurabaksa
+ਗੁਰਬਲੀਹਾਰ	gurabalīhāra	gurabalihara	gurabalihara
+ਗੁਰਬੀਨ੍ਦੇਰ	gurabīndēra	gurabindera	gurabindera
+ਗੁਰਬੀਰ	gurabīra	gurabira	gurabira
+ਗੁਰਭਜਨ	gurabhajana	gurabhajana	gurabhajana
+ਗੁਰਭਾਗਤ	gurabhāgata	gurabhagata	gurabhagata
+ਗੁਰਮਾਰ	guramāra	guramara	guramara
+ਗੁਰਮਾਹੇਰ	guramāhēra	guramahera	guramahera
+ਗੁਰਮੁਖ	guramukha	guramukha	guramukha
+ਗੁਰਮੇਹਾਰ	guramēhāra	guramehara	guramehara
+ਗੁਰਮੈਲ	guramaila	guramaila	guramaila
+ਗੁਰਮ੍ਰਿਤ	guramrita	guramrita	guramrita
+ਗੁਰਲੋਚਨ	guralōcana	guralocana	guralocana
+ਗੁਰਵਿਂਦਰ	guravindara	guravindara	guravindara
+ਗੁਰਵੀਨ੍ਦੇਰ	guravīndēra	guravindera	guravindera
+ਗੁਰਵੀਰ	guravīra	guravira	guravira
+ਗੁਰਸਨ੍ਦੀਪ	gurasandīpa	gurasandipa	gurasandipa
+ਗੁਰਸ਼ਾਨ	guraśāna	gurasana	gurasana
+ਗੁਰਸੁਖ	gurasukha	gurasukha	gurasukha
+ਗੁਰਸੇਵ	gurasēva	guraseva	guraseva
+ਗੁਰਹਾਰ੍ਪਾਲ	gurahārpāla	guraharpala	guraharpala
+ਗੁਰਿਂਦਰ	gurindara	gurindara	gurindara
+ਗੁਰੀਨਦੇਰ੍ਪਾਲ	gurīnadērpāla	gurinaderpala	gurinaderpala
+ਗੁਰੁਕਾਰ	gurukāra	gurukara	gurukara
+ਗੁਰੁਗੁਲ੍ਝਾਰ	guruguljhāra	guruguljhara	guruguljhara
+ਗੁਰੁਚਰਣ	gurucaraṇa	gurucarana	gurucarana
+ਗੁਰੁਦਰ੍ਸ਼ਨ	gurudarśana	gurudarsana	gurudarsana
+ਗੁਰੁਦਾਸ	gurudāsa	gurudasa	gurudasa
+ਗੁਰੁਦੀਪ	gurudīpa	gurudipa	gurudipa
+ਗੁਰੁਪ੍ਰੇਮ	guruprēma	guruprema	guruprema
+ਗੁਰੁਬੀਰ	gurubīra	gurubira	gurubira
+ਗੁਰੁਮਾਂਨ੍ਦੀਰ	gurumānndīra	gurumanndira	gurumanndira
+ਗੁਰੁਸੀਮ੍ਰਣ	gurusīmraṇa	gurusimrana	gurusimrana
+ਗੁਰ੍ਕੀਰਣ	gurkīraṇa	gurkirana	gurkirana
+ਗੁਰ੍ਕੀਰਪਾਲ	gurkīrapāla	gurkirapala	gurkirapala
+ਗੁਰ੍ਚਾਰਾਨ੍ਜੋਤ	gurcārānjōta	gurcaranjota	gurcaranjota
+ਗੁਰ੍ਜਨਪਾਲ	gurjanapāla	gurjanapala	gurjanapala
+ਗੁਰ੍ਜੁ	gurju	gurju	gurju
+ਗੁਰ੍ਤੇਜ	gurtēja	gurteja	gurteja
+ਗੁਰ੍ਨੀਵਾਝ	gurnīvājha	gurnivajha	gurnivajha
+ਗੁਰ੍ਨੂਰ	gurnūra	gurnura	gurnura
+ਗੁਰ੍ਪ੍ਰਿਤੀ	gurpritī	gurpriti	gurpriti
+ਗੁਰ੍ਮੀਤ	gurmīta	gurmita	gurmita
+ਗੁਰ੍ਮੀਨਦੇਰ	gurmīnadēra	gurminadera	gurminadera
+ਗੁਰ੍ਮੁਖਨੀਹਲ	gurmukhanīhala	gurmukhanihala	gurmukhanihala
+ਗੁਰ੍ਸ਼ਣ	gurśaṇa	gursana	gursana
+ਗੁਰ੍ਸ਼ਾਂਤ	gurśānta	gursanta	gursanta
+ਗੁਰ੍ਸ਼ੀਲ	gurśīla	gursila	gursila
+ਗੁਰ੍ਸਾਹੇਬ	gursāhēba	gursaheba	gursaheba
+ਗੁਲਦੀਪ	guladīpa	guladipa	guladipa
+ਗੁਲਵਂਤ	gulavanta	gulavanta	gulavanta
+ਗੁਲਸ਼ਾਨ੍ਰੂਪ	gulaśānrūpa	gulasanrupa	gulasanrupa
+ਗੁਲ੍ਵਾਨ੍ਤਪ੍ਰਿਤ	gulvāntaprita	gulvantaprita	gulvantaprita
+ਗੁਲ੍ਸ਼ਾਨਪ੍ਰਿਤ	gulśānaprita	gulsanaprita	gulsanaprita
+ਗੁਲ੍ਸ਼ਾਨਮਿਤ	gulśānamita	gulsanamita	gulsanamita
+ਗੋਪਲਪ੍ਰਿਤ	gōpalaprita	gopalaprita	gopalaprita
+ਗੋਬਿਂਦ	gōbinda	gobinda	gobinda
+ਗੋਬੀਨਦੇਰ	gōbīnadēra	gobinadera	gobinadera
+ਗੋਬੀਨਦੇਰ੍ਜਿਤ	gōbīnadērjita	gobinaderjita	gobinaderjita
+ਗੋਬੀਨ੍ਦਰਾਈ	gōbīndarā'ī	gobindara'i	gobindara'i
+ਗੌਰਵ੍ਪ੍ਰਿਤ	gauravprita	gauravprita	gauravprita
+ਘਮਾਂਨਦ੍ਜਿਤ	ghamānnadjita	ghamannadjita	ghamannadjita
+ਘਮਾਂਨਦ੍ਪਾਲ	ghamānnadpāla	ghamannadpala	ghamannadpala
+ਚਂਚਲਜਿਤ	can̄calajita	cancalajita	cancalajita
+ਚਂਚਲ੍ਪ੍ਰੀਤ	can̄calprīta	cancalprita	cancalprita
+ਚਂਦਨ	candana	candana	candana
+ਚਂਦਨਦੀਪ	candanadīpa	candanadipa	candanadipa
+ਚਮਕੌਰ	camakaura	camakaura	camakaura
+ਚਮਨਜਿਤ	camanajita	camanajita	camanajita
+ਚਮਨਪ੍ਰਿਤ	camanaprita	camanaprita	camanaprita
+ਚਮਨਰੂਪ	camanarūpa	camanarupa	camanarupa
+ਚਰਨਕਾਨ੍ਵਾਲ	caranakānvāla	caranakanvala	caranakanvala
+ਚਰਨਜੋਤ /ਚਰਨਜ੍ਯੋਤ	caranajōta /caranajyōta	caranajota /caranajyota	caranajota /caranajyota
+ਚਰਨਪ੍ਰੇਮ	caranaprēma	caranaprema	caranaprema
+ਚਾਂਦ	cānda	canda	canda
+ਚਿਤਰਾਮਣ	citarāmaṇa	citaramana	citaramana
+ਚਿਤਸਰੂਪ	citasarūpa	citasarupa	citasarupa
+ਚੀਤਪ੍ਰਿਤ	cītaprita	citaprita	citaprita
+ਚੇਤਨ੍ਦੀਪ	cētandīpa	cetandipa	cetandipa
+ਜਗਜੀਤ	jagajīta	jagajita	jagajita
+ਜਗਜੀਵ	jagajīva	jagajiva	jagajiva
+ਜਗਜੀਵਨ	jagajīvana	jagajivana	jagajivana
+ਜਗਤਜੀਤ	jagatajīta	jagatajita	jagatajita
+ਜਗਤਪ੍ਰੇਮ	jagataprēma	jagataprema	jagataprema
+ਜਗਤਰਣ	jagataraṇa	jagatarana	jagatarana
+ਜਗਤਰੂਪ	jagatarūpa	jagatarupa	jagatarupa
+ਜਗਨ	jagana	jagana	jagana
+ਜਗਪਾਲ	jagapāla	jagapala	jagapala
+ਜਗਪ੍ਰਿਤ	jagaprita	jagaprita	jagaprita
+ਜਗਪ੍ਰੇਮ	jagaprēma	jagaprema	jagaprema
+ਜਗਮਿਤ	jagamita	jagamita	jagamita
+ਜਗਮੇਹਾਰ	jagamēhāra	jagamehara	jagamehara
+ਜਗਮੋਹਨ	jagamōhana	jagamohana	jagamohana
+ਜਗਰਾਜ	jagarāja	jagaraja	jagaraja
+ਜਗਰੂਪ	jagarūpa	jagarupa	jagarupa
+ਜਗਵੀਨ੍ਦੇਰ	jagavīndēra	jagavindera	jagavindera
+ਜਗਵੀਰ	jagavīra	jagavira	jagavira
+ਜਗੀਨਦੇਰ	jagīnadēra	jaginadera	jaginadera
+ਜਗੀਨ੍ਦੇਰਪਾਲ	jagīndērapāla	jaginderapala	jaginderapala
+ਜਗ੍ਵੀਰ	jagvīra	jagvira	jagvira
+ਜਘ੍ਰ	jaghra	jaghra	jaghra
+ਜਤੀਨਦੇਰ੍ਜਿਤ	jatīnadērjita	jatinaderjita	jatinaderjita
+ਜਤੀਨਦੇਰ੍ਬੀਰ	jatīnadērbīra	jatinaderbira	jatinaderbira
+ਜਤੀਨਦੇਰ੍ਮਿਤ	jatīnadērmita	jatinadermita	jatinadermita
+ਜਨਜਿਤ	janajita	janajita	janajita
+ਜਨਜੋਤ	janajōta	janajota	janajota
+ਜਨਪ੍ਰਿਤ	janaprita	janaprita	janaprita
+ਜਨਰਾਜ	janarāja	janaraja	janaraja
+ਜਨਿਸ਼	janiśa	janisa	janisa
+ਜਪਜਿਤ	japajita	japajita	japajita
+ਜਪਧਾਰਾਮ	japadhārāma	japadharama	japadharama
+ਜਪਧਿਰ	japadhira	japadhira	japadhira
+ਜਪਨਾਮ	japanāma	japanama	japanama
+ਜਪਸ਼ੇਰ	japaśēra	japasera	japasera
+ਜਪੁਜੀ	japujī	japuji	japuji
+ਜਬਰਜਂਗ	jabarajaṅga	jabarajanga	jabarajanga
+ਜਮੀਲ	jamīla	jamila	jamila
+ਜਯਂਸ਼	jayanśa	jayansa	jayansa
+ਜਯਪਾਲ	jayapāla	jayapala	jayapala
+ਜਰ੍ਨੈਲ	jarnaila	jarnaila	jarnaila
+ਜਲਿਨ੍ਦ੍ਰ	jalindra	jalindra	jalindra
+ਜਲ੍ਬੀਰ	jalbīra	jalbira	jalbira
+ਜਸਂਜੋਤ	jasan̄jōta	jasanjota	jasanjota
+ਜਸਂਪਾਲ	jasampāla	jasampala	jasampala
+ਜਸਂਮਿਤ	jasammita	jasammita	jasammita
+ਜਸਕੀਰਣ	jasakīraṇa	jasakirana	jasakirana
+ਜਸਗੁਰ੍ਕੀਰ੍ਤਤ	jasagurkīrtata	jasagurkirtata	jasagurkirtata
+ਜਸਜੀਨ੍ਦੇਰ	jasajīndēra	jasajindera	jasajindera
+ਜਸਜੀਵਨ	jasajīvana	jasajivana	jasajivana
+ਜਸਜੋਤ	jasajōta	jasajota	jasajota
+ਜਸਤਰਣ	jasataraṇa	jasatarana	jasatarana
+ਜਸਨਾਮ	jasanāma	jasanama	jasanama
+ਜਸਪਾਲ (ਪੁਲ )	jasapāla (pula )	jasapala (pula )	jasapala (pula )
+ਜਸਬੀਰ	jasabīra	jasabira	jasabira
+ਜਸਭੂਪ	jasabhūpa	jasabhupa	jasabhupa
+ਜਸਮਿਂਦਰ	jasamindara	jasamindara	jasamindara
+ਜਸਮੋਹਨ	jasamōhana	jasamohana	jasamohana
+ਜਸਰੂਪ	jasarūpa	jasarupa	jasarupa
+ਜਸ੍ਕਰਣ	jaskaraṇa	jaskarana	jaskarana
+ਜਸ੍ਕੀਰਿਤ	jaskīrita	jaskirita	jaskirita
+ਜਸ੍ਕੀਰ੍ਪਲ	jaskīrpala	jaskirpala	jaskirpala
+ਜਸ੍ਗੁਨ	jasguna	jasguna	jasguna
+ਜਸ੍ਮਿਤ	jasmita	jasmita	jasmita
+ਜਸ੍ਮੀਨਪ੍ਰਿਤ	jasmīnaprita	jasminaprita	jasminaprita
+ਜਸ੍ਰਜਪ੍ਰਿਤ	jasrajaprita	jasrajaprita	jasrajaprita
+ਜਸ੍ਸੀ	jas'sī	jas'si	jas'si
+ਜਾਗ	jāga	jaga	jaga
+ਜਾਗਰੀਤ	jāgarīta	jagarita	jagarita
+ਜਾਤਵਂਤ	jātavanta	jatavanta	jatavanta
+ਜਾਤਿਨਦੇਰ੍ਦੀਪ	jātinadērdīpa	jatinaderdipa	jatinaderdipa
+ਜਾਨਾਕਪ੍ਰਿਤ	jānākaprita	janakaprita	janakaprita
+ਜਾਪਮਾਨ	jāpamāna	japamana	japamana
+ਜਾਸਨਿਤ	jāsanita	jasanita	jasanita
+ਜਾਸ਼ਾਨਪ੍ਰਿਤ	jāśānaprita	jasanaprita	jasanaprita
+ਜਾਸ੍ਮੀਲ	jāsmīla	jasmila	jasmila
+ਜੀਵਨਦੀਪ ; ਜੀਵਨਦੀਪ ; ਜੀਵਨਦੀਪ	jīvanadīpa ; jīvanadīpa ; jīvanadīpa	jivanadipa ; jivanadipa ; jivanadipa	jivanadipa ; jivanadipa ; jivanadipa
+ਜੀਵਨਪਲ	jīvanapala	jivanapala	jivanapala
+ਜੀਵਨਪ੍ਰਿਤ	jīvanaprita	jivanaprita	jivanaprita
+ਜੀਵਾਨਬੀਰ	jīvānabīra	jivanabira	jivanabira
+ਜੁਗਦ	jugada	jugada	jugada
+ਜੁਪੀਨਦੇਰਦੀਪ	jupīnadēradīpa	jupinaderadipa	jupinaderadipa
+ਜੁਪੀਨਦੇਰ੍ਬੀਰ	jupīnadērbīra	jupinaderbira	jupinaderbira
+ਜੁਸਜਿਤ	jusajita	jusajita	jusajita
+ਜੁਸਪੁਲ	jusapula	jusapula	jusapula
+ਜੁਸਮੈਲ	jusamaila	jusamaila	jusamaila
+ਜੇਬਾ	jēbā	jeba	jeba
+ਜੇਸਪਾਲ	jēsapāla	jesapala	jesapala
+ਜੈਕਾਰ	jaikāra	jaikara	jaikara
+ਜੈਪ੍ਰਜ	jaipraja	jaipraja	jaipraja
+ਜੈਪ੍ਰਤਨ	jaipratana	jaipratana	jaipratana
+ਜੈਬੀਰ	jaibīra	jaibira	jaibira
+ਜੈਸਂਗਤ	jaisaṅgata	jaisangata	jaisangata
+ਜੈਸੁਖਬੀਰ	jaisukhabīra	jaisukhabira	jaisukhabira
+ਜੋਗਧੀਆਨ	jōgadhī'āna	jogadhi'ana	jogadhi'ana
+ਜੋਗਪ੍ਰਕਾਸ਼	jōgaprakāśa	jogaprakasa	jogaprakasa
+ਜੋਗੀਨਦੇਰ੍ਬੀਰ	jōgīnadērbīra	joginaderbira	joginaderbira
+ਜੋਗੀਨਦੇਰ੍ਮਿਤ	jōgīnadērmita	joginadermita	joginadermita
+ਜੋਗੇਨਦੇਰ	jōgēnadēra	jogenadera	jogenadera
+ਜੋਤਪ੍ਰਕਾਸ਼	jōtaprakāśa	jotaprakasa	jotaprakasa
+ਜੋਬਨਰੂਪ	jōbanarūpa	jobanarupa	jobanarupa
+ਜੋਹਾਰ	jōhāra	johara	johara
+ਜ੍ਞਾਨਜਿਤ	jñānajita	jnanajita	jnanajita
+ਜ੍ਞਾਨਜੋਤ	jñānajōta	jnanajota	jnanajota
+ਜ੍ਞਾਨਪ੍ਰਿਤ	jñānaprita	jnanaprita	jnanaprita
+ਜ੍ਞਾਨਰੂਪ	jñānarūpa	jnanarupa	jnanarupa
+ਜ੍ਞਾਨਵੀਰ	jñānavīra	jnanavira	jnanavira
+ਜ੍ਞਾਨੇਨ੍ਦੇਰ	jñānēndēra	jnanendera	jnanendera
+ਜ੍ਹਮਕ	j'hamaka	j'hamaka	j'hamaka
+ਜ੍ਹਾਗਰ	j'hāgara	j'hagara	j'hagara
+ਝਈਤੂਨ	jha'ītūna	jha'ituna	jha'ituna
+ਝਹਾਗਨ	jhahāgana	jhahagana	jhahagana
+ਝਾਮੀਨਾਹ	jhāmīnāha	jhaminaha	jhaminaha
+ਝੀਤੁਨ	jhītuna	jhituna	jhituna
+ਝੀਲ	jhīla	jhila	jhila
+ਝੁਲਾਖਾ	jhulākhā	jhulakha	jhulakha
+ਝੁਲ੍ਫਾ	jhulphā	jhulpha	jhulpha
+ਝੇਬਵਂਤ	jhēbavanta	jhebavanta	jhebavanta
+ਝੋਰਾਵਾਰ	jhōrāvāra	jhoravara	jhoravara
+ਟੇਇਜਿਨ੍ਦੇਰ	ṭē'ijindēra	te'ijindera	te'ijindera
+ਤਕਦੀਰ	takadīra	takadira	takadira
+ਤਖਤ	takhata	takhata	takhata
+ਤਤਜੋਗ	tatajōga	tatajoga	tatajoga
+ਤਤਬੀਰ	tatabīra	tatabira	tatabira
+ਤਤਵਿਚਾਰ	tatavicāra	tatavicara	tatavicara
+ਤਤ੍ਰਾਤਨ	tatrātana	tatratana	tatratana
+ਤਦਬੀਰ	tadabīra	tadabira	tadabira
+ਤਨਦੀਪ	tanadīpa	tanadipa	tanadipa
+ਤਨਵੀਰ	tanavīra	tanavira	tanavira
+ਤਮਨ੍ਪ੍ਰਿਤ	tamanprita	tamanprita	tamanprita
+ਤਰਣਵੀਰ	taraṇavīra	taranavira	taranavira
+ਤਰਲੋਚਨ	taralōcana	taralocana	taralocana
+ਤਰਸੇਮ	tarasēma	tarasema	tarasema
+ਤਰੁਨਜਿਤ	tarunajita	tarunajita	tarunajita
+ਤਲਵਿਨ	talavina	talavina	talavina
+ਤਾਜਦਾਰ	tājadāra	tajadara	tajadara
+ਤਾਜੀਨਦੇਰ੍ਦੀਪ	tājīnadērdīpa	tajinaderdipa	tajinaderdipa
+ਤਾਜੀਨਦੇਰ੍ਪ੍ਰੇਮ	tājīnadērprēma	tajinaderprema	tajinaderprema
+ਤਾਨੁਪ੍ਰਿਤ	tānuprita	tanuprita	tanuprita
+ਤਾਪਨਪਾਲ	tāpanapāla	tapanapala	tapanapala
+ਤੀਰਨ /ਤਿਹ੍ਰਣ /ਤੇਯ੍ਰੁਣ	tīrana /tihraṇa /tēyruṇa	tirana /tihrana /teyruna	tirana /tihrana /teyruna
+ਤੀਰਾਥ੍ਰਾਮ	tīrāthrāma	tirathrama	tirathrama
+ਤੁਵਿਜਾਤ	tuvijāta	tuvijata	tuvijata
+ਤੇਕਜੀਤ	tēkajīta	tekajita	tekajita
+ਤੇਕਦੀਪ	tēkadīpa	tekadipa	tekadipa
+ਤੇਕਪ੍ਰਿਤ	tēkaprita	tekaprita	tekaprita
+ਤੇਕ੍ਪਾਲ	tēkpāla	tekpala	tekpala
+ਤੇਘਬਹਾਦੁਰ	tēghabahādura	teghabahadura	teghabahadura
+ਤੇਜਧਾਰਾਮ	tējadhārāma	tejadharama	tejadharama
+ਤੇਜਨਾਮ	tējanāma	tejanama	tejanama
+ਤੇਜਪ੍ਰਤਾਪ	tējapratāpa	tejapratapa	tejapratapa
+ਤੇਜ਼	tēza	teza	teza
+ਤੇਜਾਸਵੀਰ	tējāsavīra	tejasavira	tejasavira
+ਤੇਜੀਨਦੇਰ੍ਜੀਤ	tējīnadērjīta	tejinaderjita	tejinaderjita
+ਤੇਜੀਨਦੇਰ੍ਪਾਲ	tējīnadērpāla	tejinaderpala	tejinaderpala
+ਤੋਤਾਸਿਂਹ	tōtāsinha	totasinha	totasinha
+ਤ੍ਰਿਪਲ	tripala	tripala	tripala
+ਤ੍ਰਿਲੋਚਨ	trilōcana	trilocana	trilocana
+ਤ੍ਰੀਭਾਵਾਨ	trībhāvāna	tribhavana	tribhavana
+ਤ੍ਰੀਸ਼ਾਨਜੋਤ	trīśānajōta	trisanajota	trisanajota
+ਤ੍ਰੀਸ਼ਾਨਦੀਪ	trīśānadīpa	trisanadipa	trisanadipa
+ਤ੍ਰੀਸ਼ਾਨਬੀਰ	trīśānabīra	trisanabira	trisanabira
+ਥਾਕੁਰਨਾਮ	thākuranāma	thakuranama	thakuranama
+ਥਾਲਭੂਪ	thālabhūpa	thalabhupa	thalabhupa
+ਥਾਲਰਾਜ	thālarāja	thalaraja	thalaraja
+ਥੀਰਮਾਨ	thīramāna	thiramana	thiramana
+ਥੀਰ੍ਧੀਆਨ	thīrdhī'āna	thirdhi'ana	thirdhi'ana
+ਦਮਨਜਿਤ	damanajita	damanajita	damanajita
+ਦਮਨਜੋਤ	damanajōta	damanajota	damanajota
+ਦਯਾਜੋਤ	dayājōta	dayajota	dayajota
+ਦਯਾਦੀਪ	dayādīpa	dayadipa	dayadipa
+ਦਰਮੀਨ੍ਦੇਰ	daramīndēra	daramindera	daramindera
+ਦਰ੍ਪ੍ਰਿਤ	darprita	darprita	darprita
+ਦਲਜੋਧ	dalajōdha	dalajodha	dalajodha
+ਦਲਬੀਨਦੇਰ	dalabīnadēra	dalabinadera	dalabinadera
+ਦਲਬੀਨ੍ਦੇਰ੍ਜਿਤ	dalabīndērjita	dalabinderjita	dalabinderjita
+ਦਲਰਾਜ	dalarāja	dalaraja	dalaraja
+ਦਲੇਰ	dalēra	dalera	dalera
+ਦਵੀਨ੍ਦੇਰ	davīndēra	davindera	davindera
+ਦਿਦਾਰ	didāra	didara	didara
+ਦਿਨਤੇਕ	dinatēka	dinateka	dinateka
+ਦਿਪਲੀਨ	dipalīna	dipalina	dipalina
+ਦਿਲਜੋਤ	dilajōta	dilajota	dilajota
+ਦਿਲਨਿਤ	dilanita	dilanita	dilanita
+ਦਿਲਪ੍ਰਿਤ	dilaprita	dilaprita	dilaprita
+ਦਿਲਮਿਤ	dilamita	dilamita	dilamita
+ਦਿਲਰਿਤ	dilarita	dilarita	dilarita
+ਦਿਲਸ਼ਾਨ	dilaśāna	dilasana	dilasana
+ਦਿਲਸ਼ੇਰ	dilaśēra	dilasera	dilasera
+ਦਿਵ੍ਯਜ੍ਯੋਤ	divyajyōta	divyajyota	divyajyota
+ਦੀਲਜੀਤ	dīlajīta	dilajita	dilajita
+ਦੀਲਬਾਘ	dīlabāgha	dilabagha	dilabagha
+ਦੀਲ੍ਜਿਤ	dīljita	diljita	diljita
+ਦੀਵ੍ਯਜੋਤ	dīvyajōta	divyajota	divyajota
+ਦੇਵਜੀਤ	dēvajīta	devajita	devajita
+ਦੇਵਪ੍ਰਿਤ	dēvaprita	devaprita	devaprita
+ਦੇਵਾਤ੍ਮਾ	dēvātmā	devatma	devatma
+ਦੇਵੀਨ੍ਦੇਰ	dēvīndēra	devindera	devindera
+ਧਰਮਜ੍ਯੋਤ	dharamajyōta	dharamajyota	dharamajyota
+ਧਰਮਪਾਲ	dharamapāla	dharamapala	dharamapala
+ਧਰਮਪ੍ਰੀਤ	dharamaprīta	dharamaprita	dharamaprita
+ਧਰਮਲੀਨ	dharamalīna	dharamalina	dharamalina
+ਧੀਅਨ੍ਜੋਗ	dhī'anjōga	dhi'anjoga	dhi'anjoga
+ਨਕ੍ਸ਼ਤ੍ਰਾ	nakśatrā	naksatra	naksatra
+ਨਮ੍ਰੀਤਾਬੀਰ	namrītābīra	namritabira	namritabira
+ਨਯਨਦੀਪ	nayanadīpa	nayanadipa	nayanadipa
+ਨਰਿਨ੍ਦਰ	narindara	narindara	narindara
+ਨਰੇਨ੍ਦ੍ਰ	narēndra	narendra	narendra
+ਨਵਜੀਤ	navajīta	navajita	navajita
+ਨਵਜੀਵਨ	navajīvana	navajivana	navajivana
+ਨਵਦੀਪ	navadīpa	navadipa	navadipa
+ਨਵਬੀਰ	navabīra	navabira	navabira
+ਨਵਮਿਤ	navamita	navamita	navamita
+ਨਵ੍ਜੀਨ੍ਦੇਰ	navjīndēra	navjindera	navjindera
+ਨਾਗਂਦਰ	nāgandara	nagandara	nagandara
+ਨਾਨਕੀ	nānakī	nanaki	nanaki
+ਨਾਨਵੀਰ	nānavīra	nanavira	nanavira
+ਨਾਨ੍ਦਾਨਜਿਤ	nāndānajita	nandanajita	nandanajita
+ਨਾਨ੍ਦਾਨਪ੍ਰਿਤ	nāndānaprita	nandanaprita	nandanaprita
+ਨਾਮਜੀਵ	nāmajīva	namajiva	namajiva
+ਨਾਮਜੋਗ	nāmajōga	namajoga	namajoga
+ਨਾਮਜੋਤ	nāmajōta	namajota	namajota
+ਨਾਮਜੋਧ	nāmajōdha	namajodha	namajodha
+ਨਾਮਧਾਰ	nāmadhāra	namadhara	namadhara
+ਨਾਮਧਿਯਨ	nāmadhiyana	namadhiyana	namadhiyana
+ਨਾਮਧਿਰ	nāmadhira	namadhira	namadhira
+ਨਾਮਨੀਰ੍ਮਾਲ	nāmanīrmāla	namanirmala	namanirmala
+ਨਾਮਨੀਵਾਸ	nāmanīvāsa	namanivasa	namanivasa
+ਨਾਮਪ੍ਰਿਤ	nāmaprita	namaprita	namaprita
+ਨਾਮਪ੍ਰੇਮ	nāmaprēma	namaprema	namaprema
+ਨਾਮਭਾਗਤ	nāmabhāgata	namabhagata	namabhagata
+ਨਾਮਵਿਚਾਰ	nāmavicāra	namavicara	namavicara
+ਨਾਮਸ਼ਰਣ	nāmaśaraṇa	namasarana	namasarana
+ਨਾਮਾਂਡੋਲ਼	nāmāṇḍōḻa	namandola	namandola
+ਨਾਮਾਹਾਰ	nāmāhāra	namahara	namahara
+ਨਾਮੁਤ੍ਤਮ	nāmuttama	namuttama	namuttama
+ਨਾਮ੍ਰਾਤਨ	nāmrātana	namratana	namratana
+ਨਾਮ੍ਰਿਤਾ	nāmritā	namrita	namrita
+ਨਾਮ੍ਰੀਤਾਜੋਤ	nāmrītājōta	namritajota	namritajota
+ਨਾਮ੍ਰੀਤਾਦੀਪ	nāmrītādīpa	namritadipa	namritadipa
+ਨਾਮ੍ਰੀਤਾਪ੍ਰਿਤ	nāmrītāprita	namritaprita	namritaprita
+ਨਾਰ	nāra	nara	nara
+ਨਾਰਂਜਨ	nāran̄jana	naranjana	naranjana
+ਨਾਰੀਤਪਲ	nārītapala	naritapala	naritapala
+ਨਾਰੀਨਦੇਰਦੀਪ	nārīnadēradīpa	narinaderadipa	narinaderadipa
+ਨਾਰੈਨ	nāraina	naraina	naraina
+ਨਾਵਿਨਜਿਤ	nāvinajita	navinajita	navinajita
+ਨਾਵ੍ਕੀਰਣ	nāvkīraṇa	navkirana	navkirana
+ਨਾਵ੍ਕੀਰਨਜੋਤ	nāvkīranajōta	navkiranajota	navkiranajota
+ਨਾਵ੍ਪ੍ਰਿਤ	nāvprita	navprita	navprita
+ਨਿਮਾਈ	nimā'ī	nima'i	nima'i
+ਨਿਰਂਜਨ	niran̄jana	niranjana	niranjana
+ਨਿਰਂਜਨਾ	niran̄janā	niranjana	niranjana
+ਨਿਰ੍ਮਲਜੀਤ	nirmalajīta	nirmalajita	nirmalajita
+ਨਿਲਾਮਜੋਤ	nilāmajōta	nilamajota	nilamajota
+ਨਿਲਾਮਪੁਲ	nilāmapula	nilamapula	nilamapula
+ਨਿਲਾਮਪ੍ਰਿਤ	nilāmaprita	nilamaprita	nilamaprita
+ਨਿਲਾਮਬੇਰ	nilāmabēra	nilamabera	nilamabera
+ਨਿਸ਼ਾ	niśā	nisa	nisa
+ਨਿਹ੍ਚਾਲਤੇਕ	nihcālatēka	nihcalateka	nihcalateka
+ਨਿਹ੍ਚਾਲਮਿਤ	nihcālamita	nihcalamita	nihcalamita
+ਨੀਤਨਾਮ	nītanāma	nitanama	nitanama
+ਨੀਨਦੇਰ੍ਬੀਰ	nīnadērbīra	ninaderbira	ninaderbira
+ਨੀਮਮਾਂਪ੍ਰਿਤ	nīmamāmprita	nimamamprita	nimamamprita
+ਨੀਮਮਾਂਰ੍ਦੀਪ	nīmamānrdīpa	nimamanrdipa	nimamanrdipa
+ਨੀਮ੍ਮਾਂਰਤਾ	nīm'mānratā	nim'manrata	nim'manrata
+ਨੀਮ੍ਰਤ	nīmrata	nimrata	nimrata
+ਨੀਰਮਾਂਲਦੀਪ	nīramānladīpa	niramanladipa	niramanladipa
+ਨੀਰਮਾਂਲਬੀਰ	nīramānlabīra	niramanlabira	niramanlabira
+ਨੀਰਮੋਲ	nīramōla	niramola	niramola
+ਨੀਰਵੈਰ	nīravaira	niravaira	niravaira
+ਨੀਰ੍ਭਾਉ	nīrbhā'u	nirbha'u	nirbha'u
+ਨੀਰ੍ਮਾਂਲਕਾਰਾਮ	nīrmānlakārāma	nirmanlakarama	nirmanlakarama
+ਨੀਰ੍ਮਾਂਲਜੀਵ	nīrmānlajīva	nirmanlajiva	nirmanlajiva
+ਨੀਰ੍ਮਾਂਲਜੋਤ	nīrmānlajōta	nirmanlajota	nirmanlajota
+ਨੀਰ੍ਮਾਂਲਤੇਕ	nīrmānlatēka	nirmanlateka	nirmanlateka
+ਨੀਰ੍ਮਾਂਲਧਾਰਾਮ	nīrmānladhārāma	nirmanladharama	nirmanladharama
+ਨੀਰ੍ਮਾਂਲਪ੍ਰਿਤ	nīrmānlaprita	nirmanlaprita	nirmanlaprita
+ਨੀਸ਼ਾਨ੍ਦੀਪ	nīśāndīpa	nisandipa	nisandipa
+ਨੀਹ੍ਚਾਲ੍ਪ੍ਰੇਮ	nīhcālprēma	nihcalprema	nihcalprema
+ਨੂਰਦੇਵ	nūradēva	nuradeva	nuradeva
+ਨੂਰਨਿਤ	nūranita	nuranita	nuranita
+ਨੂਰਪ੍ਰਿਤ	nūraprita	nuraprita	nuraprita
+ਨੇਕਨਾਮ	nēkanāma	nekanama	nekanama
+ਨੇਕੀਨਦੇਰ	nēkīnadēra	nekinadera	nekinadera
+ਨੇਕ੍ਦੀਪ	nēkdīpa	nekdipa	nekdipa
+ਨੇਕ੍ਪਾਲ	nēkpāla	nekpala	nekpala
+ਨੇਹ੍ਚਾਲਪ੍ਰਿਤ	nēhcālaprita	nehcalaprita	nehcalaprita
+ਨੈਨਤਾਰ	nainatāra	nainatara	nainatara
+ਨੈਨਦੀਪ	nainadīpa	nainadipa	nainadipa
+ਨੈਨੀਨਦੇਰ	nainīnadēra	naininadera	naininadera
+ਨੋਉਲਖ	nō'ulakha	no'ulakha	no'ulakha
+ਨੌਹਨੀਹਲ	nauhanīhala	nauhanihala	nauhanihala
+ਨ੍ਰੀਪਜੋਤ	nrīpajōta	nripajota	nripajota
+ਪਤਵਂਤ	patavanta	patavanta	patavanta
+ਪਤਵੀਰ	patavīra	patavira	patavira
+ਪਦਾਮਜਿਤ	padāmajita	padamajita	padamajita
+ਪਦਾਮਪ੍ਰੇਮ	padāmaprēma	padamaprema	padamaprema
+ਪਦ੍ਮਸ਼੍ਰੀ	padmaśrī	padmasri	padmasri
+ਪਰਤਾਪ ; ਪਰਤਾਪ	paratāpa ; paratāpa	paratapa ; paratapa	paratapa ; paratapa
+ਪਰਤਾਪੀ	paratāpī	paratapi	paratapi
+ਪਰਦੀਪ	paradīpa	paradipa	paradipa
+ਪਰਬੀਨ	parabīna	parabina	parabina
+ਪਰਮਕਮਲ਼	paramakamaḻa	paramakamala	paramakamala
+ਪਰਮਕਿਰਤ	paramakirata	paramakirata	paramakirata
+ਪਰਮਗੁਨ	paramaguna	paramaguna	paramaguna
+ਪਰਮਜਾਪ	paramajāpa	paramajapa	paramajapa
+ਪਰਮਜੀਤ ; ਪਰਮਜੀਤ	paramajīta ; paramajīta	paramajita ; paramajita	paramajita ; paramajita
+ਪਰਮਜੁਗਤ	paramajugata	paramajugata	paramajugata
+ਪਰਮਜੋਗ	paramajōga	paramajoga	paramajoga
+ਪਰਮਜੋਧ	paramajōdha	paramajodha	paramajodha
+ਪਰਮਠਾਕਰ	paramaṭhākara	paramathakara	paramathakara
+ਪਰਮਤੇਕ	paramatēka	paramateka	paramateka
+ਪਰਮਦੀਪ	paramadīpa	paramadipa	paramadipa
+ਪਰਮਧਾਰਾਮ	paramadhārāma	paramadharama	paramadharama
+ਪਰਮਧਿਰ	paramadhira	paramadhira	paramadhira
+ਪਰਮਪਾਲ	paramapāla	paramapala	paramapala
+ਪਰਮਪ੍ਰੇਮ	paramaprēma	paramaprema	paramaprema
+ਪਰਮਬੋਧ	paramabōdha	paramabodha	paramabodha
+ਪਰਮਯੋਗ	paramayōga	paramayoga	paramayoga
+ਪਰਮਰਂਗ	paramaraṅga	paramaranga	paramaranga
+ਪਰਮਲੀਨ	paramalīna	paramalina	paramalina
+ਪਰਮਸ਼ਾਂਤ	paramaśānta	paramasanta	paramasanta
+ਪਰਮਸਿਤਾਲ	paramasitāla	paramasitala	paramasitala
+ਪਰਮਸੁਖ	paramasukha	paramasukha	paramasukha
+ਪਰਮਸੇਵਕ	paramasēvaka	paramasevaka	paramasevaka
+ਪਰਮਾਧਾਰ	paramādhāra	paramadhara	paramadhara
+ਪਰਮਾਰ੍ਥ	paramārtha	paramartha	paramartha
+ਪਰਮਿਂਦਰ	paramindara	paramindara	paramindara
+ਪਰਮੀਤ	paramīta	paramita	paramita
+ਪਰਮ੍ਦਯਾ	paramdayā	paramdaya	paramdaya
+ਪਰਸਂਜੀਤ	parasan̄jīta	parasanjita	parasanjita
+ਪਰਸ਼ੋਤਮ	paraśōtama	parasotama	parasotama
+ਪਰਾਮਨੀਵਾਸ	parāmanīvāsa	paramanivasa	paramanivasa
+ਪਰੀਦਰ੍ਸ਼ਨ	parīdarśana	paridarsana	paridarsana
+ਪਰ੍ਗਤ	pargata	pargata	pargata
+ਪਰ੍ਵੀਨ੍ਦੇਰ	parvīndēra	parvindera	parvindera
+ਪਲਬੀਨਦੇਰ	palabīnadēra	palabinadera	palabinadera
+ਪਲਵੀਨ੍ਦੇਰ੍ਪਾਲ	palavīndērpāla	palavinderpala	palavinderpala
+ਪਵਾਨਜੋਤ	pavānajōta	pavanajota	pavanajota
+ਪਵਾਨਦੀਪ	pavānadīpa	pavanadipa	pavanadipa
+ਪਵਾਨਪ੍ਰਿਤ	pavānaprita	pavanaprita	pavanaprita
+ਪਵਾਨਵੀਰ	pavānavīra	pavanavira	pavanavira
+ਪਵੀਤ	pavīta	pavita	pavita
+ਪਾਰਂਗਤ	pāraṅgata	parangata	parangata
+ਪੁਨੀਤ	punīta	punita	punita
+ਪੁਨੀਤਪਾਲ	punītapāla	punitapala	punitapala
+ਪੁਰਾਨਪ੍ਰੇਮ	purānaprēma	puranaprema	puranaprema
+ਪੁਰਾਨ੍ਜੀਤ	purānjīta	puranjita	puranjita
+ਪੁਸ਼ਪ੍ਰਿਤ	puśaprita	pusaprita	pusaprita
+ਪੁਸ਼੍ਪਿਤਾ	puśpitā	puspita	puspita
+ਪੂਰਨਜੀਤ	pūranajīta	puranajita	puranajita
+ਪ੍ਰਗਿਤ	pragita	pragita	pragita
+ਪ੍ਰਜਨਾ	prajanā	prajana	prajana
+ਪ੍ਰਣਿਤ	praṇita	pranita	pranita
+ਪ੍ਰਨੀਤਾ	pranītā	pranita	pranita
+ਪ੍ਰਫੂਲਦੀਪ	praphūladīpa	praphuladipa	praphuladipa
+ਪ੍ਰਭਕੀਰਤ	prabhakīrata	prabhakirata	prabhakirata
+ਪ੍ਰਭਕੀਰ੍ਪਾਲ	prabhakīrpāla	prabhakirpala	prabhakirpala
+ਪ੍ਰਭਗੀਤ	prabhagīta	prabhagita	prabhagita
+ਪ੍ਰਭਚਰਣ	prabhacaraṇa	prabhacarana	prabhacarana
+ਪ੍ਰਭਚੇਤਨ	prabhacētana	prabhacetana	prabhacetana
+ਪ੍ਰਭਜਿਤ	prabhajita	prabhajita	prabhajita
+ਪ੍ਰਭਜੀਤ	prabhajīta	prabhajita	prabhajita
+ਪ੍ਰਭਜੀਵਨ	prabhajīvana	prabhajivana	prabhajivana
+ਪ੍ਰਭਜੋਗ	prabhajōga	prabhajoga	prabhajoga
+ਪ੍ਰਭਜੋਤੇ	prabhajōtē	prabhajote	prabhajote
+ਪ੍ਰਭਜੋਧ	prabhajōdha	prabhajodha	prabhajodha
+ਪ੍ਰਭਤਿਰਥ	prabhatiratha	prabhatiratha	prabhatiratha
+ਪ੍ਰਭਦਾਸ	prabhadāsa	prabhadasa	prabhadasa
+ਪ੍ਰਭਧਿਯਨ	prabhadhiyana	prabhadhiyana	prabhadhiyana
+ਪ੍ਰਭਧਿਰਾਜ	prabhadhirāja	prabhadhiraja	prabhadhiraja
+ਪ੍ਰਭਨਾਮ	prabhanāma	prabhanama	prabhanama
+ਪ੍ਰਭਨੂਰ	prabhanūra	prabhanura	prabhanura
+ਪ੍ਰਭਪਰ੍ਵਾਨ	prabhaparvāna	prabhaparvana	prabhaparvana
+ਪ੍ਰਭਬੋਧ	prabhabōdha	prabhabodha	prabhabodha
+ਪ੍ਰਭਮਿਤ	prabhamita	prabhamita	prabhamita
+ਪ੍ਰਭਮੇਹਾਰ	prabhamēhāra	prabhamehara	prabhamehara
+ਪ੍ਰਭਲੀਨ	prabhalīna	prabhalina	prabhalina
+ਪ੍ਰਭਵਿਚਾਰ	prabhavicāra	prabhavicara	prabhavicara
+ਪ੍ਰਭਸਂਗਤ	prabhasaṅgata	prabhasangata	prabhasangata
+ਪ੍ਰਭਸਿਤਾਲ	prabhasitāla	prabhasitala	prabhasitala
+ਪ੍ਰਭਾਤਕੀਰਣ	prabhātakīraṇa	prabhatakirana	prabhatakirana
+ਪ੍ਰਭ੍ਰਮਣ	prabhramaṇa	prabhramana	prabhramana
+ਪ੍ਰਭ੍ਰਾਤਨ	prabhrātana	prabhratana	prabhratana
+ਪ੍ਰਭ੍ਰੂਪ	prabhrūpa	prabhrupa	prabhrupa
+ਪ੍ਰਸ਼ਾਰਨਬੀਰ	praśāranabīra	prasaranabira	prasaranabira
+ਪ੍ਰਿਤਮੋਹਨ	pritamōhana	pritamohana	pritamohana
+ਪ੍ਰਿਤੀਨ੍ਦੇਰ	pritīndēra	pritindera	pritindera
+ਪ੍ਰਿਤ੍ਵੀਰ	pritvīra	pritvira	pritvira
+ਪ੍ਰੀਤਪਾਲ	prītapāla	pritapala	pritapala
+ਪ੍ਰੀਤਮ੍ਹਾਰੀ	prītamhārī	pritamhari	pritamhari
+ਪ੍ਰੀਤਾਮਜਿਤ	prītāmajita	pritamajita	pritamajita
+ਪ੍ਰੀਥਾਮ੍ਦੀਪ	prīthāmdīpa	prithamdipa	prithamdipa
+ਪ੍ਰੀਥੀਪਾਲ	prīthīpāla	prithipala	prithipala
+ਪ੍ਰੀਥ੍ਵੀਪਾਲ	prīthvīpāla	prithvipala	prithvipala
+ਪ੍ਰੇਮਜਿਤ	prēmajita	premajita	premajita
+ਪ੍ਰੇਮਤੇਕ	prēmatēka	premateka	premateka
+ਪ੍ਰੇਮਪਾਲ	prēmapāla	premapala	premapala
+ਪ੍ਰੇਮਬਂਸ	prēmabansa	premabansa	premabansa
+ਪ੍ਰੇਮਭਾਗਤ	prēmabhāgata	premabhagata	premabhagata
+ਪ੍ਰੇਮਰਂਗ	prēmaraṅga	premaranga	premaranga
+ਪ੍ਰੇਮਰਮਣ	prēmaramaṇa	premaramana	premaramana
+ਪ੍ਰੇਮਰਸ	prēmarasa	premarasa	premarasa
+ਪ੍ਰੇਮਲੀਨ	prēmalīna	premalina	premalina
+ਪ੍ਰੇਮਵਾਂਤ	prēmavānta	premavanta	premavanta
+ਪ੍ਰੇਮਸੀਰੀ	prēmasīrī	premasiri	premasiri
+ਪ੍ਰੇਮਸੁਖ	prēmasukha	premasukha	premasukha
+ਪ੍ਰੇਮ੍ਵੀਰ	prēmvīra	premvira	premvira
+ਫਕੀਰ	phakīra	phakira	phakira
+ਫਤੇਹਕਾਰਾਮ	phatēhakārāma	phatehakarama	phatehakarama
+ਫਤੇਹਪ੍ਰਿਤ	phatēhaprita	phatehaprita	phatehaprita
+ਫਤੇਹਬੀਰ	phatēhabīra	phatehabira	phatehabira
+ਫਤੇਹ੍ਵਂਤ	phatēhvanta	phatehvanta	phatehvanta
+ਫਾਜਲ	phājala	phajala	phajala
+ਫੁਲਵਂਤ	phulavanta	phulavanta	phulavanta
+ਫੋਜੀਨਦੇਰ	phōjīnadēra	phojinadera	phojinadera
+ਬਂਸਮਿਤ	bansamita	bansamita	bansamita
+ਬਕ੍ਸ਼ੀ	bakśī	baksi	baksi
+ਬਚਾਨਬੀਰ	bacānabīra	bacanabira	bacanabira
+ਬਚੀਨ੍ਤ	bacīnta	bacinta	bacinta
+ਬਨੀਤ	banīta	banita	banita
+ਬਨੀਨਦੇਰ	banīnadēra	baninadera	baninadera
+ਬਰਿਨ੍ਦ੍ਰ	barindra	barindra	barindra
+ਬਰੀਨ੍ਦੇਰ	barīndēra	barindera	barindera
+ਬਲਤੇਜ	balatēja	balateja	balateja
+ਬਲਦੀਪ	baladīpa	baladipa	baladipa
+ਬਲਦੇਵ	baladēva	baladeva	baladeva
+ਬਲਮੋਹਨ	balamōhana	balamohana	balamohana
+ਬਲਰਾਜ	balarāja	balaraja	balaraja
+ਬਲਵਿਂਦਰ	balavindara	balavindara	balavindara
+ਬਲੀਨਦੇਰ	balīnadēra	balinadera	balinadera
+ਬਲੀਹਾਰ	balīhāra	balihara	balihara
+ਬਲ੍ਵਿਨ੍ਦ੍ਰ	balvindra	balvindra	balvindra
+ਬਲ੍ਵੀਨ੍ਦੇਰ	balvīndēra	balvindera	balvindera
+ਬਹਾਦਰ	bahādara	bahadara	bahadara
+ਬਾਲਮਿਤ	bālamita	balamita	balamita
+ਬਿਸ਼ਨਪਾਲ	biśanapāla	bisanapala	bisanapala
+ਬਿਸ੍ਮੀਤ	bismīta	bismita	bismita
+ਬੀਨਦੇਰ	bīnadēra	binadera	binadera
+ਬੀਨਾ	bīnā	bina	bina
+ਬੀਬੀਨਾਨਾਕੀ	bībīnānākī	bibinanaki	bibinanaki
+ਬੀਮਾਂਲਜੋਤ	bīmānlajōta	bimanlajota	bimanlajota
+ਬੀਰੀਨਦਾਰ	bīrīnadāra	birinadara	birinadara
+ਬੀਸਮਾਧ	bīsamādha	bisamadha	bisamadha
+ਬੀਸ਼੍ਮਿਤ	bīśmita	bismita	bismita
+ਬੁਜੀ	bujī	buji	buji
+ਬੁਧ੍ਪ੍ਰਿਤ	budhprita	budhprita	budhprita
+ਬੁਧ੍ਰੂਪ	budhrūpa	budhrupa	budhrupa
+ਬੇਂਤ	bēnta	benta	benta
+ਬੇਨ੍ਨੀ	bēnnī	benni	benni
+ਬੇਬੇ	bēbē	bebe	bebe
+ਬੈਰਾਗੀ	bairāgī	bairagi	bairagi
+ਬ੍ਰਹਮਜੋਤ	brahamajōta	brahamajota	brahamajota
+ਬ੍ਰਹਾਮਲੀਨ	brahāmalīna	brahamalina	brahamalina
+ਬ੍ਰਹਾਮ੍ਜੀਤ	brahāmjīta	brahamjita	brahamjita
+ਬ੍ਰਹ੍ਮਲੀਨ	brahmalīna	brahmalina	brahmalina
+ਬ੍ਰਹ੍ਮਵੀਰ	brahmavīra	brahmavira	brahmavira
+ਬ੍ਰਿਜੇਂਦਰ	brijēndara	brijendara	brijendara
+ਬ੍ਰੀਜੋਧ	brījōdha	brijodha	brijodha
+ਭਗਤ	bhagata	bhagata	bhagata
+ਭਗਵਾਨ	bhagavāna	bhagavana	bhagavana
+ਭਜਨਿਕ	bhajanika	bhajanika	bhajanika
+ਭਰਪੂਰ	bharapūra	bharapura	bharapura
+ਭਾਘਵੀਨ੍ਦੇਰ	bhāghavīndēra	bhaghavindera	bhaghavindera
+ਭਾਜ੍ਨਾਮ	bhājnāma	bhajnama	bhajnama
+ਭਾਜ੍ਨਿਤ	bhājnita	bhajnita	bhajnita
+ਭਾਵਜਿਤ	bhāvajita	bhavajita	bhavajita
+ਭਾਵਜੀਨ੍ਦੇਰ	bhāvajīndēra	bhavajindera	bhavajindera
+ਭਾਵਨਦੀਪ	bhāvanadīpa	bhavanadipa	bhavanadipa
+ਭਾਵਨੀਤ	bhāvanīta	bhavanita	bhavanita
+ਭਾਵਪਾਲ	bhāvapāla	bhavapala	bhavapala
+ਭਾਵਪ੍ਰੇਮ	bhāvaprēma	bhavaprema	bhavaprema
+ਭਾਵਲੀਨ	bhāvalīna	bhavalina	bhavalina
+ਭੀਨਦੇਰ੍ਪਾਲ	bhīnadērpāla	bhinaderpala	bhinaderpala
+ਭੁਪੀਨ੍ਦੇਰ	bhupīndēra	bhupindera	bhupindera
+ਮਂਗਲਾ	maṅgalā	mangala	mangala
+ਮਂਤੇਕ	mantēka	manteka	manteka
+ਮਜਾਲ	majāla	majala	majala
+ਮਣਿਪਾਲ	maṇipāla	manipala	manipala
+ਮਧੁਪ੍ਰਿਤ	madhuprita	madhuprita	madhuprita
+ਮਧੁਰਬੀਨ	madhurabīna	madhurabina	madhurabina
+ਮਧੁਵਂਤ	madhuvanta	madhuvanta	madhuvanta
+ਮਨਵਂਤ	manavanta	manavanta	manavanta
+ਮਰਦੁਲਾ	maradulā	maradula	maradula
+ਮਸ੍ਤਪ੍ਰੇਮ	mastaprēma	mastaprema	mastaprema
+ਮਸ੍ਤਾਨ	mastāna	mastana	mastana
+ਮਸ੍ਤੁਕ	mastuka	mastuka	mastuka
+ਮਸ੍ਤ੍ਵੀਰ	mastvīra	mastvira	mastvira
+ਮਹਨਬੀਰ	mahanabīra	mahanabira	mahanabira
+ਮਹਾਜਿਤ	mahājita	mahajita	mahajita
+ਮਹਾਨਗਿਯਨ	mahānagiyana	mahanagiyana	mahanagiyana
+ਮਹਾਨਗੀਤ	mahānagīta	mahanagita	mahanagita
+ਮਹਾਨਗੁਨ	mahānaguna	mahanaguna	mahanaguna
+ਮਹਾਨਜਿਤ	mahānajita	mahanajita	mahanajita
+ਮਹਾਨਜੀਵਨ	mahānajīvana	mahanajivana	mahanajivana
+ਮਹਾਨਜੋਤ	mahānajōta	mahanajota	mahanajota
+ਮਹਾਨਤੇਕ	mahānatēka	mahanateka	mahanateka
+ਮਹਾਨਤ੍ਰੀਪਾਤ	mahānatrīpāta	mahanatripata	mahanatripata
+ਮਹਾਨਦੀਪ	mahānadīpa	mahanadipa	mahanadipa
+ਮਹਾਨਪਾਲ	mahānapāla	mahanapala	mahanapala
+ਮਹਾਨਪ੍ਰੇਮ	mahānaprēma	mahanaprema	mahanaprema
+ਮਹਾਨਭਗਤ	mahānabhagata	mahanabhagata	mahanabhagata
+ਮਹਿਨਦੇਰ੍ਪ੍ਰਿਤ	mahinadērprita	mahinaderprita	mahinaderprita
+ਮਹੀਨਗਾ	mahīnagā	mahinaga	mahinaga
+ਮਹੀਨਦੇਰ੍ਪਾਲ	mahīnadērpāla	mahinaderpala	mahinaderpala
+ਮਹੇਕਪ੍ਰਿਤ	mahēkaprita	mahekaprita	mahekaprita
+ਮਹੇਨਦੇਰ	mahēnadēra	mahenadera	mahenadera
+ਮਹੇਰਬਾਨੀ	mahērabānī	maherabani	maherabani
+ਮਹੇਸ਼ੀਨਦੇਰ	mahēśīnadēra	mahesinadera	mahesinadera
+ਮਾਂਨਕਰਣ	mānnakaraṇa	mannakarana	mannakarana
+ਮਾਂਨਗਲ੍ਪ੍ਰਿਤ	mānnagalprita	mannagalprita	mannagalprita
+ਮਾਂਨਵਾਨ੍ਤ੍ਬੀਰ	mānnavāntbīra	mannavantbira	mannavantbira
+ਮਾਂਨਸੀਰਤ	mānnasīrata	mannasirata	mannasirata
+ਮਾਂਨਾਵੀਨਦੇਰ	mānnāvīnadēra	mannavinadera	mannavinadera
+ਮਾਂਨਾਸਪ੍ਰੇਮ	mānnāsaprēma	mannasaprema	mannasaprema
+ਮਾਂਨੀਨਦੇਰ੍ਬੀਰ	mānnīnadērbīra	manninaderbira	manninaderbira
+ਮਾਂਨੋਹਾਰਜੋਤ	mānnōhārajōta	mannoharajota	mannoharajota
+ਮਾਂਨੋਹਾਰਦੀਪ	mānnōhāradīpa	mannoharadipa	mannoharadipa
+ਮਾਂਨੋਹਾਰ੍ਜੀਤ	mānnōhārjīta	mannoharjita	mannoharjita
+ਮਾਂਨੋਹਾਰ੍ਪਲ	mānnōhārpala	mannoharpala	mannoharpala
+ਮਾਂਨ੍ਗਲ੍ਜੀਤ	mānn'galjīta	mann'galjita	mann'galjita
+ਮਾਂਨ੍ਗਲ੍ਪ੍ਰੇਮ	mānn'galprēma	mann'galprema	mann'galprema
+ਮਾਂਨ੍ਸ਼ਿਤਾਲ	mānnśitāla	mannsitala	mannsitala
+ਮਾਦਨਬੀਰ	mādanabīra	madanabira	madanabira
+ਮਾਦਾਨਕੀਰ੍ਪਾਲ	mādānakīrpāla	madanakirpala	madanakirpala
+ਮਾਦਾਨਪਾਲ	mādānapāla	madanapala	madanapala
+ਮਾਨਤੇਜ	mānatēja	manateja	manateja
+ਮਾਨਦੇਵ	mānadēva	manadeva	manadeva
+ਮਾਨਪੁਲ	mānapula	manapula	manapula
+ਮਾਨਬੀਰ	mānabīra	manabira	manabira
+ਮਾਨਰਿਤ	mānarita	manarita	manarita
+ਮਾਨਾਸਦੀਪ	mānāsadīpa	manasadipa	manasadipa
+ਮਾਨ੍ਕੀਰਣ	mānkīraṇa	mankirana	mankirana
+ਮਾਨ੍ਗਲ੍ਜੋਤ	mān'galjōta	man'galjota	man'galjota
+ਮਾਨ੍ਪ੍ਰੀਯਾ	mānprīyā	manpriya	manpriya
+ਮਾਯ੍ਰਾਯ	māyrāya	mayraya	mayraya
+ਮਿਤ੍ਰਾ	mitrā	mitra	mitra
+ਮਿਤ੍ਰਾਜ	mitrāja	mitraja	mitraja
+ਮੀਰਾ	mīrā	mira	mira
+ਮੁਕੁਂਦਾ	mukundā	mukunda	mukunda
+ਮੁਕੁਨਦ੍ਪ੍ਰਿਤ	mukunadprita	mukunadprita	mukunadprita
+ਮੁਖ੍ਤਯਾਰ	mukhtayāra	mukhtayara	mukhtayara
+ਮੁਦ੍ਰਾ	mudrā	mudra	mudra
+ਮੁਨਦੀਪ	munadīpa	munadipa	munadipa
+ਮੁਨਲੇਨੇ	munalēnē	munalene	munalene
+ਮੇਸ਼	mēśa	mesa	mesa
+ਮੇਹਰ	mēhara	mehara	mehara
+ਮੇਹਾਰਤੇਕ	mēhāratēka	meharateka	meharateka
+ਮੇਹਾਰਪਲ	mēhārapala	meharapala	meharapala
+ਮੇਹਾਰਪ੍ਰਿਤ	mēhāraprita	meharaprita	meharaprita
+ਮੇਹਾਰਭੂਪ	mēhārabhūpa	meharabhupa	meharabhupa
+ਮੇਹਾਰਮਿਤ	mēhāramita	meharamita	meharamita
+ਮੇਹੇਰ	mēhēra	mehera	mehera
+ਮੇਹੇਰਬਾਨੀ	mēhērabānī	meherabani	meherabani
+ਮੋਨੀਨ੍ਦੇਰ	mōnīndēra	monindera	monindera
+ਮੋਹਨਤੇਕ	mōhanatēka	mohanateka	mohanateka
+ਮੋਹਨਮਿਤ	mōhanamita	mohanamita	mohanamita
+ਮੋਹਨਲੀਨ	mōhanalīna	mohanalina	mohanalina
+ਮੋਹਨਵਂਤ	mōhanavanta	mohanavanta	mohanavanta
+ਮੋਹਨਵੀਰ	mōhanavīra	mohanavira	mohanavira
+ਮੋਹਿਨ੍ਦੇਰਪਾਲ	mōhindērapāla	mohinderapala	mohinderapala
+ਮੋਹੇਨਪਲ	mōhēnapala	mohenapala	mohenapala
+ਮੋਹੇਨਪ੍ਰਿਤ	mōhēnaprita	mohenaprita	mohenaprita
+ਯਕਿਨ	yakina	yakina	yakina
+ਯਸ਼ਜੋਤ	yaśajōta	yasajota	yasajota
+ਯਸ਼ਨੂਰ	yaśanūra	yasanura	yasanura
+ਯਸ਼ਪਾਲ	yaśapāla	yasapala	yasapala
+ਯਸ਼ਵਂਤ	yaśavanta	yasavanta	yasavanta
+ਯਸ਼੍ਦੀਪ	yaśdīpa	yasdipa	yasdipa
+ਯਾਤੀਨਪਾਲ	yātīnapāla	yatinapala	yatinapala
+ਯਾਦਲੀਨ	yādalīna	yadalina	yadalina
+ਯਾਦਵੀਰ	yādavīra	yadavira	yadavira
+ਯਾਦ੍ਬੀਰ	yādbīra	yadbira	yadbira
+ਯਾਸ੍ਮੀਨੇ	yāsmīnē	yasmine	yasmine
+ਯੁਵਰਾਨੀ	yuvarānī	yuvarani	yuvarani
+ਯੋਗੇਸ਼ਪਾਲ	yōgēśapāla	yogesapala	yogesapala
+ਰਂਗ ਰਮਨ	raṅga ramana	ranga ramana	ranga ramana
+ਰਂਗਜੋਤ	raṅgajōta	rangajota	rangajota
+ਰਂਗਪ੍ਰਿਤ	raṅgaprita	rangaprita	rangaprita
+ਰਂਗਾਤਮ	raṅgātama	rangatama	rangatama
+ਰਂਗੀਵਨ	raṅgīvana	rangivana	rangivana
+ਰਂਜੀਤ	ran̄jīta	ranjita	ranjita
+ਰਘੁਜਿਤ	raghujita	raghujita	raghujita
+ਰਘੁਬਂਸ	raghubansa	raghubansa	raghubansa
+ਰਚਨਜਿਤ	racanajita	racanajita	racanajita
+ਰਚਨਜੋਤ	racanajōta	racanajota	racanajota
+ਰਚ੍ਪੀਨਦੇਰ੍ਜਿਤ	racpīnadērjita	racpinaderjita	racpinaderjita
+ਰਜੀਨਦਾਰ	rajīnadāra	rajinadara	rajinadara
+ਰਣਦੀਪ	raṇadīpa	ranadipa	ranadipa
+ਰਣਬੀਰ	raṇabīra	ranabira	ranabira
+ਰਤਨ੍ਕਾਰਾਮ	ratankārāma	ratankarama	ratankarama
+ਰਤ੍ਤਾਨਜੋਤ	rattānajōta	rattanajota	rattanajota
+ਰਤ੍ਤਾਨਦੀਪ	rattānadīpa	rattanadipa	rattanadipa
+ਰਨਗ੍ਰਤ੍ਤੀ	ranagrattī	ranagratti	ranagratti
+ਰਨਪ੍ਰਿਤ	ranaprita	ranaprita	ranaprita
+ਰਪੀਨਦੇਰ	rapīnadēra	rapinadera	rapinadera
+ਰਮਚੇਤਨ	ramacētana	ramacetana	ramacetana
+ਰਮਣੀਕ	ramaṇīka	ramanika	ramanika
+ਰਮਨਜਿਤ	ramanajita	ramanajita	ramanajita
+ਰਮਨਦੀਪ	ramanadīpa	ramanadipa	ramanadipa
+ਰਮਨਿਤ	ramanita	ramanita	ramanita
+ਰਮਨੀਵਾਸ	ramanīvāsa	ramanivasa	ramanivasa
+ਰਮਲੀਨ	ramalīna	ramalina	ramalina
+ਰਮਾਂਨਜੋਤ	ramānnajōta	ramannajota	ramannajota
+ਰਮਾਂਨਰੂਪ	ramānnarūpa	ramannarupa	ramannarupa
+ਰਮਾਂਨਸੁਖ	ramānnasukha	ramannasukha	ramannasukha
+ਰਮਿਤ	ramita	ramita	ramita
+ਰਮਿਨਾਜੀਤ	raminājīta	raminajita	raminajita
+ਰਮੀਨਦੇਰ੍ਜਿਤ	ramīnadērjita	raminaderjita	raminaderjita
+ਰਮੀਨਦੇਰ੍ਪਾਲ	ramīnadērpāla	raminaderpala	raminaderpala
+ਰਮੀਨਦੇਰ੍ਪ੍ਰਿਤ	ramīnadērprita	raminaderprita	raminaderprita
+ਰਮੀਨਦੇਰ੍ਬੀਰ	ramīnadērbīra	raminaderbira	raminaderbira
+ਰਮੇਸ਼ਪਲ	ramēśapala	ramesapala	ramesapala
+ਰਮੇਸ਼ਮਿਤ	ramēśamita	ramesamita	ramesamita
+ਰਵਜੋਤ	ravajōta	ravajota	ravajota
+ਰਵਨੀਤ	ravanīta	ravanita	ravanita
+ਰਵਿਨ੍ਦਰ	ravindara	ravindara	ravindara
+ਰਵਿਰਾਜ	ravirāja	raviraja	raviraja
+ਰਵੀਦੀਪ	ravīdīpa	ravidipa	ravidipa
+ਰਵੀਨਦੇਰ੍ਦੀਪ	ravīnadērdīpa	ravinaderdipa	ravinaderdipa
+ਰਵੀਨਦੇਰ੍ਮਿਤ	ravīnadērmita	ravinadermita	ravinadermita
+ਰਸਂਜਿਤ	rasan̄jita	rasanjita	rasanjita
+ਰਸਂਜੋਤ	rasan̄jōta	rasanjota	rasanjota
+ਰਸਂਮਿਤ	rasammita	rasammita	rasammita
+ਰਸਗੁਨ	rasaguna	rasaguna	rasaguna
+ਰਸਜੋਤ	rasajōta	rasajota	rasajota
+ਰਸਧਾਰਮ	rasadhārama	rasadharama	rasadharama
+ਰਸਨਂਦ	rasananda	rasananda	rasananda
+ਰਸਪ੍ਰਿਤ	rasaprita	rasaprita	rasaprita
+ਰਸਬੀਰ	rasabīra	rasabira	rasabira
+ਰਸਭਾਗਤ	rasabhāgata	rasabhagata	rasabhagata
+ਰਸਮ	rasama	rasama	rasama
+ਰਸਮ੍ਰਿਤ	rasamrita	rasamrita	rasamrita
+ਰਸਲੀਨ	rasalīna	rasalina	rasalina
+ਰਸਵਂਤ	rasavanta	rasavanta	rasavanta
+ਰਸ਼ਾਨ੍ਪ੍ਰਿਤ	raśānprita	rasanprita	rasanprita
+ਰਸੁਤ੍ਤਮ	rasuttama	rasuttama	rasuttama
+ਰਹੁਲਜੀਤ	rahulajīta	rahulajita	rahulajita
+ਰਹੁਲਦੀਪ	rahuladīpa	rahuladipa	rahuladipa
+ਰਾਖਨਾਂ	rākhanāṁ	rakhanam	rakhanam
+ਰਾਖਬੀਰ	rākhabīra	rakhabira	rakhabira
+ਰਾਜਕਿਰਣ	rājakiraṇa	rajakirana	rajakirana
+ਰਾਜਦੀਪ	rājadīpa	rajadipa	rajadipa
+ਰਾਜਨਾਰੀਨ੍ਦ	rājanārīnda	rajanarinda	rajanarinda
+ਰਾਜਪਰਾਮ	rājaparāma	rajaparama	rajaparama
+ਰਾਜਪਾਲ	rājapāla	rajapala	rajapala
+ਰਾਜਪ੍ਰਤਾਪ	rājapratāpa	rajapratapa	rajapratapa
+ਰਾਜਮਂਦਰ	rājamandara	rajamandara	rajamandara
+ਰਾਜਮਿਤ	rājamita	rajamita	rajamita
+ਰਾਜਸ਼ਰਣ	rājaśaraṇa	rajasarana	rajasarana
+ਰਾਜਸੁਖ	rājasukha	rajasukha	rajasukha
+ਰਾਜਾਨਜਿਤ	rājānajita	rajanajita	rajanajita
+ਰਾਜਾਨਮਿਤ	rājānamita	rajanamita	rajanamita
+ਰਾਜਾਨ੍ਦੀਪ	rājāndīpa	rajandipa	rajandipa
+ਰਾਤਾਨਗੀਤ	rātānagīta	ratanagita	ratanagita
+ਰਾਤਾਨਚੇਤਨ	rātānacētana	ratanacetana	ratanacetana
+ਰਾਤਾਨਜੀਵਨ	rātānajīvana	ratanajivana	ratanajivana
+ਰਾਤਾਨਪ੍ਰਿਤ	rātānaprita	ratanaprita	ratanaprita
+ਰਾਤਾਨਮਿਤ	rātānamita	ratanamita	ratanamita
+ਰਾਤਾਨਵਂਤ	rātānavanta	ratanavanta	ratanavanta
+ਰਾਤਾਨਾਤਮ	rātānātama	ratanatama	ratanatama
+ਰਾਮਦਾਸ	rāmadāsa	ramadasa	ramadasa
+ਰਾਮਪਾਲ	rāmapāla	ramapala	ramapala
+ਰਾਮਰਂਗ	rāmaraṅga	ramaranga	ramaranga
+ਰਾਮਰਤ੍ਤਨ	rāmarattana	ramarattana	ramarattana
+ਰਾਮਸੁਖ	rāmasukha	ramasukha	ramasukha
+ਰਾਸਰਮਣ	rāsaramaṇa	rasaramana	rasaramana
+ਰਾਸ਼੍ਪਲ	rāśpala	raspala	raspala
+ਰਾਸ਼੍ਮੀਨਦੇਰ	rāśmīnadēra	rasminadera	rasminadera
+ਰਿਧਿਮਾ	ridhimā	ridhima	ridhima
+ਰੀਜਕ	rījaka	rijaka	rijaka
+ਰੀਤੀਨਦੇਰ	rītīnadēra	ritinadera	ritinadera
+ਰੀਪਨ੍ਜੋਤ	rīpanjōta	ripanjota	ripanjota
+ਰੀਪੁਦਮ	rīpudama	ripudama	ripudama
+ਰੂਂਗ / ਰਂਗ	rūṅga / raṅga	runga / ranga	runga / ranga
+ਰੂਪਦੀਪ	rūpadīpa	rupadipa	rupadipa
+ਰੂਪਦੇਵ	rūpadēva	rupadeva	rupadeva
+ਰੂਪਵਂਤ	rūpavanta	rupavanta	rupavanta
+ਰੇਗੇਨਦਰ	rēgēnadara	regenadara	regenadara
+ਰੋਸ਼ਨਦੀਪ	rōśanadīpa	rosanadipa	rosanadipa
+ਰੌਸ਼ਾਨਪ੍ਰੇਮ	rauśānaprēma	rausanaprema	rausanaprema
+ਰੌਸ਼ਾਨਬੀਰ	rauśānabīra	rausanabira	rausanabira
+ਲਕ੍ਸ਼੍ਮੀ	lakśmī	laksmi	laksmi
+ਲਖਪ੍ਰਿਤ	lakhaprita	lakhaprita	lakhaprita
+ਲਖਮਿਤ	lakhamita	lakhamita	lakhamita
+ਲਖਰੂਪ	lakharūpa	lakharupa	lakharupa
+ਲਖਵੀਰ	lakhavīra	lakhavira	lakhavira
+ਲਵੇਨਿਤ	lavēnita	lavenita	lavenita
+ਲਾਜਵਂਤ	lājavanta	lajavanta	lajavanta
+ਲਾਵਪ੍ਰਿਤ	lāvaprita	lavaprita	lavaprita
+ਲਾਵਿਨਦੀਪ	lāvinadīpa	lavinadipa	lavinadipa
+ਲੀਵਗੀਆਨ	līvagī'āna	livagi'ana	livagi'ana
+ਲੀਵਚਿਤ	līvacita	livacita	livacita
+ਲੀਵਚੇਤ	līvacēta	livaceta	livaceta
+ਲੀਵਜੋਤ	līvajōta	livajota	livajota
+ਲੀਵਨਾਮ	līvanāma	livanama	livanama
+ਲੀਵਸ਼ਰਣ	līvaśaraṇa	livasarana	livasarana
+ਲੀਵਾਵਤਰ	līvāvatara	livavatara	livavatara
+ਲੋਕਪਾਲ	lōkapāla	lokapala	lokapala
+ਲੋਕਪ੍ਰਿਤ	lōkaprita	lokaprita	lokaprita
+ਲੋਕਰੂਪ	lōkarūpa	lokarupa	lokarupa
+ਲੋਕ੍ਪ੍ਰੇਮ	lōkprēma	lokprema	lokprema
+ਲੋਵਪ੍ਰੇਮ	lōvaprēma	lovaprema	lovaprema
+ਲੋਵੇਦੀਪ	lōvēdīpa	lovedipa	lovedipa
+ਵਰੀਨਦੇਰ੍ਪਾਲ	varīnadērpāla	varinaderpala	varinaderpala
+ਵਰੁਨਜਿਤ	varunajita	varunajita	varunajita
+ਵਰੁਨਦੀਪ	varunadīpa	varunadipa	varunadipa
+ਵਸਂਤਪ੍ਰਿਤ	vasantaprita	vasantaprita	vasantaprita
+ਵਸੁਂਧਰਾ	vasundharā	vasundhara	vasundhara
+ਵਾਦਭਾਗ	vādabhāga	vadabhaga	vadabhaga
+ਵਾਮਾਂਨਜੀਤ	vāmānnajīta	vamannajita	vamannajita
+ਵਾਰੀਨਦੇਰ	vārīnadēra	varinadera	varinadera
+ਵਾਸੀਮਬੀਰ	vāsīmabīra	vasimabira	vasimabira
+ਵਾਹੀਦਪ੍ਰਿਤ	vāhīdaprita	vahidaprita	vahidaprita
+ਵਾਹੇਗੁਰੁ	vāhēguru	vaheguru	vaheguru
+ਵਿਕ੍ਰਮਜੀਤ	vikramajīta	vikramajita	vikramajita
+ਵਿਕ੍ਰਮਜੋਤ	vikramajōta	vikramajota	vikramajota
+ਵਿਚਾਰ੍ਚੇਤਨ	vicārcētana	vicarcetana	vicarcetana
+ਵਿਚਾਰ੍ਦੀਪ	vicārdīpa	vicardipa	vicardipa
+ਵਿਚਾਰ੍ਲੀਨ	vicārlīna	vicarlina	vicarlina
+ਵਿਜਯਪ੍ਰਤਾਪ	vijayapratāpa	vijayapratapa	vijayapratapa
+ਵਿਜਯਪ੍ਰਿਤ	vijayaprita	vijayaprita	vijayaprita
+ਵਿਜੇਂਦਰ	vijēndara	vijendara	vijendara
+ਵਿਨਾਯਦੀਪ	vināyadīpa	vinayadipa	vinayadipa
+ਵਿਨਾਯਪੁਲ	vināyapula	vinayapula	vinayapula
+ਵਿਨਾਯ੍ਬਿਰ	vināybira	vinaybira	vinaybira
+ਵਿਮਾਂਲਜਿਤ	vimānlajita	vimanlajita	vimanlajita
+ਵਿਮਾਂਲਜੋਤ	vimānlajōta	vimanlajota	vimanlajota
+ਵਿਮਾਂਲਪ੍ਰੇਮ	vimānlaprēma	vimanlaprema	vimanlaprema
+ਵਿਰੀਨਦਾਰ ; ਵਿਰੀਨਦੇਰ	virīnadāra ; virīnadēra	virinadara ; virinadera	virinadara ; virinadera
+ਵਿਰੀਨਦੇਰ	virīnadēra	virinadera	virinadera
+ਵਿਸਮਦ	visamada	visamada	visamada
+ਵਿਸ਼ਾਲਦੀਪ	viśāladīpa	visaladipa	visaladipa
+ਵਿਸ਼ਾਲਪ੍ਰਿਤ	viśālaprita	visalaprita	visalaprita
+ਵਿਸ਼੍ਵਰ੍ਪ੍ਰਿਤ	viśvarprita	visvarprita	visvarprita
+ਵਿਸ਼੍ਵਾਤਮ	viśvātama	visvatama	visvatama
+ਵਿਸਾਹ	visāha	visaha	visaha
+ਵੀਜਯਮਿਤ	vījayamita	vijayamita	vijayamita
+ਵੀਰ	vīra	vira	vira
+ਵੀਰ /ਵੀਰ	vīra /vīra	vira /vira	vira /vira
+ਵੀਰਪਾਲ	vīrapāla	virapala	virapala
+ਵੀਵੇਕ੍ਬੀਰ	vīvēkbīra	vivekbira	vivekbira
+ਵੀਸ੍ਰਮਣ	vīsramaṇa	visramana	visramana
+ਵੇਰਾਜ	vērāja	veraja	veraja
+ਵੈਭਵ	vaibhava	vaibhava	vaibhava
+ਸਂਗਜਾਪ	saṅgajāpa	sangajapa	sangajapa
+ਸਂਗਤਪ੍ਰਿਤ	saṅgataprita	sangataprita	sangataprita
+ਸਂਗਤਰੂਪ	saṅgatarūpa	sangatarupa	sangatarupa
+ਸਂਗਤ੍ਰਸ	saṅgatrasa	sangatrasa	sangatrasa
+ਸਂਗੀਤਾ	saṅgītā	sangita	sangita
+ਸਂਗ੍ਰਾਮ	saṅgrāma	sangrama	sangrama
+ਸਂਜੀਤ	san̄jīta	sanjita	sanjita
+ਸਂਜੋਗ	san̄jōga	sanjoga	sanjoga
+ਸਂਤਕੀਰੀਨ	santakīrīna	santakirina	santakirina
+ਸਂਤਪ੍ਰਕਾਸ਼	santaprakāśa	santaprakasa	santaprakasa
+ਸਂਤਪ੍ਰੇਮ	santaprēma	santaprema	santaprema
+ਸਂਤਬੀਰ	santabīra	santabira	santabira
+ਸਂਤੋਖਜੀਤ	santōkhajīta	santokhajita	santokhajita
+ਸਂਤੋਖਜੋਤ	santōkhajōta	santokhajota	santokhajota
+ਸਂਤੋਖਪ੍ਰਿਤ	santōkhaprita	santokhaprita	santokhaprita
+ਸਂਤੋਖਬੀਰ	santōkhabīra	santokhabira	santokhabira
+ਸਂਦੀਪ	sandīpa	sandipa	sandipa
+ਸਗਲਜੋਤ	sagalajōta	sagalajota	sagalajota
+ਸਚਕਿਰਤ	sacakirata	sacakirata	sacakirata
+ਸਚਜੋਗ	sacajōga	sacajoga	sacajoga
+ਸਚਪਾਲ	sacapāla	sacapala	sacapala
+ਸਚਪ੍ਰਧਾਨ	sacapradhāna	sacapradhana	sacapradhana
+ਸਚਭਾਗਤ	sacabhāgata	sacabhagata	sacabhagata
+ਸਚਮਾਨ	sacamāna	sacamana	sacamana
+ਸਚਰੂਪ	sacarūpa	sacarupa	sacarupa
+ਸਚਵੀਰ	sacavīra	sacavira	sacavira
+ਸਚਸੁਖ	sacasukha	sacasukha	sacasukha
+ਸਚਸੇਵਕ	sacasēvaka	sacasevaka	sacasevaka
+ਸਚਾਮ੍ਰਿਤ	sacāmrita	sacamrita	sacamrita
+ਸਚ੍ਦੀਪ	sacdīpa	sacdipa	sacdipa
+ਸਜੀਨਦੇਰ	sajīnadēra	sajinadera	sajinadera
+ਸਤਕਿਰਤ	satakirata	satakirata	satakirata
+ਸਤਕੀਰਤ	satakīrata	satakirata	satakirata
+ਸਤਕੀਰ੍ਤਨ	satakīrtana	satakirtana	satakirtana
+ਸਤਗੁਨ	sataguna	sataguna	sataguna
+ਸਤਗੁਰ	satagura	satagura	satagura
+ਸਤਜੋਤ	satajōta	satajota	satajota
+ਸਤਨਾਮ	satanāma	satanama	satanama
+ਸਤਪਾਲ	satapāla	satapala	satapala
+ਸਤਪ੍ਰਕਾਸ਼	sataprakāśa	sataprakasa	sataprakasa
+ਸਤਪ੍ਰਿਤ	sataprita	sataprita	sataprita
+ਸਤਪ੍ਰੇਮ	sataprēma	sataprema	sataprema
+ਸਤਬਚਨ	satabacana	satabacana	satabacana
+ਸਤਮਿਤ	satamita	satamita	satamita
+ਸਤਰਜਿਤ	satarajita	satarajita	satarajita
+ਸਤਰਾਜ	satarāja	sataraja	sataraja
+ਸਤਲੀਨ	satalīna	satalina	satalina
+ਸਤਵਂਤ	satavanta	satavanta	satavanta
+ਸਤਸਂਗਤ	satasaṅgata	satasangata	satasangata
+ਸਤਸਂਤੋਖ	satasantōkha	satasantokha	satasantokha
+ਸਤਸਰਂਗ	satasaraṅga	satasaranga	satasaranga
+ਸਤਸੁਖ	satasukha	satasukha	satasukha
+ਸਤੀਨਦੇਰ੍ਜਿਤ	satīnadērjita	satinaderjita	satinaderjita
+ਸਤ੍ਯਜਿਤ	satyajita	satyajita	satyajita
+ਸਤ੍ਯਪ੍ਰੇਮ	satyaprēma	satyaprema	satyaprema
+ਸਥਿਨ੍ਦਰ	sathindara	sathindara	sathindara
+ਸਦਜੀਵਨ	sadajīvana	sadajivana	sadajivana
+ਸਦਸੁਖ	sadasukha	sadasukha	sadasukha
+ਸਨਮੁਖ	sanamukha	sanamukha	sanamukha
+ਸਨਾਨਤਨ	sanānatana	sananatana	sananatana
+ਸਪਨਦੀਪ	sapanadīpa	sapanadipa	sapanadipa
+ਸਪਾਹੀ	sapāhī	sapahi	sapahi
+ਸਬੂਰੀ	sabūrī	saburi	saburi
+ਸਭਾਜੀਤ	sabhājīta	sabhajita	sabhajita
+ਸਮਰਜੀਤ	samarajīta	samarajita	samarajita
+ਸਮਰਣ	samaraṇa	samarana	samarana
+ਸਮਰਵੀਰ	samaravīra	samaravira	samaravira
+ਸਮਰ੍ਥ	samartha	samartha	samartha
+ਸਮਾਂਰਬੀਰ	samānrabīra	samanrabira	samanrabira
+ਸਮਾਂਰ੍ਜੋਤ	samānrjōta	samanrjota	samanrjota
+ਸਮਾਈ	samā'ī	sama'i	sama'i
+ਸਮੀਨਦੀਪ	samīnadīpa	saminadipa	saminadipa
+ਸਮੀਰ	samīra	samira	samira
+ਸਰਦਾਰ	saradāra	saradara	saradara
+ਸਰਨਦਾਯਲ	saranadāyala	saranadayala	saranadayala
+ਸਰਨਦੀਪ	saranadīpa	saranadipa	saranadipa
+ਸਰਨਾਗਤ	saranāgata	saranagata	saranagata
+ਸਰਬਜੀਤ / ਸਰਬਜੀਤ	sarabajīta / sarabajīta	sarabajita / sarabajita	sarabajita / sarabajita
+ਸਰਬਨੀਵਾਸ	sarabanīvāsa	sarabanivasa	sarabanivasa
+ਸਰਬਪ੍ਰਿਤ	sarabaprita	sarabaprita	sarabaprita
+ਸਰਬਸੁਖ	sarabasukha	sarabasukha	sarabasukha
+ਸਰਬੁਤ੍ਤਮ	sarabuttama	sarabuttama	sarabuttama
+ਸਰਬ੍ਗਿਆਨ	sarabgi'āna	sarabgi'ana	sarabgi'ana
+ਸਰਬ੍ਜਿਤ	sarabjita	sarabjita	sarabjita
+ਸਰਬ੍ਦਾਯਲ	sarabdāyala	sarabdayala	sarabdayala
+ਸਰਬ੍ਦੀਪ	sarabdīpa	sarabdipa	sarabdipa
+ਸਰਬ੍ਦੇਵ	sarabdēva	sarabdeva	sarabdeva
+ਸਰਬ੍ਧਾਰਾਮ	sarabdhārāma	sarabdharama	sarabdharama
+ਸਰਲਜਿਤ	saralajita	saralajita	saralajita
+ਸਰਲਬੀਰ	saralabīra	saralabira	saralabira
+ਸਰਾਬ੍ਰਜ	sarābraja	sarabraja	sarabraja
+ਸਰੂਪ	sarūpa	sarupa	sarupa
+ਸਰੂਰ	sarūra	sarura	sarura
+ਸਰ੍ਜਿਤ	sarjita	sarjita	sarjita
+ਸਰ੍ਮੀਨਦੇਰ	sarmīnadēra	sarminadera	sarminadera
+ਸਵਾਨਪ੍ਰਿਤ	savānaprita	savanaprita	savanaprita
+ਸਵਾਰਜਦੀਪ	savārajadīpa	savarajadipa	savarajadipa
+ਸਵਾਰਜਬੀਰ	savārajabīra	savarajabira	savarajabira
+ਸਵਾਰਨਜੋਤ	savāranajōta	savaranajota	savaranajota
+ਸਵਾਰਨਪ੍ਰਿਤ	savāranaprita	savaranaprita	savaranaprita
+ਸਵੀਤੀਨਦੇਰ	savītīnadēra	savitinadera	savitinadera
+ਸਵੀਤੋਜ	savītōja	savitoja	savitoja
+ਸਵੀਨਦੇਰ	savīnadēra	savinadera	savinadera
+ਸਹੀਲਮਿਤ	sahīlamita	sahilamita	sahilamita
+ਸ਼ਯ੍ਮ੍ਸੁਨ੍ਦਾਰ	śaymsundāra	saymsundara	saymsundara
+ਸ਼ਰਨਪਾਲ	śaranapāla	saranapala	saranapala
+ਸ਼ਰਨਬੀਰ	śaranabīra	saranabira	saranabira
+ਸ਼ਰਨ੍ਜੀਤ੍ਕੌਰ	śaranjītkaura	saranjitkaura	saranjitkaura
+ਸ਼ਾਂਤਚਿਤ	śāntacita	santacita	santacita
+ਸ਼ਾਂਤਦੀਪ	śāntadīpa	santadipa	santadipa
+ਸ਼ਾਂਤਪ੍ਰਕਾਸ਼	śāntaprakāśa	santaprakasa	santaprakasa
+ਸ਼ਾਂਤਪ੍ਰਿਤ	śāntaprita	santaprita	santaprita
+ਸ਼ਾਂਤਬੀਰ	śāntabīra	santabira	santabira
+ਸ਼ਾਂਤਲੀਨ	śāntalīna	santalina	santalina
+ਸ਼ਾਨਤ੍ਨੀਵਾਸ	śānatnīvāsa	sanatnivasa	sanatnivasa
+ਸ਼ਾਬਦਚੇਤ	śābadacēta	sabadaceta	sabadaceta
+ਸ਼ਾਬਦਤੇਕ	śābadatēka	sabadateka	sabadateka
+ਸ਼ਾਬਦ੍ਰਾਸ	śābadrāsa	sabadrasa	sabadrasa
+ਸ਼ਾਬਾਦ੍ਦੀਪ	śābāddīpa	sabaddipa	sabaddipa
+ਸ਼ਾਲੀਨ	śālīna	salina	salina
+ਸ਼ਾਸ਼ੀਪ੍ਰਿਤ	śāśīprita	sasiprita	sasiprita
+ਸ਼ਿਵਚਰਣ	śivacaraṇa	sivacarana	sivacarana
+ਸ਼ਿਵ੍ਚਾਰਨ੍ਜੀਤ	śivcāranjīta	sivcaranjita	sivcaranjita
+ਸ਼ੁਕਾਰਿਯਨ	śukāriyana	sukariyana	sukariyana
+ਸ਼ੁਭਦੀਪ	śubhadīpa	subhadipa	subhadipa
+ਸ਼ੂਰਵੀਰ	śūravīra	suravira	suravira
+ਸ਼ੇਰ	śēra	sera	sera
+ਸ਼ੇਰਪੁਲ	śērapula	serapula	serapula
+ਸ਼ੇਰਬਹਾਦੁਰ	śērabahādura	serabahadura	serabahadura
+ਸ਼ੇਹ੍ਬਾਝ	śēhbājha	sehbajha	sehbajha
+ਸਾਕਰਥ	sākaratha	sakaratha	sakaratha
+ਸਾਖ	sākha	sakha	sakha
+ਸਾਗਰ	sāgara	sagara	sagara
+ਸਾਜ	sāja	saja	saja
+ਸਾਤਪੁਲ	sātapula	satapula	satapula
+ਸਾਧਨਾਹ	sādhanāha	sadhanaha	sadhanaha
+ਸਾਧਿਕਾ	sādhikā	sadhika	sadhika
+ਸਾਬਰ	sābara	sabara	sabara
+ਸਾਰ	sāra	sara	sara
+ਸਿਂਦਾ	sindā	sinda	sinda
+ਸਿਓਪਰਿਤ	si'ōparita	si'oparita	si'oparita
+ਸਿਤਾਲਜੀਤ	sitālajīta	sitalajita	sitalajita
+ਸਿਤਾਲਜੋਤ	sitālajōta	sitalajota	sitalajota
+ਸਿਮਰਨ	simarana	simarana	simarana
+ਸੀਖਲ	sīkhala	sikhala	sikhala
+ਸੀਮਾਂਰ੍ਜਿਤ	sīmānrjita	simanrjita	simanrjita
+ਸੀਮਾਂਰ੍ਨਾਮ	sīmānrnāma	simanrnama	simanrnama
+ਸੀਮਾਂਰ੍ਪ੍ਰਿਤ	sīmānrprita	simanrprita	simanrprita
+ਸੀਮਾਂਰ੍ਲੀਨ	sīmānrlīna	simanrlina	simanrlina
+ਸੀਮ੍ਰਤ	sīmrata	simrata	simrata
+ਸੀਮ੍ਰਨਪਾਲ	sīmranapāla	simranapala	simranapala
+ਸੀਮ੍ਰਨਪ੍ਰਿਤ	sīmranaprita	simranaprita	simranaprita
+ਸੀਮ੍ਰਨ੍ਕੌਰ	sīmrankaura	simrankaura	simrankaura
+ਸੀਮ੍ਰਨ੍ਜੀਤ	sīmranjīta	simranjita	simranjita
+ਸੀਮ੍ਰੀਤਾ	sīmrītā	simrita	simrita
+ਸੀਰਤ	sīrata	sirata	sirata
+ਸੀਰੀਪ੍ਰੀਤਮ	sīrīprītama	siripritama	siripritama
+ਸੀਰੀਵੇਦ੍ਯਾ	sīrīvēdyā	sirivedya	sirivedya
+ਸੀਰੀਸੀਮ੍ਰਣ	sīrīsīmraṇa	sirisimrana	sirisimrana
+ਸੀਰੀਸੇਵਾ	sīrīsēvā	siriseva	siriseva
+ਸੁਖਚੈਨ	sukhacaina	sukhacaina	sukhacaina
+ਸੁਖਜੀਵਨ	sukhajīvana	sukhajivana	sukhajivana
+ਸੁਖਜੋਤ	sukhajōta	sukhajota	sukhajota
+ਸੁਖਜੋਧ	sukhajōdha	sukhajodha	sukhajodha
+ਸੁਖਦਾਯਲ	sukhadāyala	sukhadayala	sukhadayala
+ਸੁਖਦੀਪ	sukhadīpa	sukhadipa	sukhadipa
+ਸੁਖਦੇਵ	sukhadēva	sukhadeva	sukhadeva
+ਸੁਖਬੀਰ	sukhabīra	sukhabira	sukhabira
+ਸੁਖਮਾਂ	sukhamāṁ	sukhamam	sukhamam
+ਸੁਖਰੂਪ	sukharūpa	sukharupa	sukharupa
+ਸੁਖਸਿਤਾਲ	sukhasitāla	sukhasitala	sukhasitala
+ਸੁਖਸੀਮ੍ਰਣ	sukhasīmraṇa	sukhasimrana	sukhasimrana
+ਸੁਖਾਨਂਦ	sukhānanda	sukhananda	sukhananda
+ਸੁਖਿਤ	sukhita	sukhita	sukhita
+ਸੁਖੀਨ	sukhīna	sukhina	sukhina
+ਸੁਖੀਨ੍ਦੇਰ	sukhīndēra	sukhindera	sukhindera
+ਸੁਖ੍ਚਾਰਨ੍ਜੀਤ	sukhcāranjīta	sukhcaranjita	sukhcaranjita
+ਸੁਖ੍ਜਿਤ	sukhjita	sukhjita	sukhjita
+ਸੁਚਦੀਪ	sucadīpa	sucadipa	sucadipa
+ਸੁਚਦੇਵ	sucadēva	sucadeva	sucadeva
+ਸੁਚਮ	sucama	sucama	sucama
+ਸੁਜਨਰੂਪ	sujanarūpa	sujanarupa	sujanarupa
+ਸੁਜਨ੍ਬੀਰ	sujanbīra	sujanbira	sujanbira
+ਸੁਜ੍ਜਨ	sujjana	sujjana	sujjana
+ਸੁਧਬੁਧ	sudhabudha	sudhabudha	sudhabudha
+ਸੁਧਸੁਰਤ	sudhasurata	sudhasurata	sudhasurata
+ਸੁਭਪ੍ਰਿਤ	subhaprita	subhaprita	subhaprita
+ਸੁਹੇਜਦੀਪ	suhējadīpa	suhejadipa	suhejadipa
+ਸੇਵਾਕਪ੍ਰਿਤ	sēvākaprita	sevakaprita	sevakaprita
+ਸੇਵਾਕਪ੍ਰੇਮ	sēvākaprēma	sevakaprema	sevakaprema
+ਸੇਵਾਕਰਣ	sēvākaraṇa	sevakarana	sevakarana
+ਸੇਵਾਪ੍ਰੀਤ	sēvāprīta	sevaprita	sevaprita
+ਸੇਹਜ	sēhaja	sehaja	sehaja
+ਸੇਹੇਜਬੀਰ	sēhējabīra	sehejabira	sehejabira
+ਸੈਲੇਸ਼ਦੀਪ	sailēśadīpa	sailesadipa	sailesadipa
+ਸੈਹਜ	saihaja	saihaja	saihaja
+ਸੈਹਾਜਨੀਵਾਸ	saihājanīvāsa	saihajanivasa	saihajanivasa
+ਸੈਹਾਜਲੀਨ	saihājalīna	saihajalina	saihajalina
+ਸੈਹਾਜਾਧਾਰ	saihājādhāra	saihajadhara	saihajadhara
+ਸੋਚੀ	sōcī	soci	soci
+ਸੋਨਹਨ	sōnahana	sonahana	sonahana
+ਸੋਭਾਵਂਤ	sōbhāvanta	sobhavanta	sobhavanta
+ਸੋਹੀਨਦੇਰ	sōhīnadēra	sohinadera	sohinadera
+ਸੋਹੁਨ	sōhuna	sohuna	sohuna
+ਸ੍ਵਰ੍ਨ	svarna	svarna	svarna
+ਹਕਾਮਪ੍ਰਿਤ	hakāmaprita	hakamaprita	hakamaprita
+ਹਨ੍ਸ੍ਪਾਲ	hanspāla	hanspala	hanspala
+ਹਰਕਾਨ੍ਵਾਲ	harakānvāla	harakanvala	harakanvala
+ਹਰਕੀਰਣ	harakīraṇa	harakirana	harakirana
+ਹਰਗੀਤ	haragīta	haragita	haragita
+ਹਰਗੁਰ੍ਮਿਤ (ਮਿਤ )	haragurmita (mita )	haragurmita (mita )	haragurmita (mita )
+ਹਰਗੋਬੀਨ੍ਦ	haragōbīnda	haragobinda	haragobinda
+ਹਰਚਰਣ	haracaraṇa	haracarana	haracarana
+ਹਰਜਪ	harajapa	harajapa	harajapa
+ਹਰਜੀ	harajī	haraji	haraji
+ਹਰਜੀਤ	harajīta	harajita	harajita
+ਹਰਜੀਨ੍ਦੇਰ	harajīndēra	harajindera	harajindera
+ਹਰਜੀਵ	harajīva	harajiva	harajiva
+ਹਰਜੁਗਤ	harajugata	harajugata	harajugata
+ਹਰਜੋਗ	harajōga	harajoga	harajoga
+ਹਰਜੋਧ	harajōdha	harajodha	harajodha
+ਹਰਜ੍ਯੋਤ	harajyōta	harajyota	harajyota
+ਹਰਤਿਰਥ	haratiratha	haratiratha	haratiratha
+ਹਰਤੇਜ੍ਪਾਲ	haratējpāla	haratejpala	haratejpala
+ਹਰਦਯਾਲ	haradayāla	haradayala	haradayala
+ਹਰਦਾਸ	haradāsa	haradasa	haradasa
+ਹਰਦਿਪਾ	haradipā	haradipa	haradipa
+ਹਰਦੀਪ	haradīpa	haradipa	haradipa
+ਹਰਧਨ	haradhana	haradhana	haradhana
+ਹਰਨਾਮ	haranāma	haranama	haranama
+ਹਰਨਾਰਾਯਣ	haranārāyaṇa	haranarayana	haranarayana
+ਹਰਨਿਤ	haranita	haranita	haranita
+ਹਰਨੀਰ੍ਮਲ	haranīrmala	haranirmala	haranirmala
+ਹਰਨੀਹਲ	haranīhala	haranihala	haranihala
+ਹਰਪਰ੍ਸਨ੍ਨ	haraparsanna	haraparsanna	haraparsanna
+ਹਰਪਾਲ	harapāla	harapala	harapala
+ਹਰਪ੍ਰੇਮ੍ਜੀਤ	haraprēmjīta	harapremjita	harapremjita
+ਹਰਬਿਂਦਰ	harabindara	harabindara	harabindara
+ਹਰਬਿਰ	harabira	harabira	harabira
+ਹਰਭਗਤ	harabhagata	harabhagata	harabhagata
+ਹਰਮਨਾਦ	haramanāda	haramanada	haramanada
+ਹਰਮਾਂਨ੍ਦੇਰ	haramānndēra	haramanndera	haramanndera
+ਹਰਮੀਤ	haramīta	haramita	haramita
+ਹਰਮੀਲਨ	haramīlana	haramilana	haramilana
+ਹਰਮੂਰਤ	haramūrata	haramurata	haramurata
+ਹਰਰਾਈ	hararā'ī	harara'i	harara'i
+ਹਰਰੂਪ	hararūpa	hararupa	hararupa
+ਹਰਵਂਤ	haravanta	haravanta	haravanta
+ਹਰਵਿਨ	haravina	haravina	haravina
+ਹਰਸ਼ਰਣ	haraśaraṇa	harasarana	harasarana
+ਹਰਸਿਤਾਲ	harasitāla	harasitala	harasitala
+ਹਰਸੀਮ੍ਰਣ	harasīmraṇa	harasimrana	harasimrana
+ਹਰਸੀਮ੍ਰਨ੍ਜੋਤ	harasīmranjōta	harasimranjota	harasimranjota
+ਹਰਸੀਮ੍ਰਿਤ	harasīmrita	harasimrita	harasimrita
+ਹਰਸੁਖ	harasukha	harasukha	harasukha
+ਹਰਾਨੂਪ	harānūpa	haranupa	haranupa
+ਹਰਾਮ੍ਰੀਤ	harāmrīta	haramrita	haramrita
+ਹਰਿਕੀਰ੍ਤਨ	harikīrtana	harikirtana	harikirtana
+ਹਰਿਦਰ੍ਸ਼ਨ	haridarśana	haridarsana	haridarsana
+ਹਰਿਨਾਰਾਯਣ	harinārāyaṇa	harinarayana	harinarayana
+ਹਰਿਪ੍ਰੀਤ	hariprīta	hariprita	hariprita
+ਹਰੀਅਮ੍ਰਿਤ	harī'amrita	hari'amrita	hari'amrita
+ਹਰੀਸਰੂਪ	harīsarūpa	harisarupa	harisarupa
+ਹਰੀਸੀਮਾਂਰਣ	harīsīmānraṇa	harisimanrana	harisimanrana
+ਹਰ੍ਕਾਰਾਨ੍ਜੀਤ	harkārānjīta	harkaranjita	harkaranjita
+ਹਰ੍ਕੀਰਨ੍ਜੀਤ	harkīranjīta	harkiranjita	harkiranjita
+ਹਰ੍ਕੀਰਪਾਲ	harkīrapāla	harkirapala	harkirapala
+ਹਰ੍ਜਸ	harjasa	harjasa	harjasa
+ਹਰ੍ਤੇਇਜ	hartē'ija	harte'ija	harte'ija
+ਹਰ੍ਨੀਝ	harnījha	harnijha	harnijha
+ਹਰ੍ਬਂਸ	harbansa	harbansa	harbansa
+ਹਰ੍ਮਾਂਨਜਿਤ	harmānnajita	harmannajita	harmannajita
+ਹਰ੍ਮਾਂਨਪਾਲ	harmānnapāla	harmannapala	harmannapala
+ਹਰ੍ਮੀਨ੍ਦੇਰ	harmīndēra	harmindera	harmindera
+ਹਰ੍ਮੇਂਦ੍ਰ	harmēndra	harmendra	harmendra
+ਹਰ੍ਸ਼ਰ੍ਧਾ	harśardhā	harsardha	harsardha
+ਹਰ੍ਸ਼ਵਰ੍ਧਨ	harśavardhana	harsavardhana	harsavardhana
+ਹਰ੍ਸ਼ਾਗੁਨ	harśāguna	harsaguna	harsaguna
+ਹਰ੍ਸਿਰਤ	harsirata	harsirata	harsirata
+ਹਸਨ	hasana	hasana	hasana
+ਹਾਰਭਾਗ	hārabhāga	harabhaga	harabhaga
+ਹਿਤੀਨਦੇਰ	hitīnadēra	hitinadera	hitinadera
+ਹਿਤੇਨਦੇਰ	hitēnadēra	hitenadera	hitenadera
+ਹਿਮ੍ਮਤ	him'mata	him'mata	him'mata
+ਹਿਰੀਸ਼	hirīśa	hirisa	hirisa
+ਹੁਅਲੀਨਾ	hu'alīnā	hu'alina	hu'alina
+ਹੁਕੁਮਪਰਿਤ	hukumaparita	hukumaparita	hukumaparita
+ਹੂਜਓਏ	hūja'ō'ē	huja'o'e	huja'o'e
+ਹੇਤ	hēta	heta	heta
+ਹੇਤਬੀਰ	hētabīra	hetabira	hetabira
+ਹੇਮੀਨਦੇਰ	hēmīnadēra	heminadera	heminadera
+ਹੇਯ੍ਮਾਂਨ੍ਪ੍ਰਿਤ	hēymānnprita	heymannprita	heymannprita
+ਹੇਰਹੋ	hērahō	heraho	heraho
+ਅਸੈਂਸ਼ਨ ਟਾਪੂ	asainśana ṭāpū	asainsana tapu	asainsana tapu
+ਅੰਡੋਰਾ	aḍōrā	adora	adora
+ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ	sayukata araba amīrāta	sayukata araba amirata	sayukata araba amirata
+ਅਫ਼ਗਾਨਿਸਤਾਨ	afagānisatāna	afaganisatana	afaganisatana
+ਐਂਟੀਗੁਆ ਅਤੇ ਬਾਰਬੁਡਾ	aiṇṭīgu'ā atē bārabuḍā	aintigu'a ate barabuda	aintigu'a ate barabuda
+ਅੰਗੁਇਲਾ	agu'ilā	agu'ila	agu'ila
+ਅਲਬਾਨੀਆ	alabānī'ā	alabani'a	alabani'a
+ਅਰਮੀਨੀਆ	aramīnī'ā	aramini'a	aramini'a
+ਅੰਗੋਲਾ	agōlā	agola	agola
+ਅੰਟਾਰਕਟਿਕਾ	aṭārakaṭikā	atarakatika	atarakatika
+ਅਰਜਨਟੀਨਾ	arajanaṭīnā	arajanatina	arajanatina
+ਅਮੈਰੀਕਨ ਸਮੋਆ	amairīkana samō'ā	amairikana samo'a	amairikana samo'a
+ਆਸਟਰੀਆ	āsaṭarī'ā	asatari'a	asatari'a
+ਆਸਟ੍ਰੇਲੀਆ	āsaṭrēlī'ā	asatreli'a	asatreli'a
+ਅਰੂਬਾ	arūbā	aruba	aruba
+ਅਲੈਂਡ ਟਾਪੂ	alaiṇḍa ṭāpū	alainda tapu	alainda tapu
+ਅਜ਼ਰਬਾਈਜਾਨ	azarabā'ījāna	azaraba'ijana	azaraba'ijana
+ਬੋਸਨੀਆ ਅਤੇ ਹਰਜ਼ੇਗੋਵੀਨਾ	bōsanī'ā atē harazēgōvīnā	bosani'a ate harazegovina	bosani'a ate harazegovina
+ਬਾਰਬਾਡੋਸ	bārabāḍōsa	barabadosa	barabadosa
+ਬੰਗਲਾਦੇਸ਼	bagalādēśa	bagaladesa	bagaladesa
+ਬੈਲਜੀਅਮ	bailajī'ama	bailaji'ama	bailaji'ama
+ਬੁਰਕੀਨਾ ਫ਼ਾਸੋ	burakīnā fāsō	burakina faso	burakina faso
+ਬੁਲਗਾਰੀਆ	bulagārī'ā	bulagari'a	bulagari'a
+ਬਹਿਰੀਨ	bahirīna	bahirina	bahirina
+ਬੁਰੁੰਡੀ	buruḍī	burudi	burudi
+ਬੇਨਿਨ	bēnina	benina	benina
+ਸੇਂਟ ਬਾਰਥੇਲੇਮੀ	sēṇṭa bārathēlēmī	senta barathelemi	senta barathelemi
+ਬਰਮੂਡਾ	baramūḍā	baramuda	baramuda
+ਬਰੂਨੇਈ	barūnē'ī	barune'i	barune'i
+ਬੋਲੀਵੀਆ	bōlīvī'ā	bolivi'a	bolivi'a
+ਕੈਰੇਬੀਆਈ ਨੀਦਰਲੈਂਡ	kairēbī'ā'ī nīdaralaiṇḍa	kairebi'a'i nidaralainda	kairebi'a'i nidaralainda
+ਬ੍ਰਾਜ਼ੀਲ	brāzīla	brazila	brazila
+ਬਹਾਮਾਸ	bahāmāsa	bahamasa	bahamasa
+ਭੂਟਾਨ	bhūṭāna	bhutana	bhutana
+ਬੌਵੇਟ ਟਾਪੂ	bauvēṭa ṭāpū	bauveta tapu	bauveta tapu
+ਬੋਟਸਵਾਨਾ	bōṭasavānā	botasavana	botasavana
+ਬੇਲਾਰੂਸ	bēlārūsa	belarusa	belarusa
+ਬੇਲੀਜ਼	bēlīza	beliza	beliza
+ਕੈਨੇਡਾ	kainēḍā	kaineda	kaineda
+ਕੋਕੋਸ (ਕੀਲਿੰਗ) ਟਾਪੂ	kōkōsa (kīliga) ṭāpū	kokosa (kiliga) tapu	kokosa (kiliga) tapu
+ਕਾਂਗੋ - ਕਿੰਸ਼ਾਸਾ	kāṅgō - kiśāsā	kango - kisasa	kango - kisasa
+ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ	kāṅgō lōkatatarī gaṇarāja	kango lokatatari ganaraja	kango lokatatari ganaraja
+ਕੇਂਦਰੀ ਅਫ਼ਰੀਕੀ ਗਣਰਾਜ	kēndarī afarīkī gaṇarāja	kendari afariki ganaraja	kendari afariki ganaraja
+ਕਾਂਗੋ - ਬ੍ਰਾਜ਼ਾਵਿਲੇ	kāṅgō - brāzāvilē	kango - brazavile	kango - brazavile
+ਕਾਂਗੋ ਗਣਰਾਜ	kāṅgō gaṇarāja	kango ganaraja	kango ganaraja
+ਸਵਿਟਜ਼ਰਲੈਂਡ	saviṭazaralaiṇḍa	savitazaralainda	savitazaralainda
+ਕੋਟ ਡੀਵੋਆਰ	kōṭa ḍīvō'āra	kota divo'ara	kota divo'ara
+ਆਇਵਰੀ ਕੋਸਟ	ā'ivarī kōsaṭa	a'ivari kosata	a'ivari kosata
+ਕੁੱਕ ਟਾਪੂ	kuka ṭāpū	kuka tapu	kuka tapu
+ਚਿਲੀ	cilī	cili	cili
+ਕੈਮਰੂਨ	kaimarūna	kaimaruna	kaimaruna
+ਚੀਨ	cīna	cina	cina
+ਕੋਲੰਬੀਆ	kōlabī'ā	kolabi'a	kolabi'a
+ਕਲਿੱਪਰਟਨ ਟਾਪੂ	kaliparaṭana ṭāpū	kaliparatana tapu	kaliparatana tapu
+ਕੋਸਟਾ ਰੀਕਾ	kōsaṭā rīkā	kosata rika	kosata rika
+ਕਿਊਬਾ	ki'ūbā	ki'uba	ki'uba
+ਕੇਪ ਵਰਡੇ	kēpa varaḍē	kepa varade	kepa varade
+ਕੁਰਾਕਾਓ	kurākā'ō	kuraka'o	kuraka'o
+ਕ੍ਰਿਸਮਿਸ ਟਾਪੂ	krisamisa ṭāpū	krisamisa tapu	krisamisa tapu
+ਸਾਇਪ੍ਰਸ	sā'iprasa	sa'iprasa	sa'iprasa
+ਚੈਕ ਗਣਰਾਜ	caika gaṇarāja	caika ganaraja	caika ganaraja
+ਜਰਮਨੀ	jaramanī	jaramani	jaramani
+ਡੀਇਗੋ ਗਾਰਸੀਆ	ḍī'igō gārasī'ā	di'igo garasi'a	di'igo garasi'a
+ਜ਼ੀਬੂਤੀ	zībūtī	zibuti	zibuti
+ਡੈਨਮਾਰਕ	ḍainamāraka	dainamaraka	dainamaraka
+ਡੋਮੀਨਿਕਾ	ḍōmīnikā	dominika	dominika
+ਡੋਮੀਨਿਕਾਈ ਗਣਰਾਜ	ḍōmīnikā'ī gaṇarāja	dominika'i ganaraja	dominika'i ganaraja
+ਅਲਜੀਰੀਆ	alajīrī'ā	alajiri'a	alajiri'a
+ਸਿਓਟਾ ਅਤੇ ਮੇਲਿੱਲਾ	si'ōṭā atē mēlilā	si'ota ate melila	si'ota ate melila
+ਇਕਵੇਡੋਰ	ikavēḍōra	ikavedora	ikavedora
+ਇਸਟੋਨੀਆ	isaṭōnī'ā	isatoni'a	isatoni'a
+ਮਿਸਰ	misara	misara	misara
+ਪੱਛਮੀ ਸਹਾਰਾ	pachamī sahārā	pachami sahara	pachami sahara
+ਇਰੀਟ੍ਰਿਆ	irīṭri'ā	iritri'a	iritri'a
+ਸਪੇਨ	sapēna	sapena	sapena
+ਇਥੋਪੀਆ	ithōpī'ā	ithopi'a	ithopi'a
+ਯੂਰਪੀ ਯੂਨੀਅਨ	yūrapī yūnī'ana	yurapi yuni'ana	yurapi yuni'ana
+ਫਿਨਲੈਂਡ	phinalaiṇḍa	phinalainda	phinalainda
+ਫ਼ਿਜੀ	fijī	fiji	fiji
+ਫ਼ਾਕਲੈਂਡ ਟਾਪੂ	fākalaiṇḍa ṭāpū	fakalainda tapu	fakalainda tapu
+ਫ਼ਾਕਲੈਂਡ ਟਾਪੂ (ਆਈਲਾਸ ਮਾਲਵਿਨਾਸ)	fākalaiṇḍa ṭāpū (ā'īlāsa mālavināsa)	fakalainda tapu (a'ilasa malavinasa)	fakalainda tapu (a'ilasa malavinasa)
+ਮਾਇਕ੍ਰੋਨੇਸ਼ੀਆ	mā'ikrōnēśī'ā	ma'ikronesi'a	ma'ikronesi'a
+ਫੈਰੋ ਟਾਪੂ	phairō ṭāpū	phairo tapu	phairo tapu
+ਫ਼ਰਾਂਸ	farānsa	faransa	faransa
+ਗਬੋਨ	gabōna	gabona	gabona
+ਯੂਨਾਈਟਡ ਕਿੰਗਡਮ	yūnā'īṭaḍa kigaḍama	yuna'itada kigadama	yuna'itada kigadama
+ਗ੍ਰੇਨਾਡਾ	grēnāḍā	grenada	grenada
+ਜਾਰਜੀਆ	jārajī'ā	jaraji'a	jaraji'a
+ਫ਼ਰੈਂਚ ਗੁਆਨਾ	farain̄ca gu'ānā	farainca gu'ana	farainca gu'ana
+ਗਰਨਜੀ	garanajī	garanaji	garanaji
+ਘਾਨਾ	ghānā	ghana	ghana
+ਜਿਬਰਾਲਟਰ	jibarālaṭara	jibaralatara	jibaralatara
+ਗ੍ਰੀਨਲੈਂਡ	grīnalaiṇḍa	grinalainda	grinalainda
+ਗੈਂਬੀਆ	gaimbī'ā	gaimbi'a	gaimbi'a
+ਗਿਨੀ	ginī	gini	gini
+ਗੁਆਡੇਲੋਪ	gu'āḍēlōpa	gu'adelopa	gu'adelopa
+ਭੂ-ਖੰਡੀ ਗਿਨੀ	bhū-khaḍī ginī	bhu-khadi gini	bhu-khadi gini
+ਗ੍ਰੀਸ	grīsa	grisa	grisa
+ਦੱਖਣੀ ਜਾਰਜੀਆ ਅਤੇ ਦੱਖਣੀ ਸੈਂਡਵਿਚ ਟਾਪੂ	dakhaṇī jārajī'ā atē dakhaṇī saiṇḍavica ṭāpū	dakhani jaraji'a ate dakhani saindavica tapu	dakhani jaraji'a ate dakhani saindavica tapu
+ਗੁਆਟੇਮਾਲਾ	gu'āṭēmālā	gu'atemala	gu'atemala
+ਗੁਆਮ	gu'āma	gu'ama	gu'ama
+ਗਿਨੀ-ਬਿਸਾਉ	ginī-bisā'u	gini-bisa'u	gini-bisa'u
+ਗੁਯਾਨਾ	guyānā	guyana	guyana
+ਹਾਂਗ ਕਾਂਗ ਐਸਏਆਰ ਚੀਨ	hāṅga kāṅga aisa'ē'āra cīna	hanga kanga aisa'e'ara cina	hanga kanga aisa'e'ara cina
+ਹਾਂਗ ਕਾਂਗ	hāṅga kāṅga	hanga kanga	hanga kanga
+ਹਰਡ ਤੇ ਮੈਕਡੋਨਾਲਡ ਟਾਪੂ	haraḍa tē maikaḍōnālaḍa ṭāpū	harada te maikadonalada tapu	harada te maikadonalada tapu
+ਹੋਂਡੁਰਸ	hōṇḍurasa	hondurasa	hondurasa
+ਕਰੋਏਸ਼ੀਆ	karō'ēśī'ā	karo'esi'a	karo'esi'a
+ਹੈਤੀ	haitī	haiti	haiti
+ਹੰਗਰੀ	hagarī	hagari	hagari
+ਕੇਨਾਰੀ ਟਾਪੂ	kēnārī ṭāpū	kenari tapu	kenari tapu
+ਇੰਡੋਨੇਸ਼ੀਆ	iḍōnēśī'ā	idonesi'a	idonesi'a
+ਆਇਰਲੈਂਡ	ā'iralaiṇḍa	a'iralainda	a'iralainda
+ਇਜ਼ਰਾਈਲ	izarā'īla	izara'ila	izara'ila
+ਆਇਲ ਆਫ ਮੈਨ	ā'ila āpha maina	a'ila apha maina	a'ila apha maina
+ਭਾਰਤ	bhārata	bharata	bharata
+ਬਰਤਾਨਵੀ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਪ੍ਰਦੇਸ਼	baratānavī hida mahānsāgara pradēśa	baratanavi hida mahansagara pradesa	baratanavi hida mahansagara pradesa
+ਇਰਾਕ	irāka	iraka	iraka
+ਈਰਾਨ	īrāna	irana	irana
+ਆਈਸਲੈਂਡ	ā'īsalaiṇḍa	a'isalainda	a'isalainda
+ਇਟਲੀ	iṭalī	itali	itali
+ਜਰਸੀ	jarasī	jarasi	jarasi
+ਜਮਾਇਕਾ	jamā'ikā	jama'ika	jama'ika
+ਜਾਰਡਨ	jāraḍana	jaradana	jaradana
+ਜਪਾਨ	japāna	japana	japana
+ਕੀਨੀਆ	kīnī'ā	kini'a	kini'a
+ਕਿਰਗਿਜ਼ਸਤਾਨ	kiragizasatāna	kiragizasatana	kiragizasatana
+ਕੰਬੋਡੀਆ	kabōḍī'ā	kabodi'a	kabodi'a
+ਕਿਰਬਾਤੀ	kirabātī	kirabati	kirabati
+ਕੋਮੋਰੋਸ	kōmōrōsa	komorosa	komorosa
+ਸੈਂਟ ਕਿਟਸ ਐਂਡ ਨੇਵਿਸ	saiṇṭa kiṭasa aiṇḍa nēvisa	sainta kitasa ainda nevisa	sainta kitasa ainda nevisa
+ਉੱਤਰੀ ਕੋਰੀਆ	utarī kōrī'ā	utari kori'a	utari kori'a
+ਦੱਖਣੀ ਕੋਰੀਆ	dakhaṇī kōrī'ā	dakhani kori'a	dakhani kori'a
+ਕੁਵੈਤ	kuvaita	kuvaita	kuvaita
+ਕੇਮੈਨ ਟਾਪੂ	kēmaina ṭāpū	kemaina tapu	kemaina tapu
+ਕਜ਼ਾਖਸਤਾਨ	kazākhasatāna	kazakhasatana	kazakhasatana
+ਲਾਓਸ	lā'ōsa	la'osa	la'osa
+ਲੈਬਨਾਨ	laibanāna	laibanana	laibanana
+ਸੇਂਟ ਲੂਸੀਆ	sēṇṭa lūsī'ā	senta lusi'a	senta lusi'a
+ਲਿਚੇਂਸਟਾਇਨ	licēnsaṭā'ina	licensata'ina	licensata'ina
+ਸ੍ਰੀ ਲੰਕਾ	srī lakā	sri laka	sri laka
+ਲਾਈਬੀਰੀਆ	lā'ībīrī'ā	la'ibiri'a	la'ibiri'a
+ਲੇਸੋਥੋ	lēsōthō	lesotho	lesotho
+ਲਿਥੁਆਨੀਆ	lithu'ānī'ā	lithu'ani'a	lithu'ani'a
+ਲਕਜ਼ਮਬਰਗ	lakazamabaraga	lakazamabaraga	lakazamabaraga
+ਲਾਟਵੀਆ	lāṭavī'ā	latavi'a	latavi'a
+ਲੀਬੀਆ	lībī'ā	libi'a	libi'a
+ਮੋਰੱਕੋ	mōrakō	morako	morako
+ਮੋਨਾਕੋ	mōnākō	monako	monako
+ਮੋਲਡੋਵਾ	mōlaḍōvā	moladova	moladova
+ਮੋਂਟੇਨੇਗਰੋ	mōṇṭēnēgarō	montenegaro	montenegaro
+ਸੇਂਟ ਮਾਰਟਿਨ	sēṇṭa māraṭina	senta maratina	senta maratina
+ਮੈਡਾਗਾਸਕਰ	maiḍāgāsakara	maidagasakara	maidagasakara
+ਮਾਰਸ਼ਲ ਟਾਪੂ	māraśala ṭāpū	marasala tapu	marasala tapu
+ਮੈਕਡੋਨੀਆ	maikaḍōnī'ā	maikadoni'a	maikadoni'a
+ਮੈਕਡੋਨੀਆ (ਪੂਰਵ ਯੂਗੋਸਲਾਵ ਮੈਕਡੋਨੀਆਈ ਗਣਰਾਜ)	maikaḍōnī'ā (pūrava yūgōsalāva maikaḍōnī'ā'ī gaṇarāja)	maikadoni'a (purava yugosalava maikadoni'a'i ganaraja)	maikadoni'a (purava yugosalava maikadoni'a'i ganaraja)
+ਮਾਲੀ	mālī	mali	mali
+ਮਿਆਂਮਾਰ (ਬਰਮਾ)	mi'āmmāra (baramā)	mi'ammara (barama)	mi'ammara (barama)
+ਮੰਗੋਲੀਆ	magōlī'ā	magoli'a	magoli'a
+ਮਕਾਉ ਐਸਏਆਰ ਚੀਨ	makā'u aisa'ē'āra cīna	maka'u aisa'e'ara cina	maka'u aisa'e'ara cina
+ਮਕਾਉ	makā'u	maka'u	maka'u
+ਉੱਤਰੀ ਮਾਰੀਆਨਾ ਟਾਪੂ	utarī mārī'ānā ṭāpū	utari mari'ana tapu	utari mari'ana tapu
+ਮਾਰਟੀਨਿਕ	māraṭīnika	maratinika	maratinika
+ਮੋਰਿਟਾਨੀਆ	mōriṭānī'ā	moritani'a	moritani'a
+ਮੋਂਟਸੇਰਾਤ	mōṇṭasērāta	montaserata	montaserata
+ਮਾਲਟਾ	mālaṭā	malata	malata
+ਮੌਰਿਸ਼ਸ	mauriśasa	maurisasa	maurisasa
+ਮਾਲਦੀਵ	māladīva	maladiva	maladiva
+ਮਲਾਵੀ	malāvī	malavi	malavi
+ਮੈਕਸੀਕੋ	maikasīkō	maikasiko	maikasiko
+ਮਲੇਸ਼ੀਆ	malēśī'ā	malesi'a	malesi'a
+ਮੋਜ਼ਾਮਬੀਕ	mōzāmabīka	mozamabika	mozamabika
+ਨਾਮੀਬੀਆ	nāmībī'ā	namibi'a	namibi'a
+ਨਿਊ ਕੈਲੇਡੋਨੀਆ	ni'ū kailēḍōnī'ā	ni'u kailedoni'a	ni'u kailedoni'a
+ਨਾਈਜਰ	nā'ījara	na'ijara	na'ijara
+ਨੋਰਫੌਕ ਟਾਪੂ	nōraphauka ṭāpū	noraphauka tapu	noraphauka tapu
+ਨਾਈਜੀਰੀਆ	nā'ījīrī'ā	na'ijiri'a	na'ijiri'a
+ਨਿਕਾਰਾਗੁਆ	nikārāgu'ā	nikaragu'a	nikaragu'a
+ਨੀਦਰਲੈਂਡ	nīdaralaiṇḍa	nidaralainda	nidaralainda
+ਨਾਰਵੇ	nāravē	narave	narave
+ਨੇਪਾਲ	nēpāla	nepala	nepala
+ਨਾਉਰੂ	nā'urū	na'uru	na'uru
+ਨਿਯੂ	niyū	niyu	niyu
+ਨਿਊਜ਼ੀਲੈਂਡ	ni'ūzīlaiṇḍa	ni'uzilainda	ni'uzilainda
+ਓਮਾਨ	ōmāna	omana	omana
+ਪਨਾਮਾ	panāmā	panama	panama
+ਪੇਰੂ	pērū	peru	peru
+ਫਰੈਂਚ ਪੋਲੀਨੇਸ਼ੀਆ	pharain̄ca pōlīnēśī'ā	pharainca polinesi'a	pharainca polinesi'a
+ਪਾਪੂਆ ਨਿਊ ਗਿਨੀ	pāpū'ā ni'ū ginī	papu'a ni'u gini	papu'a ni'u gini
+ਫਿਲੀਪੀਂਸ	philīpīnsa	philipinsa	philipinsa
+ਪਾਕਿਸਤਾਨ	pākisatāna	pakisatana	pakisatana
+ਪੋਲੈਂਡ	pōlaiṇḍa	polainda	polainda
+ਸੈਂਟ ਪੀਅਰੇ ਐਂਡ ਮਿਕੇਲਨ	saiṇṭa pī'arē aiṇḍa mikēlana	sainta pi'are ainda mikelana	sainta pi'are ainda mikelana
+ਪਿਟਕੇਰਨ ਟਾਪੂ	piṭakērana ṭāpū	pitakerana tapu	pitakerana tapu
+ਪਿਊਰਟੋ ਰਿਕੋ	pi'ūraṭō rikō	pi'urato riko	pi'urato riko
+ਫਿਲੀਸਤੀਨੀ ਖੇਤਰ	philīsatīnī khētara	philisatini khetara	philisatini khetara
+ਫਿਲੀਸਤੀਨ	philīsatīna	philisatina	philisatina
+ਪੁਰਤਗਾਲ	puratagāla	puratagala	puratagala
+ਪਲਾਉ	palā'u	pala'u	pala'u
+ਪੈਰਾਗਵੇ	pairāgavē	pairagave	pairagave
+ਕਤਰ	katara	katara	katara
+ਆਊਟਲਾਇੰਗ ਓਸ਼ੀਨੀਆ	ā'ūṭalā'iga ōśīnī'ā	a'utala'iga osini'a	a'utala'iga osini'a
+ਰਿਯੂਨੀਅਨ	riyūnī'ana	riyuni'ana	riyuni'ana
+ਰੋਮਾਨੀਆ	rōmānī'ā	romani'a	romani'a
+ਸਰਬੀਆ	sarabī'ā	sarabi'a	sarabi'a
+ਰੂਸ	rūsa	rusa	rusa
+ਰਵਾਂਡਾ	ravāṇḍā	ravanda	ravanda
+ਸਾਊਦੀ ਅਰਬ	sā'ūdī araba	sa'udi araba	sa'udi araba
+ਸੋਲੋਮਨ ਟਾਪੂ	sōlōmana ṭāpū	solomana tapu	solomana tapu
+ਸੇਸ਼ਲਸ	sēśalasa	sesalasa	sesalasa
+ਸੂਡਾਨ	sūḍāna	sudana	sudana
+ਸਵੀਡਨ	savīḍana	savidana	savidana
+ਸਿੰਗਾਪੁਰ	sigāpura	sigapura	sigapura
+ਸੇਂਟ ਹੇਲੇਨਾ	sēṇṭa hēlēnā	senta helena	senta helena
+ਸਲੋਵੇਨੀਆ	salōvēnī'ā	saloveni'a	saloveni'a
+ਸਵਾਲਬਰਡ ਅਤੇ ਜਾਨ ਮਾਯੇਨ	savālabaraḍa atē jāna māyēna	savalabarada ate jana mayena	savalabarada ate jana mayena
+ਸਲੋਵਾਕੀਆ	salōvākī'ā	salovaki'a	salovaki'a
+ਸਿਏਰਾ ਲਿਓਨ	si'ērā li'ōna	si'era li'ona	si'era li'ona
+ਸੈਨ ਮਰੀਨੋ	saina marīnō	saina marino	saina marino
+ਸੇਨੇਗਲ	sēnēgala	senegala	senegala
+ਸੋਮਾਲੀਆ	sōmālī'ā	somali'a	somali'a
+ਸੂਰੀਨਾਮ	sūrīnāma	surinama	surinama
+ਦੱਖਣੀ ਸੂਡਾਨ	dakhaṇī sūḍāna	dakhani sudana	dakhani sudana
+ਸਾਓ ਟੋਮ ਅਤੇ ਪ੍ਰਿੰਸੀਪੇ	sā'ō ṭōma atē prisīpē	sa'o toma ate prisipe	sa'o toma ate prisipe
+ਅਲ ਸਲਵਾਡੋਰ	ala salavāḍōra	ala salavadora	ala salavadora
+ਸਿੰਟ ਮਾਰਟੀਨ	siṭa māraṭīna	sita maratina	sita maratina
+ਸੀਰੀਆ	sīrī'ā	siri'a	siri'a
+ਸਵਾਜ਼ੀਲੈਂਡ	savāzīlaiṇḍa	savazilainda	savazilainda
+ਟ੍ਰਿਸਟਾਨ ਦਾ ਕੁੰਹਾ	ṭrisaṭāna dā kuhā	trisatana da kuha	trisatana da kuha
+ਟੁਰਕਸ ਅਤੇ ਕੈਕੋਸ ਟਾਪੂ	ṭurakasa atē kaikōsa ṭāpū	turakasa ate kaikosa tapu	turakasa ate kaikosa tapu
+ਚਾਡ	cāḍa	cada	cada
+ਫਰੈਂਚ ਦੱਖਣੀ ਪ੍ਰਦੇਸ਼	pharain̄ca dakhaṇī pradēśa	pharainca dakhani pradesa	pharainca dakhani pradesa
+ਟੋਗੋ	ṭōgō	togo	togo
+ਥਾਈਲੈਂਡ	thā'īlaiṇḍa	tha'ilainda	tha'ilainda
+ਤਾਜਿਕਿਸਤਾਨ	tājikisatāna	tajikisatana	tajikisatana
+ਟੋਕੇਲਾਉ	ṭōkēlā'u	tokela'u	tokela'u
+ਤਿਮੋਰ-ਲੇਸਤੇ	timōra-lēsatē	timora-lesate	timora-lesate
+ਪੂਰਬੀ ਤਿਮੋਰ	pūrabī timōra	purabi timora	purabi timora
+ਤੁਰਕਮੇਨਿਸਤਾਨ	turakamēnisatāna	turakamenisatana	turakamenisatana
+ਟਿਊਨੀਸ਼ੀਆ	ṭi'ūnīśī'ā	ti'unisi'a	ti'unisi'a
+ਟੌਂਗਾ	ṭauṅgā	taunga	taunga
+ਤੁਰਕੀ	turakī	turaki	turaki
+ਟ੍ਰਿਨੀਡਾਡ ਅਤੇ ਟੋਬਾਗੋ	ṭrinīḍāḍa atē ṭōbāgō	trinidada ate tobago	trinidada ate tobago
+ਟੁਵਾਲੂ	ṭuvālū	tuvalu	tuvalu
+ਤਾਇਵਾਨ	tā'ivāna	ta'ivana	ta'ivana
+ਤਨਜ਼ਾਨੀਆ	tanazānī'ā	tanazani'a	tanazani'a
+ਯੂਕਰੇਨ	yūkarēna	yukarena	yukarena
+ਯੂਗਾਂਡਾ	yūgāṇḍā	yuganda	yuganda
+ਸੰਯੁਕਤ ਰਾਜ	sayukata rāja	sayukata raja	sayukata raja
+ਉਰੂਗਵੇ	urūgavē	urugave	urugave
+ਉਜ਼ਬੇਕਿਸਤਾਨ	uzabēkisatāna	uzabekisatana	uzabekisatana
+ਵੈਟੀਕਨ ਸਿਟੀ	vaiṭīkana siṭī	vaitikana siti	vaitikana siti
+ਸੇਂਟ ਵਿਨਸੈਂਟ ਐਂਡ ਗ੍ਰੇਨਾਡੀਨਸ	sēṇṭa vinasaiṇṭa aiṇḍa grēnāḍīnasa	senta vinasainta ainda grenadinasa	senta vinasainta ainda grenadinasa
+ਵੇਨੇਜ਼ੂਏਲਾ	vēnēzū'ēlā	venezu'ela	venezu'ela
+ਬ੍ਰਿਟਿਸ਼ ਵਰਜਿਨ ਟਾਪੂ	briṭiśa varajina ṭāpū	britisa varajina tapu	britisa varajina tapu
+ਯੂ ਐਸ ਵਰਜਿਨ ਟਾਪੂ	yū aisa varajina ṭāpū	yu aisa varajina tapu	yu aisa varajina tapu
+ਵੀਅਤਨਾਮ	vī'atanāma	vi'atanama	vi'atanama
+ਵਾਨੂਆਟੂ	vānū'āṭū	vanu'atu	vanu'atu
+ਵਾਲਿਸ ਅਤੇ ਫੂਟੂਨਾ	vālisa atē phūṭūnā	valisa ate phutuna	valisa ate phutuna
+ਸਾਮੋਆ	sāmō'ā	samo'a	samo'a
+ਕੋਸੋਵੋ	kōsōvō	kosovo	kosovo
+ਯਮਨ	yamana	yamana	yamana
+ਮਾਯੋਟੀ	māyōṭī	mayoti	mayoti
+ਦੱਖਣੀ ਅਫਰੀਕਾ	dakhaṇī apharīkā	dakhani apharika	dakhani apharika
+ਜ਼ਾਮਬੀਆ	zāmabī'ā	zamabi'a	zamabi'a
+ਜ਼ਿੰਬਾਬਵੇ	zibābavē	zibabave	zibabave
+ਅਣਪਛਾਤਾ ਖੇਤਰ	aṇapachātā khētara	anapachata khetara	anapachata khetara

@@ -142,7 +142,7 @@ vendor/bin/phpunit --configuration phpunit-legacy.xml  # PHPUnit 7.5 - 9
   with a locale, character names and FCD / FCC; `tests/tools/generate-ext-intl-fixtures.php` records them again
 - `IcuTestSuiteTest`: the 915 test vectors of ICU4C's own transliterator tests
   ([tests/fixtures/icu-testsuite](tests/fixtures/icu-testsuite/README.md))
-- `IcuConformanceTest`: about 28,000 words from Unicode CLDR's transform test data
+- `IcuConformanceTest`: about 280,000 words, all of Unicode CLDR's transform test data
   ([tests/fixtures/icu-conformance](tests/fixtures/icu-conformance/README.md))
 
 ### What the tests check
@@ -154,7 +154,7 @@ not (`php tests/tools/update-test-report.php` rewrites it).
 | Test suite | Cases | The polyfill passes |
 | --- | ---: | ---: |
 | ICU4C transliterator tests: `transtst.cpp`, `cpdtrtst.cpp`, `transapi.cpp`, `jamotest.cpp` ([vectors](tests/fixtures/icu-testsuite/README.md)) | 915 | 915 (100 %) |
-| Unicode CLDR transform test words: 34 word lists, 28,171 words, each through 1 to 3 IDs ([word lists](tests/fixtures/icu-conformance/README.md)) | 55,493 | 55,493 (100 %) |
+| Unicode CLDR transform test words: all 290 word lists, 296,276 words, each through the ID it was written for and, for IDs that write Latin, as ASCII ([word lists](tests/fixtures/icu-conformance/README.md)) | 392,630 | 392,630 (100 %) |
 | ext-intl (ICU 74.2), recorded output: every ID ICU lists, its inverse and invalid IDs: create(), createInverse() and 3,185 transliterated sample texts ([fixtures](tests/fixtures/ext-intl)) | 1,636 | 1,636 (100 %) |
 | ext-intl (ICU 74.2), recorded output: createFromRules() with rule texts and their parse errors ([fixtures](tests/fixtures/ext-intl)) | 82 | 82 (100 %) |
 | ext-intl (ICU 74.2), recorded output: IDs with a locale as source or target ([fixtures](tests/fixtures/ext-intl)) | 1,000 | 1,000 (100 %) |
@@ -170,7 +170,7 @@ Not checked:
 - ICU4C `trnserr.cpp`: error tests (invalid IDs, rules and positions) without a transliteration output
 - ICU4C `transrt.cpp`: round trips over whole scripts (e.g. Latin-Greek-Latin for every Greek letter)
 - ICU4C `reptest.cpp`: a custom C++ `Replaceable`, which PHP's API has no counterpart for
-- 13 of the 34 CLDR word lists only through `Any-Latin; Latin-ASCII`, not through the ID they were written for
+- 6 of the 290 CLDR word lists through the ID they were written for, which ICU 74 does not have (only through `Any-Latin; Latin-ASCII`)
 <!-- test-report:end -->
 
 The fixtures were checked with ext-intl and ICU 74.2; where ICU 74 is installed the tests check them against it

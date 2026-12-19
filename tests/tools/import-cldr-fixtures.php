@@ -27,49 +27,71 @@ $cldrCommit = $argv[2] ?? \trim((string) \shell_exec('git -C ' . \escapeshellarg
 $targetDir = __DIR__ . '/../fixtures/icu-conformance/suites';
 
 /*
- * CLDR test file => the ICU transliterator ID it tests, if the polyfill supports that ID; null if it does not
- * (then only "Any-Latin; Latin-ASCII" is checked, the ID most code uses to get ASCII).
+ * CLDR test file => the ICU transliterator ID it tests. Most come from ICU's own aliases (ICU registers each CLDR
+ * transform also under the name of its test file, e.g. "dv-Latn-t-dv-m0-bgn" for "Maldivian-Latin/BGN"); these
+ * name the ID where that alias is missing or where the fixtures used a shorter name before. null: ICU 74 has no ID
+ * for the file, then only "Any-Latin; Latin-ASCII" is checked (the ID most code uses to get ASCII).
  */
-$suites = [
-    // <language>-Latin/BGN
-    'am-Latn-t-am-m0-bgn' => 'Amharic-Latin/BGN',
-    'az-t-az-cyrl-m0-bgn' => 'Azerbaijani-Latin/BGN',
-    'be-Latn-t-be-m0-bgn' => 'Belarusian-Latin/BGN',
-    'bg-Latn-t-bg-m0-bgn' => 'Bulgarian-Latin/BGN',
-    'el-Latn-t-el-m0-bgn' => 'Greek-Latin/BGN',
-    'fa-Latn-t-fa-m0-bgn' => 'Persian-Latin/BGN',
-    'hy-Latn-t-hy-m0-bgn' => 'Armenian-Latin/BGN',
+$fixedIds = [
     'ka-Latn-t-ka-m0-bgn-2009' => 'Georgian-Latin/BGN',
-    'kk-Latn-t-kk-m0-bgn' => 'Kazakh-Latin/BGN',
-    'ky-Latn-t-ky-m0-bgn' => 'Kirghiz-Latin/BGN',
-    'mk-Latn-t-mk-m0-bgn' => 'Macedonian-Latin/BGN',
-    'mn-Latn-t-mn-m0-bgn' => 'Mongolian-Latin/BGN',
-    'ru-Latn-t-ru-m0-bgn' => 'Russian-Latin/BGN',
-    'sr-Latn-t-sr-m0-bgn' => 'Serbian-Latin/BGN',
-    'uk-Latn-t-uk-m0-bgn' => 'Ukrainian-Latin/BGN',
-    // <script>-Latin
-    'und-Latn-t-und-beng' => 'Bengali-Latin',
     'und-Latn-t-und-hans' => 'Han-Latin',
     'und-Latn-t-und-hant' => 'Han-Latin',
-    'und-Latn-t-und-orya' => 'Oriya-Latin',
-    // *-ASCII
     'de-t-de-d0-ascii' => 'de-ASCII',
     'und-t-und-latn-d0-ascii' => 'Latin-ASCII',
-    // scripts without a polyfill ID: "Any-Latin; Latin-ASCII" only
-    'dv-Latn-t-dv-m0-bgn' => null,
-    'he-Latn-t-he-m0-bgn' => null,
-    'ja-Latn-t-ja-hrkt-m0-bgn' => null,
-    'my-Latn-t-my' => null,
-    'si-Latn-t-si' => null,
-    'und-Latn-t-und-deva' => null,
-    'und-Latn-t-und-ethi' => null,
-    'und-Latn-t-und-gujr' => null,
-    'und-Latn-t-und-guru' => null,
-    'und-Latn-t-und-knda' => null,
-    'und-Latn-t-und-mlym' => null,
-    'und-Latn-t-und-taml' => null,
-    'und-Latn-t-und-telu' => null,
 ];
+
+/**
+ * The ID ICU 74 lists for a CLDR test file, from the aliases in the polyfill's registry (ICU 74's translit data):
+ * the first listed alias of the file's rules, else the rules' own ID; null if ICU has none.
+ *
+ * @return string|null
+ */
+$idFor = static function (string $name) use ($fixedIds) {
+    static $rules = null;
+    static $aliases = [];
+    static $listed = [];
+    if ($rules === null) {
+        $rules = (require __DIR__ . '/../../resources/translit/registry.php')['rules'];
+        foreach ($rules as $rule) {
+            if ($rule[1] === 'alias') {
+                $aliases[$rule[2]][] = $rule[0];
+            }
+        }
+        $listed = \array_flip(\Transliterator::listIDs());
+    }
+
+    if (\array_key_exists($name, $fixedIds)) {
+        return $fixedIds[$name];
+    }
+
+    $rule = $rules[\strtolower($name)] ?? null;
+    if ($rule === null) {
+        return null;
+    }
+    $target = $rule[1] === 'alias' ? $rule[2] : $rule[0];
+    foreach (\array_merge($aliases[$target] ?? [], [$target]) as $id) {
+        if (isset($listed[$id]) && \strpos($id, '-t-') === false) {
+            return $id;
+        }
+    }
+
+    return null;
+};
+
+/**
+ * Whether an ID writes Latin (then the word list is also checked as ASCII).
+ */
+$toLatin = static function (string $id): bool {
+    $target = \explode('/', \explode('-', $id, 2)[1] ?? '', 2)[0];
+
+    return \preg_match('/^(?:Latin|Latn)$|_Latn$/', $target) === 1;
+};
+
+$suites = [];
+foreach (\glob($transformsDir . '/*.txt') ?: [] as $file) {
+    $suites[\basename($file, '.txt')] = $idFor(\basename($file, '.txt'));
+}
+\ksort($suites);
 
 $anyLatinAscii = 'Any-Latin; Latin-ASCII';
 
@@ -107,8 +129,10 @@ foreach ($suites as $name => $id) {
         $columns = [$anyLatinAscii];
     } elseif (\substr($id, -6) === '-ASCII') {
         $columns = [$id, $anyLatinAscii];
-    } else {
+    } elseif ($toLatin($id)) {
         $columns = [$id, $id . '; Latin-ASCII', $anyLatinAscii];
+    } else {
+        $columns = [$id];
     }
 
     $out = [
@@ -141,5 +165,5 @@ foreach ($suites as $name => $id) {
     }
 
     \file_put_contents($targetDir . '/' . $name . '.tsv', \implode("\n", $out) . "\n");
-    \printf("%-28s %-22s %5d words\n", $name, $id ?? '-', \count($seen));
+    \printf("%-45s %-36s %5d words\n", $name, $id ?? '-', \count($seen));
 }
