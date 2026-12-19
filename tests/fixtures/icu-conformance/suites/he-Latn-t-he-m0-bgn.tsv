@@ -3,97 +3,97 @@
 #   Unicode License v3, see LICENSE-CLDR.
 # Expected values: ext-intl 8.3.6 with ICU 74.2.
 # icu: 74.2
-# columns: source	Any-Latin; Latin-ASCII
-אָלֶף־בֵּית עִבְרִי	'alep-beyt 'iberiy
-אֲ	'a
-אַ	'a
-אְ	'e
-אֱ	'e
-אֵ	'e
-אֶ	'e
-אִ	'i
-אֳ	'o
-אָ	'a
-אֹ	'o
-אֻ	'u
-אֵי	'ey
-אֶי	'ey
-אִי	'iy
-אַוַּנְטַה‎	'awanetah‎
-צ׳וּפָּר‎	z'wpar‎
-קוֹלַאז׳‎	qwola'z'‎
-גַּ׳חְנוּן‎	ga'henwn‎
-דָּגֵשׁ‎	dages‎
-הִתְמוֹטַטְתְּ	hitemwotatete
-הִתְקַפַּלְתְּ	hiteqapalete
-וֹ	wo
-וּ	w
-זְמַן	zeman
-חָדְשַׁיִם	hadesayim
-חוֹלָם‎	hwolam‎
-חוֹלַם מָלֵא‎	hwolam male'‎
-חֲטַף סֶגּוֹל‎	hatap segwol‎
-חֲטַף פַּתַח‎	hatap patah‎
-חֲטַף קָמָץ‎	hatap qamaz‎
-חִירִיק‎	hiyriyq‎
-חִירֶק‎	hiyreq‎
-חֹלֶם‎	holem‎
-חֹלֶם מָלֵא‎	holem male'‎
-יְמִינִית‎	yemiyniyt‎
-לְאַט	le'at
-מְשֻׁגָּע	mesuga'
-סֶגּוֹל מָלֵא‎	segwol male'‎
-עַכְשָׁו	'akesaw
-פַּתַח‎	patah‎
-פַּתַח מָלֵא‎	patah male'‎
-צֵירֵי‎	zeyrey‎
-צֵירֵי	zeyrey
-צֵרֵי‎	zerey‎
-קִבּוּץ‎	qibwz‎
-קֻבּוּץ‎	qubwz‎
-קָמַץ גָּדוֹל‎	qamaz gadwol‎
-קָמַץ מָלֵא‎	qamaz male'‎
-קָמַץ קָטָן‎	qamaz qatan‎
-קִפַּלְתְּ	qipalete
-רָפֵא‎	rape'‎
-שָׁדְדוּ	sadedw
-שְׁוָא‎	sewa'‎
-שׁוּרוּק‎	swrwq‎
-שׁוּרֶק‎	swreq‎
-שְׂמָאלִית‎	sema'liyt‎
-שָׂרְדוּ	saredw
-תִּקְוָה	tiqewah
-תִּקּוּן	tiqwn
-סוֹף פָּסֽוּק	swop pasֽwq
-אֶתְנַחְתָּ֑א	'etenahetȧ֑'
-סֶגּוֹל֒	segwol֒
-שַׁלְשֶׁ֓לֶת	salese֓let
-זָקֵף קָטָ֔ן	zaqep qata֔n
-זָקֵף גָּד֕וֹל	zaqep gad֕wol
-טִפְחָ֖א	tipeha֖'
-רְבִ֗יע	rebi֗y'
-זַרְקָא֮	zareqa'֮
-פַּשְׁטָא֙	paseta'֙
-שְׁנֵ֨י פַּשְׁטִין֙	sene֨y pasetiyn֙
-יְ֚תִיב	ye֚tiyb
-תְּבִ֛יר	tebi֛yr
-פָּזֵ֡ר	paze֡r
-קַרְנֵי פָרָ֟ה	qareney para֟h
-תְּ֠לִישָא גְדוֹלָה	te֠liysa' gedwolah
-אַזְלָא-גֵּ֜רֵשׁ	'azela'-ge֜res
-גֵּרְשַׁ֞יִם	geresa֞yim
-מֻנַּח לְגַרְמֵ֣הּ׀	munah legareme֣h׀
-מֵרְכָ֥א	mereka֥'
-מֻנַּ֣ח	muna֣h
-מַהְפַּ֤ך	mahepa֤k
-שׁוֹפָר מְהֻפָּ֤ךְ	swopar mehupȧ֤ke
-דַּרְגָּ֧א	daregȧ֧'
-קַדְמָ֨א	qadema֨'
-תְּלִישָא קְטַנָּה֩	teliysa' qetanah֩
-מֵרְכָא כְּפוּלָ֦ה	mereka' kepwla֦h
-יֵרֶח בֶּן יוֹמ֪וֹ	yereh ben ywom֪wo
-גֵּרֵשׁ מֻקְדָּם֝	geres muqedam֝
-עוֹלֶה֫	'woleh֫
-עִלּוּי֬	'ilwy֬
-דחי֭	dhy֭
-צִנּוֹרִת֘	zinworit֘
+# columns: source	Hebrew-Latin/BGN	Hebrew-Latin/BGN; Latin-ASCII	Any-Latin; Latin-ASCII
+אָלֶף־בֵּית עִבְרִי	’olef־veּyt ‘iveri	'olef־veּyt 'iveri	'alep-beyt 'iberiy
+אֲ	’a	'a	'a
+אַ	’a	'a	'a
+אְ	’e	'e	'e
+אֱ	’e	'e	'e
+אֵ	’e	'e	'e
+אֶ	’e	'e	'e
+אִ	’i	'i	'i
+אֳ	’o	'o	'o
+אָ	’o	'o	'a
+אֹ	’o	'o	'o
+אֻ	’u	'u	'u
+אֵי	’e	'e	'ey
+אֶי	’ey	'ey	'ey
+אִי	’i	'i	'iy
+אַוַּנְטַה‎	’awaּnetah‎	'awaּnetah‎	'awanetah‎
+צ׳וּפָּר‎	čufoּr‎	cufoּr‎	z'wpar‎
+קוֹלַאז׳‎	qola’ž‎	qola'z‎	qwola'z'‎
+גַּ׳חְנוּן‎	gaּ׳ẖenun‎	gaּ׳henun‎	ga'henwn‎
+דָּגֵשׁ‎	doּgesh‎	doּgesh‎	dages‎
+הִתְמוֹטַטְתְּ	hitemotateteּ	hitemotateteּ	hitemwotatete
+הִתְקַפַּלְתְּ	hiteqafaּleteּ	hiteqafaּleteּ	hiteqapalete
+וֹ	o	o	wo
+וּ	u	u	w
+זְמַן	zeman	zeman	zeman
+חָדְשַׁיִם	ẖodeשaׁyim	hodeשaׁyim	hadesayim
+חוֹלָם‎	ẖolom‎	holom‎	hwolam‎
+חוֹלַם מָלֵא‎	ẖolam mole’‎	holam mole'‎	hwolam male'‎
+חֲטַף סֶגּוֹל‎	ẖataf segol‎	hataf segol‎	hatap segwol‎
+חֲטַף פַּתַח‎	ẖataf faּtaẖ‎	hataf faּtah‎	hatap patah‎
+חֲטַף קָמָץ‎	ẖataf qomoẕ‎	hataf qomoz‎	hatap qamaz‎
+חִירִיק‎	ẖiriq‎	hiriq‎	hiyriyq‎
+חִירֶק‎	ẖireq‎	hireq‎	hiyreq‎
+חֹלֶם‎	ẖolem‎	holem‎	holem‎
+חֹלֶם מָלֵא‎	ẖolem mole’‎	holem mole'‎	holem male'‎
+יְמִינִית‎	yeminit‎	yeminit‎	yemiyniyt‎
+לְאַט	le’at	le'at	le'at
+מְשֻׁגָּע	meשuׁgoּ‘	meשuׁgoּ'	mesuga'
+סֶגּוֹל מָלֵא‎	segol mole’‎	segol mole'‎	segwol male'‎
+עַכְשָׁו	‘akheשoׁw	'akheשoׁw	'akesaw
+פַּתַח‎	faּtaẖ‎	faּtah‎	patah‎
+פַּתַח מָלֵא‎	faּtaẖ mole’‎	faּtah mole'‎	patah male'‎
+צֵירֵי‎	ẕere‎	zere‎	zeyrey‎
+צֵירֵי	ẕere	zere	zeyrey
+צֵרֵי‎	ẕere‎	zere‎	zerey‎
+קִבּוּץ‎	qibuẕ‎	qibuz‎	qibwz‎
+קֻבּוּץ‎	qubuẕ‎	qubuz‎	qubwz‎
+קָמַץ גָּדוֹל‎	qomaẕ goּdol‎	qomaz goּdol‎	qamaz gadwol‎
+קָמַץ מָלֵא‎	qomaẕ mole’‎	qomaz mole'‎	qamaz male'‎
+קָמַץ קָטָן‎	qomaẕ qoton‎	qomaz qoton‎	qamaz qatan‎
+קִפַּלְתְּ	qifaּleteּ	qifaּleteּ	qipalete
+רָפֵא‎	rofe’‎	rofe'‎	rape'‎
+שָׁדְדוּ	שoׁdedu	שoׁdedu	sadedw
+שְׁוָא‎	שeׁwo’‎	שeׁwo'‎	sewa'‎
+שׁוּרוּק‎	shuruq‎	shuruq‎	swrwq‎
+שׁוּרֶק‎	shureq‎	shureq‎	swreq‎
+שְׂמָאלִית‎	שeׂmo’lit‎	שeׂmo'lit‎	sema'liyt‎
+שָׂרְדוּ	שoׂredu	שoׂredu	saredw
+תִּקְוָה	tiּqewoh	tiּqewoh	tiqewah
+תִּקּוּן	tiּqּun	tiּqּun	tiqwn
+סוֹף פָּסֽוּק	sof foּsֽuq	sof foּsֽuq	swop pasֽwq
+אֶתְנַחְתָּ֑א	’etenaẖetoּ֑’	'etenahetoּ֑'	'etenahetȧ֑'
+סֶגּוֹל֒	segol֒	segol֒	segwol֒
+שַׁלְשֶׁ֓לֶת	שaׁleשeׁ֓let	שaׁleשeׁ֓let	salese֓let
+זָקֵף קָטָ֔ן	zoqef qoto֔n	zoqef qoto֔n	zaqep qata֔n
+זָקֵף גָּד֕וֹל	zoqef goּd֕ol	zoqef goּd֕ol	zaqep gad֕wol
+טִפְחָ֖א	tifeẖo֖’	tifeho֖'	tipeha֖'
+רְבִ֗יע	revi֗y‘	revi֗y'	rebi֗y'
+זַרְקָא֮	zareqo’֮	zareqo'֮	zareqa'֮
+פַּשְׁטָא֙	faּשeׁto’֙	faּשeׁto'֙	paseta'֙
+שְׁנֵ֨י פַּשְׁטִין֙	שeׁne֨y faּשeׁtin֙	שeׁne֨y faּשeׁtin֙	sene֨y pasetiyn֙
+יְ֚תִיב	ye֚tiv	ye֚tiv	ye֚tiyb
+תְּבִ֛יר	teּvi֛yr	teּvi֛yr	tebi֛yr
+פָּזֵ֡ר	foּze֡r	foּze֡r	paze֡r
+קַרְנֵי פָרָ֟ה	qarene foro֟h	qarene foro֟h	qareney para֟h
+תְּ֠לִישָא גְדוֹלָה	teּ֠liשo’ gedoloh	teּ֠liשo' gedoloh	te֠liysa' gedwolah
+אַזְלָא-גֵּ֜רֵשׁ	’azelo’-geּ֜resh	'azelo'-geּ֜resh	'azela'-ge֜res
+גֵּרְשַׁ֞יִם	geּreשaׁ֞yim	geּreשaׁ֞yim	geresa֞yim
+מֻנַּח לְגַרְמֵ֣הּ׀	munaּẖ legareme֣h׀	munaּh legareme֣h׀	munah legareme֣h׀
+מֵרְכָ֥א	merekho֥’	merekho֥'	mereka֥'
+מֻנַּ֣ח	munaּ֣ẖ	munaּ֣h	muna֣h
+מַהְפַּ֤ך	mahefaּ֤kh	mahefaּ֤kh	mahepa֤k
+שׁוֹפָר מְהֻפָּ֤ךְ	shofor mehufoּ֤kh	shofor mehufoּ֤kh	swopar mehupȧ֤ke
+דַּרְגָּ֧א	daּregoּ֧’	daּregoּ֧'	daregȧ֧'
+קַדְמָ֨א	qademo֨’	qademo֨'	qadema֨'
+תְּלִישָא קְטַנָּה֩	teּliשo’ qetanoּh֩	teּliשo' qetanoּh֩	teliysa' qetanah֩
+מֵרְכָא כְּפוּלָ֦ה	merekho’ kheּfulo֦h	merekho' kheּfulo֦h	mereka' kepwla֦h
+יֵרֶח בֶּן יוֹמ֪וֹ	yereẖ veּn yom֪o	yereh veּn yom֪o	yereh ben ywom֪wo
+גֵּרֵשׁ מֻקְדָּם֝	geּresh muqedoּm֝	geּresh muqedoּm֝	geres muqedam֝
+עוֹלֶה֫	‘oleh֫	'oleh֫	'woleh֫
+עִלּוּי֬	‘ilּuy֬	'ilּuy֬	'ilwy֬
+דחי֭	dẖy֭	dhy֭	dhy֭
+צִנּוֹרִת֘	ẕinּorit֘	zinּorit֘	zinworit֘

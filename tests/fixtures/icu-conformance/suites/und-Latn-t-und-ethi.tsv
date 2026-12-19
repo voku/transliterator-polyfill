@@ -3,616 +3,616 @@
 #   Unicode License v3, see LICENSE-CLDR.
 # Expected values: ext-intl 8.3.6 with ICU 74.2.
 # icu: 74.2
-# columns: source	Any-Latin; Latin-ASCII
-ሁለቱም	hulatum
-ሁሉ	hulu
-ሁሉም	hulum
-ሁኔታ	huneta
-ሁኔታዎችና	hunetawocǝna
-ሃይማኖቱን	hayǝmanotun
-ሃይማኖት	hayǝmanot
-ሆነ	hona
-ሆኖ	hono
-ለሁሉም	lahulum
-ለልጆቻቸው	lalǝgocacaw
-ለመሆን	lamahon
-ለመምረጥ	lamamǝrat
-ለመሥራት	lamasǝrat
-ለመሳተፍ	lamasataf
-ለመስጠት	lamasǝtat
-ለመከላከያው	lamakalakayaw
-ለመጠቀም	lamataqam
-ለመጠበቅ	lamatabaq
-ለመፈጸም	lamafasam
-ለሚደረግባቸው	lamidaragǝbacaw
-ለማርካት	lamarǝkat
-ለማሰከበር	lamasakabar
-ለማስተማር	lamasǝtamar
-ለማስከበር	lamasǝkabar
-ለማቋቋምና	lamaqʷaqʷamǝna
-ለማበላሸት	lamabalasat
-ለማንኛውም	lamanǝnawǝm
-ለማዋል	lamawal
-ለማድረግ	lamadǝrag
-ለማግኘት	lamagǝnat
-ለሥራም	lasǝram
-ለሰብዓዊ	lasabǝʿawi
-ለቤተሰቡ	labetasabu
-ለአንድ	laʾanǝd
-ለእራሱና	laʾǝrasuna
-ለእያንዳንዱ	laʾǝyanǝdanǝdu
-ለክብሩና	lakǝbǝruna
-ሊሆን	lihon
-ሊያገለግል	liyagalagǝl
-ሊፈጸሙ	lifasamu
-ላይ	lay
-ሌላውን	lelawǝn
-ልብስ	lǝbǝs
-ልዩ	lǝyu
-ልዩነት	lǝyunat
-ልዩነትም	lǝyunatǝm
-ልጅ	lǝg
-ሐሳቡን	hasabun
-ሐሳቦችን	hasabocǝn
-ሕሊና	hǝlina
-ሕክምና	hǝkǝmǝna
-ሕዝብ	hǝzǝb
-ሕዝቦች	hǝzǝboc
-ሕጉ	hǝgu
-ሕግ	hǝg
-ሕጎችና	hǝgocǝna
-ሕጻናትም	hǝsanatǝm
-ሕጻንነት	hǝsanǝnat
-መሆኑ	mahonu
-መሆን	mahon
-መመልከት	mamalǝkat
-መማር	mamar
-መሠረቱ	masaratu
-መሠረታዊ	masaratawi
-መሠረት	masarat
-መሰረታዊ	masaratawi
-መሰረት	masarat
-መሰናከል	masanakal
-መሰጠት	masatat
-መስጠት	masǝtat
-መሻሻል	masasal
-መብት	mabǝt
-መብቶች	mabǝtoc
-መብቶችም	mabǝtocǝm
-መብቶችና	mabǝtocǝna
-መብቶችንና	mabǝtocǝnǝna
-መተባበር	matababar
-መንገድ	manǝgad
-መንግሥታት	manǝgǝsǝtat
-መንግሥት	manǝgǝsǝt
-መንግስቱ	manǝgǝsǝtu
-መንግስት	manǝgǝsǝt
-መንፈስ	manǝfas
-መካከል	makakal
-መካፈልና	makafalǝna
-መግባባትን	magǝbabatǝn
-መጠበቂያ	matabaqiya
-መጠበቅ	matabaq
-መጠን	matan
-ሙሉ	mulu
-ሙያ	muya
-ሚስት	misǝt
-ማስተዋልና	masǝtawalǝna
-ማሻሻያና	masasayana
-ማኀበራዊ	mahabarawi
-ማኀበር	mahabar
-ማኀበርተኛ	mahabarǝtana
-ማኀበሮችን	mahabarocǝn
-ማናቸውም	manacawǝm
-ማንም	manǝm
-ማንኛውም	manǝnawǝm
-ማዳበርያ	madabarǝya
-ማድረግ	madǝrag
-ምርጫ	mǝrǝca
-ምርጫና	mǝrǝcana
-ምርጫዎች	mǝrǝcawoc
-ምንጮች	mǝnǝcoc
-ምክንያት	mǝkǝnǝyat
-ምክንያቶች	mǝkǝnǝyatoc
-ምግብ	mǝgǝb
-ሥልጣን	sǝlǝtan
-ሥራ	sǝra
-ሥራም	sǝram
-ሥራዎች	sǝrawoc
-ሥር	sǝr
-ሥርዓት	sǝrǝʿat
-ሰላምን	salamǝn
-ሰቡ	sabu
-ሰብ	sab
-ሰው	saw
-ሰዓቶች	saʿatoc
-ሲወለድ	siwalad
-ሳይቀጠር	sayǝqatar
-ሳይኖሩ	sayǝnoru
-ሳይወሰኑ	sayǝwasanu
-ሴቶች	setoc
-ስለሆነ	sǝlahona
-ስለሰብአዊ	sǝlasabǝʾawi
-ስላለው	sǝlalaw
-ስሙን	sǝmun
-ስምምነት	sǝmǝmǝnat
-ስቃይ	sǝqay
-ሸሽቶ	sasǝto
-ሸንጎ	sanǝgo
-ቅጣት	qǝtat
-በሃይማኖት	bahayǝmanot
-በሆነ	bahona
-በሆነና	bahonana
-በሆኑ	bahonu
-በሌሎች	baleloc
-በሐሳብ	bahasab
-በሕገ	bahǝga
-በሕግ	bahǝg
-በመሰረታዊ	bamasaratawi
-በመብትም	bamabǝtǝm
-በመብቶቹ	bamabǝtocu
-በመብቶቹና	bamabǝtocuna
-በመንግሥቱም	bamanǝgǝsǝtum
-በመጣስ	bamatas
-በመፈጸም	bamafasam
-በሙሉ	bamulu
-በሚከራከርበት	bamikarakarǝbat
-በሚከሰስበት	bamikasasǝbat
-በሚያደርጉት	bamiyadarǝgut
-በሚያገኝበት	bamiyaganǝbat
-በሚደረግ	bamidarag
-በሚደርሱ	bamidarǝsu
-በሚገባ	bamigaba
-በሚጠቀምበት	bamitaqamǝbat
-በሚጻጻፈው	bamisasafaw
-በሚፈልጉ	bamifalǝgu
-በሚፈርስበትም	bamifarǝsǝbatǝm
-በሚፈጸሙ	bamifasamu
-በማንኛውም	bamanǝnawǝm
-በማያዳላ	bamayadala
-በምሥጢር	bamǝsǝtir
-በሞግዚትነት	bamogǝzitǝnat
-በሥራ	basǝra
-በሰላም	basalam
-በሰው	basaw
-በሳይንስ	basayǝnǝs
-በቀጥታ	baqatǝta
-በባርነት	babarǝnat
-በቤተሰቡ	babetasabu
-በቤቱ	babetu
-በብሔራዊ	babǝherawi
-በተመረጡ	batamaratu
-በተመሳሳይ	batamasasay
-በተቀረ	bataqara
-በተወሰነው	batawasanaw
-በተደነገጉ	batadanagagu
-በተግባር	batagǝbar
-በተፈጸመበት	batafasamabat
-በታሰበ	batasaba
-በትክክለኛና	batǝkǝkǝlanana
-በትክክል	batǝkǝkǝl
-በችሎታ	bacǝlota
-በኀብረ	bahabǝra
-በኀብረሰቡና	bahabǝrasabuna
-በኀብረት	bahabǝrat
-በነጻ	banasa
-በነጻነትና	banasanatǝna
-በነጻነቶቹ	banasanatocu
-በአንደኛ	baʾanǝdana
-በአገሩ	baʾagaru
-በአግባብ	baʾagǝbab
-በኢትዮጵያ	baʾitǝyopǝya
-በኢንተርናሽናል	baʾinǝtarǝnasǝnal
-በእያንዳንዱ	baʾǝyanǝdanǝdu
-በኪነ	bakina
-በክብርና	bakǝbǝrǝna
-በወንድማማችነት	bawanǝdǝmamacǝnat
-በወንጀል	bawanǝgal
-በዘር	bazar
-በዚሁ	bazihu
-በዚህ	bazih
-በዜግነት	bazegǝnat
-በየብሔራዊ	bayabǝherawi
-በየጊዜው	bayagizew
-በየጊዜውና	bayagizewǝna
-በዩኔስኮ	bayunesǝko
-በይፋ	bayǝfa
-በደህና	badahǝna
-በዴሞክራቲክ	bademokǝratik
-በጋብቻ	bagabǝca
-በግል	bagǝl
-በግዛት	bagǝzat
-በግዴታዎቹ	bagǝdetawocu
-በጠቅላላው	bataqǝlalaw
-በጥቅሞቹም	batǝqǝmocum
-በፈጸመው	bafasamaw
-በፍርድ	bafǝrǝd
-ቢሆን	bihon
-ቢሆንም	bihonǝm
-ቢሞት	bimot
-ቢቀር	biqar
-ቢታመም	bitamam
-ቢያረጅ	biyarag
-ቢያንስ	biyanǝs
-ቢገጥመው	bigatǝmaw
-ባለስልጣኖች	balasǝlǝtanoc
-ባለቤትነት	balabetǝnat
-ባል	bal
-ባልተደነገገበት	balǝtadanagagabat
-ባልፈጸመው	balǝfasamaw
-ባሏቸው	balʷacaw
-ባርነትና	barǝnatǝna
-ባይችል	bayǝcǝl
-ቤተሰብ	betasab
-ቤተሰብን	betasabǝn
-ቤት	bet
-ቤትና	betǝna
-ብሄራዊ	bǝherawi
-ብሔራዊ	bǝherawi
-ብቻ	bǝca
-ብቻውን	bǝcawǝn
-ተስማሚ	tasǝmami
-ተቃራኒ	taqarani
-ተቃውሞ	taqawǝmo
-ተተረጎመ	tataragoma
-ተቻችሎ	tacacǝlo
-ተወላጅ	tawalag
-ተዘጋጅቶ	tazagagǝto
-ተይዞ	tayǝzo
-ተገቢ	tagabi
-ተግባር	tagǝbar
-ተግባሮች	tagǝbaroc
-ተፈላጊ	tafalagi
-ታሪክ	tarik
-ትምህርት	tǝmǝhǝrǝt
-ትክክለኛ	tǝkǝkǝlana
-ትክክለኛና	tǝkǝkǝlanana
-ችሎ	cǝlo
-ኀብረሰብ	habǝrasab
-ነው	naw
-ነገር	nagar
-ነጻ	nasa
-ነጻም	nasam
-ነጻነት	nasanat
-ነጻነትም	nasanatǝm
-ነጻነትና	nasanatǝna
-ነጻነትን	nasanatǝn
-ነጻነትንና	nasanatǝnǝna
-ነጻነቶች	nasanatoc
-ነጻና	nasana
-ነፃነቶች	nadanatoc
-ኑሮ	nuro
-ኑሮና	nurona
-ኑሮን	nuron
-ኑሮው	nurow
-ንብረቱ	nǝbǝratu
-ንግድም	nǝgǝdǝm
-አለበት	alabat
-አለው	alaw
-አላቸው	alacaw
-አላችው	alacǝw
-አማካኝነት	amakanǝnat
-አማካይነትና	amakayǝnatǝna
-አስተሳሰብ	asǝtasasab
-አስተዳደር	asǝtadadar
-አስፈላጊ	asǝfalagi
-አስፈላጊዎች	asǝfalagiwoc
-አቅሙ	aqǝmu
-አቅርቦ	aqǝrǝbo
-አቋም	aqʷam
-አባል	abal
-አንቀጽ	anǝqas
-አንዱ	anǝdu
-አንዳን	anǝdan
-አንድ	anǝd
-አካለ	akala
-አይተረጎሙም	ayǝtaragomum
-አይችልም	ayǝcǝlǝm
-አይነፈገውም	ayǝnafagawǝm
-አይከሰስም	ayǝkasasǝm
-አይወሰድበትም	ayǝwasadǝbatǝm
-አይደረግም	ayǝdaragǝm
-አይገባቸውም	ayǝgabacawǝm
-አይገዛም	ayǝgazam
-አይገደድም	ayǝgadadǝm
-አይፈረድበትም	ayǝfaradǝbatǝm
-አይፈጸምበትም	ayǝfasamǝbatǝm
-አገልግሎት	agalǝgǝlot
-አገልግሎቶችም	agalǝgǝlotocǝm
-አገሩ	agaru
-አገር	agar
-አገሮች	agaroc
-አገዛዝ	agazaz
-አፈጻጸም	afasasam
-እምነቱን	ǝmǝnatun
-እራሱን	ǝrasun
-እርምጃና	ǝrǝmǝgana
-እርዳታ	ǝrǝdata
-እስቲረጋገጥበት	ǝsǝtiragagatǝbat
-እነዚህ	ǝnazih
-እንደሆነ	ǝnǝdahona
-እንደመሆኑ	ǝnǝdamahonu
-እንደራሴዎች	ǝnǝdarasewoc
-እንደገና	ǝnǝdagana
-እንዲሁም	ǝnǝdihum
-እንዲሆን	ǝnǝdihon
-እንዲሰማለት	ǝnǝdisamalat
-እንዲስፋፋ	ǝnǝdisǝfafa
-እንዲታሰር	ǝnǝditasar
-እንዲኖሩትና	ǝnǝdinorutǝna
-እንዲኖር	ǝnǝdinor
-እንዲከላከልለት	ǝnǝdikalakalǝlat
-እንዲከበሩለት	ǝnǝdikabarulat
-እንዲወገድለት	ǝnǝdiwagadǝlat
-እንዲውሉ	ǝnǝdiwǝlu
-እንዲገለጹለት	ǝnǝdigalasulat
-እንዲገለጽ	ǝnǝdigalas
-እንዲጠበቅ	ǝnǝditabaq
-እንዲጠበቅለት	ǝnǝditabaqǝlat
-እንዳያጣ	ǝnǝdayata
-እንዳይደርስበት	ǝnǝdayǝdarǝsǝbat
-እኩል	ǝkul
-እኩልነት	ǝkulǝnat
-እያንዳንዱ	ǝyanǝdanǝdu
-እድገት	ǝdǝgat
-ከሆነ	kahona
-ከላይ	kalay
-ከሌሎች	kaleloc
-ከሚቃረኑ	kamiqaranu
-ከሚነሳሳ	kaminasasa
-ከሚኖርበት	kaminorǝbat
-ከሚደረግ	kamidarag
-ከሚጥሱ	kamitǝsu
-ከማንኛውም	kamanǝnawǝm
-ከራሱ	karasu
-ከሰብዓዊ	kasabǝʿawi
-ከቁጥጥሩ	kaqutǝtǝru
-ከተደነገገው	katadanagagaw
-ከእንደዚህ	kaʾǝnǝdazih
-ከወንጀል	kawanǝgal
-ከዚህም	kazihǝm
-ከደመወዝ	kadamawaz
-ከደረሰው	kadarasaw
-ከጭቆና	kacǝqona
-ከፍተኛ	kafǝtana
-ካልሆኑ	kalǝhonu
-ካስፈለገም	kasǝfalagam
-ክልሉ	kǝlǝlu
-ክልክል	kǝlǝkǝl
-ክስ	kǝs
-ክሶች	kǝsoc
-ክብሩን	kǝbǝrun
-ክብር	kǝbǝr
-ክፍል	kǝfǝl
-ኮሚሽን	komisǝn
-ወላድነትና	waladǝnatǝna
-ወላጆች	walagoc
-ወሰን	wasan
-ወንዶችና	wanǝdocǝna
-ወንጀለኛ	wanǝgalana
-ወንጀሉ	wanǝgalu
-ወንጀል	wanǝgal
-ወንጀሎች	wanǝgaloc
-ወይም	wayǝm
-ወደ	wada
-ወገኖች	waganoc
-ወጥቶ	watǝto
-ዋና	wana
-ዋጋውን	wagawǝn
-ውሳኔ	wǝsane
-ውሳን	wǝsan
-ውስጥ	wǝsǝt
-ውጭ	wǝc
-ዓላማዎች	ʿalamawoc
-ዓላማዎችን	ʿalamawocǝn
-ዓይነት	ʿayǝnat
-ዘር	zar
-ዘርነቱ	zarǝnatu
-ዘዴዎች	zadewoc
-ዜናን	zenan
-ዜግነቱ	zegǝnatu
-ዜግነቱን	zegǝnatun
-የሀብት	yahabǝt
-የሃሳብ	yahasab
-የሃብት	yahabǝt
-የሃይማኖት	yahayǝmanot
-የህዝብ	yahǝzǝb
-የሆነ	yahona
-የሆነው	yahonaw
-የሆኑት	yahonut
-የሆኑትን	yahonutǝn
-የሌላ	yalela
-የሌሎችን	yalelocǝn
-የልዩ	yalǝyu
-የሐሳብና	yahasabǝna
-የሕሊናና	yahǝlinana
-የሕዝቡ	yahǝzǝbu
-የመለወጥ	yamalawat
-የመመለስ	yamamalas
-የመመሥረት	yamamasǝrat
-የመማር	yamamar
-የመሥራት	yamasǝrat
-የመሰብሰብና	yamasabǝsabǝna
-የመቀበልንና	yamaqabalǝnǝna
-የመቆጠር	yamaqotar
-የመተባበርን	yamatababarǝn
-የመታወቅ	yamatawaq
-የመንግስት	yamanǝgǝsǝt
-የመኖሩ	yamanoru
-የመኖር	yamanor
-የመኖርንና	yamanorǝnǝna
-የመካፈል	yamakafal
-የመዘዋወርና	yamazawawarǝna
-የመዝናናት	yamazǝnanat
-የመግለጽ	yamagǝlas
-የመጠቀም	yamataqam
-የመጠየቅና	yamatayaqǝna
-የመጽናትንና	yamasǝnatǝnǝna
-የመፈጸምና	yamafasamǝna
-የሙሉ	yamulu
-የሙያ	yamuya
-የሚረዱ	yamiradu
-የሚበቃ	yamibaqa
-የሚታገደው	yamitagadaw
-የሚነካና	yaminakana
-የሚወለዱ	yamiwaladu
-የሚውል	yamiwǝl
-የሚያስገኝለትና	yamiyasǝganǝlatǝna
-የሚያበረታቱ	yamiyabaratatu
-የሚያገኘው	yamiyaganaw
-የሚያጎድፍ	yamiyagodǝf
-የሚያጠነክርና	yamiyatanakǝrǝna
-የሚጎዳ	yamigoda
-የሚፈልጉትን	yamifalǝgutǝn
-የሚፈጸመው	yamifasamaw
-የሚፈጽማቸው	yamifasǝmacaw
-የማምለክና	yamamǝlakǝna
-የማስተማር	yamasǝtamar
-የማኀበራዊ	yamahabarawi
-የማካፈልን	yamakafalǝn
-የማክበር	yamakǝbar
-የማይተዳደር	yamayǝtadadar
-የማድረግ	yamadǝrag
-የማግኘት	yamagǝnat
-የማግኘትን	yamagǝnatǝn
-የሞራሉንና	yamoralunǝna
-የሥራ	yasǝra
-የራሱ	yarasu
-የሰው	yasaw
-የሳይንስ	yasayǝnǝs
-የቀለም	yaqalam
-የቅድሚያ	yaqǝdǝmiya
-የቋንቋ	yaqʷanǝqʷa
-የባህል	yabahǝl
-የባሪያ	yabariya
-የብሔራዊ	yabǝherawi
-የተለያየ	yatalayaya
-የተመሳሳይ	yatamasasay
-የተሰጡትን	yatasatutǝn
-የተባሉ	yatabalu
-የተባበሩት	yatababarut
-የተነሳ	yatanasa
-የተከሰሰ	yatakasasa
-የተወሰኑ	yatawasanu
-የተዋረድ	yatawarad
-የተዘረዘረው	yatazarazaraw
-የተዘረዘሩት	yatazarazarut
-የተደገፈ	yatadagafa
-የተጠቀሱትን	yatataqasutǝn
-የተፈጥሮ	yatafatǝro
-የተፈጥሮና	yatafatǝrona
-የቴክኒክና	yatekǝnikǝna
-የትውልድ	yatǝwǝlǝd
-የኀብረ	yahabǝra
-የኀብረሰብ	yahabǝrasab
-የኀብረሰብና	yahabǝrasabǝna
-የኀብረተሰብ	yahabǝratasab
-የኀብረት	yahabǝrat
-የኑሮ	yanuro
-የአሠራር	yaʾasarar
-የአንደኛ	yaʾanǝdana
-የአንድ	yaʾanǝd
-የአገዛዝ	yaʾagazaz
-የኢንተርናሽናል	yaʾinǝtarǝnasǝnal
-የኤኮኖሚ	yaʾekonomi
-የእኩል	yaʾǝkul
-የከፍተኛ	yakafǝtana
-የኪነ	yakina
-የወንጀል	yawanǝgal
-የዕረፍት	yaʿǝrafǝt
-የዕረፍትና	yaʿǝrafǝtǝna
-የዘር	yazar
-የዜግነት	yazegǝnat
-የይፋ	yayǝfa
-የደህንነታቸው	yadahǝnǝnatacaw
-የደረሱ	yadarasu
-የድምፅ	yadǝmǝd
-የድርሰትና	yadǝrǝsatǝna
-የድንበር	yadǝnǝbar
-የግብረ	yagǝbǝra
-የግድ	yagǝd
-የጠቅላላውን	yataqǝlalawǝn
-የጭካኔ	yacǝkane
-የጾታ	yasota
-የፍርድ	yafǝrǝd
-የፖለቲካ	yapolatika
-ያለ	yala
-ያለአንዳች	yalaʾanǝdac
-ያለው	yalaw
-ያለጋብቻ	yalagabǝca
-ያለጣልቃ	yalatalǝqa
-ያለፍርድ	yalafǝrǝd
-ያላንዳች	yalanǝdac
-ያልተለየ	yalǝtalaya
-ይህ	yǝh
-ይህም	yǝhǝm
-ይህንን	yǝhǝnǝn
-ይበልጥ	yǝbalǝt
-ይኖሩበታል	yǝnorubatal
-ይገባል	yǝgabal
-ይገባዋል	yǝgabawal
-ይጨምራል	yǝcamǝral
-ደህንነቱ	dahǝnǝnatu
-ደህንነቱን	dahǝnǝnatun
-ደህንነት	dahǝnǝnat
-ደመወዝ	damawaz
-ደረጃ	daraga
-ደረጃና	daragana
-ደረጃዎች	daragawoc
-ደብዳቤ	dabǝdabe
-ደግሞ	dagǝmo
-ድረስ	dǝras
-ድርጅት	dǝrǝgǝt
-ድርጅትም	dǝrǝgǝtǝm
-ድርጊትን	dǝrǝgitǝn
-ድርጊቶች	dǝrǝgitoc
-ገብነት	gabǝnat
-ገብነትን	gabǝnatǝn
-ገደብ	gadab
-ጉዳዩ	gudayu
-ጉዳይ	guday
-ጊዜ	gize
-ጊዜና	gizena
-ጊዜያትን	gizeyatǝn
-ጋር	gar
-ጋብቻ	gabǝca
-ጋብቻን	gabǝcan
-ግንኙነት	gǝnǝnunat
-ግዛት	gǝzat
-ግዴታ	gǝdeta
-ግዴታዎች	gǝdetawoc
-ጣልቃ	talǝqa
-ጤንነትና	tenǝnatǝna
-ጥረትና	tǝratǝna
-ጥቅሞቹን	tǝqǝmocun
-ጥቅሞች	tǝqǝmoc
-ጥበብ	tǝbab
-ጥንቃቄና	tǝnǝqaqena
-ጥገኝነትን	tǝganǝnatǝn
-ጭምር	cǝmǝr
-ፀጥታና	datǝtana
-ፈቃድ	faqad
-ፊት	fit
-ፍርድ	fǝrǝd
-ፍጹም	fǝsum
-ፖለቲካዊ	polatikawi
-፩	1
-፪	2
-፫	3
-፬	4
-፭	5
-፮	6
-፯	7
-፰	8
-፱	9
-፲	10
-፳	20
-፴	30
-፵	40
-፶	50
-፷	60
-፸	70
-፹	80
-፺	90
-፻	100
-፼	10,000
+# columns: source	Ethiopic-Latin	Ethiopic-Latin; Latin-ASCII	Any-Latin; Latin-ASCII
+ሁለቱም	hulatum	hulatum	hulatum
+ሁሉ	hulu	hulu	hulu
+ሁሉም	hulum	hulum	hulum
+ሁኔታ	hunetā	huneta	huneta
+ሁኔታዎችና	hunetāwočǝnā	hunetawocǝna	hunetawocǝna
+ሃይማኖቱን	hāyǝmānotun	hayǝmanotun	hayǝmanotun
+ሃይማኖት	hāyǝmānot	hayǝmanot	hayǝmanot
+ሆነ	hona	hona	hona
+ሆኖ	hono	hono	hono
+ለሁሉም	lahulum	lahulum	lahulum
+ለልጆቻቸው	lalǝǧočāčaw	lalǝgocacaw	lalǝgocacaw
+ለመሆን	lamahon	lamahon	lamahon
+ለመምረጥ	lamamǝraṭ	lamamǝrat	lamamǝrat
+ለመሥራት	lamaśǝrāt	lamasǝrat	lamasǝrat
+ለመሳተፍ	lamasātaf	lamasataf	lamasataf
+ለመስጠት	lamasǝṭat	lamasǝtat	lamasǝtat
+ለመከላከያው	lamakalākayāw	lamakalakayaw	lamakalakayaw
+ለመጠቀም	lamaṭaqam	lamataqam	lamataqam
+ለመጠበቅ	lamaṭabaq	lamatabaq	lamatabaq
+ለመፈጸም	lamafaṣam	lamafasam	lamafasam
+ለሚደረግባቸው	lamidaragǝbāčaw	lamidaragǝbacaw	lamidaragǝbacaw
+ለማርካት	lamārǝkāt	lamarǝkat	lamarǝkat
+ለማሰከበር	lamāsakabar	lamasakabar	lamasakabar
+ለማስተማር	lamāsǝtamār	lamasǝtamar	lamasǝtamar
+ለማስከበር	lamāsǝkabar	lamasǝkabar	lamasǝkabar
+ለማቋቋምና	lamāqʷāqʷāmǝnā	lamaqʷaqʷamǝna	lamaqʷaqʷamǝna
+ለማበላሸት	lamābalāšat	lamabalasat	lamabalasat
+ለማንኛውም	lamānǝñāwǝm	lamanǝnawǝm	lamanǝnawǝm
+ለማዋል	lamāwāl	lamawal	lamawal
+ለማድረግ	lamādǝrag	lamadǝrag	lamadǝrag
+ለማግኘት	lamāgǝñat	lamagǝnat	lamagǝnat
+ለሥራም	laśǝrām	lasǝram	lasǝram
+ለሰብዓዊ	lasabǝʿāwi	lasabǝʿawi	lasabǝʿawi
+ለቤተሰቡ	labetasabu	labetasabu	labetasabu
+ለአንድ	laʾānǝd	laʾanǝd	laʾanǝd
+ለእራሱና	laʾǝrāsunā	laʾǝrasuna	laʾǝrasuna
+ለእያንዳንዱ	laʾǝyānǝdānǝdu	laʾǝyanǝdanǝdu	laʾǝyanǝdanǝdu
+ለክብሩና	lakǝbǝrunā	lakǝbǝruna	lakǝbǝruna
+ሊሆን	lihon	lihon	lihon
+ሊያገለግል	liyāgalagǝl	liyagalagǝl	liyagalagǝl
+ሊፈጸሙ	lifaṣamu	lifasamu	lifasamu
+ላይ	lāy	lay	lay
+ሌላውን	lelāwǝn	lelawǝn	lelawǝn
+ልብስ	lǝbǝs	lǝbǝs	lǝbǝs
+ልዩ	lǝyu	lǝyu	lǝyu
+ልዩነት	lǝyunat	lǝyunat	lǝyunat
+ልዩነትም	lǝyunatǝm	lǝyunatǝm	lǝyunatǝm
+ልጅ	lǝǧ	lǝg	lǝg
+ሐሳቡን	ḥāsābun	hasabun	hasabun
+ሐሳቦችን	ḥāsābočǝn	hasabocǝn	hasabocǝn
+ሕሊና	ḥǝlinā	hǝlina	hǝlina
+ሕክምና	ḥǝkǝmǝnā	hǝkǝmǝna	hǝkǝmǝna
+ሕዝብ	ḥǝzǝb	hǝzǝb	hǝzǝb
+ሕዝቦች	ḥǝzǝboč	hǝzǝboc	hǝzǝboc
+ሕጉ	ḥǝgu	hǝgu	hǝgu
+ሕግ	ḥǝg	hǝg	hǝg
+ሕጎችና	ḥǝgočǝnā	hǝgocǝna	hǝgocǝna
+ሕጻናትም	ḥǝṣānātǝm	hǝsanatǝm	hǝsanatǝm
+ሕጻንነት	ḥǝṣānǝnat	hǝsanǝnat	hǝsanǝnat
+መሆኑ	mahonu	mahonu	mahonu
+መሆን	mahon	mahon	mahon
+መመልከት	mamalǝkat	mamalǝkat	mamalǝkat
+መማር	mamār	mamar	mamar
+መሠረቱ	maśaratu	masaratu	masaratu
+መሠረታዊ	maśaratāwi	masaratawi	masaratawi
+መሠረት	maśarat	masarat	masarat
+መሰረታዊ	masaratāwi	masaratawi	masaratawi
+መሰረት	masarat	masarat	masarat
+መሰናከል	masanākal	masanakal	masanakal
+መሰጠት	masaṭat	masatat	masatat
+መስጠት	masǝṭat	masǝtat	masǝtat
+መሻሻል	mašāšāl	masasal	masasal
+መብት	mabǝt	mabǝt	mabǝt
+መብቶች	mabǝtoč	mabǝtoc	mabǝtoc
+መብቶችም	mabǝtočǝm	mabǝtocǝm	mabǝtocǝm
+መብቶችና	mabǝtočǝnā	mabǝtocǝna	mabǝtocǝna
+መብቶችንና	mabǝtočǝnǝnā	mabǝtocǝnǝna	mabǝtocǝnǝna
+መተባበር	matabābar	matababar	matababar
+መንገድ	manǝgad	manǝgad	manǝgad
+መንግሥታት	manǝgǝśǝtāt	manǝgǝsǝtat	manǝgǝsǝtat
+መንግሥት	manǝgǝśǝt	manǝgǝsǝt	manǝgǝsǝt
+መንግስቱ	manǝgǝsǝtu	manǝgǝsǝtu	manǝgǝsǝtu
+መንግስት	manǝgǝsǝt	manǝgǝsǝt	manǝgǝsǝt
+መንፈስ	manǝfas	manǝfas	manǝfas
+መካከል	makākal	makakal	makakal
+መካፈልና	makāfalǝnā	makafalǝna	makafalǝna
+መግባባትን	magǝbābātǝn	magǝbabatǝn	magǝbabatǝn
+መጠበቂያ	maṭabaqiyā	matabaqiya	matabaqiya
+መጠበቅ	maṭabaq	matabaq	matabaq
+መጠን	maṭan	matan	matan
+ሙሉ	mulu	mulu	mulu
+ሙያ	muyā	muya	muya
+ሚስት	misǝt	misǝt	misǝt
+ማስተዋልና	māsǝtawālǝnā	masǝtawalǝna	masǝtawalǝna
+ማሻሻያና	māšāšāyānā	masasayana	masasayana
+ማኀበራዊ	māḫābarāwi	mahabarawi	mahabarawi
+ማኀበር	māḫābar	mahabar	mahabar
+ማኀበርተኛ	māḫābarǝtañā	mahabarǝtana	mahabarǝtana
+ማኀበሮችን	māḫābaročǝn	mahabarocǝn	mahabarocǝn
+ማናቸውም	mānāčawǝm	manacawǝm	manacawǝm
+ማንም	mānǝm	manǝm	manǝm
+ማንኛውም	mānǝñāwǝm	manǝnawǝm	manǝnawǝm
+ማዳበርያ	mādābarǝyā	madabarǝya	madabarǝya
+ማድረግ	mādǝrag	madǝrag	madǝrag
+ምርጫ	mǝrǝč̣ā	mǝrǝca	mǝrǝca
+ምርጫና	mǝrǝč̣ānā	mǝrǝcana	mǝrǝcana
+ምርጫዎች	mǝrǝč̣āwoč	mǝrǝcawoc	mǝrǝcawoc
+ምንጮች	mǝnǝč̣oč	mǝnǝcoc	mǝnǝcoc
+ምክንያት	mǝkǝnǝyāt	mǝkǝnǝyat	mǝkǝnǝyat
+ምክንያቶች	mǝkǝnǝyātoč	mǝkǝnǝyatoc	mǝkǝnǝyatoc
+ምግብ	mǝgǝb	mǝgǝb	mǝgǝb
+ሥልጣን	śǝlǝṭān	sǝlǝtan	sǝlǝtan
+ሥራ	śǝrā	sǝra	sǝra
+ሥራም	śǝrām	sǝram	sǝram
+ሥራዎች	śǝrāwoč	sǝrawoc	sǝrawoc
+ሥር	śǝr	sǝr	sǝr
+ሥርዓት	śǝrǝʿāt	sǝrǝʿat	sǝrǝʿat
+ሰላምን	salāmǝn	salamǝn	salamǝn
+ሰቡ	sabu	sabu	sabu
+ሰብ	sab	sab	sab
+ሰው	saw	saw	saw
+ሰዓቶች	saʿātoč	saʿatoc	saʿatoc
+ሲወለድ	siwalad	siwalad	siwalad
+ሳይቀጠር	sāyǝqaṭar	sayǝqatar	sayǝqatar
+ሳይኖሩ	sāyǝnoru	sayǝnoru	sayǝnoru
+ሳይወሰኑ	sāyǝwasanu	sayǝwasanu	sayǝwasanu
+ሴቶች	setoč	setoc	setoc
+ስለሆነ	sǝlahona	sǝlahona	sǝlahona
+ስለሰብአዊ	sǝlasabǝʾāwi	sǝlasabǝʾawi	sǝlasabǝʾawi
+ስላለው	sǝlālaw	sǝlalaw	sǝlalaw
+ስሙን	sǝmun	sǝmun	sǝmun
+ስምምነት	sǝmǝmǝnat	sǝmǝmǝnat	sǝmǝmǝnat
+ስቃይ	sǝqāy	sǝqay	sǝqay
+ሸሽቶ	šašǝto	sasǝto	sasǝto
+ሸንጎ	šanǝgo	sanǝgo	sanǝgo
+ቅጣት	qǝṭāt	qǝtat	qǝtat
+በሃይማኖት	bahāyǝmānot	bahayǝmanot	bahayǝmanot
+በሆነ	bahona	bahona	bahona
+በሆነና	bahonanā	bahonana	bahonana
+በሆኑ	bahonu	bahonu	bahonu
+በሌሎች	baleloč	baleloc	baleloc
+በሐሳብ	baḥāsāb	bahasab	bahasab
+በሕገ	baḥǝga	bahǝga	bahǝga
+በሕግ	baḥǝg	bahǝg	bahǝg
+በመሰረታዊ	bamasaratāwi	bamasaratawi	bamasaratawi
+በመብትም	bamabǝtǝm	bamabǝtǝm	bamabǝtǝm
+በመብቶቹ	bamabǝtoču	bamabǝtocu	bamabǝtocu
+በመብቶቹና	bamabǝtočunā	bamabǝtocuna	bamabǝtocuna
+በመንግሥቱም	bamanǝgǝśǝtum	bamanǝgǝsǝtum	bamanǝgǝsǝtum
+በመጣስ	bamaṭās	bamatas	bamatas
+በመፈጸም	bamafaṣam	bamafasam	bamafasam
+በሙሉ	bamulu	bamulu	bamulu
+በሚከራከርበት	bamikarākarǝbat	bamikarakarǝbat	bamikarakarǝbat
+በሚከሰስበት	bamikasasǝbat	bamikasasǝbat	bamikasasǝbat
+በሚያደርጉት	bamiyādarǝgut	bamiyadarǝgut	bamiyadarǝgut
+በሚያገኝበት	bamiyāgañǝbat	bamiyaganǝbat	bamiyaganǝbat
+በሚደረግ	bamidarag	bamidarag	bamidarag
+በሚደርሱ	bamidarǝsu	bamidarǝsu	bamidarǝsu
+በሚገባ	bamigabā	bamigaba	bamigaba
+በሚጠቀምበት	bamiṭaqamǝbat	bamitaqamǝbat	bamitaqamǝbat
+በሚጻጻፈው	bamiṣāṣāfaw	bamisasafaw	bamisasafaw
+በሚፈልጉ	bamifalǝgu	bamifalǝgu	bamifalǝgu
+በሚፈርስበትም	bamifarǝsǝbatǝm	bamifarǝsǝbatǝm	bamifarǝsǝbatǝm
+በሚፈጸሙ	bamifaṣamu	bamifasamu	bamifasamu
+በማንኛውም	bamānǝñāwǝm	bamanǝnawǝm	bamanǝnawǝm
+በማያዳላ	bamāyādālā	bamayadala	bamayadala
+በምሥጢር	bamǝśǝṭir	bamǝsǝtir	bamǝsǝtir
+በሞግዚትነት	bamogǝzitǝnat	bamogǝzitǝnat	bamogǝzitǝnat
+በሥራ	baśǝrā	basǝra	basǝra
+በሰላም	basalām	basalam	basalam
+በሰው	basaw	basaw	basaw
+በሳይንስ	basāyǝnǝs	basayǝnǝs	basayǝnǝs
+በቀጥታ	baqaṭǝtā	baqatǝta	baqatǝta
+በባርነት	babārǝnat	babarǝnat	babarǝnat
+በቤተሰቡ	babetasabu	babetasabu	babetasabu
+በቤቱ	babetu	babetu	babetu
+በብሔራዊ	babǝḥerāwi	babǝherawi	babǝherawi
+በተመረጡ	batamaraṭu	batamaratu	batamaratu
+በተመሳሳይ	batamasāsāy	batamasasay	batamasasay
+በተቀረ	bataqara	bataqara	bataqara
+በተወሰነው	batawasanaw	batawasanaw	batawasanaw
+በተደነገጉ	batadanagagu	batadanagagu	batadanagagu
+በተግባር	batagǝbār	batagǝbar	batagǝbar
+በተፈጸመበት	batafaṣamabat	batafasamabat	batafasamabat
+በታሰበ	batāsaba	batasaba	batasaba
+በትክክለኛና	batǝkǝkǝlañānā	batǝkǝkǝlanana	batǝkǝkǝlanana
+በትክክል	batǝkǝkǝl	batǝkǝkǝl	batǝkǝkǝl
+በችሎታ	bačǝlotā	bacǝlota	bacǝlota
+በኀብረ	baḫābǝra	bahabǝra	bahabǝra
+በኀብረሰቡና	baḫābǝrasabunā	bahabǝrasabuna	bahabǝrasabuna
+በኀብረት	baḫābǝrat	bahabǝrat	bahabǝrat
+በነጻ	banaṣā	banasa	banasa
+በነጻነትና	banaṣānatǝnā	banasanatǝna	banasanatǝna
+በነጻነቶቹ	banaṣānatoču	banasanatocu	banasanatocu
+በአንደኛ	baʾānǝdañā	baʾanǝdana	baʾanǝdana
+በአገሩ	baʾāgaru	baʾagaru	baʾagaru
+በአግባብ	baʾāgǝbāb	baʾagǝbab	baʾagǝbab
+በኢትዮጵያ	baʾitǝyoṗǝyā	baʾitǝyopǝya	baʾitǝyopǝya
+በኢንተርናሽናል	baʾinǝtarǝnāšǝnāl	baʾinǝtarǝnasǝnal	baʾinǝtarǝnasǝnal
+በእያንዳንዱ	baʾǝyānǝdānǝdu	baʾǝyanǝdanǝdu	baʾǝyanǝdanǝdu
+በኪነ	bakina	bakina	bakina
+በክብርና	bakǝbǝrǝnā	bakǝbǝrǝna	bakǝbǝrǝna
+በወንድማማችነት	bawanǝdǝmāmāčǝnat	bawanǝdǝmamacǝnat	bawanǝdǝmamacǝnat
+በወንጀል	bawanǝǧal	bawanǝgal	bawanǝgal
+በዘር	bazar	bazar	bazar
+በዚሁ	bazihu	bazihu	bazihu
+በዚህ	bazih	bazih	bazih
+በዜግነት	bazegǝnat	bazegǝnat	bazegǝnat
+በየብሔራዊ	bayabǝḥerāwi	bayabǝherawi	bayabǝherawi
+በየጊዜው	bayagizew	bayagizew	bayagizew
+በየጊዜውና	bayagizewǝnā	bayagizewǝna	bayagizewǝna
+በዩኔስኮ	bayunesǝko	bayunesǝko	bayunesǝko
+በይፋ	bayǝfā	bayǝfa	bayǝfa
+በደህና	badahǝnā	badahǝna	badahǝna
+በዴሞክራቲክ	bademokǝrātik	bademokǝratik	bademokǝratik
+በጋብቻ	bagābǝčā	bagabǝca	bagabǝca
+በግል	bagǝl	bagǝl	bagǝl
+በግዛት	bagǝzāt	bagǝzat	bagǝzat
+በግዴታዎቹ	bagǝdetāwoču	bagǝdetawocu	bagǝdetawocu
+በጠቅላላው	baṭaqǝlālāw	bataqǝlalaw	bataqǝlalaw
+በጥቅሞቹም	baṭǝqǝmočum	batǝqǝmocum	batǝqǝmocum
+በፈጸመው	bafaṣamaw	bafasamaw	bafasamaw
+በፍርድ	bafǝrǝd	bafǝrǝd	bafǝrǝd
+ቢሆን	bihon	bihon	bihon
+ቢሆንም	bihonǝm	bihonǝm	bihonǝm
+ቢሞት	bimot	bimot	bimot
+ቢቀር	biqar	biqar	biqar
+ቢታመም	bitāmam	bitamam	bitamam
+ቢያረጅ	biyāraǧ	biyarag	biyarag
+ቢያንስ	biyānǝs	biyanǝs	biyanǝs
+ቢገጥመው	bigaṭǝmaw	bigatǝmaw	bigatǝmaw
+ባለስልጣኖች	bālasǝlǝṭānoč	balasǝlǝtanoc	balasǝlǝtanoc
+ባለቤትነት	bālabetǝnat	balabetǝnat	balabetǝnat
+ባል	bāl	bal	bal
+ባልተደነገገበት	bālǝtadanagagabat	balǝtadanagagabat	balǝtadanagagabat
+ባልፈጸመው	bālǝfaṣamaw	balǝfasamaw	balǝfasamaw
+ባሏቸው	bālʷāčaw	balʷacaw	balʷacaw
+ባርነትና	bārǝnatǝnā	barǝnatǝna	barǝnatǝna
+ባይችል	bāyǝčǝl	bayǝcǝl	bayǝcǝl
+ቤተሰብ	betasab	betasab	betasab
+ቤተሰብን	betasabǝn	betasabǝn	betasabǝn
+ቤት	bet	bet	bet
+ቤትና	betǝnā	betǝna	betǝna
+ብሄራዊ	bǝherāwi	bǝherawi	bǝherawi
+ብሔራዊ	bǝḥerāwi	bǝherawi	bǝherawi
+ብቻ	bǝčā	bǝca	bǝca
+ብቻውን	bǝčāwǝn	bǝcawǝn	bǝcawǝn
+ተስማሚ	tasǝmāmi	tasǝmami	tasǝmami
+ተቃራኒ	taqārāni	taqarani	taqarani
+ተቃውሞ	taqāwǝmo	taqawǝmo	taqawǝmo
+ተተረጎመ	tataragoma	tataragoma	tataragoma
+ተቻችሎ	tačāčǝlo	tacacǝlo	tacacǝlo
+ተወላጅ	tawalāǧ	tawalag	tawalag
+ተዘጋጅቶ	tazagāǧǝto	tazagagǝto	tazagagǝto
+ተይዞ	tayǝzo	tayǝzo	tayǝzo
+ተገቢ	tagabi	tagabi	tagabi
+ተግባር	tagǝbār	tagǝbar	tagǝbar
+ተግባሮች	tagǝbāroč	tagǝbaroc	tagǝbaroc
+ተፈላጊ	tafalāgi	tafalagi	tafalagi
+ታሪክ	tārik	tarik	tarik
+ትምህርት	tǝmǝhǝrǝt	tǝmǝhǝrǝt	tǝmǝhǝrǝt
+ትክክለኛ	tǝkǝkǝlañā	tǝkǝkǝlana	tǝkǝkǝlana
+ትክክለኛና	tǝkǝkǝlañānā	tǝkǝkǝlanana	tǝkǝkǝlanana
+ችሎ	čǝlo	cǝlo	cǝlo
+ኀብረሰብ	ḫābǝrasab	habǝrasab	habǝrasab
+ነው	naw	naw	naw
+ነገር	nagar	nagar	nagar
+ነጻ	naṣā	nasa	nasa
+ነጻም	naṣām	nasam	nasam
+ነጻነት	naṣānat	nasanat	nasanat
+ነጻነትም	naṣānatǝm	nasanatǝm	nasanatǝm
+ነጻነትና	naṣānatǝnā	nasanatǝna	nasanatǝna
+ነጻነትን	naṣānatǝn	nasanatǝn	nasanatǝn
+ነጻነትንና	naṣānatǝnǝnā	nasanatǝnǝna	nasanatǝnǝna
+ነጻነቶች	naṣānatoč	nasanatoc	nasanatoc
+ነጻና	naṣānā	nasana	nasana
+ነፃነቶች	naḍānatoč	nadanatoc	nadanatoc
+ኑሮ	nuro	nuro	nuro
+ኑሮና	nuronā	nurona	nurona
+ኑሮን	nuron	nuron	nuron
+ኑሮው	nurow	nurow	nurow
+ንብረቱ	nǝbǝratu	nǝbǝratu	nǝbǝratu
+ንግድም	nǝgǝdǝm	nǝgǝdǝm	nǝgǝdǝm
+አለበት	ālabat	alabat	alabat
+አለው	ālaw	alaw	alaw
+አላቸው	ālāčaw	alacaw	alacaw
+አላችው	ālāčǝw	alacǝw	alacǝw
+አማካኝነት	āmākāñǝnat	amakanǝnat	amakanǝnat
+አማካይነትና	āmākāyǝnatǝnā	amakayǝnatǝna	amakayǝnatǝna
+አስተሳሰብ	āsǝtasāsab	asǝtasasab	asǝtasasab
+አስተዳደር	āsǝtadādar	asǝtadadar	asǝtadadar
+አስፈላጊ	āsǝfalāgi	asǝfalagi	asǝfalagi
+አስፈላጊዎች	āsǝfalāgiwoč	asǝfalagiwoc	asǝfalagiwoc
+አቅሙ	āqǝmu	aqǝmu	aqǝmu
+አቅርቦ	āqǝrǝbo	aqǝrǝbo	aqǝrǝbo
+አቋም	āqʷām	aqʷam	aqʷam
+አባል	ābāl	abal	abal
+አንቀጽ	ānǝqaṣ	anǝqas	anǝqas
+አንዱ	ānǝdu	anǝdu	anǝdu
+አንዳን	ānǝdān	anǝdan	anǝdan
+አንድ	ānǝd	anǝd	anǝd
+አካለ	ākāla	akala	akala
+አይተረጎሙም	āyǝtaragomum	ayǝtaragomum	ayǝtaragomum
+አይችልም	āyǝčǝlǝm	ayǝcǝlǝm	ayǝcǝlǝm
+አይነፈገውም	āyǝnafagawǝm	ayǝnafagawǝm	ayǝnafagawǝm
+አይከሰስም	āyǝkasasǝm	ayǝkasasǝm	ayǝkasasǝm
+አይወሰድበትም	āyǝwasadǝbatǝm	ayǝwasadǝbatǝm	ayǝwasadǝbatǝm
+አይደረግም	āyǝdaragǝm	ayǝdaragǝm	ayǝdaragǝm
+አይገባቸውም	āyǝgabāčawǝm	ayǝgabacawǝm	ayǝgabacawǝm
+አይገዛም	āyǝgazām	ayǝgazam	ayǝgazam
+አይገደድም	āyǝgadadǝm	ayǝgadadǝm	ayǝgadadǝm
+አይፈረድበትም	āyǝfaradǝbatǝm	ayǝfaradǝbatǝm	ayǝfaradǝbatǝm
+አይፈጸምበትም	āyǝfaṣamǝbatǝm	ayǝfasamǝbatǝm	ayǝfasamǝbatǝm
+አገልግሎት	āgalǝgǝlot	agalǝgǝlot	agalǝgǝlot
+አገልግሎቶችም	āgalǝgǝlotočǝm	agalǝgǝlotocǝm	agalǝgǝlotocǝm
+አገሩ	āgaru	agaru	agaru
+አገር	āgar	agar	agar
+አገሮች	āgaroč	agaroc	agaroc
+አገዛዝ	āgazāz	agazaz	agazaz
+አፈጻጸም	āfaṣāṣam	afasasam	afasasam
+እምነቱን	ǝmǝnatun	ǝmǝnatun	ǝmǝnatun
+እራሱን	ǝrāsun	ǝrasun	ǝrasun
+እርምጃና	ǝrǝmǝǧānā	ǝrǝmǝgana	ǝrǝmǝgana
+እርዳታ	ǝrǝdātā	ǝrǝdata	ǝrǝdata
+እስቲረጋገጥበት	ǝsǝtiragāgaṭǝbat	ǝsǝtiragagatǝbat	ǝsǝtiragagatǝbat
+እነዚህ	ǝnazih	ǝnazih	ǝnazih
+እንደሆነ	ǝnǝdahona	ǝnǝdahona	ǝnǝdahona
+እንደመሆኑ	ǝnǝdamahonu	ǝnǝdamahonu	ǝnǝdamahonu
+እንደራሴዎች	ǝnǝdarāsewoč	ǝnǝdarasewoc	ǝnǝdarasewoc
+እንደገና	ǝnǝdaganā	ǝnǝdagana	ǝnǝdagana
+እንዲሁም	ǝnǝdihum	ǝnǝdihum	ǝnǝdihum
+እንዲሆን	ǝnǝdihon	ǝnǝdihon	ǝnǝdihon
+እንዲሰማለት	ǝnǝdisamālat	ǝnǝdisamalat	ǝnǝdisamalat
+እንዲስፋፋ	ǝnǝdisǝfāfā	ǝnǝdisǝfafa	ǝnǝdisǝfafa
+እንዲታሰር	ǝnǝditāsar	ǝnǝditasar	ǝnǝditasar
+እንዲኖሩትና	ǝnǝdinorutǝnā	ǝnǝdinorutǝna	ǝnǝdinorutǝna
+እንዲኖር	ǝnǝdinor	ǝnǝdinor	ǝnǝdinor
+እንዲከላከልለት	ǝnǝdikalākalǝlat	ǝnǝdikalakalǝlat	ǝnǝdikalakalǝlat
+እንዲከበሩለት	ǝnǝdikabarulat	ǝnǝdikabarulat	ǝnǝdikabarulat
+እንዲወገድለት	ǝnǝdiwagadǝlat	ǝnǝdiwagadǝlat	ǝnǝdiwagadǝlat
+እንዲውሉ	ǝnǝdiwǝlu	ǝnǝdiwǝlu	ǝnǝdiwǝlu
+እንዲገለጹለት	ǝnǝdigalaṣulat	ǝnǝdigalasulat	ǝnǝdigalasulat
+እንዲገለጽ	ǝnǝdigalaṣ	ǝnǝdigalas	ǝnǝdigalas
+እንዲጠበቅ	ǝnǝdiṭabaq	ǝnǝditabaq	ǝnǝditabaq
+እንዲጠበቅለት	ǝnǝdiṭabaqǝlat	ǝnǝditabaqǝlat	ǝnǝditabaqǝlat
+እንዳያጣ	ǝnǝdāyāṭā	ǝnǝdayata	ǝnǝdayata
+እንዳይደርስበት	ǝnǝdāyǝdarǝsǝbat	ǝnǝdayǝdarǝsǝbat	ǝnǝdayǝdarǝsǝbat
+እኩል	ǝkul	ǝkul	ǝkul
+እኩልነት	ǝkulǝnat	ǝkulǝnat	ǝkulǝnat
+እያንዳንዱ	ǝyānǝdānǝdu	ǝyanǝdanǝdu	ǝyanǝdanǝdu
+እድገት	ǝdǝgat	ǝdǝgat	ǝdǝgat
+ከሆነ	kahona	kahona	kahona
+ከላይ	kalāy	kalay	kalay
+ከሌሎች	kaleloč	kaleloc	kaleloc
+ከሚቃረኑ	kamiqāranu	kamiqaranu	kamiqaranu
+ከሚነሳሳ	kaminasāsā	kaminasasa	kaminasasa
+ከሚኖርበት	kaminorǝbat	kaminorǝbat	kaminorǝbat
+ከሚደረግ	kamidarag	kamidarag	kamidarag
+ከሚጥሱ	kamiṭǝsu	kamitǝsu	kamitǝsu
+ከማንኛውም	kamānǝñāwǝm	kamanǝnawǝm	kamanǝnawǝm
+ከራሱ	karāsu	karasu	karasu
+ከሰብዓዊ	kasabǝʿāwi	kasabǝʿawi	kasabǝʿawi
+ከቁጥጥሩ	kaquṭǝṭǝru	kaqutǝtǝru	kaqutǝtǝru
+ከተደነገገው	katadanagagaw	katadanagagaw	katadanagagaw
+ከእንደዚህ	kaʾǝnǝdazih	kaʾǝnǝdazih	kaʾǝnǝdazih
+ከወንጀል	kawanǝǧal	kawanǝgal	kawanǝgal
+ከዚህም	kazihǝm	kazihǝm	kazihǝm
+ከደመወዝ	kadamawaz	kadamawaz	kadamawaz
+ከደረሰው	kadarasaw	kadarasaw	kadarasaw
+ከጭቆና	kač̣ǝqonā	kacǝqona	kacǝqona
+ከፍተኛ	kafǝtañā	kafǝtana	kafǝtana
+ካልሆኑ	kālǝhonu	kalǝhonu	kalǝhonu
+ካስፈለገም	kāsǝfalagam	kasǝfalagam	kasǝfalagam
+ክልሉ	kǝlǝlu	kǝlǝlu	kǝlǝlu
+ክልክል	kǝlǝkǝl	kǝlǝkǝl	kǝlǝkǝl
+ክስ	kǝs	kǝs	kǝs
+ክሶች	kǝsoč	kǝsoc	kǝsoc
+ክብሩን	kǝbǝrun	kǝbǝrun	kǝbǝrun
+ክብር	kǝbǝr	kǝbǝr	kǝbǝr
+ክፍል	kǝfǝl	kǝfǝl	kǝfǝl
+ኮሚሽን	komišǝn	komisǝn	komisǝn
+ወላድነትና	walādǝnatǝnā	waladǝnatǝna	waladǝnatǝna
+ወላጆች	walāǧoč	walagoc	walagoc
+ወሰን	wasan	wasan	wasan
+ወንዶችና	wanǝdočǝnā	wanǝdocǝna	wanǝdocǝna
+ወንጀለኛ	wanǝǧalañā	wanǝgalana	wanǝgalana
+ወንጀሉ	wanǝǧalu	wanǝgalu	wanǝgalu
+ወንጀል	wanǝǧal	wanǝgal	wanǝgal
+ወንጀሎች	wanǝǧaloč	wanǝgaloc	wanǝgaloc
+ወይም	wayǝm	wayǝm	wayǝm
+ወደ	wada	wada	wada
+ወገኖች	waganoč	waganoc	waganoc
+ወጥቶ	waṭǝto	watǝto	watǝto
+ዋና	wānā	wana	wana
+ዋጋውን	wāgāwǝn	wagawǝn	wagawǝn
+ውሳኔ	wǝsāne	wǝsane	wǝsane
+ውሳን	wǝsān	wǝsan	wǝsan
+ውስጥ	wǝsǝṭ	wǝsǝt	wǝsǝt
+ውጭ	wǝč̣	wǝc	wǝc
+ዓላማዎች	ʿālāmāwoč	ʿalamawoc	ʿalamawoc
+ዓላማዎችን	ʿālāmāwočǝn	ʿalamawocǝn	ʿalamawocǝn
+ዓይነት	ʿāyǝnat	ʿayǝnat	ʿayǝnat
+ዘር	zar	zar	zar
+ዘርነቱ	zarǝnatu	zarǝnatu	zarǝnatu
+ዘዴዎች	zadewoč	zadewoc	zadewoc
+ዜናን	zenān	zenan	zenan
+ዜግነቱ	zegǝnatu	zegǝnatu	zegǝnatu
+ዜግነቱን	zegǝnatun	zegǝnatun	zegǝnatun
+የሀብት	yahābǝt	yahabǝt	yahabǝt
+የሃሳብ	yahāsāb	yahasab	yahasab
+የሃብት	yahābǝt	yahabǝt	yahabǝt
+የሃይማኖት	yahāyǝmānot	yahayǝmanot	yahayǝmanot
+የህዝብ	yahǝzǝb	yahǝzǝb	yahǝzǝb
+የሆነ	yahona	yahona	yahona
+የሆነው	yahonaw	yahonaw	yahonaw
+የሆኑት	yahonut	yahonut	yahonut
+የሆኑትን	yahonutǝn	yahonutǝn	yahonutǝn
+የሌላ	yalelā	yalela	yalela
+የሌሎችን	yaleločǝn	yalelocǝn	yalelocǝn
+የልዩ	yalǝyu	yalǝyu	yalǝyu
+የሐሳብና	yaḥāsābǝnā	yahasabǝna	yahasabǝna
+የሕሊናና	yaḥǝlinānā	yahǝlinana	yahǝlinana
+የሕዝቡ	yaḥǝzǝbu	yahǝzǝbu	yahǝzǝbu
+የመለወጥ	yamalawaṭ	yamalawat	yamalawat
+የመመለስ	yamamalas	yamamalas	yamamalas
+የመመሥረት	yamamaśǝrat	yamamasǝrat	yamamasǝrat
+የመማር	yamamār	yamamar	yamamar
+የመሥራት	yamaśǝrāt	yamasǝrat	yamasǝrat
+የመሰብሰብና	yamasabǝsabǝnā	yamasabǝsabǝna	yamasabǝsabǝna
+የመቀበልንና	yamaqabalǝnǝnā	yamaqabalǝnǝna	yamaqabalǝnǝna
+የመቆጠር	yamaqoṭar	yamaqotar	yamaqotar
+የመተባበርን	yamatabābarǝn	yamatababarǝn	yamatababarǝn
+የመታወቅ	yamatāwaq	yamatawaq	yamatawaq
+የመንግስት	yamanǝgǝsǝt	yamanǝgǝsǝt	yamanǝgǝsǝt
+የመኖሩ	yamanoru	yamanoru	yamanoru
+የመኖር	yamanor	yamanor	yamanor
+የመኖርንና	yamanorǝnǝnā	yamanorǝnǝna	yamanorǝnǝna
+የመካፈል	yamakāfal	yamakafal	yamakafal
+የመዘዋወርና	yamazawāwarǝnā	yamazawawarǝna	yamazawawarǝna
+የመዝናናት	yamazǝnānāt	yamazǝnanat	yamazǝnanat
+የመግለጽ	yamagǝlaṣ	yamagǝlas	yamagǝlas
+የመጠቀም	yamaṭaqam	yamataqam	yamataqam
+የመጠየቅና	yamaṭayaqǝnā	yamatayaqǝna	yamatayaqǝna
+የመጽናትንና	yamaṣǝnātǝnǝnā	yamasǝnatǝnǝna	yamasǝnatǝnǝna
+የመፈጸምና	yamafaṣamǝnā	yamafasamǝna	yamafasamǝna
+የሙሉ	yamulu	yamulu	yamulu
+የሙያ	yamuyā	yamuya	yamuya
+የሚረዱ	yamiradu	yamiradu	yamiradu
+የሚበቃ	yamibaqā	yamibaqa	yamibaqa
+የሚታገደው	yamitāgadaw	yamitagadaw	yamitagadaw
+የሚነካና	yaminakānā	yaminakana	yaminakana
+የሚወለዱ	yamiwaladu	yamiwaladu	yamiwaladu
+የሚውል	yamiwǝl	yamiwǝl	yamiwǝl
+የሚያስገኝለትና	yamiyāsǝgañǝlatǝnā	yamiyasǝganǝlatǝna	yamiyasǝganǝlatǝna
+የሚያበረታቱ	yamiyābaratātu	yamiyabaratatu	yamiyabaratatu
+የሚያገኘው	yamiyāgañaw	yamiyaganaw	yamiyaganaw
+የሚያጎድፍ	yamiyāgodǝf	yamiyagodǝf	yamiyagodǝf
+የሚያጠነክርና	yamiyāṭanakǝrǝnā	yamiyatanakǝrǝna	yamiyatanakǝrǝna
+የሚጎዳ	yamigodā	yamigoda	yamigoda
+የሚፈልጉትን	yamifalǝgutǝn	yamifalǝgutǝn	yamifalǝgutǝn
+የሚፈጸመው	yamifaṣamaw	yamifasamaw	yamifasamaw
+የሚፈጽማቸው	yamifaṣǝmāčaw	yamifasǝmacaw	yamifasǝmacaw
+የማምለክና	yamāmǝlakǝnā	yamamǝlakǝna	yamamǝlakǝna
+የማስተማር	yamāsǝtamār	yamasǝtamar	yamasǝtamar
+የማኀበራዊ	yamāḫābarāwi	yamahabarawi	yamahabarawi
+የማካፈልን	yamākāfalǝn	yamakafalǝn	yamakafalǝn
+የማክበር	yamākǝbar	yamakǝbar	yamakǝbar
+የማይተዳደር	yamāyǝtadādar	yamayǝtadadar	yamayǝtadadar
+የማድረግ	yamādǝrag	yamadǝrag	yamadǝrag
+የማግኘት	yamāgǝñat	yamagǝnat	yamagǝnat
+የማግኘትን	yamāgǝñatǝn	yamagǝnatǝn	yamagǝnatǝn
+የሞራሉንና	yamorālunǝnā	yamoralunǝna	yamoralunǝna
+የሥራ	yaśǝrā	yasǝra	yasǝra
+የራሱ	yarāsu	yarasu	yarasu
+የሰው	yasaw	yasaw	yasaw
+የሳይንስ	yasāyǝnǝs	yasayǝnǝs	yasayǝnǝs
+የቀለም	yaqalam	yaqalam	yaqalam
+የቅድሚያ	yaqǝdǝmiyā	yaqǝdǝmiya	yaqǝdǝmiya
+የቋንቋ	yaqʷānǝqʷā	yaqʷanǝqʷa	yaqʷanǝqʷa
+የባህል	yabāhǝl	yabahǝl	yabahǝl
+የባሪያ	yabāriyā	yabariya	yabariya
+የብሔራዊ	yabǝḥerāwi	yabǝherawi	yabǝherawi
+የተለያየ	yatalayāya	yatalayaya	yatalayaya
+የተመሳሳይ	yatamasāsāy	yatamasasay	yatamasasay
+የተሰጡትን	yatasaṭutǝn	yatasatutǝn	yatasatutǝn
+የተባሉ	yatabālu	yatabalu	yatabalu
+የተባበሩት	yatabābarut	yatababarut	yatababarut
+የተነሳ	yatanasā	yatanasa	yatanasa
+የተከሰሰ	yatakasasa	yatakasasa	yatakasasa
+የተወሰኑ	yatawasanu	yatawasanu	yatawasanu
+የተዋረድ	yatawārad	yatawarad	yatawarad
+የተዘረዘረው	yatazarazaraw	yatazarazaraw	yatazarazaraw
+የተዘረዘሩት	yatazarazarut	yatazarazarut	yatazarazarut
+የተደገፈ	yatadagafa	yatadagafa	yatadagafa
+የተጠቀሱትን	yataṭaqasutǝn	yatataqasutǝn	yatataqasutǝn
+የተፈጥሮ	yatafaṭǝro	yatafatǝro	yatafatǝro
+የተፈጥሮና	yatafaṭǝronā	yatafatǝrona	yatafatǝrona
+የቴክኒክና	yatekǝnikǝnā	yatekǝnikǝna	yatekǝnikǝna
+የትውልድ	yatǝwǝlǝd	yatǝwǝlǝd	yatǝwǝlǝd
+የኀብረ	yaḫābǝra	yahabǝra	yahabǝra
+የኀብረሰብ	yaḫābǝrasab	yahabǝrasab	yahabǝrasab
+የኀብረሰብና	yaḫābǝrasabǝnā	yahabǝrasabǝna	yahabǝrasabǝna
+የኀብረተሰብ	yaḫābǝratasab	yahabǝratasab	yahabǝratasab
+የኀብረት	yaḫābǝrat	yahabǝrat	yahabǝrat
+የኑሮ	yanuro	yanuro	yanuro
+የአሠራር	yaʾāśarār	yaʾasarar	yaʾasarar
+የአንደኛ	yaʾānǝdañā	yaʾanǝdana	yaʾanǝdana
+የአንድ	yaʾānǝd	yaʾanǝd	yaʾanǝd
+የአገዛዝ	yaʾāgazāz	yaʾagazaz	yaʾagazaz
+የኢንተርናሽናል	yaʾinǝtarǝnāšǝnāl	yaʾinǝtarǝnasǝnal	yaʾinǝtarǝnasǝnal
+የኤኮኖሚ	yaʾekonomi	yaʾekonomi	yaʾekonomi
+የእኩል	yaʾǝkul	yaʾǝkul	yaʾǝkul
+የከፍተኛ	yakafǝtañā	yakafǝtana	yakafǝtana
+የኪነ	yakina	yakina	yakina
+የወንጀል	yawanǝǧal	yawanǝgal	yawanǝgal
+የዕረፍት	yaʿǝrafǝt	yaʿǝrafǝt	yaʿǝrafǝt
+የዕረፍትና	yaʿǝrafǝtǝnā	yaʿǝrafǝtǝna	yaʿǝrafǝtǝna
+የዘር	yazar	yazar	yazar
+የዜግነት	yazegǝnat	yazegǝnat	yazegǝnat
+የይፋ	yayǝfā	yayǝfa	yayǝfa
+የደህንነታቸው	yadahǝnǝnatāčaw	yadahǝnǝnatacaw	yadahǝnǝnatacaw
+የደረሱ	yadarasu	yadarasu	yadarasu
+የድምፅ	yadǝmǝḍ	yadǝmǝd	yadǝmǝd
+የድርሰትና	yadǝrǝsatǝnā	yadǝrǝsatǝna	yadǝrǝsatǝna
+የድንበር	yadǝnǝbar	yadǝnǝbar	yadǝnǝbar
+የግብረ	yagǝbǝra	yagǝbǝra	yagǝbǝra
+የግድ	yagǝd	yagǝd	yagǝd
+የጠቅላላውን	yaṭaqǝlālāwǝn	yataqǝlalawǝn	yataqǝlalawǝn
+የጭካኔ	yač̣ǝkāne	yacǝkane	yacǝkane
+የጾታ	yaṣotā	yasota	yasota
+የፍርድ	yafǝrǝd	yafǝrǝd	yafǝrǝd
+የፖለቲካ	yapolatikā	yapolatika	yapolatika
+ያለ	yāla	yala	yala
+ያለአንዳች	yālaʾānǝdāč	yalaʾanǝdac	yalaʾanǝdac
+ያለው	yālaw	yalaw	yalaw
+ያለጋብቻ	yālagābǝčā	yalagabǝca	yalagabǝca
+ያለጣልቃ	yālaṭālǝqā	yalatalǝqa	yalatalǝqa
+ያለፍርድ	yālafǝrǝd	yalafǝrǝd	yalafǝrǝd
+ያላንዳች	yālānǝdāč	yalanǝdac	yalanǝdac
+ያልተለየ	yālǝtalaya	yalǝtalaya	yalǝtalaya
+ይህ	yǝh	yǝh	yǝh
+ይህም	yǝhǝm	yǝhǝm	yǝhǝm
+ይህንን	yǝhǝnǝn	yǝhǝnǝn	yǝhǝnǝn
+ይበልጥ	yǝbalǝṭ	yǝbalǝt	yǝbalǝt
+ይኖሩበታል	yǝnorubatāl	yǝnorubatal	yǝnorubatal
+ይገባል	yǝgabāl	yǝgabal	yǝgabal
+ይገባዋል	yǝgabāwāl	yǝgabawal	yǝgabawal
+ይጨምራል	yǝč̣amǝrāl	yǝcamǝral	yǝcamǝral
+ደህንነቱ	dahǝnǝnatu	dahǝnǝnatu	dahǝnǝnatu
+ደህንነቱን	dahǝnǝnatun	dahǝnǝnatun	dahǝnǝnatun
+ደህንነት	dahǝnǝnat	dahǝnǝnat	dahǝnǝnat
+ደመወዝ	damawaz	damawaz	damawaz
+ደረጃ	daraǧā	daraga	daraga
+ደረጃና	daraǧānā	daragana	daragana
+ደረጃዎች	daraǧāwoč	daragawoc	daragawoc
+ደብዳቤ	dabǝdābe	dabǝdabe	dabǝdabe
+ደግሞ	dagǝmo	dagǝmo	dagǝmo
+ድረስ	dǝras	dǝras	dǝras
+ድርጅት	dǝrǝǧǝt	dǝrǝgǝt	dǝrǝgǝt
+ድርጅትም	dǝrǝǧǝtǝm	dǝrǝgǝtǝm	dǝrǝgǝtǝm
+ድርጊትን	dǝrǝgitǝn	dǝrǝgitǝn	dǝrǝgitǝn
+ድርጊቶች	dǝrǝgitoč	dǝrǝgitoc	dǝrǝgitoc
+ገብነት	gabǝnat	gabǝnat	gabǝnat
+ገብነትን	gabǝnatǝn	gabǝnatǝn	gabǝnatǝn
+ገደብ	gadab	gadab	gadab
+ጉዳዩ	gudāyu	gudayu	gudayu
+ጉዳይ	gudāy	guday	guday
+ጊዜ	gize	gize	gize
+ጊዜና	gizenā	gizena	gizena
+ጊዜያትን	gizeyātǝn	gizeyatǝn	gizeyatǝn
+ጋር	gār	gar	gar
+ጋብቻ	gābǝčā	gabǝca	gabǝca
+ጋብቻን	gābǝčān	gabǝcan	gabǝcan
+ግንኙነት	gǝnǝñunat	gǝnǝnunat	gǝnǝnunat
+ግዛት	gǝzāt	gǝzat	gǝzat
+ግዴታ	gǝdetā	gǝdeta	gǝdeta
+ግዴታዎች	gǝdetāwoč	gǝdetawoc	gǝdetawoc
+ጣልቃ	ṭālǝqā	talǝqa	talǝqa
+ጤንነትና	ṭenǝnatǝnā	tenǝnatǝna	tenǝnatǝna
+ጥረትና	ṭǝratǝnā	tǝratǝna	tǝratǝna
+ጥቅሞቹን	ṭǝqǝmočun	tǝqǝmocun	tǝqǝmocun
+ጥቅሞች	ṭǝqǝmoč	tǝqǝmoc	tǝqǝmoc
+ጥበብ	ṭǝbab	tǝbab	tǝbab
+ጥንቃቄና	ṭǝnǝqāqenā	tǝnǝqaqena	tǝnǝqaqena
+ጥገኝነትን	ṭǝgañǝnatǝn	tǝganǝnatǝn	tǝganǝnatǝn
+ጭምር	č̣ǝmǝr	cǝmǝr	cǝmǝr
+ፀጥታና	ḍaṭǝtānā	datǝtana	datǝtana
+ፈቃድ	faqād	faqad	faqad
+ፊት	fit	fit	fit
+ፍርድ	fǝrǝd	fǝrǝd	fǝrǝd
+ፍጹም	fǝṣum	fǝsum	fǝsum
+ፖለቲካዊ	polatikāwi	polatikawi	polatikawi
+፩	1	1	1
+፪	2	2	2
+፫	3	3	3
+፬	4	4	4
+፭	5	5	5
+፮	6	6	6
+፯	7	7	7
+፰	8	8	8
+፱	9	9	9
+፲	10	10	10
+፳	20	20	20
+፴	30	30	30
+፵	40	40	40
+፶	50	50	50
+፷	60	60	60
+፸	70	70	70
+፹	80	80	80
+፺	90	90	90
+፻	100	100	100
+፼	10,000	10,000	10,000

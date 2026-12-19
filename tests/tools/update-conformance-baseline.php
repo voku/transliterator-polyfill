@@ -57,6 +57,7 @@ foreach (IcuConformance::suiteNames() as $name) {
         $kind = \substr($id, -strlen('; Latin-ASCII')) === '; Latin-ASCII' ? ($id === 'Any-Latin; Latin-ASCII' ? 'Any-Latin; Latin-ASCII' : '<id>; Latin-ASCII') : '<id>';
         $totals[$kind][0] = ($totals[$kind][0] ?? 0) + $matching;
         $totals[$kind][1] = ($totals[$kind][1] ?? 0) + $words;
+        $totals[$kind][2] = ($totals[$kind][2] ?? 0) + 1;
     }
 }
 
@@ -94,13 +95,21 @@ $percent = static function (int $matching, int $words): string {
     return \sprintf('%.1f %%', $words === 0 ? 0 : 100 * $matching / $words);
 };
 
-$markdown = "| Suite | ID | Matches ICU | Words |\n| --- | --- | ---: | ---: |\n";
-foreach ($table as [$name, $id, $matching, $words]) {
-    $markdown .= \sprintf("| `%s` | `%s` | %s | %d |\n", $name, $id, $percent($matching, $words), $words);
+$markdown = '';
+$below = \array_filter($table, static function (array $row): bool {
+    return $row[2] < $row[3];
+});
+if ($below === []) {
+    $markdown .= 'Every word list gives ICU\'s output for every ID (' . \count(IcuConformance::suiteNames()) . " word lists).\n";
+} else {
+    $markdown .= "The word lists and IDs where the polyfill does not give ICU's output for every word yet:\n\n| Suite | ID | Matches ICU | Words |\n| --- | --- | ---: | ---: |\n";
+    foreach ($below as [$name, $id, $matching, $words]) {
+        $markdown .= \sprintf("| `%s` | `%s` | %s | %d |\n", $name, $id, $percent($matching, $words), $words);
+    }
 }
-$markdown .= "\nTotal:\n\n| ID | Matches ICU | Words |\n| --- | ---: | ---: |\n";
-foreach ($totals as $kind => [$matching, $words]) {
-    $markdown .= \sprintf("| `%s` | %s | %d |\n", $kind, $percent($matching, $words), $words);
+$markdown .= "\nTotal:\n\n| ID | Word lists | Matches ICU | Words |\n| --- | ---: | ---: | ---: |\n";
+foreach ($totals as $kind => [$matching, $words, $lists]) {
+    $markdown .= \sprintf("| `%s` | %d | %s | %d |\n", $kind, $lists, $percent($matching, $words), $words);
 }
 
 $readmeFile = IcuConformance::DIR . '/README.md';
@@ -116,7 +125,7 @@ if ($from === false || $to === false) {
 $readme = \substr($readme, 0, $from + \strlen($start)) . "\n" . $markdown . \substr($readme, $to);
 $write($readmeFile, $readme);
 
-foreach ($totals as $kind => [$matching, $words]) {
+foreach ($totals as $kind => [$matching, $words, $lists]) {
     \printf("%-24s %s of %d words match ICU\n", $kind, $percent($matching, $words), $words);
 }
 

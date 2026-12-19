@@ -10,6 +10,10 @@
             <directory suffix=".php">./src/</directory>
         </include>
     </source>
+    <php>
+        <!-- the CLDR word lists create about 330 transliterators, which the registry keeps (as ICU does) -->
+        <ini name="memory_limit" value="512M"/>
+    </php>
     <testsuite name="Transliterator Polyfill Test Suite">
         <directory>tests</directory>
     </testsuite>

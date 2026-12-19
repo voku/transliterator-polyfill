@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+- README: a table of the test suites the polyfill runs against (ICU4C's own tests, CLDR's test words, ext-intl's
+  recorded output), how many of their cases it passes, and what is not checked yet; `TestReportTest` keeps it in step
+  with the fixtures (`php tests/tools/update-test-report.php`).
+- tests: all 290 of CLDR's transform word lists (296,276 words) instead of 34, each through the ID it was written
+  for, which `tests/tools/import-cldr-fixtures.php` now takes from ICU's aliases; the polyfill gives ICU 74.2's
+  output for every word (392,630 comparisons). Only 6 word lists have no ICU 74 ID and are checked through
+  `Any-Latin; Latin-ASCII`. The PHPUnit configurations set `memory_limit` to 512M for the about 330 transliterators
+  the word lists create.
+
 ## 0.3.0 (2026-12-19)
 
 - faster rule-based transliterators and normalization, with the same output (checked for every ID of `listIDs()` on

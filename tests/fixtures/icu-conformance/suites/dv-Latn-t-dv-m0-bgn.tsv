@@ -3,1032 +3,1032 @@
 #   Unicode License v3, see LICENSE-CLDR.
 # Expected values: ext-intl 8.3.6 with ICU 74.2.
 # icu: 74.2
-# columns: source	Any-Latin; Latin-ASCII
-ހަރުދަނާ	harudana
-ހައިސިއްޔަތުން،	ha'isi'yatun،
-ހައިސިއްޔަތުގެ	ha'isi'yatuge
-ހައްޔަރުކޮށްފައި،	ha'yarukosfa'i،
-ހައްޤު	ha'qu
-ހަމަ	hama
-ހަމަހަމަ	hamahama
-ހަމަހަމަކަން	hamahamakan
-ހަމަހަމަކަންމަތީ	hamahamakanmati
-ހަމަހަމަވެގެންވާ	hamahamavegenva
-ހަމަކޮންމެ	hamakonme
-ހަމައެކަނި	hama'ekani
-ހަމަތަކަށާއި،	hamatakasa'i،
-ހަމަތަކަށް	hamatakas
-ހަމަތަކެއްގެ	hamatake'ge
-ހަމަތަކެއްގެމަތިން	hamatake'gematin
-ހަމަޖެހިފައިވާ	hamajehifa'iva
-ހާމަކުރަންބޭނުންވާ	hamakuranbenunva
-ހާމަކުރުމުގެ	hamakurumuge
-ހާމަވެ	hamave
-ހިނދު؛	hindu؛
-ހިނދުގައި،	hinduga'i،
-ހިނގާ	hinga
-ހިންގާ	hinga
-ހިންގުމަށް	hingumas
-ހިންގުމުގައި،	hingumuga'i،
-ހިމެނި	himeni
-ހިމެނެއެވެ	himene'eve
-ހިމެނޭ	himene
-ހިމެނޭކަމަކަށް	himenekamakas
-ހިމެނޭގޮތުން،	himenegotun،
-ހިފެހެއްޓިގެން	hifehe'tigen
-ހިފެހެއްޓުމާ	hifehe'tuma
-ހިފެވިގެން	hifevigen
-ހިތައި،	hita'i،
-ހިތުން	hitun
-ހިތުން،	hitun،
-ހިތްވަރު	hitvaru
-ހުނަރުތަކުގެ	hunarutakuge
-ހުނަރުތައް	hunaruta'
-ހުރަހެޅިގެން	huraheligen
-ހުރަހެޅުމަށް،	hurahelumas،
-ހުރަހެއް	hurahe'
-ހުރި	huri
-ހުރިހާ	huriha
-ހުރުމަތްތެރިކޮށް	hurumatterikos
-ހުރުމުގެ	hurumuge
-ހުރެ	hure
-ހުރެއެވެ	hure'eve
-ހުޅުވާލެވިފައިވާ	huluvalevifa'iva
-ހުސްވަގުތާއި	husvaguta'i
-ހެދުމަކީ،	hedumaki،
-ހެދުމާއި،	heduma'i،
-ހެދުމުގެ	hedumuge
-ހެޔޮ	heyo
-ހެޔޮބުއްދިއަށް	heyobu'di'as
-ހެޔޮބުއްދީގެ	heyobu'dige
-ހެޔޮވިސްނުމަށް	heyovisnumas
-ހޭލުންތެރިކަން	helunterikan
-ހޭލުންތެރިކުރުމަކީ،	helunterikurumaki،
-ހޮވޭ	hove
-ހޮދުމުގެ	hodumuge
-ހޯދައި	hoda'i
-ހޯދައި،	hoda'i،
-ހޯދައިދިނުމަށް	hoda'idinumas
-ހޯދައިގެން	hoda'igen
-ހޯދާ	hoda
-ހޯދިދާނެ	hodidane
-ހޯދުމާއި،	hoduma'i،
-ހޯދުމުގެ	hodumuge
-ހޯދޭނެ	hodene
-ނަމަވެސް	namaves
-ނަމަވެސް،	namaves،
-ނަފްސަށާއި،	nafsasa'i،
-ނަފްސުގެ	nafsuge
-ނަތީޖާ	natija
-ނަތީޖާއަށް	natija'as
-ނަތީޖާއެއްގެ	natija'e'ge
-ނަސްލަށް	naslas
-ނަސްލާއި،	nasla'i،
-ނަސްލީ	nasli
-ނަޒަރުން	nazarun
-ނިގުޅައި	nigula'i
-ނިގުޅައިނުގަނެވޭނެ	nigula'inuganevene
-ނިގުޅައިގަނެވިގެން	nigula'iganevigen
-ނިސްބަތެއް،	nisbate'،
-ނިސްބަތް	nisbat
-ނިސްބަތްވާ	nisbatva
-ނިސްބަތްވުމާއި،	nisbatvuma'i،
-ނިޒާމެއް،	nizame'،
-ނިޔަތުގައި،	niyatuga'i،
-ނިޔާ	niya
-ނުހަނު	nuhanu
-ނުކުޅެދުމުން،	nukuledumun،
-ނުކޮށް	nukos
-ނުވަތަ	nuvata
-ނުވާ	nuva
-ނުވާނަމަ،	nuvanama،
-ނުވާނެއެވެ	nuvane'eve
-ނުވާނޭ	nuvane
-ނުފޫޒެއްނެތި،	nufuze'neti،
-ނުދީ،	nudi،
-ނުލިބުމުން	nulibumun
-ނުޖެހޭ	nujehe
-ނޫން	nun
-ނެތި،	neti،
-ނެތިކޮށްލުމަށް	netikoslumas
-ނެތިއެވެ	neti'eve
-ނެތިގެން	netigen
-ނެތުމުން،	netumun،
-ނެތް	net
-ނެތްފަދަ	netfada
-ނެގުމަކާނުލައި،	negumakanula'i،
-ންސާނީ	nsani
-ރައްކަތެރިކަން	ra'katerikan
-ރައްކާތެރި	ra'kateri
-ރައްކާތެރިކަން	ra'katerikan
-ރައްކާތެރިކަމަށާއި،	ra'katerikamasa'i،
-ރައްކާތެރިކަމުގެ	ra'katerikamuge
-ރައްޔިތުން	ra'yitun
-ރައްޔިތުންގެ	ra'yitunge
-ރަސްމީ	rasmi
-ރަޙްމަތްތެރިކަން،	rahmatterikan،
-ރުހުން،	ruhun،
-ރޫޅާލުމުގައި،	rulalumuga'i،
-ރޫޙެއްގައެވެ	ruhe'ga'eve
-ރޮނގުން	rongun
-ރޮނގުން،	rongun،
-ބަހަށް	bahas
-ބަހައްޓައިގެން	baha'ta'igen
-ބަހާއި،	baha'i،
-ބަހުން	bahun
-ބަންދުކޮށްފައި	bandukosfa'i
-ބައިނަލްއަޤްވާމީ	ba'inal'aqvami
-ބައިވެރިވުމުގެ	ba'iverivumuge
-ބައެކެވެ	ba'ekeve
-ބައެއްގެ	ba'e'ge
-ބަދަލުކުރުމުގެ	badalukurumuge
-ބަލައި،	bala'i،
-ބަލައިގަނެ	bala'igane
-ބަލައިގަތުމާއި،	bala'igatuma'i،
-ބަލާއިރު	bala'iru
-ބަލިވުމުން،	balivumun،
-ބަލިވެ	balive
-ބަޔަކަށް	bayakas
-ބަޔަކާ	bayaka
-ބަޔަކާއި	bayaka'i
-ބަޔަކު	bayaku
-ބަޔާންކޮށްފައިވާ	bayankosfa'iva
-ބަޔާންވެގެންވާ	bayanvegenva
-ބަޣާވާތަށް	bagavatas
-ބާރަކުންވެސް،	barakunves،
-ބާރު	baru
-ބާރުން	barun
-ބާރުލައި	barula'i
-ބާރުގެ	baruge
-ބާއްވައިގެން،	ba'va'igen،
-ބާވަތެއްވެސް	bavate'ves
-ބާވަތެއްގެ	bavate'ge
-ބާވަތް	bavat
-ބިނާކުރުމަށާއި،	binakurumasa'i،
-ބިނާކުރުމުގެ	binakurumuge
-ބިނާކޮށް	binakos
-ބިނާކޮށް،	binakos،
-ބިނާވެފައި	binavefa'i
-ބިނާވެގެންވާ	binavegenva
-ބިރުވެރިކަމުން	biruverikamun
-ބެހޭ	behe
-ބެލުމުގެ	belumuge
-ބެލެވިގެން	belevigen
-ބެލެވޭ	beleve
-ބޭނުން	benun
-ބޭނުން،	benun،
-ބޭނުންކޮށް	benunkos
-ބޭނުންވާ	benunva
-ބޭނުންވާނެ	benunvane
-ބޭނުންވި	benunvi
-ބޭނުންތަނަކަށް	benuntanakas
-ބޭނުންތަކުންނާއި	benuntakunna'i
-ބޭނުންތެރި	benunteri
-ބޭރު	beru
-ބޭރުން	berun
-ބޭރުކޮށްގެންވެސް	berukosgenves
-ބޭއްވޭ،	be've،
-ބޮޑު	bodu
-ޅައުމުރުގެ	la'umuruge
-ކަހަލަ	kahala
-ކަނޑަނާޅާހާހިނދަކު،	kandanalahahindaku،
-ކަނޑައަޅައި،	kanda'ala'i،
-ކަނޑައަޅާފައި	kanda'alafa'i
-ކަނޑައެޅި	kanda'eli
-ކަނޑައެޅިހިނދު؛	kanda'elihindu؛
-ކަނޑައެޅިފައި	kanda'elifa'i
-ކަނޑައެޅިފައިވާ	kanda'elifa'iva
-ކަނޑައެޅިގެން	kanda'eligen
-ކަނޑައެޅޭނީ،	kanda'eleni،
-ކަންކަން	kankan
-ކަންކަމަށް،	kankamas،
-ކަންކަމުން	kankamun
-ކަންކަމުން،	kankamun،
-ކަންކަމެވެ	kankameve
-ކައިވެނި	ka'iveni
-ކައިވެނީގައި	ka'iveniga'i
-ކައިވެނީގެ	ka'ivenige
-ކައިވެންޏެއް	ka'ivenne'
-ކަމަށް	kamas
-ކަމަކަށް	kamakas
-ކަމަކަށް،	kamakas،
-ކަމަކަށްވީހިނދު؛	kamakasvihindu؛
-ކަމަކާ	kamaka
-ކަމާއި،	kama'i،
-ކަމާގުޅޭ	kamagule
-ކަމުގައި	kamuga'i
-ކަމުގައިވިޔަސް،	kamuga'iviyas،
-ކަމުގައިވީ	kamuga'ivi
-ކަމުގައިވީހިނދު؛	kamuga'ivihindu؛
-ކަމުގެ	kamuge
-ކަމެއް	kame'
-ކަމެއް،	kame'،
-ކަމޭހިތެވިގެންވާ	kamehitevigenva
-ކާނާއާއި،	kana'a'i،
-ކިބައިން،	kiba'in،
-ކުށެއް	kuse'
-ކުށެއްނެތް	kuse'net
-ކުށެއްގެ	kuse'ge
-ކުށް	kus
-ކުށްކުށުގައި	kuskusuga'i
-ކުށްވެރި	kusveri
-ކުށްވެރިވެއްޖެ	kusverive'je
-ކުރަންބޭނުންވާ	kuranbenunva
-ކުރަންވާނީ	kuranvani
-ކުރަންވާނީ،	kuranvani،
-ކުރަންޖެހޭ	kuranjehe
-ކުރާ	kura
-ކުރިއަރުވަން	kuri'aruvan
-ކުރިއިރު	kuri'iru
-ކުރިއެރުން	kuri'erun
-ކުރިއެރުންތަކާއި	kuri'eruntaka'i
-ކުރިއެރުންތަކުން	kuri'eruntakun
-ކުރިއެރުވުމަށާއި،ޤައުމުތަކުގެ	kuri'eruvumasa'i،qa'umutakuge
-ކުރިއެރުވުމަށް	kuri'eruvumas
-ކުރިއެރުވުމަށްޓަކައި،	kuri'eruvumastaka'i،
-ކުރިމަތިވުމެއް	kurimativume'
-ކުރިމަތިލާން	kurimatilan
-ކުރިމަތީގައި	kurimatiga'i
-ކުރިމަތީގައި،	kurimatiga'i،
-ކުރުވަން	kuruvan
-ކުރުވުމުގައި،	kuruvumuga'i،
-ކުރުމަށެވެ	kurumaseve
-ކުރުމަށް	kurumas
-ކުރުމަށް،	kurumas،
-ކުރުމަކާނުލައި	kurumakanula'i
-ކުރުމަކީ،	kurumaki،
-ކުރުމާއި،	kuruma'i،
-ކުރުމުން،	kurumun،
-ކުރުމުގައި	kurumuga'i
-ކުރުމުގައި،	kurumuga'i،
-ކުރުމުގަޔާއި،	kurumugaya'i،
-ކުރުމުގެ	kurumuge
-ކުރުމެއް	kurume'
-ކުރުމެއްނެތި،	kurume'neti،
-ކުރެއެވެ	kure'eve
-ކުރެވިފައިވާ،	kurevifa'iva،
-ކުރެވިގެން	kurevigen
-ކުރެވިގެންވާ	kurevigenva
-ކުރެވެންވާނެ	kurevenvane
-ކުރެވޭ	kureve
-ކުރެވޭނަމަ،	kurevenama،
-ކުރެވޭނީ،	kureveni،
-ކުރެވޭނެ	kurevene
-ކުދިންނަށް	kudinnas
-ކުދިންނަށްވީނަމަ	kudinnasvinama
-ކުދިންގެ	kudinge
-ކުދީންނަކީވެސް	kudinnakives
-ކުދީންނެވެ	kudinneve
-ކުލައާއި،	kula'a'i،
-ކުޑައިމީސްކަން	kuda'imiskan
-ކެނޑުމުގެ	kendumuge
-ކޮށް	kos
-ކޮށް،	kos،
-ކޮށްފައިވާ	kosfa'iva
-ކޮށްފާނެ	kosfane
-ކޮށްގެން،	kosgen،
-ކޮންމެ	konme
-އދ	'd
-އަހަންމިއްޔަތެއް	'ahanmi'yate'
-އަހަރުގެ	'aharuge
-އަނބި	'anbi
-އަނިޔާވެރި،	'aniyaveri،
-އަނިޔާވެރިކަމަށާއި،	'aniyaverikamasa'i،
-އަނިޔާވެރިކަމާއި	'aniyaverikama'i
-އަނެކަކާމެދު	'anekakamedu
-އަންހެނަކަށް،	'anhenakas،
-އަންހެނުންގެ	'anhenunge
-އަންނައުނާއި،	'anna'una'i،
-އަންގައިދިނުމުގެ	'anga'idinumuge
-އަންގައިދިގެން	'anga'idigen
-އަންގައިދީގެންނާއި	'anga'idigenna'i
-އަރާމު	'aramu
-އަބަދުމެ	'abadume
-އަބުރަށް	'aburas
-އަޅައިގެން،	'ala'igen،
-އަޅާފައިވާ	'alafa'iva
-އަޅުންގެ	'alunge
-އަޅުކަން	'alukan
-އަޅުވެތިކަމާއި،	'aluvetikama'i،
-އަޅުވެތިކަމުގައި،	'aluvetikamuga'i،
-އައުމުގެ	'a'umuge
-އަމާޒު	'amazu
-އަމާޒުކޮށްގެން،	'amazukosgen،
-އަމިއްލަ	'ami'la
-އަދަބަށްވުރެ	'adabasvure
-އަދަބީ	'adabi
-އަދަބުތަކަށް	'adabutakas
-އަދަބެއް،	'adabe'،
-އަދާކުރަންޖެހޭ	'adakuranjehe
-އަދި	'adi
-އަދި،	'adi،
-އަގުހުރި	'aguhuri
-އަގެއް	'age'
-އަސާސަކަށް	'asasakas
-އަސާސަކީ،	'asasaki،
-އަސާސީ	'asasi
-އަސާސީން	'asasin
-އަސްލަކާ	'aslaka
-އަޞްލާ	'asla
-އާލާ	'ala
-އާލާކުރަން	'alakuran
-އާލާކުރުމަށް،	'alakurumas،
-އި	'i
-އިން	'in
-އިންނަ	'inna
-އިންތަކަށް	'intakas
-އިންތަކެއް	'intake'
-އިންތިޒާމް	'intizam
-އިންތިޚާބު	'intikhabu
-އިންތިޚާބުތަކެއްގެ	'intikhabutake'ge
-އިންސާނާއަށް	'insana'as
-އިންސާނާގެ	'insanage
-އިންސާނީ	'insani
-އިންސާނުންވެސް	'insanunves
-އިންސާނުންގެ	'insanunge
-އިންސާފުވެރިނޫން	'insafuverinun
-އިންސާފުގެ	'insafuge
-އިންޞާފުވެރި	'insafuveri
-އިބްތިދާއީ	'ibtida'i
-އިމުގެ	'imuge
-އިމެއް	'ime'
-އިތުރު	'ituru
-އިތުރުކުރުމަށް	'iturukurumas
-އިލްތިޒާމުތަކެއް	'iltizamutake'
-އިލްތިޒާމުތައް	'iltizamuta'
-އިސް	'is
-އިސްލާމްދީނުގެ	'islamdinuge
-އިޖްތިމާޢީ	'ijtimaʿi
-އިޙްތިރާމް	'ihtiram
-އިޙްތިޔާރު	'ihtiyaru
-އިޚްތިޔާރު	'ikhtiyaru
-އިޚްތިޔާރުކުރުމުގެ	'ikhtiyarukurumuge
-އިޢުލާނު	'iʿulanu
-އިޢުލާނުކޮށްފައިވާ	'iʿulanukosfa'iva
-އިޢްލާނު	'iʿlanu
-އިޤްރާރާއި	'iqrara'i
-އިޤްރާރުވެ	'iqraruve
-އިޤްތިޞާދީ،	'iqtisadi،
-އުނގަންނައިދީގެން،	'unganna'idigen،
-އުނގެނުން	'ungenun
-އުނގެނުމުގެ	'ungenumuge
-އުނި	'uni
-އުނިކަން	'unikan
-އުނިކަމެއް	'unikame'
-އުންމީދު	'unmidu
-އުޅުމާއި،	'uluma'i،
-އުޅެވޭނެ	'ulevene
-އުޅެގެން،	'ulegen،
-އުފަންވަނީ،	'ufanvani،
-އުފަންވީ	'ufanvi
-އުފައްދާ	'ufa'da
-އުފުލުމެވެ	'ufulumeve
-އުފުލޭ	'ufule
-އުފެދިފައިވާ	'ufedifa'iva
-އުފެދުން	'ufedun
-އުސޫލުތައް	'usuluta'
-އުޖޫރަ،	'ujura،
-އުޖޫރައެއް	'ujura'e'
-އުޚުއްވަތްތެރިކަމުގެ	'ukhu'vatterikamuge
-އުޞޫލުތަކާ	'usulutaka
-އުޞޫލުތަކެއްގެ	'usulutake'ge
-އެ	'e
-އެހީތެރިކަމާއި	'ehiterikama'i
-އެހެން	'ehen
-އެހެންކަމުން	'ehenkamun
-އެހެންވެސް	'ehenves
-އެހެންގޮތެއް	'ehengote'
-އެނބުރި	'enburi
-އެނގި	'engi
-އެންމެ	'enme
-އެންމެހައި	'enmeha'i
-އެންމެނަށްމެ	'enmenasme
-އެންމެންނަށް،	'enmennas،
-އެންމެންނަކީވެސް	'enmennakives
-އެބަލައިގަނެ	'ebala'igane
-އެކަށައަޅައި،	'ekasa'ala'i،
-އެކަށައަޅާފައި	'ekasa'alafa'i
-އެކަށައަޅާފައިވާ	'ekasa'alafa'iva
-އެކަށޭނަ	'ekasena
-އެކަށޭނަ،	'ekasena،
-އެކަނޑައެޅި	'ekanda'eli
-އެކަނި	'ekani
-އެކަންކަން	'ekankan
-އެކަންކަމަށް	'ekankamas
-އެކަންޏެވެ	'ekanneve
-އެކަކު	'ekaku
-އެކައިވެނި	'eka'iveni
-އެކައިވެންޏަށް	'eka'ivennas
-އެކަމަކީ	'ekamaki
-އެކަމަކުން	'ekamakun
-އެކަމުން	'ekamun
-އެކަމެއް	'ekame'
-އެކިއެކި	'eki'eki
-އެކުށަކަށް	'ekusakas
-އެކުށުން	'ekusun
-އެކުވެރި	'ekuveri
-އެކުވެރިކަމުގެ	'ekuverikamuge
-އެކުގައި،	'ekuga'i،
-އެއަށް	'e'as
-އެއިލްތިޒާމުތައް	'e'iltizamuta'
-އެއީ	'e'i
-އެއްބާރުލުން	'e'barulun
-އެއްވެ	'e've
-އެއްވެސް	'e'ves
-އެއްމިންވަރެއްގެ	'e'minvare'ge
-އެއްފަދަ	'e'fada
-އެއްގޮތަކަށެވެ	'e'gotakaseve
-އެއްގޮތެއްގެ	'e'gote'ge
-އެއްޗަކަށް	'e'cakas
-އެއްޗެއްގެ	'e'ce'ge
-އެވަސީލަތްތައް	'evasilatta'
-އެވީ	'evi
-އެމައްޗަށް	'ema'cas
-އެމިންވަރުގެ	'eminvaruge
-އެމިންގަނޑުތަކަށް،	'emingandutakas،
-އެމިންގަނޑުތައް	'eminganduta'
-އެމީހަކު	'emihaku
-އެމީހާގެ	'emihage
-އެމީހުން	'emihun
-އެމީހުންނަށް	'emihunnas
-އެމީހުންގެ	'emihunge
-އެމީހެއްގެ	'emihe'ge
-އެފަދަ	'efada
-އެފަދައިން	'efada'in
-އެދީން	'edin
-އެދެވޭ	'edeve
-އެދެވޭނެ	'edevene
-އެދޭ	'ede
-އެގޮތުން	'egotun
-އެސަރަޙައްދަކީ،	'esaraha'daki،
-އެޙައްޤުތަކަށް	'eha'qutakas
-އެޙައްޤުތަކާއި	'eha'qutaka'i
-އެޤައުމަކީ،	'eqa'umaki،
-އެޤައުމުގެ	'eqa'umuge
-އެޤައުމެއްގެ	'eqa'ume'ge
-އޭނާ	'ena
-އޭނާއަށާއި	'ena'asa'i
-އޭނާއަށް	'ena'as
-އޭނާއަކީ	'ena'aki
-އޭނާގެ	'enage
-އޭގެ	'ege
-އޭޕްރިލް	'epril
-އޮންނަންޖެހޭ	'onnanjehe
-އޮތުމަކީ،	'otumaki،
-އޮތުމާއި،	'otuma'i،
-އޮތުމުގެ	'otumuge
-އޮތް	'ot
-އޮތް،	'ot،
-އޯގާތެރިކަން	'ogaterikan
-ވަނަ	vana
-ވަނީ	vani
-ވަންދެން	vanden
-ވަރަށްވެސް	varasves
-ވަކި	vaki
-ވަކިމުއްދަތެއް	vakimu'date'
-ވަކިފަރާތަކަށް	vakifaratakas
-ވަގުތު	vagutu
-ވަސީލަތެއް	vasilate'
-ވަސީލަތްތަކެއް	vasilattake'
-ވަސީލަތްތައް	vasilatta'
-ވަޒިފާ	vazifa
-ވަޒީފާއެއް	vazifa'e'
-ވާހަކަ	vahaka
-ވާނަމަ،	vanama،
-ވާނެއެވެ	vane'eve
-ވާން	van
-ވާންވާނީ	vanvani
-ވާންވާނެއެވެ	vanvane'eve
-ވާތީ،	vati،
-ވާސިލުވެވޭނީ	vasiluveveni
-ވިސްނައި،	visna'i،
-ވިސްނުން	visnun
-ވިސްނުމާއި،	visnuma'i،
-ވިސްނުމުގައި	visnumuga'i
-ވިޔަފާރިއަކީ،	viyafari'aki،
-ވިޔަސް،	viyas،
-ވީހިނދު؛	vihindu؛
-ވީނަމަވެހެވެ	vinamaveheve
-ވުމަށް،	vumas،
-ވުމަކަށް،	vumakas،
-ވުމުން،	vumun،
-ވުމުގެ	vumuge
-ވެހެވެ	veheve
-ވެރިކަން	verikan
-ވެރިކަމެއް	verikame'
-ވެއެވެ	ve'eve
-ވެފައެވެ	vefa'eve
-ވެސް	ves
-ވޮޓު	votu
-ވޯޓު	votu
-މަހުން	mahun
-މަނާކުރެވިގެންވާ	manakurevigenva
-މަނާޤިބީ	manaqibi
-މަންފާ،	manfa،
-މަންދޫބުން	mandubun
-މަރުވުމުން،	maruvumun،
-މައިންބަފައިންނަށް	ma'inbafa'innas
-މައްދާ	ma'da
-މައްޗަށް	ma'cas
-މަތިން	matin
-މަތިން،	matin،
-މަތިކުރުމަށާއި،	matikurumasa'i،
-މަތީ	mati
-މަގު،	magu،
-މަސައްކަތަށް،	masa'katas،
-މަސައްކަތުންނާއި،	masa'katunna'i،
-މަސައްކަތް	masa'kat
-މަސައްކަތްތަކުގެ	masa'kattakuge
-މަސައްކަތްތެރިންގެ	masa'katteringe
-މަސްއޫލިއްޔަތުތަކުގެ	mas'uli'yatutakuge
-މަސްލަޙަތު	maslahatu
-މަޖިލިސްތައް	majilista'
-މަޖިލީހުން	majilihun
-މަޖިލީހުގެ	majilihuge
-މަޖިލީހެއްގައި،	majilihe'ga'i،
-މަޖުބޫރު	majuburu
-މަޖުބޫރުން	majuburun
-މަޖްބޫރު	majburu
-މަޙްދޫދު	mahdudu
-މަޞްލަޙަތަށް	maslahatas
-މަޞްލަޙަތުގެ	maslahatuge
-މަޢުލޫމާތާއި	maʿulumata'i
-މަޤާމާއި	maqama'i
-މަޤްޞަދުތަކާއި	maqsadutaka'i
-މާނައިގައި،	mana'iga'i،
-މާއްދާ	ma'da
-މާއްދާއެއް	ma'da'e'
-މާއްދީ	ma'di
-މާޙައުލެއްގައި	maha'ule'ga'i
-މާޙައުލެއްގައި،	maha'ule'ga'i،
-މި	mi
-މި،	mi،
-މިހަކަށްމެ،	mihakasme،
-މިނިވަން	minivan
-މިނިވަންކަން	minivankan
-މިނިވަންކަމާއި،	minivankama'i،
-މިނިވަންކަމާއެކު	minivankama'eku
-މިނިވަންކަމުގައި،	minivankamuga'i،
-މިނިވަންކަމުގެ	minivankamuge
-މިނިވަންކަމެއް	minivankame'
-މިންވަރަށް،	minvaras،
-މިންވަރަކަށް	minvarakas
-މިންވަރުގެ	minvaruge
-މިންގަނޑަކުން	mingandakun
-މިންގަނޑުތަކަށް	mingandutakas
-މިންގަނޑުތަކަސް	mingandutakas
-މިންގަނޑުތަކުގެ	mingandutakuge
-މިންގަނޑުތަކެއް	mingandutake'
-މިންގަނޑުތައް	minganduta'
-މިންގަނޑުތައް،	minganduta'،
-މިންގަނޑެއް	mingande'
-މިންޖުވެގެންވާ	minjuvegenva
-މިކޮމިޝަނުގެ	mikomisanuge
-މިވަނީ	mivani
-މިވާ	miva
-މިފަދަ	mifada
-މިލްކު	milku
-މިގޮތުން	migotun
-މިޒާޖާއި،	mizaja'i،
-މިޙައްޤުތަކާއި	miha'qutaka'i
-މިޙައްޤުގެ	miha'quge
-މިޢާންމު	miʿanmu
-މިޤަރާރާ	miqarara
-މިޤަރާރާމެދު	miqararamedu
-މިޤަރާރު	miqararu
-މިޤަރާރުން	miqararun
-މިޤަރާރުގައި	miqararuga'i
-މީހަކަށް	mihakas
-މީހަކަށްމެ	mihakasme
-މީހަކަށްމެ،	mihakasme،
-މީހަކާމެދު	mihakamedu
-މީހަކު	mihaku
-މީހަކު،	mihaku،
-މީހަކުމެ،	mihakume،
-މީހާގެ	mihage
-މީހުން	mihun
-މީހުންނަށް	mihunnas
-މީހުންގެ	mihunge
-މީހުންގެ،	mihunge،
-މީހެއްގެ	mihe'ge
-މުއްދަތު	mu'datu
-މުދަލެއް	mudale'
-މުދާ	muda
-މުސާރައާއެކު	musara'a'eku
-މުސްކުޅިވެ	muskulive
-މުޖުތަމަޢަކަށް	mujutamaʿakas
-މުޖުތަމަޢާ	mujutamaʿa
-މުޖުތަމަޢާއި	mujutamaʿa'i
-މުޖުތަމަޢު	mujutamaʿu
-މުޖުތަމަޢުގެ	mujutamaʿuge
-މުޖުތަމަޢެއްގައި،	mujutamaʿe'ga'i،
-މުޖްތަމަޢުގެ	mujtamaʿuge
-މުޢާމަލާތް	muʿamalat
-މުޢާމަލާތްތަކަށާއި	muʿamalattakasa'i
-މެނުވީ	menuvi
-މެނުވީ،	menuvi،
-މެންބަރު	menbaru
-މެންބަރުންނަށް،	menbarunnas،
-މެމްބަރު	membaru
-މެދުވެރިކޮށް	meduverikos
-މެދުވެރިކޮށް،	meduverikos،
-މެދުގައާއި،	meduga'a'i،
-މެދުގައި	meduga'i
-މެދުގައި،	meduga'i،
-މެދުގައިވެސް	meduga'ives
-މެދުގަޔާއި،	medugaya'i،
-ފަހިވެފައި	fahivefa'i
-ފަންނު	fannu
-ފަންނުވެރި	fannuveri
-ފަރާތުން،	faratun،
-ފަރާތެއްގެ	farate'ge
-ފަރުވާ	faruva
-ފަރުވާއާއި،	faruva'a'i،
-ފަރުދަކުވެސް	farudakuves
-ފަރުދުންނަށް	farudunnas
-ފަރުދުންގެ	farudunge
-ފަރުދެއް	farude'
-ފަދަ	fada
-ފަތުރު	faturu
-ފަސްގަނޑުން	fasgandun
-ފާޅުކޮށް	falukos
-ފާޅުކޮށް،	falukos،
-ފާޅުވެގެންދަނީ	faluvegendani
-ފާޅުގައި،	faluga'i،
-ފާސްކޮށް	faskos
-ފިރި	firi
-ފިރިހެނަކަށާއި	firihenakasa'i
-ފިރިހެނުންނާއި	firihenunna'i
-ފިކްރީ	fikri
-ފިއްތުންތެރިކަމާ	fi'tunterikama
-ފިޔަވަޅުތަކެއް	fiyavalutake'
-ފުރިހަމަ	furihama
-ފުރިހަމައަށް	furihama'as
-ފުރުސަތު	furusatu
-ފުރުޞަތަކީ،	furusataki،
-ފުރުޞަތު	furusatu
-ފެށިގެން	fesigen
-ފެށުން	fesun
-ފެންނަ	fenna
-ފެންވަރު	fenvaru
-ފެންވަރުގައި	fenvaruga'i
-ފެންވަރުގައި،	fenvaruga'i،
-ފެންވަރުގަޔާއި	fenvarugaya'i
-ފެންވަރެއްގެ	fenvare'ge
-ފޯރާ	fora
-ދ	d
-ދަށުން	dasun
-ދަށުން،	dasun،
-ދަށުގައިވާ	dasuga'iva
-ދަރަޖައަކާއި،	daraja'aka'i،
-ދަރަޖައާ	daraja'a
-ދަރަޖައާއި	daraja'a'i
-ދަރަޖައެއްގައި	daraja'e'ga'i
-ދަރިފަސްކޮޅުގެ	darifaskoluge
-ދައުލަތަކަށް،	da'ulatakas،
-ދައުލަތުގެ	da'ulatuge
-ދައުލަތްތަކަށް	da'ulattakas
-ދައުލަތްތަކާ	da'ulattaka
-ދައުލަތްތަކުން	da'ulattakun
-ދައުލަތްތަކުގެ	da'ulattakuge
-ދައްކައިދެނީ،	da'ka'ideni،
-ދަތުރު	daturu
-ދަސްވެފައި	dasvefa'i
-ދަޢުވާ	daʿuva
-ދިނުން	dinun
-ދިނުމުގެ	dinumuge
-ދިނުމެއް	dinume'
-ދިރިހުރުމުގެ	dirihurumuge
-ދިރިއުޅުން	diri'ulun
-ދިރިއުޅުމަކަށް	diri'ulumakas
-ދިރިއުޅުމުގެ	diri'ulumuge
-ދިރިއުޅުމެއް،	diri'ulume'،
-ދިރިއުޅެވޭނެ	diri'ulevene
-ދިރިއުޅޭ	diri'ule
-ދިއުމުގެ	di'umuge
-ދިވެހި	divehi
-ދިވެހިރާއްޖެ	divehira'je
-ދިވެހިރާއްޖޭގައި	divehira'jega'i
-ދިފާޢުގައި	difaʿuga'i
-ދިޔުމުގެ	diyumuge
-ދީނަށް	dinas
-ދީނަކަށް	dinakas
-ދީނާއި،	dina'i،
-ދީނީ	dini
-ދީނުގައިވަ	dinuga'iva
-ދީނުގައިވާ	dinuga'iva
-ދީން	din
-ދީބާޖާ	dibaja
-ދީމުޤްރާޠީ	dimuqrati
-ދުށުމާއި،	dusuma'i،
-ދުނިޔެއަށް	duniye'as
-ދުނިޔެއެއްގެ	duniye'e'ge
-ދުނިޔޭގައި	duniyega'i
-ދުޅަހެޔޮކަންމަތީ	dulaheyokanmati
-ދުވަސް	duvas
-ދުވަސްވަރަކީ،	duvasvaraki،
-ދުވަސްވަރާއި،	duvasvara'i،
-ދުވަސްވަރެކެވެ	duvasvarekeve
-ދޫކޮށް	dukos
-ދޫކޮށްލިއިރު،	dukosli'iru،
-ދެނެގަނެ	denegane
-ދެންފަހެ،	denfahe،
-ދެކެން	deken
-ދެކެފަރިތަ	dekefarita
-ދެކޮޅަށް	dekolas
-ދެއްކުމުގެ	de'kumuge
-ދެވިގެންވާ	devigenva
-ދެމިތިބުމުގަޔާއި،	demitibumugaya'i،
-ދެމެހެއްޓުމަށްޓަކައި،	demehe'tumastaka'i،
-ދޭނަމަ،	denama،
-ދޭނެ	dene
-ދޭންވާ	denva
-ދޭދޭ	dede
-ތަނެއްގައި	tane'ga'i
-ތަންތަނުގެ	tantanuge
-ތަރައްޤީ	tara'qi
-ތަރުތީބުކޮށްގެން،	tarutibukosgen،
-ތަރުޖަމާކުރެވިފައި	tarujamakurevifa'i
-ތަރުޖަމާކޮށް	tarujamakos
-ތަރުޖަމާގެންވާ	tarujamagenva
-ތަބަޢީ	tabaʿi
-ތަބާވާން	tabavan
-ތަބާވާންވާނެއެވެ	tabavanvane'eve
-ތަބާވުމުގެ	tabavumuge
-ތަބާވެގެން،	tabavegen،
-ތަކަކަށް	takakas
-ތަކަކަށްޓަކައި	takakastaka'i
-ތަކަކީ،	takaki،
-ތަކަކުން	takakun
-ތަކެއްގެ	take'ge
-ތަފާތު	tafatu
-ތަފާތުކުރުމެއް	tafatukurume'
-ތަފާތެއް	tafate'
-ތަޙައްމަލު	taha'malu
-ތަޢާރުޟުވާ	taʿaruduva
-ތަޢުލީމަކީ،	taʿulimaki،
-ތަޢުލީމާއި	taʿulima'i
-ތަޢުލީމު	taʿulimu
-ތަޢުލީމުގެ	taʿulimuge
-ތަޢުލީމެކެވެ	taʿulimekeve
-ތަޢުލީމެއްގެ	taʿulime'ge
-ތަޢުލީމެވެ	taʿulimeve
-ތިމާ	tima
-ތިމާއާމެދު	tima'amedu
-ތިމާއެކަނި،	tima'ekani،
-ތިމާގެ	timage
-ތިމާގެހަށިގަނޑާއި	timagehasiganda'i
-ތުން،	tun،
-ތެރި	teri
-ތެރެއިން	tere'in
-ތެރެއިންނެވެ	tere'inneve
-ތެރޭގައި	terega'i
-ތެރޭގައި،	terega'i،
-ތެދުވެރި	teduveri
-ލާއިންސާނީ،	la'insani،
-ލިބި	libi
-ލިބިހުރުމާއި،	libihuruma'i،
-ލިބިދިނުމާއެކު،	libidinuma'eku،
-ލިބިދީފައިވާ	libidifa'iva
-ލިބިދީފައިވާ،	libidifa'iva،
-ލިބިދެނީ،	libideni،
-ލިބިދޭ	libide
-ލިބިދޭން	libiden
-ލިބިގަތުމާއި،	libigatuma'i،
-ލިބިގަތުމުގެ	libigatumuge
-ލިބިގަތުމުިގެ	libigatumuige
-ލިބިގެން	libigen
-ލިބިގެންވާ	libigenva
-ލިބިގެންވާކަން	libigenvakan
-ލިބިގެންވެއެވެ	libigenve'eve
-ލިބުން	libun
-ލިބުމުން	libumun
-ލިބެނިވި	libenivi
-ލިބެން	liben
-ލިބެންވާނެ	libenvane
-ލިބޭ	libe
-ލިބޭފަދަ	libefada
-ލިޔާ	liya
-ލުމުގެ	lumuge
-ގަނެވިން	ganevin
-ގަބޫލު	gabulu
-ގައި	ga'i
-ގައި،	ga'i،
-ގުޅިލާމެހިފައިވާ،	gulilamehifa'iva،
-ގުޅިގެން	guligen
-ގުޅުންތައް	gulunta'
-ގުޅުމެއްގެ	gulume'ge
-ގުޅޭގޮތުން	gulegotun
-ގެ	ge
-ގެން	gen
-ގެންވާ	genva
-ގެންގުޅުމާއި،	genguluma'i،
-ގެންގުޅެވިގެން	gengulevigen
-ގެންގުޅެގެން	gengulegen
-ގެންގުޅޭ	gengule
-ގެދޮރާއި،	gedora'i،
-ގޮ	go
-ގޮވާލައިފައެވެ	govala'ifa'eve
-ގޮތަށް	gotas
-ގޮތަކަށް	gotakas
-ގޮތަކަށް،	gotakas،
-ގޮތަކީ	gotaki
-ގޮތަކުން	gotakun
-ގޮތާއި،	gota'i،
-ގޮތުން	gotun
-ގޮތުން،	gotun،
-ގޮތުންނާއި،	gotunna'i،
-ގޮތުންނެވެ	gotunneve
-ގޮތުގައި،	gotuga'i،
-ގޮތުގައެވެ	gotuga'eve
-ގޮތުގެ	gotuge
-ގޮތެއް	gote'
-ގޮތެއްގައި،	gote'ga'i،
-ގޮތެއްގެ	gote'ge
-ގޮތެވެ	goteve
-ގޮތް	got
-ގޮތްގޮތަށް	gotgotas
-ސަރަޙައްދަކީ	saraha'daki
-ސަރަޙައްދުގެ	saraha'duge
-ސަރުކާރުން	sarukarun
-ސަރުކާރުންދޭ	sarukarunde
-ސަރުކާރުގެ	sarukaruge
-ސަބަބަކާ	sababaka
-ސަބަބު	sababu
-ސަބަބުން	sababun
-ސައިންސްގެ	sa'insge
-ސަމާލުކަން	samalukan
-ސަމާލުކަމެއް	samalukame'
-ސަލާމަތް	salamat
-ސިއްރު	si'ru
-ސިއްރުން	si'run
-ސިޓީގެ	sitige
-ސިޔާދަތީ	siyadati
-ސިޔާސީ	siyasi
-ސިޔާސީގޮތުން	siyasigotun
-ސެޕްޓެމްބަރ	septembar
-ޑިސެމްބަރ	disembar
-ޒަރީޢާއިން	zariʿa'in
-ޒަރީޢާއިންނެވެ	zariʿa'inneve
-ޒާތުގެ	zatuge
-ޖަމާޢަތަކަށް	jamaʿatakas
-ޖަމާޢަތަކަށް،	jamaʿatakas،
-ޖަމާޢަތެވެ	jamaʿateve
-ޖަމާޢަތްތަކުގައި	jamaʿattakuga'i
-ޖަމާޢަތްތަކުގެ	jamaʿattakuge
-ޖަމާޢަތްތައް	jamaʿatta'
-ޖަލްސާއިން	jalsa'in
-ޖިނާއީ	jina'i
-ޖިންސާއި،	jinsa'i،
-ޖެހިފައިވާކަމާއި،	jehifa'ivakama'i،
-ޗުއްޓީ	cu'ti
-ޘަޤާފީ	ttaqafi
-ޙަރަކާތެއް	harakate'
-ޙަރަކާތްތައް،	harakatta'،
-ޙައްޤާއި،	ha'qa'i،
-ޙައްޤު	ha'qu
-ޙައްޤު،	ha'qu،
-ޙައްޤުވެސް	ha'quves
-ޙައްޤުވެސް،	ha'quves،
-ޙައްޤުތަކަށެވެ	ha'qutakaseve
-ޙައްޤުތަކަށް	ha'qutakas
-ޙައްޤުތަކަކަށް	ha'qutakakas
-ޙައްޤުތަކަކާއި	ha'qutakaka'i
-ޙައްޤުތަކަކާއެކު،	ha'qutakaka'eku،
-ޙައްޤުތަކަކީ	ha'qutakaki
-ޙައްޤުތަކާ	ha'qutaka
-ޙައްޤުތަކާއި	ha'qutaka'i
-ޙައްޤުތަކާއި،	ha'qutaka'i،
-ޙައްޤުތަކުގެ	ha'qutakuge
-ޙައްޤުތަކެއް	ha'qutake'
-ޙައްޤުތަކެއް،	ha'qutake'،
-ޙައްޤުތައް	ha'quta'
-ޙައްޤުތައް،	ha'quta'،
-ޙައްޤެއް	ha'qe'
-ޙައްޤެއް،	ha'qe'،
-ޙަޔާތުގައި،	hayatuga'i،
-ޙާލަތްތަކުގައި،	halattakuga'i،
-ޙާލެއްގައި	hale'ga'i
-ޙާޞިލުކުރުމަށްޓަކައި	hasilukurumastaka'i
-ޙާޞިލުކޮށްދޭ،	hasilukosde،
-ޙާޞިލުކޮސްދޭންވީ	hasilukosdenvi
-ޙިއްޞާ	hi'sa
-ޙިމާޔަތް	himayat
-ޙިމާޔަތް،	himayat،
-ޙުރުމަތަށް	hurumatas
-ޙުރުމަތް	hurumat
-ޙުރުމަތްތެރިކޮށް	hurumatterikos
-ޚާއްޞަ	kha'sa
-ޚިދުމަތަށް	khidumatas
-ޚިދުމަތް	khidumat
-ޚިދުމަތްތައް	khidumatta'
-ޚިލާފަށް	khilafas
-ޚިލާފު	khilafu
-ޚިލާފުނުވާ	khilafunuva
-ޚިޔާލު	khiyalu
-ޚިޔާލުފާޅުކުރުމުގެ	khiyalufalukurumuge
-ޚިޔާލުތައް	khiyaluta'
-ޛަރީޢާއިން	dhariʿa'in
-ޝަރީޢަތުގެ	sariʿatuge
-ޝަރީޢަތެއްގައި،	sariʿate'ga'i،
-ޝަރުތުތަކެއްގެ	sarututake'ge
-ޝަރުޢީ	saruʿi
-ޝައުޤުވެރިކަމާއެކު	sa'uquverikama'eku
-ޝަޚްސް	sakhs
-ޝަޚްޞު	sakhsu
-ޞިއްޙަތެއްގައި،	si'hate'ga'i،
-ޞިއްޙީ	si'hi
-ޞުލްހަ	sulha
-ޞުލްޙަވެރިކަން	sulhaverikan
-ޞުލްޙަވެރިކަމާއެކު	sulhaverikama'eku
-ޠަބީޢަތް،	tabiʿat،
-ޢަމަލީގޮތުން	ʿamaligotun
-ޢަމަލު	ʿamalu
-ޢަމަލުކުރަންޖެހޭނީ	ʿamalukuranjeheni
-ޢަމަލުކުރާނެގޮތް	ʿamalukuranegot
-ޢަމަލުތަކާ	ʿamalutaka
-ޢަމަލުތައް	ʿamaluta'
-ޢަމަލެއް	ʿamale'
-ޢަމަލެއް،	ʿamale'،
-ޢަދުލުވެރިކަމާއި،	ʿaduluverikama'i،
-ޢަދުލްވެރި	ʿadulveri
-ޢަދުލްވެރި،	ʿadulveri،
-ޢަޒުމް	ʿazum
-ޢަޒުމްގެ	ʿazumge
-ޢާންމު	ʿanmu
-ޢާންމުންނަށް	ʿanmunnas
-ޢާންމުކުރުމެވެ	ʿanmukurumeve
-ޢާންމުކޮށް	ʿanmukos
-ޢާއިލާއަށް	ʿa'ila'as
-ޢާއިލާއަކީ	ʿa'ila'aki
-ޢާއިލާއާއި،	ʿa'ila'a'i،
-ޢާއިލާއެއް	ʿa'ila'e'
-ޢާއިލާއެއްގެ	ʿa'ila'e'ge
-ޢާއިލާގެ	ʿa'ilage
-ޢާއްމު	ʿa'mu
-ޢާއްމުކޮށް	ʿa'mukos
-ޢާއްމުމިކުރެވެނީ	ʿa'mumikureveni
-ޢުމުރަށް	ʿumuras
-ޤަރާރަކީ	qararaki
-ޤަރާރު	qararu
-ޤަރާރުގައި	qararuga'i
-ޤަރާރެކެވެ	qararekeve
-ޤަބޫލު	qabulu
-ޤަބޫލުކުރާ	qabulukura
-ޤަބޫލުކުރުން	qabulukurun
-ޤަބޫލުކުރުން،	qabulukurun،
-ޤަބޫލުކުރުމުގެ	qabulukurumuge
-ޤަބޫލުކުރެވެންވެސް	qabulukurevenves
-ޤަބޫލުކޮށް،	qabulukos،
-ޤައުމަށް	qa'umas
-ޤައުމަކަށް	qa'umakas
-ޤައުމަކީ،	qa'umaki،
-ޤައުމަކުން	qa'umakun
-ޤައުމަކުންބަލަހައްޓަމުންދާ	qa'umakunbalaha'tamunda
-ޤައުމީ	qa'umi
-ޤައުމު	qa'umu
-ޤައުމުތަކުން	qa'umutakun
-ޤައުމުތަކުގެ	qa'umutakuge
-ޤައުމުތަކެއްގެ	qa'umutake'ge
-ޤައުމުގެ	qa'umuge
-ޤައުމެއް	qa'ume'
-ޤަދަރަށް	qadaras
-ޤަދަރު	qadaru
-ޤަދަރުވެރިވުންފަދަ،	qadaruverivunfada،
-ޤަދަރުވެރިވުމާއި،	qadaruverivuma'i،
-ޤަޢުމުތަކަށް	qaʿumutakas
-ޤަޢުމުތަކުގައި	qaʿumutakuga'i
-ޤާނޫނީ	qanuni
-ޤާނޫނު	qanunu
-ޤާނޫނުން	qanunun
-ޤާނޫނުގައި	qanunuga'i
-ޤާނޫނުގައިވާ	qanunuga'iva
-ޤާނޫނުގެ	qanunuge
-ޤާއިމު	qa'imu
-ޤާއިމުކޮށް	qa'imukos
-ޤާއިމުވެ	qa'imuve
-ޤާއިމްކޮށް	qa'imkos
-ތިލަދުންމަތީ އުތުރުބުރި	tiladunmati 'uturuburi
-ތިލަދުންމަތީ ދެކުނުބުރި	tiladunmati dekunuburi
-މިލަދުންމަޑުލު އުތުރުބުރި	miladunmadulu 'uturuburi
-މިލަދުންމަޑުލު ދެކުނުބުރި	miladunmadulu dekunuburi
-މާޅޮސްމަޑުލު އުތުރުބުރި	malosmadulu 'uturuburi
-މާޅޮސްމަޑުލު ދެކުނުބުރި	malosmadulu dekunuburi
-ފާދިއްޕޮޅު	fadi'polu
-މާލެ އަތޮޅު	male 'atolu
-އަރިއަތޮޅު އުތުރުބުރި	'ari'atolu 'uturuburi
-އަރިއަތޮޅު ދެކުނުބުރި	'ari'atolu dekunuburi
-ފެލިދެ އަތޮޅު	felide 'atolu
-މުލަކަތޮޅު	mulakatolu
-ނިލަންދެއަތޮޅު އުތުރުބުރި	nilande'atolu 'uturuburi
-ނިލަންދެއަތޮޅު ދެކުނުބުރި	nilande'atolu dekunuburi
-ކޮޅުމަޑުލު	kolumadulu
-ހައްދުންމަތި	ha'dunmati
-ހުވަދުއަތޮޅު އުތުރުބުރި	huvadu'atolu 'uturuburi
-ހުވަދުއަތޮޅު ދެކުނުބުރި	huvadu'atolu dekunuburi
-ފުވައްމުލައް	fuva'mula'
-އައްޑޫ	'a'du
-އަބްދުﷲ ޔާމީން އަބްދުލް ގައްޔޫމް	'abduallh yamin 'abdul ga'yum
-މުހައްމަދު ނަޝީދު	muha'madu nasidu
-އިބްރާހިމް ނާޞިރު ރަންނަބަނޑޭރި ކިލޭގެފާނު	'ibrahim nasiru rannabanderi kilegefanu
-ސުލްޠާން މުޙައްމަދު ޣިޔާޘުއްދީނު	sultan muha'madu giyattu'dinu
+# columns: source	Maldivian-Latin/BGN	Maldivian-Latin/BGN; Latin-ASCII	Any-Latin; Latin-ASCII
+ހަރުދަނާ	harudhanaa	harudhanaa	harudana
+ހައިސިއްޔަތުން،	haisiyyathun,	haisiyyathun,	ha'isi'yatun،
+ހައިސިއްޔަތުގެ	haisiyyathuge	haisiyyathuge	ha'isi'yatuge
+ހައްޔަރުކޮށްފައި،	hayyarukoffai,	hayyarukoffai,	ha'yarukosfa'i،
+ހައްޤު	haqqu	haqqu	ha'qu
+ހަމަ	hama	hama	hama
+ހަމަހަމަ	hamahama	hamahama	hamahama
+ހަމަހަމަކަން	hamahamakan	hamahamakan	hamahamakan
+ހަމަހަމަކަންމަތީ	hamahamakanmathee	hamahamakanmathee	hamahamakanmati
+ހަމަހަމަވެގެންވާ	hamahamavegenvaa	hamahamavegenvaa	hamahamavegenva
+ހަމަކޮންމެ	hamakonme	hamakonme	hamakonme
+ހަމައެކަނި	hamaekani	hamaekani	hama'ekani
+ހަމަތަކަށާއި،	hamathakashaai,	hamathakashaai,	hamatakasa'i،
+ހަމަތަކަށް	hamathakah	hamathakah	hamatakas
+ހަމަތަކެއްގެ	hamathakegge	hamathakegge	hamatake'ge
+ހަމަތަކެއްގެމަތިން	hamathakeggemathin	hamathakeggemathin	hamatake'gematin
+ހަމަޖެހިފައިވާ	hamajehifaivaa	hamajehifaivaa	hamajehifa'iva
+ހާމަކުރަންބޭނުންވާ	haamakuranbeynunvaa	haamakuranbeynunvaa	hamakuranbenunva
+ހާމަކުރުމުގެ	haamakurumuge	haamakurumuge	hamakurumuge
+ހާމަވެ	haamave	haamave	hamave
+ހިނދު؛	hin'dhu;	hin'dhu;	hindu؛
+ހިނދުގައި،	hin'dhugai,	hin'dhugai,	hinduga'i،
+ހިނގާ	hin'gaa	hin'gaa	hinga
+ހިންގާ	hingaa	hingaa	hinga
+ހިންގުމަށް	hingumah	hingumah	hingumas
+ހިންގުމުގައި،	hingumugai,	hingumugai,	hingumuga'i،
+ހިމެނި	himeni	himeni	himeni
+ހިމެނެއެވެ	himeneeve	himeneeve	himene'eve
+ހިމެނޭ	himeney	himeney	himene
+ހިމެނޭކަމަކަށް	himeneykamakah	himeneykamakah	himenekamakas
+ހިމެނޭގޮތުން،	himeneygothun,	himeneygothun,	himenegotun،
+ހިފެހެއްޓިގެން	hifehettigen	hifehettigen	hifehe'tigen
+ހިފެހެއްޓުމާ	hifehettumaa	hifehettumaa	hifehe'tuma
+ހިފެވިގެން	hifevigen	hifevigen	hifevigen
+ހިތައި،	hithai,	hithai,	hita'i،
+ހިތުން	hithun	hithun	hitun
+ހިތުން،	hithun,	hithun,	hitun،
+ހިތްވަރު	hiyvaru	hiyvaru	hitvaru
+ހުނަރުތަކުގެ	hunaruthakuge	hunaruthakuge	hunarutakuge
+ހުނަރުތައް	hunaruthah	hunaruthah	hunaruta'
+ހުރަހެޅިގެން	hurahelhigen	hurahelhigen	huraheligen
+ހުރަހެޅުމަށް،	hurahelhumah,	hurahelhumah,	hurahelumas،
+ހުރަހެއް	huraheh	huraheh	hurahe'
+ހުރި	huri	huri	huri
+ހުރިހާ	hurihaa	hurihaa	huriha
+ހުރުމަތްތެރިކޮށް	hurumaiytherikoh	hurumaiytherikoh	hurumatterikos
+ހުރުމުގެ	hurumuge	hurumuge	hurumuge
+ހުރެ	hure	hure	hure
+ހުރެއެވެ	hureeve	hureeve	hure'eve
+ހުޅުވާލެވިފައިވާ	hulhuvaalevifaivaa	hulhuvaalevifaivaa	huluvalevifa'iva
+ހުސްވަގުތާއި	husvaguthaai	husvaguthaai	husvaguta'i
+ހެދުމަކީ،	hedhumakee,	hedhumakee,	hedumaki،
+ހެދުމާއި،	hedhumaai,	hedhumaai,	heduma'i،
+ހެދުމުގެ	hedhumuge	hedhumuge	hedumuge
+ހެޔޮ	heyo	heyo	heyo
+ހެޔޮބުއްދިއަށް	heyobuhdhiah	heyobuhdhiah	heyobu'di'as
+ހެޔޮބުއްދީގެ	heyobuhdheege	heyobuhdheege	heyobu'dige
+ހެޔޮވިސްނުމަށް	heyovisnumah	heyovisnumah	heyovisnumas
+ހޭލުންތެރިކަން	heyluntherikan	heyluntherikan	helunterikan
+ހޭލުންތެރިކުރުމަކީ،	heyluntherikurumakee,	heyluntherikurumakee,	helunterikurumaki،
+ހޮވޭ	hovey	hovey	hove
+ހޮދުމުގެ	hodhumuge	hodhumuge	hodumuge
+ހޯދައި	hoadhai	hoadhai	hoda'i
+ހޯދައި،	hoadhai,	hoadhai,	hoda'i،
+ހޯދައިދިނުމަށް	hoadhaidhinumah	hoadhaidhinumah	hoda'idinumas
+ހޯދައިގެން	hoadhaigen	hoadhaigen	hoda'igen
+ހޯދާ	hoadhaa	hoadhaa	hoda
+ހޯދިދާނެ	hoadhidhaane	hoadhidhaane	hodidane
+ހޯދުމާއި،	hoadhumaai,	hoadhumaai,	hoduma'i،
+ހޯދުމުގެ	hoadhumuge	hoadhumuge	hodumuge
+ހޯދޭނެ	hoadheyne	hoadheyne	hodene
+ނަމަވެސް	namaves	namaves	namaves
+ނަމަވެސް،	namaves,	namaves,	namaves،
+ނަފްސަށާއި،	nafsashaai,	nafsashaai,	nafsasa'i،
+ނަފްސުގެ	nafsuge	nafsuge	nafsuge
+ނަތީޖާ	natheejaa	natheejaa	natija
+ނަތީޖާއަށް	natheejaaah	natheejaaah	natija'as
+ނަތީޖާއެއްގެ	natheejaaegge	natheejaaegge	natija'e'ge
+ނަސްލަށް	naslah	naslah	naslas
+ނަސްލާއި،	naslaai,	naslaai,	nasla'i،
+ނަސްލީ	naslee	naslee	nasli
+ނަޒަރުން	nazarun	nazarun	nazarun
+ނިގުޅައި	nigulhai	nigulhai	nigula'i
+ނިގުޅައިނުގަނެވޭނެ	nigulhainuganeveyne	nigulhainuganeveyne	nigula'inuganevene
+ނިގުޅައިގަނެވިގެން	nigulhaiganevigen	nigulhaiganevigen	nigula'iganevigen
+ނިސްބަތެއް،	nisbatheh,	nisbatheh,	nisbate'،
+ނިސްބަތް	nisbaiy	nisbaiy	nisbat
+ނިސްބަތްވާ	nisbaiyvaa	nisbaiyvaa	nisbatva
+ނިސްބަތްވުމާއި،	nisbaiyvumaai,	nisbaiyvumaai,	nisbatvuma'i،
+ނިޒާމެއް،	nizaameh,	nizaameh,	nizame'،
+ނިޔަތުގައި،	niyathugai,	niyathugai,	niyatuga'i،
+ނިޔާ	niyaa	niyaa	niya
+ނުހަނު	nuhanu	nuhanu	nuhanu
+ނުކުޅެދުމުން،	nukulhedhumun,	nukulhedhumun,	nukuledumun،
+ނުކޮށް	nukoh	nukoh	nukos
+ނުވަތަ	nuvatha	nuvatha	nuvata
+ނުވާ	nuvaa	nuvaa	nuva
+ނުވާނަމަ،	nuvaanama,	nuvaanama,	nuvanama،
+ނުވާނެއެވެ	nuvaaneeve	nuvaaneeve	nuvane'eve
+ނުވާނޭ	nuvaaney	nuvaaney	nuvane
+ނުފޫޒެއްނެތި،	nufoozennethi,	nufoozennethi,	nufuze'neti،
+ނުދީ،	nudhee,	nudhee,	nudi،
+ނުލިބުމުން	nulibumun	nulibumun	nulibumun
+ނުޖެހޭ	nujehey	nujehey	nujehe
+ނޫން	noon	noon	nun
+ނެތި،	nethi,	nethi,	neti،
+ނެތިކޮށްލުމަށް	nethikollumah	nethikollumah	netikoslumas
+ނެތިއެވެ	nethieve	nethieve	neti'eve
+ނެތިގެން	nethigen	nethigen	netigen
+ނެތުމުން،	nethumun,	nethumun,	netumun،
+ނެތް	neiy	neiy	net
+ނެތްފަދަ	neiyfadha	neiyfadha	netfada
+ނެގުމަކާނުލައި،	negumakaanulai,	negumakaanulai,	negumakanula'i،
+ންސާނީ	nsaanee	nsaanee	nsani
+ރައްކަތެރިކަން	rakkatherikan	rakkatherikan	ra'katerikan
+ރައްކާތެރި	rakkaatheri	rakkaatheri	ra'kateri
+ރައްކާތެރިކަން	rakkaatherikan	rakkaatherikan	ra'katerikan
+ރައްކާތެރިކަމަށާއި،	rakkaatherikamashaai,	rakkaatherikamashaai,	ra'katerikamasa'i،
+ރައްކާތެރިކަމުގެ	rakkaatherikamuge	rakkaatherikamuge	ra'katerikamuge
+ރައްޔިތުން	rayyithun	rayyithun	ra'yitun
+ރައްޔިތުންގެ	rayyithunge	rayyithunge	ra'yitunge
+ރަސްމީ	rasmee	rasmee	rasmi
+ރަޙްމަތްތެރިކަން،	raḩmaiytherikan,	rahmaiytherikan,	rahmatterikan،
+ރުހުން،	ruhun,	ruhun,	ruhun،
+ރޫޅާލުމުގައި،	roolhaalumugai,	roolhaalumugai,	rulalumuga'i،
+ރޫޙެއްގައެވެ	rooḩeggaeve	rooheggaeve	ruhe'ga'eve
+ރޮނގުން	ron'gun	ron'gun	rongun
+ރޮނގުން،	ron'gun,	ron'gun,	rongun،
+ބަހަށް	bahah	bahah	bahas
+ބަހައްޓައިގެން	bahattaigen	bahattaigen	baha'ta'igen
+ބަހާއި،	bahaai,	bahaai,	baha'i،
+ބަހުން	bahun	bahun	bahun
+ބަންދުކޮށްފައި	bandhukoffai	bandhukoffai	bandukosfa'i
+ބައިނަލްއަޤްވާމީ	bainalaqvaamee	bainalaqvaamee	ba'inal'aqvami
+ބައިވެރިވުމުގެ	baiverivumuge	baiverivumuge	ba'iverivumuge
+ބައެކެވެ	baekeve	baekeve	ba'ekeve
+ބައެއްގެ	baegge	baegge	ba'e'ge
+ބަދަލުކުރުމުގެ	badhalukurumuge	badhalukurumuge	badalukurumuge
+ބަލައި،	balai,	balai,	bala'i،
+ބަލައިގަނެ	balaigane	balaigane	bala'igane
+ބަލައިގަތުމާއި،	balaigathumaai,	balaigathumaai,	bala'igatuma'i،
+ބަލާއިރު	balaairu	balaairu	bala'iru
+ބަލިވުމުން،	balivumun,	balivumun,	balivumun،
+ބަލިވެ	balive	balive	balive
+ބަޔަކަށް	bayakah	bayakah	bayakas
+ބަޔަކާ	bayakaa	bayakaa	bayaka
+ބަޔަކާއި	bayakaai	bayakaai	bayaka'i
+ބަޔަކު	bayaku	bayaku	bayaku
+ބަޔާންކޮށްފައިވާ	bayaankoffaivaa	bayaankoffaivaa	bayankosfa'iva
+ބަޔާންވެގެންވާ	bayaanvegenvaa	bayaanvegenvaa	bayanvegenva
+ބަޣާވާތަށް	baghaavaathah	baghaavaathah	bagavatas
+ބާރަކުންވެސް،	baarakunves,	baarakunves,	barakunves،
+ބާރު	baaru	baaru	baru
+ބާރުން	baarun	baarun	barun
+ބާރުލައި	baarulai	baarulai	barula'i
+ބާރުގެ	baaruge	baaruge	baruge
+ބާއްވައިގެން،	baavvaigen,	baavvaigen,	ba'va'igen،
+ބާވަތެއްވެސް	baavathevves	baavathevves	bavate'ves
+ބާވަތެއްގެ	baavathegge	baavathegge	bavate'ge
+ބާވަތް	baavaiy	baavaiy	bavat
+ބިނާކުރުމަށާއި،	binaakurumashaai,	binaakurumashaai,	binakurumasa'i،
+ބިނާކުރުމުގެ	binaakurumuge	binaakurumuge	binakurumuge
+ބިނާކޮށް	binaakoh	binaakoh	binakos
+ބިނާކޮށް،	binaakoh,	binaakoh,	binakos،
+ބިނާވެފައި	binaavefai	binaavefai	binavefa'i
+ބިނާވެގެންވާ	binaavegenvaa	binaavegenvaa	binavegenva
+ބިރުވެރިކަމުން	biruverikamun	biruverikamun	biruverikamun
+ބެހޭ	behey	behey	behe
+ބެލުމުގެ	belumuge	belumuge	belumuge
+ބެލެވިގެން	belevigen	belevigen	belevigen
+ބެލެވޭ	belevey	belevey	beleve
+ބޭނުން	beynun	beynun	benun
+ބޭނުން،	beynun,	beynun,	benun،
+ބޭނުންކޮށް	beynunkoh	beynunkoh	benunkos
+ބޭނުންވާ	beynunvaa	beynunvaa	benunva
+ބޭނުންވާނެ	beynunvaane	beynunvaane	benunvane
+ބޭނުންވި	beynunvi	beynunvi	benunvi
+ބޭނުންތަނަކަށް	beynunthanakah	beynunthanakah	benuntanakas
+ބޭނުންތަކުންނާއި	beynunthakunnaai	beynunthakunnaai	benuntakunna'i
+ބޭނުންތެރި	beynuntheri	beynuntheri	benunteri
+ބޭރު	beyru	beyru	beru
+ބޭރުން	beyrun	beyrun	berun
+ބޭރުކޮށްގެންވެސް	beyrukoggenves	beyrukoggenves	berukosgenves
+ބޭއްވޭ،	beyvvey,	beyvvey,	be've،
+ބޮޑު	bodu	bodu	bodu
+ޅައުމުރުގެ	lhaumuruge	lhaumuruge	la'umuruge
+ކަހަލަ	kahala	kahala	kahala
+ކަނޑަނާޅާހާހިނދަކު،	kan'danaalhaahaahin'dhaku,	kan'danaalhaahaahin'dhaku,	kandanalahahindaku،
+ކަނޑައަޅައި،	kan'daalhai,	kan'daalhai,	kanda'ala'i،
+ކަނޑައަޅާފައި	kan'daalhaafai	kan'daalhaafai	kanda'alafa'i
+ކަނޑައެޅި	kan'daelhi	kan'daelhi	kanda'eli
+ކަނޑައެޅިހިނދު؛	kan'daelhihin'dhu;	kan'daelhihin'dhu;	kanda'elihindu؛
+ކަނޑައެޅިފައި	kan'daelhifai	kan'daelhifai	kanda'elifa'i
+ކަނޑައެޅިފައިވާ	kan'daelhifaivaa	kan'daelhifaivaa	kanda'elifa'iva
+ކަނޑައެޅިގެން	kan'daelhigen	kan'daelhigen	kanda'eligen
+ކަނޑައެޅޭނީ،	kan'daelheynee,	kan'daelheynee,	kanda'eleni،
+ކަންކަން	kankan	kankan	kankan
+ކަންކަމަށް،	kankamah,	kankamah,	kankamas،
+ކަންކަމުން	kankamun	kankamun	kankamun
+ކަންކަމުން،	kankamun,	kankamun,	kankamun،
+ކަންކަމެވެ	kankameve	kankameve	kankameve
+ކައިވެނި	kaiveni	kaiveni	ka'iveni
+ކައިވެނީގައި	kaiveneegai	kaiveneegai	ka'iveniga'i
+ކައިވެނީގެ	kaiveneege	kaiveneege	ka'ivenige
+ކައިވެންޏެއް	kaivengneh	kaivengneh	ka'ivenne'
+ކަމަށް	kamah	kamah	kamas
+ކަމަކަށް	kamakah	kamakah	kamakas
+ކަމަކަށް،	kamakah,	kamakah,	kamakas،
+ކަމަކަށްވީހިނދު؛	kamakavveehin'dhu;	kamakavveehin'dhu;	kamakasvihindu؛
+ކަމަކާ	kamakaa	kamakaa	kamaka
+ކަމާއި،	kamaai,	kamaai,	kama'i،
+ކަމާގުޅޭ	kamaagulhey	kamaagulhey	kamagule
+ކަމުގައި	kamugai	kamugai	kamuga'i
+ކަމުގައިވިޔަސް،	kamugaiviyas,	kamugaiviyas,	kamuga'iviyas،
+ކަމުގައިވީ	kamugaivee	kamugaivee	kamuga'ivi
+ކަމުގައިވީހިނދު؛	kamugaiveehin'dhu;	kamugaiveehin'dhu;	kamuga'ivihindu؛
+ކަމުގެ	kamuge	kamuge	kamuge
+ކަމެއް	kameh	kameh	kame'
+ކަމެއް،	kameh,	kameh,	kame'،
+ކަމޭހިތެވިގެންވާ	kameyhithevigenvaa	kameyhithevigenvaa	kamehitevigenva
+ކާނާއާއި،	kaanaaaai,	kaanaaaai,	kana'a'i،
+ކިބައިން،	kibain,	kibain,	kiba'in،
+ކުށެއް	kusheh	kusheh	kuse'
+ކުށެއްނެތް	kushenneiy	kushenneiy	kuse'net
+ކުށެއްގެ	kushegge	kushegge	kuse'ge
+ކުށް	kuh	kuh	kus
+ކުށްކުށުގައި	kukkushugai	kukkushugai	kuskusuga'i
+ކުށްވެރި	kuvveri	kuvveri	kusveri
+ކުށްވެރިވެއްޖެ	kuvverivejje	kuvverivejje	kusverive'je
+ކުރަންބޭނުންވާ	kuranbeynunvaa	kuranbeynunvaa	kuranbenunva
+ކުރަންވާނީ	kuranvaanee	kuranvaanee	kuranvani
+ކުރަންވާނީ،	kuranvaanee,	kuranvaanee,	kuranvani،
+ކުރަންޖެހޭ	kuranjehey	kuranjehey	kuranjehe
+ކުރާ	kuraa	kuraa	kura
+ކުރިއަރުވަން	kuriaruvan	kuriaruvan	kuri'aruvan
+ކުރިއިރު	kuriiru	kuriiru	kuri'iru
+ކުރިއެރުން	kurierun	kurierun	kuri'erun
+ކުރިއެރުންތަކާއި	kurierunthakaai	kurierunthakaai	kuri'eruntaka'i
+ކުރިއެރުންތަކުން	kurierunthakun	kurierunthakun	kuri'eruntakun
+ކުރިއެރުވުމަށާއި،ޤައުމުތަކުގެ	kurieruvumashaai,qaumuthakuge	kurieruvumashaai,qaumuthakuge	kuri'eruvumasa'i،qa'umutakuge
+ކުރިއެރުވުމަށް	kurieruvumah	kurieruvumah	kuri'eruvumas
+ކުރިއެރުވުމަށްޓަކައި،	kurieruvumattakai,	kurieruvumattakai,	kuri'eruvumastaka'i،
+ކުރިމަތިވުމެއް	kurimathivumeh	kurimathivumeh	kurimativume'
+ކުރިމަތިލާން	kurimathilaan	kurimathilaan	kurimatilan
+ކުރިމަތީގައި	kurimatheegai	kurimatheegai	kurimatiga'i
+ކުރިމަތީގައި،	kurimatheegai,	kurimatheegai,	kurimatiga'i،
+ކުރުވަން	kuruvan	kuruvan	kuruvan
+ކުރުވުމުގައި،	kuruvumugai,	kuruvumugai,	kuruvumuga'i،
+ކުރުމަށެވެ	kurumasheve	kurumasheve	kurumaseve
+ކުރުމަށް	kurumah	kurumah	kurumas
+ކުރުމަށް،	kurumah,	kurumah,	kurumas،
+ކުރުމަކާނުލައި	kurumakaanulai	kurumakaanulai	kurumakanula'i
+ކުރުމަކީ،	kurumakee,	kurumakee,	kurumaki،
+ކުރުމާއި،	kurumaai,	kurumaai,	kuruma'i،
+ކުރުމުން،	kurumun,	kurumun,	kurumun،
+ކުރުމުގައި	kurumugai	kurumugai	kurumuga'i
+ކުރުމުގައި،	kurumugai,	kurumugai,	kurumuga'i،
+ކުރުމުގަޔާއި،	kurumugayaai,	kurumugayaai,	kurumugaya'i،
+ކުރުމުގެ	kurumuge	kurumuge	kurumuge
+ކުރުމެއް	kurumeh	kurumeh	kurume'
+ކުރުމެއްނެތި،	kurumennethi,	kurumennethi,	kurume'neti،
+ކުރެއެވެ	kureeve	kureeve	kure'eve
+ކުރެވިފައިވާ،	kurevifaivaa,	kurevifaivaa,	kurevifa'iva،
+ކުރެވިގެން	kurevigen	kurevigen	kurevigen
+ކުރެވިގެންވާ	kurevigenvaa	kurevigenvaa	kurevigenva
+ކުރެވެންވާނެ	kurevenvaane	kurevenvaane	kurevenvane
+ކުރެވޭ	kurevey	kurevey	kureve
+ކުރެވޭނަމަ،	kureveynama,	kureveynama,	kurevenama،
+ކުރެވޭނީ،	kureveynee,	kureveynee,	kureveni،
+ކުރެވޭނެ	kureveyne	kureveyne	kurevene
+ކުދިންނަށް	kudhinnah	kudhinnah	kudinnas
+ކުދިންނަށްވީނަމަ	kudhinnavveenama	kudhinnavveenama	kudinnasvinama
+ކުދިންގެ	kudhinge	kudhinge	kudinge
+ކުދީންނަކީވެސް	kudheennakeeves	kudheennakeeves	kudinnakives
+ކުދީންނެވެ	kudheenneve	kudheenneve	kudinneve
+ކުލައާއި،	kulaaai,	kulaaai,	kula'a'i،
+ކުޑައިމީސްކަން	kudaimeeskan	kudaimeeskan	kuda'imiskan
+ކެނޑުމުގެ	ken'dumuge	ken'dumuge	kendumuge
+ކޮށް	koh	koh	kos
+ކޮށް،	koh,	koh,	kos،
+ކޮށްފައިވާ	koffaivaa	koffaivaa	kosfa'iva
+ކޮށްފާނެ	koffaane	koffaane	kosfane
+ކޮށްގެން،	koggen,	koggen,	kosgen،
+ކޮންމެ	konme	konme	konme
+އދ	dh	dh	'd
+އަހަންމިއްޔަތެއް	ahanmiyyatheh	ahanmiyyatheh	'ahanmi'yate'
+އަހަރުގެ	aharuge	aharuge	'aharuge
+އަނބި	an'bi	an'bi	'anbi
+އަނިޔާވެރި،	aniyaaveri,	aniyaaveri,	'aniyaveri،
+އަނިޔާވެރިކަމަށާއި،	aniyaaverikamashaai,	aniyaaverikamashaai,	'aniyaverikamasa'i،
+އަނިޔާވެރިކަމާއި	aniyaaverikamaai	aniyaaverikamaai	'aniyaverikama'i
+އަނެކަކާމެދު	anekakaamedhu	anekakaamedhu	'anekakamedu
+އަންހެނަކަށް،	anhenakah,	anhenakah,	'anhenakas،
+އަންހެނުންގެ	anhenunge	anhenunge	'anhenunge
+އަންނައުނާއި،	annaunaai,	annaunaai,	'anna'una'i،
+އަންގައިދިނުމުގެ	angaidhinumuge	angaidhinumuge	'anga'idinumuge
+އަންގައިދިގެން	angaidhigen	angaidhigen	'anga'idigen
+އަންގައިދީގެންނާއި	angaidheegennaai	angaidheegennaai	'anga'idigenna'i
+އަރާމު	araamu	araamu	'aramu
+އަބަދުމެ	abadhume	abadhume	'abadume
+އަބުރަށް	aburah	aburah	'aburas
+އަޅައިގެން،	alhaigen,	alhaigen,	'ala'igen،
+އަޅާފައިވާ	alhaafaivaa	alhaafaivaa	'alafa'iva
+އަޅުންގެ	alhunge	alhunge	'alunge
+އަޅުކަން	alhukan	alhukan	'alukan
+އަޅުވެތިކަމާއި،	alhuvethikamaai,	alhuvethikamaai,	'aluvetikama'i،
+އަޅުވެތިކަމުގައި،	alhuvethikamugai,	alhuvethikamugai,	'aluvetikamuga'i،
+އައުމުގެ	aumuge	aumuge	'a'umuge
+އަމާޒު	amaazu	amaazu	'amazu
+އަމާޒުކޮށްގެން،	amaazukoggen,	amaazukoggen,	'amazukosgen،
+އަމިއްލަ	amilla	amilla	'ami'la
+އަދަބަށްވުރެ	adhabavvure	adhabavvure	'adabasvure
+އަދަބީ	adhabee	adhabee	'adabi
+އަދަބުތަކަށް	adhabuthakah	adhabuthakah	'adabutakas
+އަދަބެއް،	adhabeh,	adhabeh,	'adabe'،
+އަދާކުރަންޖެހޭ	adhaakuranjehey	adhaakuranjehey	'adakuranjehe
+އަދި	adhi	adhi	'adi
+އަދި،	adhi,	adhi,	'adi،
+އަގުހުރި	aguhuri	aguhuri	'aguhuri
+އަގެއް	ageh	ageh	'age'
+އަސާސަކަށް	asaasakah	asaasakah	'asasakas
+އަސާސަކީ،	asaasakee,	asaasakee,	'asasaki،
+އަސާސީ	asaasee	asaasee	'asasi
+އަސާސީން	asaaseen	asaaseen	'asasin
+އަސްލަކާ	aslakaa	aslakaa	'aslaka
+އަޞްލާ	aşlaa	aslaa	'asla
+އާލާ	aalaa	aalaa	'ala
+އާލާކުރަން	aalaakuran	aalaakuran	'alakuran
+އާލާކުރުމަށް،	aalaakurumah,	aalaakurumah,	'alakurumas،
+އި	i	i	'i
+އިން	in	in	'in
+އިންނަ	inna	inna	'inna
+އިންތަކަށް	inthakah	inthakah	'intakas
+އިންތަކެއް	inthakeh	inthakeh	'intake'
+އިންތިޒާމް	inthizaam	inthizaam	'intizam
+އިންތިޚާބު	inthikhaabu	inthikhaabu	'intikhabu
+އިންތިޚާބުތަކެއްގެ	inthikhaabuthakegge	inthikhaabuthakegge	'intikhabutake'ge
+އިންސާނާއަށް	insaanaaah	insaanaaah	'insana'as
+އިންސާނާގެ	insaanaage	insaanaage	'insanage
+އިންސާނީ	insaanee	insaanee	'insani
+އިންސާނުންވެސް	insaanunves	insaanunves	'insanunves
+އިންސާނުންގެ	insaanunge	insaanunge	'insanunge
+އިންސާފުވެރިނޫން	insaafuverinoon	insaafuverinoon	'insafuverinun
+އިންސާފުގެ	insaafuge	insaafuge	'insafuge
+އިންޞާފުވެރި	inşaafuveri	insaafuveri	'insafuveri
+އިބްތިދާއީ	ibthidhaaee	ibthidhaaee	'ibtida'i
+އިމުގެ	imuge	imuge	'imuge
+އިމެއް	imeh	imeh	'ime'
+އިތުރު	ithuru	ithuru	'ituru
+އިތުރުކުރުމަށް	ithurukurumah	ithurukurumah	'iturukurumas
+އިލްތިޒާމުތަކެއް	ilthizaamuthakeh	ilthizaamuthakeh	'iltizamutake'
+އިލްތިޒާމުތައް	ilthizaamuthah	ilthizaamuthah	'iltizamuta'
+އިސް	is	is	'is
+އިސްލާމްދީނުގެ	islaamdheenuge	islaamdheenuge	'islamdinuge
+އިޖްތިމާޢީ	ijthimaa'ee	ijthimaa'ee	'ijtimaʿi
+އިޙްތިރާމް	iḩthiraam	ihthiraam	'ihtiram
+އިޙްތިޔާރު	iḩthiyaaru	ihthiyaaru	'ihtiyaru
+އިޚްތިޔާރު	ikhthiyaaru	ikhthiyaaru	'ikhtiyaru
+އިޚްތިޔާރުކުރުމުގެ	ikhthiyaarukurumuge	ikhthiyaarukurumuge	'ikhtiyarukurumuge
+އިޢުލާނު	i'ulaanu	i'ulaanu	'iʿulanu
+އިޢުލާނުކޮށްފައިވާ	i'ulaanukoffaivaa	i'ulaanukoffaivaa	'iʿulanukosfa'iva
+އިޢްލާނު	i'laanu	i'laanu	'iʿlanu
+އިޤްރާރާއި	iqraaraai	iqraaraai	'iqrara'i
+އިޤްރާރުވެ	iqraaruve	iqraaruve	'iqraruve
+އިޤްތިޞާދީ،	iqthişaadhee,	iqthisaadhee,	'iqtisadi،
+އުނގަންނައިދީގެން،	un'gannaidheegen,	un'gannaidheegen,	'unganna'idigen،
+އުނގެނުން	un'genun	un'genun	'ungenun
+އުނގެނުމުގެ	un'genumuge	un'genumuge	'ungenumuge
+އުނި	uni	uni	'uni
+އުނިކަން	unikan	unikan	'unikan
+އުނިކަމެއް	unikameh	unikameh	'unikame'
+އުންމީދު	unmeedhu	unmeedhu	'unmidu
+އުޅުމާއި،	ulhumaai,	ulhumaai,	'uluma'i،
+އުޅެވޭނެ	ulheveyne	ulheveyne	'ulevene
+އުޅެގެން،	ulhegen,	ulhegen,	'ulegen،
+އުފަންވަނީ،	ufanvanee,	ufanvanee,	'ufanvani،
+އުފަންވީ	ufanvee	ufanvee	'ufanvi
+އުފައްދާ	ufahdhaa	ufahdhaa	'ufa'da
+އުފުލުމެވެ	ufulumeve	ufulumeve	'ufulumeve
+އުފުލޭ	ufuley	ufuley	'ufule
+އުފެދިފައިވާ	ufedhifaivaa	ufedhifaivaa	'ufedifa'iva
+އުފެދުން	ufedhun	ufedhun	'ufedun
+އުސޫލުތައް	usooluthah	usooluthah	'usuluta'
+އުޖޫރަ،	ujoora,	ujoora,	'ujura،
+އުޖޫރައެއް	ujooraeh	ujooraeh	'ujura'e'
+އުޚުއްވަތްތެރިކަމުގެ	ukhuvvaiytherikamuge	ukhuvvaiytherikamuge	'ukhu'vatterikamuge
+އުޞޫލުތަކާ	uşooluthakaa	usooluthakaa	'usulutaka
+އުޞޫލުތަކެއްގެ	uşooluthakegge	usooluthakegge	'usulutake'ge
+އެ	e	e	'e
+އެހީތެރިކަމާއި	eheetherikamaai	eheetherikamaai	'ehiterikama'i
+އެހެން	ehen	ehen	'ehen
+އެހެންކަމުން	ehenkamun	ehenkamun	'ehenkamun
+އެހެންވެސް	ehenves	ehenves	'ehenves
+އެހެންގޮތެއް	ehengotheh	ehengotheh	'ehengote'
+އެނބުރި	en'buri	en'buri	'enburi
+އެނގި	en'gi	en'gi	'engi
+އެންމެ	enme	enme	'enme
+އެންމެހައި	enmehai	enmehai	'enmeha'i
+އެންމެނަށްމެ	enmenamme	enmenamme	'enmenasme
+އެންމެންނަށް،	enmennah,	enmennah,	'enmennas،
+އެންމެންނަކީވެސް	enmennakeeves	enmennakeeves	'enmennakives
+އެބަލައިގަނެ	ebalaigane	ebalaigane	'ebala'igane
+އެކަށައަޅައި،	ekashaalhai,	ekashaalhai,	'ekasa'ala'i،
+އެކަށައަޅާފައި	ekashaalhaafai	ekashaalhaafai	'ekasa'alafa'i
+އެކަށައަޅާފައިވާ	ekashaalhaafaivaa	ekashaalhaafaivaa	'ekasa'alafa'iva
+އެކަށޭނަ	ekasheyna	ekasheyna	'ekasena
+އެކަށޭނަ،	ekasheyna,	ekasheyna,	'ekasena،
+އެކަނޑައެޅި	ekan'daelhi	ekan'daelhi	'ekanda'eli
+އެކަނި	ekani	ekani	'ekani
+އެކަންކަން	ekankan	ekankan	'ekankan
+އެކަންކަމަށް	ekankamah	ekankamah	'ekankamas
+އެކަންޏެވެ	ekangneve	ekangneve	'ekanneve
+އެކަކު	ekaku	ekaku	'ekaku
+އެކައިވެނި	ekaiveni	ekaiveni	'eka'iveni
+އެކައިވެންޏަށް	ekaivengnah	ekaivengnah	'eka'ivennas
+އެކަމަކީ	ekamakee	ekamakee	'ekamaki
+އެކަމަކުން	ekamakun	ekamakun	'ekamakun
+އެކަމުން	ekamun	ekamun	'ekamun
+އެކަމެއް	ekameh	ekameh	'ekame'
+އެކިއެކި	ekieki	ekieki	'eki'eki
+އެކުށަކަށް	ekushakah	ekushakah	'ekusakas
+އެކުށުން	ekushun	ekushun	'ekusun
+އެކުވެރި	ekuveri	ekuveri	'ekuveri
+އެކުވެރިކަމުގެ	ekuverikamuge	ekuverikamuge	'ekuverikamuge
+އެކުގައި،	ekugai,	ekugai,	'ekuga'i،
+އެއަށް	eah	eah	'e'as
+އެއިލްތިޒާމުތައް	eilthizaamuthah	eilthizaamuthah	'e'iltizamuta'
+އެއީ	eee	eee	'e'i
+އެއްބާރުލުން	ebbaarulun	ebbaarulun	'e'barulun
+އެއްވެ	evve	evve	'e've
+އެއްވެސް	evves	evves	'e'ves
+އެއްމިންވަރެއްގެ	emminvaregge	emminvaregge	'e'minvare'ge
+އެއްފަދަ	effadha	effadha	'e'fada
+އެއްގޮތަކަށެވެ	eggothakasheve	eggothakasheve	'e'gotakaseve
+އެއްގޮތެއްގެ	eggothegge	eggothegge	'e'gote'ge
+އެއްޗަކަށް	ehchakah	ehchakah	'e'cakas
+އެއްޗެއްގެ	ehchegge	ehchegge	'e'ce'ge
+އެވަސީލަތްތައް	evaseelaiythah	evaseelaiythah	'evasilatta'
+އެވީ	evee	evee	'evi
+އެމައްޗަށް	emahchah	emahchah	'ema'cas
+އެމިންވަރުގެ	eminvaruge	eminvaruge	'eminvaruge
+އެމިންގަނޑުތަކަށް،	emingan'duthakah,	emingan'duthakah,	'emingandutakas،
+އެމިންގަނޑުތައް	emingan'duthah	emingan'duthah	'eminganduta'
+އެމީހަކު	emeehaku	emeehaku	'emihaku
+އެމީހާގެ	emeehaage	emeehaage	'emihage
+އެމީހުން	emeehun	emeehun	'emihun
+އެމީހުންނަށް	emeehunnah	emeehunnah	'emihunnas
+އެމީހުންގެ	emeehunge	emeehunge	'emihunge
+އެމީހެއްގެ	emeehegge	emeehegge	'emihe'ge
+އެފަދަ	efadha	efadha	'efada
+އެފަދައިން	efadhain	efadhain	'efada'in
+އެދީން	edheen	edheen	'edin
+އެދެވޭ	edhevey	edhevey	'edeve
+އެދެވޭނެ	edheveyne	edheveyne	'edevene
+އެދޭ	edhey	edhey	'ede
+އެގޮތުން	egothun	egothun	'egotun
+އެސަރަޙައްދަކީ،	esaraḩahdhakee,	esarahahdhakee,	'esaraha'daki،
+އެޙައްޤުތަކަށް	eḩaqquthakah	ehaqquthakah	'eha'qutakas
+އެޙައްޤުތަކާއި	eḩaqquthakaai	ehaqquthakaai	'eha'qutaka'i
+އެޤައުމަކީ،	eqaumakee,	eqaumakee,	'eqa'umaki،
+އެޤައުމުގެ	eqaumuge	eqaumuge	'eqa'umuge
+އެޤައުމެއްގެ	eqaumegge	eqaumegge	'eqa'ume'ge
+އޭނާ	eynaa	eynaa	'ena
+އޭނާއަށާއި	eynaaashaai	eynaaashaai	'ena'asa'i
+އޭނާއަށް	eynaaah	eynaaah	'ena'as
+އޭނާއަކީ	eynaaakee	eynaaakee	'ena'aki
+އޭނާގެ	eynaage	eynaage	'enage
+އޭގެ	eyge	eyge	'ege
+އޭޕްރިލް	eypril	eypril	'epril
+އޮންނަންޖެހޭ	onnanjehey	onnanjehey	'onnanjehe
+އޮތުމަކީ،	othumakee,	othumakee,	'otumaki،
+އޮތުމާއި،	othumaai,	othumaai,	'otuma'i،
+އޮތުމުގެ	othumuge	othumuge	'otumuge
+އޮތް	oiy	oiy	'ot
+އޮތް،	oiy,	oiy,	'ot،
+އޯގާތެރިކަން	oagaatherikan	oagaatherikan	'ogaterikan
+ވަނަ	vana	vana	vana
+ވަނީ	vanee	vanee	vani
+ވަންދެން	vandhen	vandhen	vanden
+ވަރަށްވެސް	varavves	varavves	varasves
+ވަކި	vaki	vaki	vaki
+ވަކިމުއްދަތެއް	vakimuhdhatheh	vakimuhdhatheh	vakimu'date'
+ވަކިފަރާތަކަށް	vakifaraathakah	vakifaraathakah	vakifaratakas
+ވަގުތު	vaguthu	vaguthu	vagutu
+ވަސީލަތެއް	vaseelatheh	vaseelatheh	vasilate'
+ވަސީލަތްތަކެއް	vaseelaiythakeh	vaseelaiythakeh	vasilattake'
+ވަސީލަތްތައް	vaseelaiythah	vaseelaiythah	vasilatta'
+ވަޒިފާ	vazifaa	vazifaa	vazifa
+ވަޒީފާއެއް	vazeefaaeh	vazeefaaeh	vazifa'e'
+ވާހަކަ	vaahaka	vaahaka	vahaka
+ވާނަމަ،	vaanama,	vaanama,	vanama،
+ވާނެއެވެ	vaaneeve	vaaneeve	vane'eve
+ވާން	vaan	vaan	van
+ވާންވާނީ	vaanvaanee	vaanvaanee	vanvani
+ވާންވާނެއެވެ	vaanvaaneeve	vaanvaaneeve	vanvane'eve
+ވާތީ،	vaathee,	vaathee,	vati،
+ވާސިލުވެވޭނީ	vaasiluveveynee	vaasiluveveynee	vasiluveveni
+ވިސްނައި،	visnai,	visnai,	visna'i،
+ވިސްނުން	visnun	visnun	visnun
+ވިސްނުމާއި،	visnumaai,	visnumaai,	visnuma'i،
+ވިސްނުމުގައި	visnumugai	visnumugai	visnumuga'i
+ވިޔަފާރިއަކީ،	viyafaariakee,	viyafaariakee,	viyafari'aki،
+ވިޔަސް،	viyas,	viyas,	viyas،
+ވީހިނދު؛	veehin'dhu;	veehin'dhu;	vihindu؛
+ވީނަމަވެހެވެ	veenamaveheve	veenamaveheve	vinamaveheve
+ވުމަށް،	vumah,	vumah,	vumas،
+ވުމަކަށް،	vumakah,	vumakah,	vumakas،
+ވުމުން،	vumun,	vumun,	vumun،
+ވުމުގެ	vumuge	vumuge	vumuge
+ވެހެވެ	veheve	veheve	veheve
+ވެރިކަން	verikan	verikan	verikan
+ވެރިކަމެއް	verikameh	verikameh	verikame'
+ވެއެވެ	veeve	veeve	ve'eve
+ވެފައެވެ	vefaeve	vefaeve	vefa'eve
+ވެސް	ves	ves	ves
+ވޮޓު	votu	votu	votu
+ވޯޓު	voatu	voatu	votu
+މަހުން	mahun	mahun	mahun
+މަނާކުރެވިގެންވާ	manaakurevigenvaa	manaakurevigenvaa	manakurevigenva
+މަނާޤިބީ	manaaqibee	manaaqibee	manaqibi
+މަންފާ،	manfaa,	manfaa,	manfa،
+މަންދޫބުން	mandhoobun	mandhoobun	mandubun
+މަރުވުމުން،	maruvumun,	maruvumun,	maruvumun،
+މައިންބަފައިންނަށް	mainbafainnah	mainbafainnah	ma'inbafa'innas
+މައްދާ	mahdhaa	mahdhaa	ma'da
+މައްޗަށް	mahchah	mahchah	ma'cas
+މަތިން	mathin	mathin	matin
+މަތިން،	mathin,	mathin,	matin،
+މަތިކުރުމަށާއި،	mathikurumashaai,	mathikurumashaai,	matikurumasa'i،
+މަތީ	mathee	mathee	mati
+މަގު،	magu,	magu,	magu،
+މަސައްކަތަށް،	masakkathah,	masakkathah,	masa'katas،
+މަސައްކަތުންނާއި،	masakkathunnaai,	masakkathunnaai,	masa'katunna'i،
+މަސައްކަތް	masakkaiy	masakkaiy	masa'kat
+މަސައްކަތްތަކުގެ	masakkaiythakuge	masakkaiythakuge	masa'kattakuge
+މަސައްކަތްތެރިންގެ	masakkaiytheringe	masakkaiytheringe	masa'katteringe
+މަސްއޫލިއްޔަތުތަކުގެ	masooliyyathuthakuge	masooliyyathuthakuge	mas'uli'yatutakuge
+މަސްލަޙަތު	maslaḩathu	maslahathu	maslahatu
+މަޖިލިސްތައް	majilisthah	majilisthah	majilista'
+މަޖިލީހުން	majileehun	majileehun	majilihun
+މަޖިލީހުގެ	majileehuge	majileehuge	majilihuge
+މަޖިލީހެއްގައި،	majileeheggai,	majileeheggai,	majilihe'ga'i،
+މަޖުބޫރު	majubooru	majubooru	majuburu
+މަޖުބޫރުން	majuboorun	majuboorun	majuburun
+މަޖްބޫރު	majbooru	majbooru	majburu
+މަޙްދޫދު	maḩdhoodhu	mahdhoodhu	mahdudu
+މަޞްލަޙަތަށް	maşlaḩathah	maslahathah	maslahatas
+މަޞްލަޙަތުގެ	maşlaḩathuge	maslahathuge	maslahatuge
+މަޢުލޫމާތާއި	ma'uloomaathaai	ma'uloomaathaai	maʿulumata'i
+މަޤާމާއި	maqaamaai	maqaamaai	maqama'i
+މަޤްޞަދުތަކާއި	maqşadhuthakaai	maqsadhuthakaai	maqsadutaka'i
+މާނައިގައި،	maanaigai,	maanaigai,	mana'iga'i،
+މާއްދާ	maahdhaa	maahdhaa	ma'da
+މާއްދާއެއް	maahdhaaeh	maahdhaaeh	ma'da'e'
+މާއްދީ	maahdhee	maahdhee	ma'di
+މާޙައުލެއްގައި	maaḩauleggai	maahauleggai	maha'ule'ga'i
+މާޙައުލެއްގައި،	maaḩauleggai,	maahauleggai,	maha'ule'ga'i،
+މި	mi	mi	mi
+މި،	mi,	mi,	mi،
+މިހަކަށްމެ،	mihakamme,	mihakamme,	mihakasme،
+މިނިވަން	minivan	minivan	minivan
+މިނިވަންކަން	minivankan	minivankan	minivankan
+މިނިވަންކަމާއި،	minivankamaai,	minivankamaai,	minivankama'i،
+މިނިވަންކަމާއެކު	minivankamaaeku	minivankamaaeku	minivankama'eku
+މިނިވަންކަމުގައި،	minivankamugai,	minivankamugai,	minivankamuga'i،
+މިނިވަންކަމުގެ	minivankamuge	minivankamuge	minivankamuge
+މިނިވަންކަމެއް	minivankameh	minivankameh	minivankame'
+މިންވަރަށް،	minvarah,	minvarah,	minvaras،
+މިންވަރަކަށް	minvarakah	minvarakah	minvarakas
+މިންވަރުގެ	minvaruge	minvaruge	minvaruge
+މިންގަނޑަކުން	mingan'dakun	mingan'dakun	mingandakun
+މިންގަނޑުތަކަށް	mingan'duthakah	mingan'duthakah	mingandutakas
+މިންގަނޑުތަކަސް	mingan'duthakas	mingan'duthakas	mingandutakas
+މިންގަނޑުތަކުގެ	mingan'duthakuge	mingan'duthakuge	mingandutakuge
+މިންގަނޑުތަކެއް	mingan'duthakeh	mingan'duthakeh	mingandutake'
+މިންގަނޑުތައް	mingan'duthah	mingan'duthah	minganduta'
+މިންގަނޑުތައް،	mingan'duthah,	mingan'duthah,	minganduta'،
+މިންގަނޑެއް	mingan'deh	mingan'deh	mingande'
+މިންޖުވެގެންވާ	minjuvegenvaa	minjuvegenvaa	minjuvegenva
+މިކޮމިޝަނުގެ	mikomishanuge	mikomishanuge	mikomisanuge
+މިވަނީ	mivanee	mivanee	mivani
+މިވާ	mivaa	mivaa	miva
+މިފަދަ	mifadha	mifadha	mifada
+މިލްކު	milku	milku	milku
+މިގޮތުން	migothun	migothun	migotun
+މިޒާޖާއި،	mizaajaai,	mizaajaai,	mizaja'i،
+މިޙައްޤުތަކާއި	miḩaqquthakaai	mihaqquthakaai	miha'qutaka'i
+މިޙައްޤުގެ	miḩaqquge	mihaqquge	miha'quge
+މިޢާންމު	mi'aanmu	mi'aanmu	miʿanmu
+މިޤަރާރާ	miqaraaraa	miqaraaraa	miqarara
+މިޤަރާރާމެދު	miqaraaraamedhu	miqaraaraamedhu	miqararamedu
+މިޤަރާރު	miqaraaru	miqaraaru	miqararu
+މިޤަރާރުން	miqaraarun	miqaraarun	miqararun
+މިޤަރާރުގައި	miqaraarugai	miqaraarugai	miqararuga'i
+މީހަކަށް	meehakah	meehakah	mihakas
+މީހަކަށްމެ	meehakamme	meehakamme	mihakasme
+މީހަކަށްމެ،	meehakamme,	meehakamme,	mihakasme،
+މީހަކާމެދު	meehakaamedhu	meehakaamedhu	mihakamedu
+މީހަކު	meehaku	meehaku	mihaku
+މީހަކު،	meehaku,	meehaku,	mihaku،
+މީހަކުމެ،	meehakume,	meehakume,	mihakume،
+މީހާގެ	meehaage	meehaage	mihage
+މީހުން	meehun	meehun	mihun
+މީހުންނަށް	meehunnah	meehunnah	mihunnas
+މީހުންގެ	meehunge	meehunge	mihunge
+މީހުންގެ،	meehunge,	meehunge,	mihunge،
+މީހެއްގެ	meehegge	meehegge	mihe'ge
+މުއްދަތު	muhdhathu	muhdhathu	mu'datu
+މުދަލެއް	mudhaleh	mudhaleh	mudale'
+މުދާ	mudhaa	mudhaa	muda
+މުސާރައާއެކު	musaaraaaeku	musaaraaaeku	musara'a'eku
+މުސްކުޅިވެ	muskulhive	muskulhive	muskulive
+މުޖުތަމަޢަކަށް	mujuthama'akah	mujuthama'akah	mujutamaʿakas
+މުޖުތަމަޢާ	mujuthama'aa	mujuthama'aa	mujutamaʿa
+މުޖުތަމަޢާއި	mujuthama'aai	mujuthama'aai	mujutamaʿa'i
+މުޖުތަމަޢު	mujuthama'u	mujuthama'u	mujutamaʿu
+މުޖުތަމަޢުގެ	mujuthama'uge	mujuthama'uge	mujutamaʿuge
+މުޖުތަމަޢެއްގައި،	mujuthama'eggai,	mujuthama'eggai,	mujutamaʿe'ga'i،
+މުޖްތަމަޢުގެ	mujthama'uge	mujthama'uge	mujtamaʿuge
+މުޢާމަލާތް	mu'aamalaaiy	mu'aamalaaiy	muʿamalat
+މުޢާމަލާތްތަކަށާއި	mu'aamalaaiythakashaai	mu'aamalaaiythakashaai	muʿamalattakasa'i
+މެނުވީ	menuvee	menuvee	menuvi
+މެނުވީ،	menuvee,	menuvee,	menuvi،
+މެންބަރު	menbaru	menbaru	menbaru
+މެންބަރުންނަށް،	menbarunnah,	menbarunnah,	menbarunnas،
+މެމްބަރު	membaru	membaru	membaru
+މެދުވެރިކޮށް	medhuverikoh	medhuverikoh	meduverikos
+މެދުވެރިކޮށް،	medhuverikoh,	medhuverikoh,	meduverikos،
+މެދުގައާއި،	medhugaaai,	medhugaaai,	meduga'a'i،
+މެދުގައި	medhugai	medhugai	meduga'i
+މެދުގައި،	medhugai,	medhugai,	meduga'i،
+މެދުގައިވެސް	medhugaives	medhugaives	meduga'ives
+މެދުގަޔާއި،	medhugayaai,	medhugayaai,	medugaya'i،
+ފަހިވެފައި	fahivefai	fahivefai	fahivefa'i
+ފަންނު	fannu	fannu	fannu
+ފަންނުވެރި	fannuveri	fannuveri	fannuveri
+ފަރާތުން،	faraathun,	faraathun,	faratun،
+ފަރާތެއްގެ	faraathegge	faraathegge	farate'ge
+ފަރުވާ	faruvaa	faruvaa	faruva
+ފަރުވާއާއި،	faruvaaaai,	faruvaaaai,	faruva'a'i،
+ފަރުދަކުވެސް	farudhakuves	farudhakuves	farudakuves
+ފަރުދުންނަށް	farudhunnah	farudhunnah	farudunnas
+ފަރުދުންގެ	farudhunge	farudhunge	farudunge
+ފަރުދެއް	farudheh	farudheh	farude'
+ފަދަ	fadha	fadha	fada
+ފަތުރު	fathuru	fathuru	faturu
+ފަސްގަނޑުން	fasgan'dun	fasgan'dun	fasgandun
+ފާޅުކޮށް	faalhukoh	faalhukoh	falukos
+ފާޅުކޮށް،	faalhukoh,	faalhukoh,	falukos،
+ފާޅުވެގެންދަނީ	faalhuvegendhanee	faalhuvegendhanee	faluvegendani
+ފާޅުގައި،	faalhugai,	faalhugai,	faluga'i،
+ފާސްކޮށް	faaskoh	faaskoh	faskos
+ފިރި	firi	firi	firi
+ފިރިހެނަކަށާއި	firihenakashaai	firihenakashaai	firihenakasa'i
+ފިރިހެނުންނާއި	firihenunnaai	firihenunnaai	firihenunna'i
+ފިކްރީ	fikree	fikree	fikri
+ފިއްތުންތެރިކަމާ	fihthuntherikamaa	fihthuntherikamaa	fi'tunterikama
+ފިޔަވަޅުތަކެއް	fiyavalhuthakeh	fiyavalhuthakeh	fiyavalutake'
+ފުރިހަމަ	furihama	furihama	furihama
+ފުރިހަމައަށް	furihamaah	furihamaah	furihama'as
+ފުރުސަތު	furusathu	furusathu	furusatu
+ފުރުޞަތަކީ،	furuşathakee,	furusathakee,	furusataki،
+ފުރުޞަތު	furuşathu	furusathu	furusatu
+ފެށިގެން	feshigen	feshigen	fesigen
+ފެށުން	feshun	feshun	fesun
+ފެންނަ	fenna	fenna	fenna
+ފެންވަރު	fenvaru	fenvaru	fenvaru
+ފެންވަރުގައި	fenvarugai	fenvarugai	fenvaruga'i
+ފެންވަރުގައި،	fenvarugai,	fenvarugai,	fenvaruga'i،
+ފެންވަރުގަޔާއި	fenvarugayaai	fenvarugayaai	fenvarugaya'i
+ފެންވަރެއްގެ	fenvaregge	fenvaregge	fenvare'ge
+ފޯރާ	foaraa	foaraa	fora
+ދ	dh	dh	d
+ދަށުން	dhashun	dhashun	dasun
+ދަށުން،	dhashun,	dhashun,	dasun،
+ދަށުގައިވާ	dhashugaivaa	dhashugaivaa	dasuga'iva
+ދަރަޖައަކާއި،	dharajaakaai,	dharajaakaai,	daraja'aka'i،
+ދަރަޖައާ	dharajaaa	dharajaaa	daraja'a
+ދަރަޖައާއި	dharajaaai	dharajaaai	daraja'a'i
+ދަރަޖައެއްގައި	dharajaeggai	dharajaeggai	daraja'e'ga'i
+ދަރިފަސްކޮޅުގެ	dharifaskolhuge	dharifaskolhuge	darifaskoluge
+ދައުލަތަކަށް،	dhaulathakah,	dhaulathakah,	da'ulatakas،
+ދައުލަތުގެ	dhaulathuge	dhaulathuge	da'ulatuge
+ދައުލަތްތަކަށް	dhaulaiythakah	dhaulaiythakah	da'ulattakas
+ދައުލަތްތަކާ	dhaulaiythakaa	dhaulaiythakaa	da'ulattaka
+ދައުލަތްތަކުން	dhaulaiythakun	dhaulaiythakun	da'ulattakun
+ދައުލަތްތަކުގެ	dhaulaiythakuge	dhaulaiythakuge	da'ulattakuge
+ދައްކައިދެނީ،	dhakkaidhenee,	dhakkaidhenee,	da'ka'ideni،
+ދަތުރު	dhathuru	dhathuru	daturu
+ދަސްވެފައި	dhasvefai	dhasvefai	dasvefa'i
+ދަޢުވާ	dha'uvaa	dha'uvaa	daʿuva
+ދިނުން	dhinun	dhinun	dinun
+ދިނުމުގެ	dhinumuge	dhinumuge	dinumuge
+ދިނުމެއް	dhinumeh	dhinumeh	dinume'
+ދިރިހުރުމުގެ	dhirihurumuge	dhirihurumuge	dirihurumuge
+ދިރިއުޅުން	dhiriulhun	dhiriulhun	diri'ulun
+ދިރިއުޅުމަކަށް	dhiriulhumakah	dhiriulhumakah	diri'ulumakas
+ދިރިއުޅުމުގެ	dhiriulhumuge	dhiriulhumuge	diri'ulumuge
+ދިރިއުޅުމެއް،	dhiriulhumeh,	dhiriulhumeh,	diri'ulume'،
+ދިރިއުޅެވޭނެ	dhiriulheveyne	dhiriulheveyne	diri'ulevene
+ދިރިއުޅޭ	dhiriulhey	dhiriulhey	diri'ule
+ދިއުމުގެ	dhiumuge	dhiumuge	di'umuge
+ދިވެހި	dhivehi	dhivehi	divehi
+ދިވެހިރާއްޖެ	dhivehiraajje	dhivehiraajje	divehira'je
+ދިވެހިރާއްޖޭގައި	dhivehiraajjeygai	dhivehiraajjeygai	divehira'jega'i
+ދިފާޢުގައި	dhifaa'ugai	dhifaa'ugai	difaʿuga'i
+ދިޔުމުގެ	dhiyumuge	dhiyumuge	diyumuge
+ދީނަށް	dheenah	dheenah	dinas
+ދީނަކަށް	dheenakah	dheenakah	dinakas
+ދީނާއި،	dheenaai,	dheenaai,	dina'i،
+ދީނީ	dheenee	dheenee	dini
+ދީނުގައިވަ	dheenugaiva	dheenugaiva	dinuga'iva
+ދީނުގައިވާ	dheenugaivaa	dheenugaivaa	dinuga'iva
+ދީން	dheen	dheen	din
+ދީބާޖާ	dheebaajaa	dheebaajaa	dibaja
+ދީމުޤްރާޠީ	dheemuqraaţee	dheemuqraatee	dimuqrati
+ދުށުމާއި،	dhushumaai,	dhushumaai,	dusuma'i،
+ދުނިޔެއަށް	dhuniyeah	dhuniyeah	duniye'as
+ދުނިޔެއެއްގެ	dhuniyeegge	dhuniyeegge	duniye'e'ge
+ދުނިޔޭގައި	dhuniyeygai	dhuniyeygai	duniyega'i
+ދުޅަހެޔޮކަންމަތީ	dhulhaheyokanmathee	dhulhaheyokanmathee	dulaheyokanmati
+ދުވަސް	dhuvas	dhuvas	duvas
+ދުވަސްވަރަކީ،	dhuvasvarakee,	dhuvasvarakee,	duvasvaraki،
+ދުވަސްވަރާއި،	dhuvasvaraai,	dhuvasvaraai,	duvasvara'i،
+ދުވަސްވަރެކެވެ	dhuvasvarekeve	dhuvasvarekeve	duvasvarekeve
+ދޫކޮށް	dhookoh	dhookoh	dukos
+ދޫކޮށްލިއިރު،	dhookolliiru,	dhookolliiru,	dukosli'iru،
+ދެނެގަނެ	dhenegane	dhenegane	denegane
+ދެންފަހެ،	dhenfahe,	dhenfahe,	denfahe،
+ދެކެން	dheken	dheken	deken
+ދެކެފަރިތަ	dhekefaritha	dhekefaritha	dekefarita
+ދެކޮޅަށް	dhekolhah	dhekolhah	dekolas
+ދެއްކުމުގެ	dhekkumuge	dhekkumuge	de'kumuge
+ދެވިގެންވާ	dhevigenvaa	dhevigenvaa	devigenva
+ދެމިތިބުމުގަޔާއި،	dhemithibumugayaai,	dhemithibumugayaai,	demitibumugaya'i،
+ދެމެހެއްޓުމަށްޓަކައި،	dhemehettumattakai,	dhemehettumattakai,	demehe'tumastaka'i،
+ދޭނަމަ،	dheynama,	dheynama,	denama،
+ދޭނެ	dheyne	dheyne	dene
+ދޭންވާ	dheynvaa	dheynvaa	denva
+ދޭދޭ	dheydhey	dheydhey	dede
+ތަނެއްގައި	thaneggai	thaneggai	tane'ga'i
+ތަންތަނުގެ	thanthanuge	thanthanuge	tantanuge
+ތަރައްޤީ	tharaqqee	tharaqqee	tara'qi
+ތަރުތީބުކޮށްގެން،	tharutheebukoggen,	tharutheebukoggen,	tarutibukosgen،
+ތަރުޖަމާކުރެވިފައި	tharujamaakurevifai	tharujamaakurevifai	tarujamakurevifa'i
+ތަރުޖަމާކޮށް	tharujamaakoh	tharujamaakoh	tarujamakos
+ތަރުޖަމާގެންވާ	tharujamaagenvaa	tharujamaagenvaa	tarujamagenva
+ތަބަޢީ	thaba'ee	thaba'ee	tabaʿi
+ތަބާވާން	thabaavaan	thabaavaan	tabavan
+ތަބާވާންވާނެއެވެ	thabaavaanvaaneeve	thabaavaanvaaneeve	tabavanvane'eve
+ތަބާވުމުގެ	thabaavumuge	thabaavumuge	tabavumuge
+ތަބާވެގެން،	thabaavegen,	thabaavegen,	tabavegen،
+ތަކަކަށް	thakakah	thakakah	takakas
+ތަކަކަށްޓަކައި	thakakattakai	thakakattakai	takakastaka'i
+ތަކަކީ،	thakakee,	thakakee,	takaki،
+ތަކަކުން	thakakun	thakakun	takakun
+ތަކެއްގެ	thakegge	thakegge	take'ge
+ތަފާތު	thafaathu	thafaathu	tafatu
+ތަފާތުކުރުމެއް	thafaathukurumeh	thafaathukurumeh	tafatukurume'
+ތަފާތެއް	thafaatheh	thafaatheh	tafate'
+ތަޙައްމަލު	thaḩammalu	thahammalu	taha'malu
+ތަޢާރުޟުވާ	tha'aaruḑuvaa	tha'aaruduvaa	taʿaruduva
+ތަޢުލީމަކީ،	tha'uleemakee,	tha'uleemakee,	taʿulimaki،
+ތަޢުލީމާއި	tha'uleemaai	tha'uleemaai	taʿulima'i
+ތަޢުލީމު	tha'uleemu	tha'uleemu	taʿulimu
+ތަޢުލީމުގެ	tha'uleemuge	tha'uleemuge	taʿulimuge
+ތަޢުލީމެކެވެ	tha'uleemekeve	tha'uleemekeve	taʿulimekeve
+ތަޢުލީމެއްގެ	tha'uleemegge	tha'uleemegge	taʿulime'ge
+ތަޢުލީމެވެ	tha'uleemeve	tha'uleemeve	taʿulimeve
+ތިމާ	thimaa	thimaa	tima
+ތިމާއާމެދު	thimaaaamedhu	thimaaaamedhu	tima'amedu
+ތިމާއެކަނި،	thimaaekani,	thimaaekani,	tima'ekani،
+ތިމާގެ	thimaage	thimaage	timage
+ތިމާގެހަށިގަނޑާއި	thimaagehashigan'daai	thimaagehashigan'daai	timagehasiganda'i
+ތުން،	thun,	thun,	tun،
+ތެރި	theri	theri	teri
+ތެރެއިން	therein	therein	tere'in
+ތެރެއިންނެވެ	thereinneve	thereinneve	tere'inneve
+ތެރޭގައި	thereygai	thereygai	terega'i
+ތެރޭގައި،	thereygai,	thereygai,	terega'i،
+ތެދުވެރި	thedhuveri	thedhuveri	teduveri
+ލާއިންސާނީ،	laainsaanee,	laainsaanee,	la'insani،
+ލިބި	libi	libi	libi
+ލިބިހުރުމާއި،	libihurumaai,	libihurumaai,	libihuruma'i،
+ލިބިދިނުމާއެކު،	libidhinumaaeku,	libidhinumaaeku,	libidinuma'eku،
+ލިބިދީފައިވާ	libidheefaivaa	libidheefaivaa	libidifa'iva
+ލިބިދީފައިވާ،	libidheefaivaa,	libidheefaivaa,	libidifa'iva،
+ލިބިދެނީ،	libidhenee,	libidhenee,	libideni،
+ލިބިދޭ	libidhey	libidhey	libide
+ލިބިދޭން	libidheyn	libidheyn	libiden
+ލިބިގަތުމާއި،	libigathumaai,	libigathumaai,	libigatuma'i،
+ލިބިގަތުމުގެ	libigathumuge	libigathumuge	libigatumuge
+ލިބިގަތުމުިގެ	libigathumuige	libigathumuige	libigatumuige
+ލިބިގެން	libigen	libigen	libigen
+ލިބިގެންވާ	libigenvaa	libigenvaa	libigenva
+ލިބިގެންވާކަން	libigenvaakan	libigenvaakan	libigenvakan
+ލިބިގެންވެއެވެ	libigenveeve	libigenveeve	libigenve'eve
+ލިބުން	libun	libun	libun
+ލިބުމުން	libumun	libumun	libumun
+ލިބެނިވި	libenivi	libenivi	libenivi
+ލިބެން	liben	liben	liben
+ލިބެންވާނެ	libenvaane	libenvaane	libenvane
+ލިބޭ	libey	libey	libe
+ލިބޭފަދަ	libeyfadha	libeyfadha	libefada
+ލިޔާ	liyaa	liyaa	liya
+ލުމުގެ	lumuge	lumuge	lumuge
+ގަނެވިން	ganevin	ganevin	ganevin
+ގަބޫލު	gaboolu	gaboolu	gabulu
+ގައި	gai	gai	ga'i
+ގައި،	gai,	gai,	ga'i،
+ގުޅިލާމެހިފައިވާ،	gulhilaamehifaivaa,	gulhilaamehifaivaa,	gulilamehifa'iva،
+ގުޅިގެން	gulhigen	gulhigen	guligen
+ގުޅުންތައް	gulhunthah	gulhunthah	gulunta'
+ގުޅުމެއްގެ	gulhumegge	gulhumegge	gulume'ge
+ގުޅޭގޮތުން	gulheygothun	gulheygothun	gulegotun
+ގެ	ge	ge	ge
+ގެން	gen	gen	gen
+ގެންވާ	genvaa	genvaa	genva
+ގެންގުޅުމާއި،	gengulhumaai,	gengulhumaai,	genguluma'i،
+ގެންގުޅެވިގެން	gengulhevigen	gengulhevigen	gengulevigen
+ގެންގުޅެގެން	gengulhegen	gengulhegen	gengulegen
+ގެންގުޅޭ	gengulhey	gengulhey	gengule
+ގެދޮރާއި،	gedhoraai,	gedhoraai,	gedora'i،
+ގޮ	go	go	go
+ގޮވާލައިފައެވެ	govaalaifaeve	govaalaifaeve	govala'ifa'eve
+ގޮތަށް	gothah	gothah	gotas
+ގޮތަކަށް	gothakah	gothakah	gotakas
+ގޮތަކަށް،	gothakah,	gothakah,	gotakas،
+ގޮތަކީ	gothakee	gothakee	gotaki
+ގޮތަކުން	gothakun	gothakun	gotakun
+ގޮތާއި،	gothaai,	gothaai,	gota'i،
+ގޮތުން	gothun	gothun	gotun
+ގޮތުން،	gothun,	gothun,	gotun،
+ގޮތުންނާއި،	gothunnaai,	gothunnaai,	gotunna'i،
+ގޮތުންނެވެ	gothunneve	gothunneve	gotunneve
+ގޮތުގައި،	gothugai,	gothugai,	gotuga'i،
+ގޮތުގައެވެ	gothugaeve	gothugaeve	gotuga'eve
+ގޮތުގެ	gothuge	gothuge	gotuge
+ގޮތެއް	gotheh	gotheh	gote'
+ގޮތެއްގައި،	gotheggai,	gotheggai,	gote'ga'i،
+ގޮތެއްގެ	gothegge	gothegge	gote'ge
+ގޮތެވެ	gotheve	gotheve	goteve
+ގޮތް	goiy	goiy	got
+ގޮތްގޮތަށް	goiygothah	goiygothah	gotgotas
+ސަރަޙައްދަކީ	saraḩahdhakee	sarahahdhakee	saraha'daki
+ސަރަޙައްދުގެ	saraḩahdhuge	sarahahdhuge	saraha'duge
+ސަރުކާރުން	sarukaarun	sarukaarun	sarukarun
+ސަރުކާރުންދޭ	sarukaarundhey	sarukaarundhey	sarukarunde
+ސަރުކާރުގެ	sarukaaruge	sarukaaruge	sarukaruge
+ސަބަބަކާ	sababakaa	sababakaa	sababaka
+ސަބަބު	sababu	sababu	sababu
+ސަބަބުން	sababun	sababun	sababun
+ސައިންސްގެ	sainsge	sainsge	sa'insge
+ސަމާލުކަން	samaalukan	samaalukan	samalukan
+ސަމާލުކަމެއް	samaalukameh	samaalukameh	samalukame'
+ސަލާމަތް	salaamaiy	salaamaiy	salamat
+ސިއްރު	sirru	sirru	si'ru
+ސިއްރުން	sirrun	sirrun	si'run
+ސިޓީގެ	siteege	siteege	sitige
+ސިޔާދަތީ	siyaadhathee	siyaadhathee	siyadati
+ސިޔާސީ	siyaasee	siyaasee	siyasi
+ސިޔާސީގޮތުން	siyaaseegothun	siyaaseegothun	siyasigotun
+ސެޕްޓެމްބަރ	septembar	septembar	septembar
+ޑިސެމްބަރ	disembar	disembar	disembar
+ޒަރީޢާއިން	zaree'aain	zaree'aain	zariʿa'in
+ޒަރީޢާއިންނެވެ	zaree'aainneve	zaree'aainneve	zariʿa'inneve
+ޒާތުގެ	zaathuge	zaathuge	zatuge
+ޖަމާޢަތަކަށް	jamaa'athakah	jamaa'athakah	jamaʿatakas
+ޖަމާޢަތަކަށް،	jamaa'athakah,	jamaa'athakah,	jamaʿatakas،
+ޖަމާޢަތެވެ	jamaa'atheve	jamaa'atheve	jamaʿateve
+ޖަމާޢަތްތަކުގައި	jamaa'aiythakugai	jamaa'aiythakugai	jamaʿattakuga'i
+ޖަމާޢަތްތަކުގެ	jamaa'aiythakuge	jamaa'aiythakuge	jamaʿattakuge
+ޖަމާޢަތްތައް	jamaa'aiythah	jamaa'aiythah	jamaʿatta'
+ޖަލްސާއިން	jalsaain	jalsaain	jalsa'in
+ޖިނާއީ	jinaaee	jinaaee	jina'i
+ޖިންސާއި،	jinsaai,	jinsaai,	jinsa'i،
+ޖެހިފައިވާކަމާއި،	jehifaivaakamaai,	jehifaivaakamaai,	jehifa'ivakama'i،
+ޗުއްޓީ	chuttee	chuttee	cu'ti
+ޘަޤާފީ	thaqaafee	thaqaafee	ttaqafi
+ޙަރަކާތެއް	ḩarakaatheh	harakaatheh	harakate'
+ޙަރަކާތްތައް،	ḩarakaaiythah,	harakaaiythah,	harakatta'،
+ޙައްޤާއި،	ḩaqqaai,	haqqaai,	ha'qa'i،
+ޙައްޤު	ḩaqqu	haqqu	ha'qu
+ޙައްޤު،	ḩaqqu,	haqqu,	ha'qu،
+ޙައްޤުވެސް	ḩaqquves	haqquves	ha'quves
+ޙައްޤުވެސް،	ḩaqquves,	haqquves,	ha'quves،
+ޙައްޤުތަކަށެވެ	ḩaqquthakasheve	haqquthakasheve	ha'qutakaseve
+ޙައްޤުތަކަށް	ḩaqquthakah	haqquthakah	ha'qutakas
+ޙައްޤުތަކަކަށް	ḩaqquthakakah	haqquthakakah	ha'qutakakas
+ޙައްޤުތަކަކާއި	ḩaqquthakakaai	haqquthakakaai	ha'qutakaka'i
+ޙައްޤުތަކަކާއެކު،	ḩaqquthakakaaeku,	haqquthakakaaeku,	ha'qutakaka'eku،
+ޙައްޤުތަކަކީ	ḩaqquthakakee	haqquthakakee	ha'qutakaki
+ޙައްޤުތަކާ	ḩaqquthakaa	haqquthakaa	ha'qutaka
+ޙައްޤުތަކާއި	ḩaqquthakaai	haqquthakaai	ha'qutaka'i
+ޙައްޤުތަކާއި،	ḩaqquthakaai,	haqquthakaai,	ha'qutaka'i،
+ޙައްޤުތަކުގެ	ḩaqquthakuge	haqquthakuge	ha'qutakuge
+ޙައްޤުތަކެއް	ḩaqquthakeh	haqquthakeh	ha'qutake'
+ޙައްޤުތަކެއް،	ḩaqquthakeh,	haqquthakeh,	ha'qutake'،
+ޙައްޤުތައް	ḩaqquthah	haqquthah	ha'quta'
+ޙައްޤުތައް،	ḩaqquthah,	haqquthah,	ha'quta'،
+ޙައްޤެއް	ḩaqqeh	haqqeh	ha'qe'
+ޙައްޤެއް،	ḩaqqeh,	haqqeh,	ha'qe'،
+ޙަޔާތުގައި،	ḩayaathugai,	hayaathugai,	hayatuga'i،
+ޙާލަތްތަކުގައި،	ḩaalaiythakugai,	haalaiythakugai,	halattakuga'i،
+ޙާލެއްގައި	ḩaaleggai	haaleggai	hale'ga'i
+ޙާޞިލުކުރުމަށްޓަކައި	ḩaaşilukurumattakai	haasilukurumattakai	hasilukurumastaka'i
+ޙާޞިލުކޮށްދޭ،	ḩaaşilukohdhey,	haasilukohdhey,	hasilukosde،
+ޙާޞިލުކޮސްދޭންވީ	ḩaaşilukosdheynvee	haasilukosdheynvee	hasilukosdenvi
+ޙިއްޞާ	ḩişşaa	hissaa	hi'sa
+ޙިމާޔަތް	ḩimaayaiy	himaayaiy	himayat
+ޙިމާޔަތް،	ḩimaayaiy,	himaayaiy,	himayat،
+ޙުރުމަތަށް	ḩurumathah	hurumathah	hurumatas
+ޙުރުމަތް	ḩurumaiy	hurumaiy	hurumat
+ޙުރުމަތްތެރިކޮށް	ḩurumaiytherikoh	hurumaiytherikoh	hurumatterikos
+ޚާއްޞަ	khaaşşa	khaassa	kha'sa
+ޚިދުމަތަށް	khidhumathah	khidhumathah	khidumatas
+ޚިދުމަތް	khidhumaiy	khidhumaiy	khidumat
+ޚިދުމަތްތައް	khidhumaiythah	khidhumaiythah	khidumatta'
+ޚިލާފަށް	khilaafah	khilaafah	khilafas
+ޚިލާފު	khilaafu	khilaafu	khilafu
+ޚިލާފުނުވާ	khilaafunuvaa	khilaafunuvaa	khilafunuva
+ޚިޔާލު	khiyaalu	khiyaalu	khiyalu
+ޚިޔާލުފާޅުކުރުމުގެ	khiyaalufaalhukurumuge	khiyaalufaalhukurumuge	khiyalufalukurumuge
+ޚިޔާލުތައް	khiyaaluthah	khiyaaluthah	khiyaluta'
+ޛަރީޢާއިން	dharee'aain	dharee'aain	dhariʿa'in
+ޝަރީޢަތުގެ	sharee'athuge	sharee'athuge	sariʿatuge
+ޝަރީޢަތެއްގައި،	sharee'atheggai,	sharee'atheggai,	sariʿate'ga'i،
+ޝަރުތުތަކެއްގެ	sharuthuthakegge	sharuthuthakegge	sarututake'ge
+ޝަރުޢީ	sharu'ee	sharu'ee	saruʿi
+ޝައުޤުވެރިކަމާއެކު	shauquverikamaaeku	shauquverikamaaeku	sa'uquverikama'eku
+ޝަޚްސް	shakhs	shakhs	sakhs
+ޝަޚްޞު	shakhşu	shakhsu	sakhsu
+ޞިއްޙަތެއްގައި،	şiḩḩatheggai,	sihhatheggai,	si'hate'ga'i،
+ޞިއްޙީ	şiḩḩee	sihhee	si'hi
+ޞުލްހަ	şulha	sulha	sulha
+ޞުލްޙަވެރިކަން	şulḩaverikan	sulhaverikan	sulhaverikan
+ޞުލްޙަވެރިކަމާއެކު	şulḩaverikamaaeku	sulhaverikamaaeku	sulhaverikama'eku
+ޠަބީޢަތް،	ţabee'aiy,	tabee'aiy,	tabiʿat،
+ޢަމަލީގޮތުން	'amaleegothun	'amaleegothun	ʿamaligotun
+ޢަމަލު	'amalu	'amalu	ʿamalu
+ޢަމަލުކުރަންޖެހޭނީ	'amalukuranjeheynee	'amalukuranjeheynee	ʿamalukuranjeheni
+ޢަމަލުކުރާނެގޮތް	'amalukuraanegoiy	'amalukuraanegoiy	ʿamalukuranegot
+ޢަމަލުތަކާ	'amaluthakaa	'amaluthakaa	ʿamalutaka
+ޢަމަލުތައް	'amaluthah	'amaluthah	ʿamaluta'
+ޢަމަލެއް	'amaleh	'amaleh	ʿamale'
+ޢަމަލެއް،	'amaleh,	'amaleh,	ʿamale'،
+ޢަދުލުވެރިކަމާއި،	'adhuluverikamaai,	'adhuluverikamaai,	ʿaduluverikama'i،
+ޢަދުލްވެރި	'adhulveri	'adhulveri	ʿadulveri
+ޢަދުލްވެރި،	'adhulveri,	'adhulveri,	ʿadulveri،
+ޢަޒުމް	'azum	'azum	ʿazum
+ޢަޒުމްގެ	'azumge	'azumge	ʿazumge
+ޢާންމު	'aanmu	'aanmu	ʿanmu
+ޢާންމުންނަށް	'aanmunnah	'aanmunnah	ʿanmunnas
+ޢާންމުކުރުމެވެ	'aanmukurumeve	'aanmukurumeve	ʿanmukurumeve
+ޢާންމުކޮށް	'aanmukoh	'aanmukoh	ʿanmukos
+ޢާއިލާއަށް	'aailaaah	'aailaaah	ʿa'ila'as
+ޢާއިލާއަކީ	'aailaaakee	'aailaaakee	ʿa'ila'aki
+ޢާއިލާއާއި،	'aailaaaai,	'aailaaaai,	ʿa'ila'a'i،
+ޢާއިލާއެއް	'aailaaeh	'aailaaeh	ʿa'ila'e'
+ޢާއިލާއެއްގެ	'aailaaegge	'aailaaegge	ʿa'ila'e'ge
+ޢާއިލާގެ	'aailaage	'aailaage	ʿa'ilage
+ޢާއްމު	'aammu	'aammu	ʿa'mu
+ޢާއްމުކޮށް	'aammukoh	'aammukoh	ʿa'mukos
+ޢާއްމުމިކުރެވެނީ	'aammumikurevenee	'aammumikurevenee	ʿa'mumikureveni
+ޢުމުރަށް	'umurah	'umurah	ʿumuras
+ޤަރާރަކީ	qaraarakee	qaraarakee	qararaki
+ޤަރާރު	qaraaru	qaraaru	qararu
+ޤަރާރުގައި	qaraarugai	qaraarugai	qararuga'i
+ޤަރާރެކެވެ	qaraarekeve	qaraarekeve	qararekeve
+ޤަބޫލު	qaboolu	qaboolu	qabulu
+ޤަބޫލުކުރާ	qaboolukuraa	qaboolukuraa	qabulukura
+ޤަބޫލުކުރުން	qaboolukurun	qaboolukurun	qabulukurun
+ޤަބޫލުކުރުން،	qaboolukurun,	qaboolukurun,	qabulukurun،
+ޤަބޫލުކުރުމުގެ	qaboolukurumuge	qaboolukurumuge	qabulukurumuge
+ޤަބޫލުކުރެވެންވެސް	qaboolukurevenves	qaboolukurevenves	qabulukurevenves
+ޤަބޫލުކޮށް،	qaboolukoh,	qaboolukoh,	qabulukos،
+ޤައުމަށް	qaumah	qaumah	qa'umas
+ޤައުމަކަށް	qaumakah	qaumakah	qa'umakas
+ޤައުމަކީ،	qaumakee,	qaumakee,	qa'umaki،
+ޤައުމަކުން	qaumakun	qaumakun	qa'umakun
+ޤައުމަކުންބަލަހައްޓަމުންދާ	qaumakunbalahattamundhaa	qaumakunbalahattamundhaa	qa'umakunbalaha'tamunda
+ޤައުމީ	qaumee	qaumee	qa'umi
+ޤައުމު	qaumu	qaumu	qa'umu
+ޤައުމުތަކުން	qaumuthakun	qaumuthakun	qa'umutakun
+ޤައުމުތަކުގެ	qaumuthakuge	qaumuthakuge	qa'umutakuge
+ޤައުމުތަކެއްގެ	qaumuthakegge	qaumuthakegge	qa'umutake'ge
+ޤައުމުގެ	qaumuge	qaumuge	qa'umuge
+ޤައުމެއް	qaumeh	qaumeh	qa'ume'
+ޤަދަރަށް	qadharah	qadharah	qadaras
+ޤަދަރު	qadharu	qadharu	qadaru
+ޤަދަރުވެރިވުންފަދަ،	qadharuverivunfadha,	qadharuverivunfadha,	qadaruverivunfada،
+ޤަދަރުވެރިވުމާއި،	qadharuverivumaai,	qadharuverivumaai,	qadaruverivuma'i،
+ޤަޢުމުތަކަށް	qa'umuthakah	qa'umuthakah	qaʿumutakas
+ޤަޢުމުތަކުގައި	qa'umuthakugai	qa'umuthakugai	qaʿumutakuga'i
+ޤާނޫނީ	qaanoonee	qaanoonee	qanuni
+ޤާނޫނު	qaanoonu	qaanoonu	qanunu
+ޤާނޫނުން	qaanoonun	qaanoonun	qanunun
+ޤާނޫނުގައި	qaanoonugai	qaanoonugai	qanunuga'i
+ޤާނޫނުގައިވާ	qaanoonugaivaa	qaanoonugaivaa	qanunuga'iva
+ޤާނޫނުގެ	qaanoonuge	qaanoonuge	qanunuge
+ޤާއިމު	qaaimu	qaaimu	qa'imu
+ޤާއިމުކޮށް	qaaimukoh	qaaimukoh	qa'imukos
+ޤާއިމުވެ	qaaimuve	qaaimuve	qa'imuve
+ޤާއިމްކޮށް	qaaimkoh	qaaimkoh	qa'imkos
+ތިލަދުންމަތީ އުތުރުބުރި	thiladhunmathee uthuruburi	thiladhunmathee uthuruburi	tiladunmati 'uturuburi
+ތިލަދުންމަތީ ދެކުނުބުރި	thiladhunmathee dhekunuburi	thiladhunmathee dhekunuburi	tiladunmati dekunuburi
+މިލަދުންމަޑުލު އުތުރުބުރި	miladhunmadulu uthuruburi	miladhunmadulu uthuruburi	miladunmadulu 'uturuburi
+މިލަދުންމަޑުލު ދެކުނުބުރި	miladhunmadulu dhekunuburi	miladhunmadulu dhekunuburi	miladunmadulu dekunuburi
+މާޅޮސްމަޑުލު އުތުރުބުރި	maalhosmadulu uthuruburi	maalhosmadulu uthuruburi	malosmadulu 'uturuburi
+މާޅޮސްމަޑުލު ދެކުނުބުރި	maalhosmadulu dhekunuburi	maalhosmadulu dhekunuburi	malosmadulu dekunuburi
+ފާދިއްޕޮޅު	faadhippolhu	faadhippolhu	fadi'polu
+މާލެ އަތޮޅު	maale atholhu	maale atholhu	male 'atolu
+އަރިއަތޮޅު އުތުރުބުރި	ariatholhu uthuruburi	ariatholhu uthuruburi	'ari'atolu 'uturuburi
+އަރިއަތޮޅު ދެކުނުބުރި	ariatholhu dhekunuburi	ariatholhu dhekunuburi	'ari'atolu dekunuburi
+ފެލިދެ އަތޮޅު	felidhe atholhu	felidhe atholhu	felide 'atolu
+މުލަކަތޮޅު	mulakatholhu	mulakatholhu	mulakatolu
+ނިލަންދެއަތޮޅު އުތުރުބުރި	nilandheatholhu uthuruburi	nilandheatholhu uthuruburi	nilande'atolu 'uturuburi
+ނިލަންދެއަތޮޅު ދެކުނުބުރި	nilandheatholhu dhekunuburi	nilandheatholhu dhekunuburi	nilande'atolu dekunuburi
+ކޮޅުމަޑުލު	kolhumadulu	kolhumadulu	kolumadulu
+ހައްދުންމަތި	hahdhunmathi	hahdhunmathi	ha'dunmati
+ހުވަދުއަތޮޅު އުތުރުބުރި	huvadhuatholhu uthuruburi	huvadhuatholhu uthuruburi	huvadu'atolu 'uturuburi
+ހުވަދުއަތޮޅު ދެކުނުބުރި	huvadhuatholhu dhekunuburi	huvadhuatholhu dhekunuburi	huvadu'atolu dekunuburi
+ފުވައްމުލައް	fuvammulah	fuvammulah	fuva'mula'
+އައްޑޫ	addoo	addoo	'a'du
+އަބްދުﷲ ޔާމީން އަބްދުލް ގައްޔޫމް	abdhullāh yaameen abdhul gayyoom	abdhullah yaameen abdhul gayyoom	'abduallh yamin 'abdul ga'yum
+މުހައްމަދު ނަޝީދު	muhammadhu nasheedhu	muhammadhu nasheedhu	muha'madu nasidu
+އިބްރާހިމް ނާޞިރު ރަންނަބަނޑޭރި ކިލޭގެފާނު	ibraahim naaşiru rannaban'deyri kileygefaanu	ibraahim naasiru rannaban'deyri kileygefaanu	'ibrahim nasiru rannabanderi kilegefanu
+ސުލްޠާން މުޙައްމަދު ޣިޔާޘުއްދީނު	sulţaan muḩammadhu ghiyaathuhdheenu	sultaan muhammadhu ghiyaathuhdheenu	sultan muha'madu giyattu'dinu
