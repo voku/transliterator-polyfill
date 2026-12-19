@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 (2026-12-19)
 
 - UTF-8 to and from code points now comes from [`voku/portable-utf8`](https://github.com/voku/portable-utf8)
   (`UTF8::codepoints()`, `chr()`, `ord()`, `str_split()`, `strlen()`), which the package now requires; its own
@@ -21,6 +21,7 @@
   points afterwards under UTF-8 (fails with `voku/portable-utf8` 7.1.0 on PHP 8.4)
 - tests: the environment contract checks `extension_loaded('mbstring')`, because `voku/portable-utf8` brings
   `symfony/polyfill-mbstring`; `Any-Upper` does not need mbstring (`ä` gives `Ä` without it too)
+- the generator scripts in `build/` are no longer part of the Composer package (`export-ignore`)
 
 ## 0.2.0 (2026-12-18)
 
