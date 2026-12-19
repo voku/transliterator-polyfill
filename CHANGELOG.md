@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 (2026-12-19)
 
 - tests: ICU4C's error tests (`trnserr.cpp`): the 7 cases PHP's API can express give ext-intl's errors
   (`IcuErrorTest`).
@@ -27,8 +27,6 @@
   output for every word (392,630 comparisons). Only 6 word lists have no ICU 74 ID and are checked through
   `Any-Latin; Latin-ASCII`. The PHPUnit configurations set `memory_limit` to 512M for the about 330 transliterators
   the word lists create.
-
-## 0.3.0 (2026-12-19)
 
 - faster rule-based transliterators and normalization, with the same output (checked for every ID of `listIDs()` on
   random text, with and without ext-intl). On 1 KB of text `Any-Latin` is 3.2× faster on Russian, 2× on Greek and
