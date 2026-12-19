@@ -63,6 +63,24 @@ final class RuleParser
     private $undefinedVariableName = '';
 
     /**
+     * ICU's UErrorCode while a rule is parsed: null for U_ZERO_ERROR, else the error name. ICU goes on parsing after
+     * many errors, and a later error replaces an earlier one.
+     *
+     * @var string|null
+     */
+    private $statusCode;
+
+    /** @var string */
+    private $statusMessage = '';
+
+    /**
+     * The offset of the last syntaxError() (ICU's UParseError), NO_POSITION if there was none.
+     *
+     * @var int
+     */
+    private $errorOffset = RuleSyntaxException::NO_POSITION;
+
+    /**
      * @param callable(SingleId): ?BaseTransliterator $functionFactory creates the transliterator of "&ID( )"
      */
     public function __construct(callable $functionFactory)
@@ -267,6 +285,9 @@ final class RuleParser
      */
     private function beginRule(): void
     {
+        $this->statusCode = null;
+        $this->statusMessage = '';
+        $this->errorOffset = RuleSyntaxException::NO_POSITION;
         $this->segmentStandins = [];
         $this->segmentObjects = [];
         $this->undefinedVariableName = '';
@@ -291,6 +312,7 @@ final class RuleParser
         $right = new RuleHalf($this);
 
         $pos = $left->parse($rule, $pos, $limit);
+        $this->throwStatus();
         if ($pos === $limit) {
             throw new RuleSyntaxException('U_MISSING_OPERATOR', 'missing operator');
         }
@@ -312,6 +334,7 @@ final class RuleParser
         }
 
         $pos = $right->parse($rule, $pos, $limit);
+        $this->throwStatus();
         if ($pos < $limit) {
             if ($rule[--$pos] === ';') {
                 ++$pos;
@@ -343,10 +366,12 @@ final class RuleParser
         }
         // ICU goes on after these errors, so a later one in this rule is the one it reports
         $pending = null;
-        if (\count($segmentStandins) > \count($segmentObjects)) {
+        // ICU's segmentObjects vector grows to the highest segment defined, with null for a gap
+        $segmentCount = $segmentObjects === [] ? 0 : \max(\array_keys($segmentObjects)) + 1;
+        if (\count($segmentStandins) > $segmentCount) {
             $pending = new RuleSyntaxException('U_UNDEFINED_SEGMENT_REFERENCE', 'undefined segment reference');
         }
-        foreach ($segmentStandins as $i => $standin) {
+        for ($i = 0; $i < $segmentCount; ++$i) {
             if (!isset($segmentObjects[$i])) {
                 $pending = new RuleSyntaxException('U_INTERNAL_TRANSLITERATOR_ERROR', 'undefined segment reference');
             }
@@ -407,29 +432,64 @@ final class RuleParser
         return $pos;
     }
 
-    public function checkVariableRange(int $ch): void
+    /**
+     * ICU's syntaxError(): sets the status and the parse error offset; returns $pos, where the caller goes on.
+     */
+    public function syntaxError(string $code, string $message, int $pos): int
     {
-        if ($ch >= $this->data->base && $ch < $this->variableLimit) {
-            throw new RuleSyntaxException('U_VARIABLE_RANGE_OVERLAP', 'character in the variable range');
-        }
+        $this->statusCode = $code;
+        $this->statusMessage = $message;
+        $this->errorOffset = $pos;
+
+        return $pos;
     }
 
     /**
+     * Sets the status only, as ICU's helpers do; the parse error offset stays.
+     */
+    private function setStatus(string $code, string $message): void
+    {
+        $this->statusCode = $code;
+        $this->statusMessage = $message;
+    }
+
+    /**
+     * @throws RuleSyntaxException the error a rule half left in the status
+     */
+    private function throwStatus(): void
+    {
+        if ($this->statusCode !== null) {
+            throw new RuleSyntaxException($this->statusCode, $this->statusMessage, $this->errorOffset);
+        }
+    }
+
+    public function inVariableRange(int $ch): bool
+    {
+        return $ch >= $this->data->base && $ch < $this->variableLimit;
+    }
+
+    /**
+     * The stand-in of the set at $pos, null if the set is malformed or the status is an error already (ICU's
+     * UnicodeSet constructor returns at once then).
+     *
      * @param list<string> $rule
      */
-    public function parseSet(array $rule, int &$pos): int
+    public function parseSet(array $rule, int &$pos): ?int
     {
+        if ($this->statusCode !== null) {
+            return null;
+        }
         try {
             $set = UnicodeSet::parse($rule, $pos, function (string $name) {
                 return $this->variableAsSet($name);
             });
-        } catch (RuleSyntaxException $e) {
-            throw $e;
         } catch (\InvalidArgumentException $e) {
-            throw new RuleSyntaxException('U_MALFORMED_SET', 'malformed set: ' . $e->getMessage());
+            // RuleSyntaxException included: ICU reports every malformed set as U_MALFORMED_SET
+            return null;
         }
+        $standIn = $this->generateStandInFor($set);
 
-        return $this->generateStandInFor($set);
+        return $this->statusCode === null ? $standIn : null;
     }
 
     /**
@@ -472,6 +532,8 @@ final class RuleParser
     }
 
     /**
+     * A stand-in for a matcher or replacer; 0 (and nothing stored) when the status is an error, as in ICU.
+     *
      * @param Matcher|Replacer $object
      */
     public function generateStandInFor($object): int
@@ -482,7 +544,12 @@ final class RuleParser
             }
         }
         if ($this->variableNext >= $this->variableLimit) {
-            throw new RuleSyntaxException('U_VARIABLE_RANGE_EXHAUSTED', 'variable range exhausted');
+            $this->setStatus('U_VARIABLE_RANGE_EXHAUSTED', 'variable range exhausted');
+
+            return 0;
+        }
+        if ($this->statusCode !== null) {
+            return 0;
         }
         $this->data->variables[] = $object;
 
@@ -498,7 +565,9 @@ final class RuleParser
         $c = $this->segmentStandins[$seg - 1];
         if ($c === $empty) {
             if ($this->variableNext >= $this->variableLimit) {
-                throw new RuleSyntaxException('U_VARIABLE_RANGE_EXHAUSTED', 'variable range exhausted');
+                $this->setStatus('U_VARIABLE_RANGE_EXHAUSTED', 'variable range exhausted');
+
+                return 0;
             }
             $c = $this->variableNext++;
             $this->data->variables[] = null;
@@ -510,9 +579,14 @@ final class RuleParser
 
     public function setSegmentObject(int $seg, StringMatcher $matcher): void
     {
+        if ($this->statusCode !== null) {
+            return;
+        }
         $index = $this->getSegmentStandin($seg) - $this->data->base;
         if (isset($this->segmentObjects[$seg - 1]) || $this->data->variables[$index] !== null) {
-            throw new RuleSyntaxException('U_INTERNAL_TRANSLITERATOR_ERROR', 'internal error: segment defined twice');
+            $this->setStatus('U_INTERNAL_TRANSLITERATOR_ERROR', 'internal error: segment defined twice');
+
+            return;
         }
         $this->segmentObjects[$seg - 1] = $matcher;
         $this->data->variables[$index] = $matcher;
@@ -521,6 +595,9 @@ final class RuleParser
     public function getDotStandIn(): int
     {
         if ($this->dotStandIn === null) {
+            if ($this->statusCode !== null) {
+                return 0;
+            }
             $this->dotStandIn = $this->generateStandInFor(UnicodeSet::fromPattern('[^[:Zp:][:Zl:]\r\n$]'));
         }
 
@@ -528,7 +605,8 @@ final class RuleParser
     }
 
     /**
-     * Appends the value of $name; the first undefined name gets a placeholder (for "$name = ...").
+     * Appends the value of $name; the first undefined name gets a placeholder (for "$name = ..."), another one
+     * sets U_ILLEGAL_ARGUMENT_ERROR (without a parse error offset, as in ICU).
      *
      * @param list<int> $buf
      */
@@ -542,11 +620,15 @@ final class RuleParser
             return;
         }
         if ($this->undefinedVariableName !== '') {
-            throw new RuleSyntaxException('U_ILLEGAL_ARGUMENT_ERROR', 'undefined variable $' . $name, RuleSyntaxException::NO_POSITION);
+            $this->setStatus('U_ILLEGAL_ARGUMENT_ERROR', 'undefined variable $' . $name);
+
+            return;
         }
         $this->undefinedVariableName = $name;
         if ($this->variableNext >= $this->variableLimit) {
-            throw new RuleSyntaxException('U_ILLEGAL_ARGUMENT_ERROR', 'variable range exhausted', RuleSyntaxException::NO_POSITION);
+            $this->setStatus('U_ILLEGAL_ARGUMENT_ERROR', 'variable range exhausted');
+
+            return;
         }
         $buf[] = --$this->variableLimit;
     }

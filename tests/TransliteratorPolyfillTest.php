@@ -423,10 +423,15 @@ final class TransliteratorPolyfillTest extends \PHPUnit\Framework\TestCase
 
     public function testUndefinedSegmentInAFunctionCallIsAnError(): void
     {
-        // ICU 74 crashes on this one after it sets U_INTERNAL_TRANSLITERATOR_ERROR; without the function call
-        // (x > $1; (ab) > $1;) ext-intl reports U_MALFORMED_RULE
+        // ext-intl (ICU 74) crashes on this one, so the expectation comes from rbt_pars.cpp: parseRule() sets
+        // U_UNDEFINED_SEGMENT_REFERENCE ($1 without a segment) and nothing overwrites it, because the output holds
+        // the function's stand-in, a valid replacer; parsing stops after this first rule. Without the function call
+        // (x > $1; (ab) > $1;) the output holds the bare segment stand-in, and ext-intl reports U_MALFORMED_RULE
         static::assertNull(Transliterator::createFromRules('x > &Any-Upper($1); (ab) > &Any-Upper($1);'));
-        static::assertStringEndsWith('U_INTERNAL_TRANSLITERATOR_ERROR', TransliteratorPolyfill::getErrorMessage());
+        static::assertStringEndsWith(
+            '(parse error at offset 0, before or at "x > &Any-Upper("): U_UNDEFINED_SEGMENT_REFERENCE',
+            TransliteratorPolyfill::getErrorMessage()
+        );
 
         static::assertNull(Transliterator::createFromRules('x > $1; (ab) > $1;'));
         static::assertSame(

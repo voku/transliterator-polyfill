@@ -167,6 +167,8 @@ final class UnicodeSet implements Matcher
         /** @var string|null $operator "-" or "&" before the next set */
         $operator = null;
         $first = true;
+        /** @var bool $lastIsSet whether the last item was a set: only a set can come before "&" */
+        $lastIsSet = false;
         /** @var int $shift how much longer $chars got by the text of variables */
         $shift = 0;
         /** @var int $substituted the end of the last variable's text: no "$name" inside it */
@@ -225,6 +227,7 @@ final class UnicodeSet implements Matcher
                 }
                 $operator = null;
                 $first = false;
+                $lastIsSet = true;
                 continue;
             }
 
@@ -254,11 +257,21 @@ final class UnicodeSet implements Matcher
                 continue;
             }
 
-            if ($c === '&' && !$first && $operator === null) {
+            if ($c === '^') {
+                // UnicodeSet::applyPattern(): "^" is special only right after "["
+                throw new \InvalidArgumentException('"^" inside a set');
+            }
+
+            if ($c === '&') {
+                if (!$lastIsSet || $operator !== null) {
+                    // UnicodeSet::applyPattern(): "'&' not after set"
+                    throw new \InvalidArgumentException('"&" not after a set');
+                }
                 ++$pos;
                 $operator = '&';
                 continue;
             }
+            $lastIsSet = false;
 
             if ($c === '{') {
                 $addPending();
