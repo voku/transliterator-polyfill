@@ -20,6 +20,10 @@
     stays as it is (`\uD83D\uDE00\u00E9` gives `😀\u00E9`; two such pairs in a row give an error, `false`)
   - an escape above U+10FFFF (`U+110000`, also `U+D83Daa`: `aa` are hex digits) becomes nothing instead of U+FFFD,
     and the character after it is not unescaped
+- in a rule's set, a variable that holds text is read as if the text stood there, as in ICU: `[$ka-$ha]` is the
+  range between the two (it was `$ka` without `$ha`), so in `Latin-Devanagari`, `Latin-Tamil`, ... (18 IDs) a vowel
+  after `x` is a vowel sign (`Xe` gives `क्सॆ`, it gave `क्सऎ`); found by comparing every ID with ext-intl on random
+  text, 0 of 152,600 differ now, and 0 of 35,500 random Latin words for the `Latin-*` IDs (342 before)
 
 ## 0.3.0 (2026-12-19)
 
