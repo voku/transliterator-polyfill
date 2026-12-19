@@ -96,6 +96,22 @@ final class IcuTestSuite
     }
 
     /**
+     * The ICU test cases that PHP's API cannot express (skipped.json).
+     *
+     * @return list<array{file: string, test: string, line: int, reason: string}>
+     */
+    public static function skipped(): array
+    {
+        $data = \json_decode((string) \file_get_contents(self::DIR . '/skipped.json'), true);
+        if (!\is_array($data)) {
+            throw new \RuntimeException('skipped.json is not valid');
+        }
+
+        /** @var list<array{file: string, test: string, line: int, reason: string}> $data */
+        return $data;
+    }
+
+    /**
      * @return list<int>
      */
     public static function loadBaseline(): array

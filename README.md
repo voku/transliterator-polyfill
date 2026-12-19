@@ -145,6 +145,34 @@ vendor/bin/phpunit --configuration phpunit-legacy.xml  # PHPUnit 7.5 - 9
 - `IcuConformanceTest`: about 28,000 words from Unicode CLDR's transform test data
   ([tests/fixtures/icu-conformance](tests/fixtures/icu-conformance/README.md))
 
+### What the tests check
+
+The counts below come from the fixtures and baselines; `TestReportTest` fails when they change and this table does
+not (`php tests/tools/update-test-report.php` rewrites it).
+
+<!-- test-report:start -->
+| Test suite | Cases | The polyfill passes |
+| --- | ---: | ---: |
+| ICU4C transliterator tests: `transtst.cpp`, `cpdtrtst.cpp`, `transapi.cpp`, `jamotest.cpp` ([vectors](tests/fixtures/icu-testsuite/README.md)) | 915 | 915 (100 %) |
+| Unicode CLDR transform test words: 34 word lists, 28,171 words, each through 1 to 3 IDs ([word lists](tests/fixtures/icu-conformance/README.md)) | 55,493 | 55,493 (100 %) |
+| ext-intl (ICU 74.2), recorded output: every ID ICU lists, its inverse and invalid IDs: create(), createInverse() and 3,185 transliterated sample texts ([fixtures](tests/fixtures/ext-intl)) | 1,636 | 1,636 (100 %) |
+| ext-intl (ICU 74.2), recorded output: createFromRules() with rule texts and their parse errors ([fixtures](tests/fixtures/ext-intl)) | 82 | 82 (100 %) |
+| ext-intl (ICU 74.2), recorded output: IDs with a locale as source or target ([fixtures](tests/fixtures/ext-intl)) | 1,000 | 1,000 (100 %) |
+| ext-intl (ICU 74.2), recorded output: `Any-Name` / `Name-Any` of every 499th code point and the ranges with computed names ([fixtures](tests/fixtures/ext-intl)) | 164 | 164 (100 %) |
+| ext-intl (ICU 74.2), recorded output: `Any-FCD` / `Any-FCC` of generated text ([fixtures](tests/fixtures/ext-intl)) | 1,500 | 1,500 (100 %) |
+| ext-intl (ICU 74.2), recorded output: `Any-Lower`, `Any-Upper`, `Any-Title` of every code point that changes, and the final sigma ([fixtures](tests/fixtures/ext-intl)) | 448 | 448 (100 %) |
+
+PHP's own `ext/intl` transliterator tests (PHPT) are ported in `TransliteratorPolyfillUpstreamCompatibilityTest`, apart from those that extend `Transliterator` or call `toRules()`.
+
+Not checked:
+
+- 38 ICU4C test cases that PHP's API cannot express (custom C++ filters and transliterators, incremental transliteration, `toRules()`), see [skipped.json](tests/fixtures/icu-testsuite/skipped.json)
+- ICU4C `trnserr.cpp`: error tests (invalid IDs, rules and positions) without a transliteration output
+- ICU4C `transrt.cpp`: round trips over whole scripts (e.g. Latin-Greek-Latin for every Greek letter)
+- ICU4C `reptest.cpp`: a custom C++ `Replaceable`, which PHP's API has no counterpart for
+- 13 of the 34 CLDR word lists only through `Any-Latin; Latin-ASCII`, not through the ID they were written for
+<!-- test-report:end -->
+
 The fixtures were checked with ext-intl and ICU 74.2; where ICU 74 is installed the tests check them against it
 again. The polyfill passes all of them, with and without ext-intl (without it, apart from the dictionary word
 breaks). The CI runs the tests on PHP 7.2 - 8.5, with and without ext-intl and ext-mbstring, checks the PHP 7.1

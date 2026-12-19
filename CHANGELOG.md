@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- README: a table of the test suites the polyfill runs against (ICU4C's own tests, CLDR's test words, ext-intl's
+  recorded output), how many of their cases it passes, and what is not checked yet; `TestReportTest` keeps it in step
+  with the fixtures (`php tests/tools/update-test-report.php`).
+
 ## 0.3.0 (2026-12-19)
 
 - faster rule-based transliterators and normalization, with the same output (checked for every ID of `listIDs()` on
