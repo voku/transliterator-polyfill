@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.0 (2026-12-19)
 
 - `bootstrap-global.php` (opt-in, not loaded by Composer): without ext-intl it defines the global `\Transliterator`
   class (an alias of `Voku\Transliterator\Transliterator`), the `transliterator_*()` functions and
