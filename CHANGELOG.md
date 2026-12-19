@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 (2026-12-19)
 
 - faster rule-based transliterators and normalization, with the same output (checked for every ID of `listIDs()` on
   random text, with and without ext-intl). On 1 KB of text `Any-Latin` is 3.2× faster on Russian, 2× on Greek and
@@ -24,9 +24,6 @@
   range between the two (it was `$ka` without `$ha`), so in `Latin-Devanagari`, `Latin-Tamil`, ... (18 IDs) a vowel
   after `x` is a vowel sign (`Xe` gives `क्सॆ`, it gave `क्सऎ`); found by comparing every ID with ext-intl on random
   text, 0 of 152,600 differ now, and 0 of 35,500 random Latin words for the `Latin-*` IDs (342 before)
-
-## 0.3.0 (2026-12-19)
-
 - UTF-8 to and from code points now comes from [`voku/portable-utf8`](https://github.com/voku/portable-utf8)
   (`UTF8::codepoints()`, `chr()`, `ord()`, `str_split()`, `strlen()`), which the package now requires; its own
   helper `Icu\Utf8` is gone. The output does not change.
