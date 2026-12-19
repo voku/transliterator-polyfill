@@ -103,9 +103,13 @@ final class StringReplacer implements Replacer
         }
         $out = [];
         $cursorAt = null;
+        // the output length up to the last "$n" or function call: ICU's StringReplacer::replace() keeps the literal
+        // code points after it in a buffer and records a cursor inside the output before it writes them, so such a
+        // cursor goes before them ("(a) > xc | $1;" puts it before "xc", not after it)
+        $written = 0;
         foreach ($elements as $i => $e) {
             if ($i === $this->cursorPos) {
-                $cursorAt = \count($out);
+                $cursorAt = $written;
             }
             if (\is_int($e)) {
                 $out[] = $e;
@@ -113,6 +117,7 @@ final class StringReplacer implements Replacer
                 foreach ($e->produce($text) as $c) {
                     $out[] = $c;
                 }
+                $written = \count($out);
             }
         }
         if ($this->cursorPos === \count($this->output)) {
