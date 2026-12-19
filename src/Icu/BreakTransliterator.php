@@ -30,7 +30,7 @@ final class BreakTransliterator extends BaseTransliterator
             // the iterator counts UTF-8 bytes; map them to code point indexes
             $string = '';
             $byteToIndex = [];
-            foreach ($text->cp as $i => $c) {
+            foreach ($text->codePoints() as $i => $c) {
                 $byteToIndex[\strlen($string)] = $i;
                 $string .= UTF8::chr($c);
             }

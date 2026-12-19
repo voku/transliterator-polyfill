@@ -44,11 +44,11 @@ abstract class BaseTransliterator
         $filter = $this->filter;
         $globalLimit = $pos->limit;
         while (true) {
-            while ($pos->start < $globalLimit && !$filter->contains($text->cp[$pos->start])) {
+            while ($pos->start < $globalLimit && !$filter->contains(($pos->start < $text->gap ? $text->left[$pos->start] : $text->right[$text->last - $pos->start]))) {
                 ++$pos->start;
             }
             $pos->limit = $pos->start;
-            while ($pos->limit < $globalLimit && $filter->contains($text->cp[$pos->limit])) {
+            while ($pos->limit < $globalLimit && $filter->contains(($pos->limit < $text->gap ? $text->left[$pos->limit] : $text->right[$text->last - $pos->limit]))) {
                 ++$pos->limit;
             }
             if ($pos->limit === $pos->start) {

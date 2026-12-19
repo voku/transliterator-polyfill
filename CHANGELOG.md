@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Performance: long texts take linear time instead of quadratic. The text is a gap buffer now, so a change in
+  length costs only the change and not a copy of the whole text: `Latin-ASCII` on 93,600 characters takes 95 ms
+  instead of 14.6 s, on 11,700 characters 12 ms instead of 144 ms, `Greek-Latin` 20 ms instead of 149 ms. Short
+  strings (below 256 code points) keep one array; they take up to 5 % more instructions per call.
+- Performance: `Any-Upper`, `Any-Lower` and `Any-Title` build the UTF-8 of a run from the cached characters and
+  check for the code points they map one by one inline: about 10 % fewer instructions per call.
 - UnicodeSet: every Unicode property ICU 74 has in sets, with ICU's sets: all enumerated properties (Bidi_Class,
   Line_Break, East_Asian_Width, Indic_Syllabic_Category, Vertical_Orientation, ...), Age (`[:Age=3.2:]`, as
   `u_versionFromString()` reads the version), Numeric_Value (`[:nv=0.5:]`, as `strtod()` reads the number),

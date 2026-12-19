@@ -85,7 +85,7 @@ final class CaseTransliterator extends BaseTransliterator
     private static function isFollowedByCasedLetter(Text $text, int $from, int $dir, int $start, int $limit): bool
     {
         for ($i = $from; $i >= $start && $i < $limit; $i += $dir) {
-            $type = self::type($text->cp[$i]);
+            $type = self::type($text->at($i));
             if (($type & 4) !== 0) {
                 continue;
             }
@@ -173,18 +173,8 @@ final class CaseTransliterator extends BaseTransliterator
      */
     private static function mapRun(Text $text, Position $pos, int $start, int $end, bool $lower): int
     {
-        $run = '';
-        $ascii = true;
-        for ($i = $start; $i < $end; ++$i) {
-            $c = $text->cp[$i];
-            if ($c < 0x80) {
-                $run .= \chr($c);
-            } else {
-                $run .= Text::char($c);
-                $ascii = false;
-            }
-        }
-        if ($ascii) {
+        $run = $text->utf8($start, $end);
+        if (\strlen($run) === $end - $start) {
             // ASCII (e.g. most words in Any-Title): only A-Z / a-z change, and as many bytes come back
             $mapped = $lower
                 ? \strtr($run, self::ASCII_UPPER, self::ASCII_LOWER)
@@ -264,7 +254,7 @@ final class CaseTransliterator extends BaseTransliterator
         $doTitle = $title;
         if ($title) {
             for ($i = $pos->start - 1; $i >= $pos->contextStart; --$i) {
-                $type = self::type($text->cp[$i]);
+                $type = self::type($text->at($i));
                 if ($type > 0) {
                     // ICU counts case-ignorable code points as cased here
                     $doTitle = false;
@@ -279,7 +269,7 @@ final class CaseTransliterator extends BaseTransliterator
         $lower = $this->mode !== 'upper';
         $i = $pos->start;
         while ($i < $pos->limit) {
-            $c = $text->cp[$i];
+            $c = ($i < $text->gap ? $text->left[$i] : $text->right[$text->last - $i]);
             if ($doTitle) {
                 $mapped = self::isSpecial($c) && $c !== 0x3A3 ? [$c] : self::titleOf($c);
                 $doTitle = self::type($c) === 0;
@@ -288,7 +278,7 @@ final class CaseTransliterator extends BaseTransliterator
             }
             if (self::isSpecial($c)) {
                 if ($c === 0x3A3 && $lower) {
-                    $text->cp[$i] = self::lowerSigma($text, $i, $pos);
+                    $text->set($i, self::lowerSigma($text, $i, $pos));
                 }
                 $doTitle = $title && self::type($c) === 0;
                 ++$i;
@@ -297,9 +287,15 @@ final class CaseTransliterator extends BaseTransliterator
 
             // a run up to the next special code point, in Any-Title up to and including the next uncased one
             $end = $i;
-            while ($end < $pos->limit && !self::isSpecial($text->cp[$end])) {
+            $newer = self::$newer;
+            while ($end < $pos->limit) {
+                // isSpecial(), inline
+                $c = $end < $text->gap ? $text->left[$end] : $text->right[$text->last - $end];
+                if ($c === 0x3A3 || ($c >= 0xD800 && $c <= 0xDFFF) || isset($newer[$c])) {
+                    break;
+                }
                 ++$end;
-                if ($title && self::type($text->cp[$end - 1]) === 0) {
+                if ($title && self::type($c) === 0) {
                     $doTitle = true;
                     break;
                 }

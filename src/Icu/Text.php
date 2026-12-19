@@ -9,12 +9,29 @@ use voku\helper\UTF8;
 /**
  * The text being transliterated, as code points (ICU's Replaceable).
  *
+ * A gap buffer: the code points before the gap are in $left, the ones after it in $right, last first. replace()
+ * moves the gap to the change, so a change costs the distance the gap moves plus its own length, not the length of
+ * the text: transliterators change the text from left to right, which keeps a long text linear (one array for the
+ * whole text made every change in length rebuild it, so long texts took quadratic time).
+ *
  * @internal
  */
 final class Text
 {
-    /** @var array<int, int> the code points at positions 0 to length() - 1 (replace() writes in place) */
-    public $cp;
+    /** below this length, replace() keeps the text in $left (see there) */
+    private const SHORT = 256;
+
+    /** @var array<int, int> the code points at positions 0 to $gap - 1 (keys 0 to $gap - 1) */
+    public $left;
+
+    /** @var array<int, int> the code points at positions $gap to $last, last first: position $i is $right[$last - $i] */
+    public $right = [];
+
+    /** @var int the number of code points in $left */
+    public $gap;
+
+    /** @var int length() - 1 */
+    public $last;
 
     /** @var array<int, string> UTF-8 by code point, for toString() */
     private static $chars = [];
@@ -24,7 +41,9 @@ final class Text
      */
     public function __construct(array $codePoints)
     {
-        $this->cp = $codePoints;
+        $this->left = $codePoints;
+        $this->gap = \count($codePoints);
+        $this->last = $this->gap - 1;
     }
 
     public static function fromString(string $string): self
@@ -49,7 +68,25 @@ final class Text
     public function toString(): string
     {
         $out = '';
-        foreach ($this->cp as $c) {
+        foreach ($this->left as $c) {
+            $out .= self::$chars[$c] ?? self::cacheChar($c);
+        }
+        for ($k = \count($this->right) - 1; $k >= 0; --$k) {
+            $c = $this->right[$k];
+            $out .= self::$chars[$c] ?? self::cacheChar($c);
+        }
+
+        return $out;
+    }
+
+    /**
+     * UTF-8 of [$start, $limit).
+     */
+    public function utf8(int $start, int $limit): string
+    {
+        $out = '';
+        for ($i = $start; $i < $limit; ++$i) {
+            $c = $i < $this->gap ? $this->left[$i] : $this->right[$this->last - $i];
             $out .= self::$chars[$c] ?? self::cacheChar($c);
         }
 
@@ -68,7 +105,7 @@ final class Text
 
     public function length(): int
     {
-        return \count($this->cp);
+        return $this->last + 1;
     }
 
     /**
@@ -76,7 +113,45 @@ final class Text
      */
     public function at(int $i): int
     {
-        return $this->cp[$i] ?? 0xFFFF;
+        return $i < $this->gap ? $this->left[$i] ?? 0xFFFF : $this->right[$this->last - $i] ?? 0xFFFF;
+    }
+
+    /**
+     * The code point at $i, or null outside the text.
+     */
+    public function get(int $i): ?int
+    {
+        return $i < $this->gap ? $this->left[$i] ?? null : $this->right[$this->last - $i] ?? null;
+    }
+
+    /**
+     * Sets the code point at $i (inside the text).
+     */
+    public function set(int $i, int $c): void
+    {
+        if ($i < 0 || $i > $this->last) {
+            throw new \OutOfRangeException(\sprintf('position %d is outside the text (length %d)', $i, $this->last + 1));
+        }
+        if ($i < $this->gap) {
+            $this->left[$i] = $c;
+        } else {
+            $this->right[$this->last - $i] = $c;
+        }
+    }
+
+    /**
+     * All code points.
+     *
+     * @return list<int>
+     */
+    public function codePoints(): array
+    {
+        // array_values() of a list gives the same array, without a copy
+        if ($this->right === []) {
+            return \array_values($this->left);
+        }
+
+        return \array_merge(\array_values($this->left), \array_reverse($this->right));
     }
 
     /**
@@ -84,7 +159,23 @@ final class Text
      */
     public function slice(int $start, int $limit): array
     {
-        return \array_slice($this->cp, $start, $limit - $start);
+        if ($limit <= $this->gap) {
+            return \array_slice($this->left, $start, $limit - $start);
+        }
+        $start = \max($start, 0);
+        $limit = \min($limit, $this->last + 1);
+        if ($limit <= $start) {
+            return [];
+        }
+        if ($limit <= $this->gap) {
+            return \array_slice($this->left, $start, $limit - $start);
+        }
+        $right = \array_reverse(\array_slice($this->right, $this->last - $limit + 1, $limit - \max($start, $this->gap)));
+        if ($start >= $this->gap) {
+            return $right;
+        }
+
+        return \array_merge(\array_slice($this->left, $start), $right);
     }
 
     /**
@@ -94,14 +185,49 @@ final class Text
      */
     public function replace(int $start, int $limit, array $replacement): void
     {
-        // the same length: in place, without array_splice() rebuilding the whole array
+        if ($start < 0 || $limit < $start || $limit > $this->last + 1) {
+            throw new \OutOfRangeException(\sprintf('[%d, %d) is not a range of the text (length %d)', $start, $limit, $this->last + 1));
+        }
+        // the same length: in place, without moving the gap
         if (\count($replacement) === $limit - $start) {
             foreach ($replacement as $c) {
-                $this->cp[$start++] = $c;
+                if ($start < $this->gap) {
+                    $this->left[$start] = $c;
+                } else {
+                    $this->right[$this->last - $start] = $c;
+                }
+                ++$start;
             }
 
             return;
         }
-        \array_splice($this->cp, $start, $limit - $start, $replacement);
+
+        $delta = \count($replacement) - ($limit - $start);
+        if ($this->right === [] && $this->last < self::SHORT) {
+            // a short text stays in one array: array_splice() costs less there than moving the gap
+            \array_splice($this->left, $start, $limit - $start, $replacement);
+            $this->gap += $delta;
+            $this->last += $delta;
+
+            return;
+        }
+
+        // the gap to $limit, then [$start, $limit) off the end of $left and $replacement onto it
+        while ($this->gap < $limit && ($c = \array_pop($this->right)) !== null) {
+            $this->left[] = $c;
+            ++$this->gap;
+        }
+        while ($this->gap > $limit && ($c = \array_pop($this->left)) !== null) {
+            $this->right[] = $c;
+            --$this->gap;
+        }
+        for ($i = $start; $i < $limit; ++$i) {
+            \array_pop($this->left);
+        }
+        foreach ($replacement as $c) {
+            $this->left[] = $c;
+        }
+        $this->gap += $delta;
+        $this->last += $delta;
     }
 }

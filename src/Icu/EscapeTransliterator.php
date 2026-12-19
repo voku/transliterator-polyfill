@@ -75,7 +75,7 @@ final class EscapeTransliterator extends BaseTransliterator
         $start = $pos->start;
         $limit = $pos->limit;
         while ($start < $limit) {
-            $c = $text->cp[$start];
+            $c = $text->at($start);
             if ($c > 0xFFFF && $this->supplementalHandler !== null) {
                 $escaped = $this->supplementalHandler->escape($c);
             } elseif ($c > 0xFFFF && !$this->grokSupplementals) {
