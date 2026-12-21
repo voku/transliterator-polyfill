@@ -1,0 +1,100 @@
+name: Upstream Unicode differential audit
+on:
+  push:
+    branches: [audit/upstream-unicode-differential]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {php: '7.1', extensions: 'intl, mbstring', composer: 'composer:v2.2'}
+          - {php: '8.3', extensions: 'intl, mbstring', composer: 'composer'}
+          - {php: '8.3', extensions: ':intl, :mbstring', composer: 'composer'}
+          - {php: '8.5', extensions: 'intl, mbstring', composer: 'composer'}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: polyfill
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: voku/portable-ascii
+          ref: ab48054c0f063889fb23799b40d77924d77b0274
+          path: ascii
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: voku/portable-utf8
+          ref: 0efa3597291347bd69ee8801a86276a9e7018463
+          path: utf8
+          persist-credentials: false
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: ${{ matrix.extensions }}
+          tools: ${{ matrix.composer }}
+          coverage: none
+      - name: Install pinned source checkouts in isolated consumer
+        run: |
+          cat > composer.json <<'JSON'
+          {"repositories":[{"type":"path","url":"polyfill","options":{"versions":{"voku/transliterator-polyfill":"dev-audit"}}},{"type":"path","url":"ascii","options":{"versions":{"voku/portable-ascii":"3.0.99"}}},{"type":"path","url":"utf8","options":{"versions":{"voku/portable-utf8":"7.1.99"}}}],"require":{"voku/transliterator-polyfill":"dev-audit"}}
+          JSON
+          composer update --no-dev --no-interaction --no-progress --prefer-dist
+          composer show
+          git -C ascii rev-parse HEAD
+          git -C utf8 rev-parse HEAD
+          git -C polyfill rev-parse HEAD
+      - name: Probe actual behavior (differences are observations, not blanket ICU assertions)
+        run: |
+          cat > probe.php <<'PHP'
+          <?php
+          declare(strict_types=1);
+          require __DIR__ . '/vendor/autoload.php';
+          use voku\helper\UTF8;
+          use voku\helper\ASCII;
+          use Voku\Transliterator\TransliteratorPolyfill as T;
+          function report(string $label, $actual, $expected): void {
+              echo json_encode(['case'=>$label,'actual'=>$actual,'expected'=>$expected,'equal'=>$actual===$expected], JSON_UNESCAPED_UNICODE), PHP_EOL;
+          }
+          echo PHP_VERSION, ' intl=', (int) extension_loaded('intl'), ' mbstring=', (int) extension_loaded('mbstring'), PHP_EOL;
+          $sigma = "AΣ\u{0345}";
+          $reflection = new ReflectionMethod(UTF8::class, 'final_sigma');
+          $reflection->setAccessible(true);
+          report('sigma internal fallback', $reflection->invoke(null,$sigma), "Aς\u{0345}");
+          report('sigma public', UTF8::strtolower($sigma), "aς\u{0345}");
+          report('sigma polyfill', T::transliterate('Any-Lower',$sigma), "aς\u{0345}");
+          report('UTF8 string valid pair', UTF8::string([0xD83D,0xDE00]), '😀');
+          report('UTF8 string invalid drops', UTF8::string([65,0xD800,66]), 'AB');
+          report('polyfill rejects lone surrogate', T::transliterate('Hex-Any','\uD800'), false);
+          report('polyfill joins pair', T::transliterate('Hex-Any','\uD83D\uDE00'), '😀');
+          report('UTF8 chr surrogate bytes', bin2hex((string) UTF8::chr(0xD800)), 'eda080');
+          foreach (["\xC0\x80","\xED\xA0\x80","\xF4\x90\x80\x80","\x00","😀"] as $s) {
+              report('validity '.bin2hex($s), UTF8::is_utf8($s), preg_match('//u',$s)===1);
+          }
+          foreach (['NFC','NFD','NFKC','NFKD'] as $id) {
+              $s = "e\u{0301} ℌ ① 가";
+              $form = constant(['NFC'=>'Normalizer::FORM_C','NFD'=>'Normalizer::FORM_D','NFKC'=>'Normalizer::FORM_KC','NFKD'=>'Normalizer::FORM_KD'][$id]);
+              report('normalization '.$id,T::transliterate($id,$s),Normalizer::normalize($s,$form));
+          }
+          foreach (['Ä','ß','ǅ','Ḁ','㍑','ℌ','Ⅷ','θ','Ж','中文','ᾷ','é','😀','ꟷ','𐖗'] as $s) {
+              report('ASCII mapping '.$s, ASCII::to_transliterate($s), T::transliterate('Any-Latin; Latin-ASCII',$s));
+          }
+          if (extension_loaded('intl')) {
+              $samples = ['Ä','ß','ǅ','Ḁ','㍑','ℌ','Ⅷ','θ','Ж','中文','ᾷ','é','😀','ꟷ','𐖗','Ᲊ','Ａ','¼','₁','①','क','श','東京'];
+              // A new child process per scenario keeps all static caches cold.
+              $code = 'require "vendor/autoload.php"; $s=$argv[1]; if ($argv[2]==="warm") { \voku\helper\ASCII::to_transliterate($s,"!",false); } echo base64_encode(\voku\helper\ASCII::to_transliterate($s,"!",true));';
+              foreach ($samples as $s) {
+                  $cmd = escapeshellarg(PHP_BINARY).' -r '.escapeshellarg($code).' '.escapeshellarg($s).' ';
+                  $cold = shell_exec($cmd.'cold');
+                  $warm = shell_exec($cmd.'warm');
+                  if ($cold === null || $warm === null) { throw new RuntimeException('Child failed'); }
+                  report('ASCII strict cold/warm '.$s,base64_decode($warm),base64_decode($cold));
+              }
+          }
+          PHP
+          php probe.php
