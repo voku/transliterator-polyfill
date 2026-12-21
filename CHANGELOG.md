@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Less memory in long-running processes ([#33](https://github.com/voku/transliterator-polyfill/issues/33)); every
+  result is the same:
+  - The sets in rules keep "in the set or not" for blocks of 256 code points, one byte each, instead of one array entry
+    for each character. `Any-Latin` with all 20,902 characters of the first Chinese block keeps 34 MB instead of 197 MB,
+    and the first pass takes 1.8 instead of 4.9 seconds. Other scripts and repeated texts are as fast as before.
+  - Three caches that grew with the input have a limit now: pairs of characters for `Any-FCC` (10,000), properties as
+    spelled in a pattern (500) and locales in IDs, also in invalid ones (1,000).
+  - The internal class `TransliteratorId` is gone; its check for valid UTF-8 is `UTF8::is_utf8()` of portable-utf8.
 - A cursor inside a rule's output with a segment copy (`$1`) or a function call goes where ICU puts it: ICU records it
   before it writes the literal text since the last copy, so in `(a) > xc | $1;` the cursor goes before `xc`. Endless
   rules like this one now stop where ICU stops (`"a"` gives `xc` 6 times + `a`, before 17 times)

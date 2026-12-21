@@ -25,6 +25,8 @@ final class UnicodeProperties
     private static $data = [];
 
     /**
+     * By the property as written in the pattern. Emptied at 500: there is no end of spellings, or of numbers for "nv".
+     *
      * @var array<string, list<int>>
      */
     private static $cache = [];
@@ -42,7 +44,12 @@ final class UnicodeProperties
         }
 
         // ICU: an empty value is the same as none ([:Latn=:] is [:Latn:])
-        return self::$cache[$cacheKey] = $value === null || $value === '' ? self::single($name) : self::pair($name, $value);
+        $ranges = $value === null || $value === '' ? self::single($name) : self::pair($name, $value);
+        if (\count(self::$cache) >= 500) {
+            self::$cache = [];
+        }
+
+        return self::$cache[$cacheKey] = $ranges;
     }
 
     /**

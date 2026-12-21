@@ -82,7 +82,7 @@ final class TransliteratorPolyfill
         }
         $own = $transliterator->error();
         $own->reset();
-        if (!TransliteratorId::isValidUtf8($string)) {
+        if (!UTF8::is_utf8($string)) {
             $error->set('U_INVALID_CHAR_FOUND', 'String conversion of string to UTF-16 failed');
             $own->set('U_INVALID_CHAR_FOUND', 'String conversion of string to UTF-16 failed');
 

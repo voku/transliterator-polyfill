@@ -21,6 +21,11 @@ final class UnicodeSet implements Matcher
      */
     public const ETHER = 0xFFFF;
 
+    private const NONE_OF_64 = '0000000000000000000000000000000000000000000000000000000000000000';
+
+    /** A block with no code point of the set: most blocks are such ones, and share this string. */
+    private const NONE_OF_256 = self::NONE_OF_64 . self::NONE_OF_64 . self::NONE_OF_64 . self::NONE_OF_64;
+
     /**
      * @var list<int>
      */
@@ -32,9 +37,13 @@ final class UnicodeSet implements Matcher
     private $strings;
 
     /**
-     * @var array<int, bool>
+     * "1" for each code point in the set and "0" for each other one, in blocks of 256, by $cp >> 8. Built when a text
+     * first needs the block: the rules for Chinese test hundreds of sets for each character, and an array entry for
+     * each result took 200 MB for all characters.
+     *
+     * @var array<int, string>
      */
-    private $cache = [];
+    private $blocks = [];
 
     /** @var list<list<int>>|null */
     private $stringCodePoints;
@@ -361,11 +370,36 @@ final class UnicodeSet implements Matcher
 
     public function contains(int $cp): bool
     {
-        if (!isset($this->cache[$cp])) {
-            $this->cache[$cp] = RangeSet::contains($this->ranges, $cp);
+        return ($this->blocks[$cp >> 8] ?? $this->buildBlock($cp >> 8))[$cp & 0xFF] === '1';
+    }
+
+    private function buildBlock(int $number): string
+    {
+        $ranges = $this->ranges;
+        $next = $number << 8;
+        $end = $next + 0xFF;
+
+        // binary search: the first range that does not end before the block
+        $low = 0;
+        $high = \count($ranges) >> 1;
+        while ($low < $high) {
+            $mid = ($low + $high) >> 1;
+            if ($ranges[$mid * 2 + 1] < $next) {
+                $low = $mid + 1;
+            } else {
+                $high = $mid;
+            }
         }
 
-        return $this->cache[$cp];
+        $block = '';
+        for ($i = $low * 2, $n = \count($ranges); $i < $n && $ranges[$i] <= $end; $i += 2) {
+            $from = \max($ranges[$i], $next);
+            $to = \min($ranges[$i + 1], $end);
+            $block .= \str_repeat('0', $from - $next) . \str_repeat('1', $to - $from + 1);
+            $next = $to + 1;
+        }
+
+        return $this->blocks[$number] = $block === '' ? self::NONE_OF_256 : $block . \str_repeat('0', $end + 1 - $next);
     }
 
     /**
@@ -414,7 +448,7 @@ final class UnicodeSet implements Matcher
             }
         }
         $c = $offset < $text->gap ? $text->left[$offset] : $text->right[$text->last - $offset];
-        if ($this->cache[$c] ?? $this->contains($c)) {
+        if (($this->blocks[$c >> 8] ?? $this->buildBlock($c >> 8))[$c & 0xFF] === '1') {
             $offset += $forward ? 1 : -1;
 
             return true;
