@@ -22,7 +22,7 @@ final class Locales
     /** @var array{defaultScript: array<string, string>, parent: array<string, string>, language3: array<string, string>}|null */
     private static $data;
 
-    /** @var array<string, string|false> */
+    /** @var array<string, string|false> at most 1,000 specs: also those of invalid IDs */
     private static $cache = [];
 
     /**
@@ -32,6 +32,9 @@ final class Locales
     {
         if (!isset(self::$cache[$spec])) {
             $name = self::canonicalName($spec);
+            if (\count(self::$cache) >= 1000) {
+                self::$cache = [];
+            }
             self::$cache[$spec] = $name !== null && self::opensBundle($name) ? $name : false;
         }
 

@@ -25,7 +25,7 @@ final class NormalizationTransliterator extends BaseTransliterator
     /** @var array<int, int>|null */
     private static $fcd16;
 
-    /** @var array<string, int|null> */
+    /** @var array<string, int|null> at most 10,000 pairs of characters that stood next to each other */
     private static $composites = [];
 
     public function __construct(string $id, int $form)
@@ -254,6 +254,9 @@ final class NormalizationTransliterator extends BaseTransliterator
         if (!\array_key_exists($key, self::$composites)) {
             $composed = \Normalizer::normalize(UTF8::chr($a) . UTF8::chr($b), \Normalizer::FORM_C);
             $cps = \is_string($composed) ? UTF8::codepoints($composed) : [];
+            if (\count(self::$composites) >= 10000) {
+                self::$composites = [];
+            }
             self::$composites[$key] = \count($cps) === 1 ? $cps[0] : null;
         }
 

@@ -9,6 +9,7 @@ use Voku\Transliterator\Icu\IntlError;
 use Voku\Transliterator\Icu\Registry;
 use Voku\Transliterator\Icu\RuleSyntaxException;
 use Voku\Transliterator\Icu\Text;
+use voku\helper\UTF8;
 
 /**
  * Polyfill of ext-intl's \Transliterator: ICU's transliteration engine and ICU 74's rules, in plain PHP.
@@ -63,7 +64,7 @@ final class Transliterator
         if (!self::checkDirection($direction, 'create', $error)) {
             return null;
         }
-        if (!TransliteratorId::isValidUtf8($id)) {
+        if (!UTF8::is_utf8($id)) {
             $error->set('U_INVALID_CHAR_FOUND', 'String conversion of id to UTF-16 failed');
 
             return null;
@@ -91,7 +92,7 @@ final class Transliterator
         if (!self::checkDirection($direction, 'createFromRules', $error)) {
             return null;
         }
-        if (!TransliteratorId::isValidUtf8($rules)) {
+        if (!UTF8::is_utf8($rules)) {
             $error->set('U_INVALID_CHAR_FOUND', 'String conversion of rules to UTF-16 failed');
 
             return null;
