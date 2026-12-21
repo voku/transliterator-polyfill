@@ -96,5 +96,49 @@ jobs:
                   report('ASCII strict cold/warm '.$s,base64_decode($warm),base64_decode($cold));
               }
           }
+          // Compare only simple Latin rules as candidate data, never as acceptance of all ICU policies.
+          $rules = file_get_contents(__DIR__.'/polyfill/resources/translit/rules/Latin_ASCII.txt');
+          preg_match_all('/(?:^|(?<=;))\\s*([^\\s;]) → ([A-Za-z]+) ;/u', $rules, $rulesets, PREG_SET_ORDER);
+          $count = ['total'=>0,'default_map_differences'=>0,'bank_differences'=>0];
+          $examples = 0;
+          foreach ($rulesets as $rule) {
+              list(,$input,$expected) = $rule;
+              $count['total']++;
+              $map = ASCII::to_ascii($input, 'en');
+              $bank = ASCII::to_transliterate($input);
+              if ($map !== $expected) { $count['default_map_differences']++; }
+              if ($bank !== $expected) { $count['bank_differences']++; }
+              if (($map !== $expected || $bank !== $expected) && $examples++ < 35) {
+                  echo json_encode(['latin_rule'=>$input,'default_map'=>$map,'bank'=>$bank,'icu_rule'=>$expected], JSON_UNESCAPED_UNICODE), PHP_EOL;
+              }
+          }
+          echo json_encode(['latin_rule_counts'=>$count]), PHP_EOL;
+          // German fixture: check each against the German contract, not the generic column.
+          foreach (file(__DIR__.'/polyfill/tests/fixtures/icu-conformance/suites/de-t-de-d0-ascii.tsv',FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) as $line) {
+              if ($line[0] === '#') { continue; }
+              list($source,$expected) = explode("\t",$line);
+              report('German fixture '.$source, ASCII::to_ascii($source,'de'),$expected);
+          }
+          foreach (['ǆ','ß','ﬃ','ᾀ','𐖗','ꟁ','ǅάŉA',"AΣ\u{0345}","aʼ-ŉ'"] as $s) {
+              report('title candidate '.$s,UTF8::titlecase($s), T::transliterate('Any-Title',$s));
+          }
+          // Compare throughput of the existing lenient encoder to the strict polyfill path on valid scalars only.
+          $strict = new ReflectionMethod(T::class,'toUtf8');
+          $strict->setAccessible(true);
+          foreach (['small'=>[65,233,0x1F600], 'ASCII'=>array_fill(0,20000,65), 'mixed'=>array_merge(array_fill(0,10000,233),array_fill(0,10000,0x1F600)), 'distinct'=>range(0x10000,0x14E1F)] as $name=>$cps) {
+              $baseline = UTF8::string($cps);
+              $actual = $strict->invoke(null,$cps);
+              if ($baseline !== $actual) { throw new RuntimeException('scalar output mismatch '.$name); }
+              $iterations = $name === 'small' ? 10000 : 20;
+              $timings = [];
+              foreach (['utf8','polyfill'] as $candidate) {
+                  $start = microtime(true);
+                  for ($i=0;$i<$iterations;$i++) {
+                      $out = $candidate === 'utf8' ? UTF8::string($cps) : $strict->invoke(null,$cps);
+                  }
+                  $timings[$candidate] = round((microtime(true)-$start)*1000,3);
+              }
+              echo json_encode(['bulk_benchmark'=>$name,'iterations'=>$iterations,'ms'=>$timings,'peak_bytes'=>memory_get_peak_usage(true)]), PHP_EOL;
+          }
           PHP
           php probe.php
