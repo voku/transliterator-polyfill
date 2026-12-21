@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.1 (2026-12-21)
 
 - Less memory in long-running processes ([#33](https://github.com/voku/transliterator-polyfill/issues/33)); every
   result is the same:
