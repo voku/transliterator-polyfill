@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.2 (unreleased)
+## 0.4.2 (2026-12-22)
 
 - Requires voku/portable-utf8 7.1.5 and leaves more to it ([#32](https://github.com/voku/transliterator-polyfill/issues/32));
   every result is the same:
