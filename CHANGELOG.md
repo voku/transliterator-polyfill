@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.3 (unreleased)
+
+- Requires voku/portable-utf8 7.1.7, whose `strtolower()` and `strtoupper()` have a fast path for ASCII: our own in
+  `Any-Lower`, `Any-Upper` and `Any-Title` is gone. Every result is the same, and the CPU instructions are, too (+0.1 %).
+
 ## 0.4.2 (2026-12-22)
 
 - Requires voku/portable-utf8 7.1.5 and leaves more to it ([#32](https://github.com/voku/transliterator-polyfill/issues/32));
