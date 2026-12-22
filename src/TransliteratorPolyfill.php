@@ -114,7 +114,7 @@ final class TransliteratorPolyfill
             $transliterator->transliterateText($text, $startIndex, $limit);
         }
 
-        $result = self::toUtf8($text->codePoints());
+        $result = Text::encode($text->codePoints());
         if ($result === null) {
             $error->set('U_INVALID_CHAR_FOUND', 'Error converting value to UTF-8');
             $own->set('U_INVALID_CHAR_FOUND', 'Error converting value to UTF-8');
@@ -200,49 +200,6 @@ final class TransliteratorPolyfill
         }
 
         return $text->length();
-    }
-
-    /**
-     * UTF-8 of the transliterated code points: surrogate pairs join again, a lone surrogate does not convert.
-     *
-     * @param array<int, int> $codePoints
-     */
-    private static function toUtf8(array $codePoints): ?string
-    {
-        if ($codePoints === []) {
-            return '';
-        }
-        if (\max($codePoints) < 0x80) {
-            return \pack('C*', ...$codePoints);
-        }
-        if (\function_exists('mb_convert_encoding')) {
-            $utf32 = \pack('N*', ...$codePoints);
-            // false for a surrogate: a pair has to be joined below, a lone one is an error
-            if (\mb_check_encoding($utf32, 'UTF-32BE')) {
-                return (string) \mb_convert_encoding($utf32, 'UTF-8', 'UTF-32BE');
-            }
-        }
-        $out = '';
-        $count = \count($codePoints);
-        for ($i = 0; $i < $count; ++$i) {
-            $c = $codePoints[$i];
-            if ($c < 0x80) {
-                $out .= \chr($c);
-
-                continue;
-            }
-            if ($c >= 0xD800 && $c <= 0xDFFF) {
-                $next = $codePoints[$i + 1] ?? 0;
-                if ($c > 0xDBFF || $next < 0xDC00 || $next > 0xDFFF) {
-                    return null;
-                }
-                $c = 0x10000 + (($c - 0xD800) << 10) + ($next - 0xDC00);
-                ++$i;
-            }
-            $out .= UTF8::chr($c);
-        }
-
-        return $out;
     }
 
     /**

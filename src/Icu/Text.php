@@ -39,9 +39,6 @@ final class Text
      */
     public $seen;
 
-    /** @var array<int, string> UTF-8 by code point, for toString() */
-    private static $chars = [];
-
     /**
      * @param list<int> $codePoints
      */
@@ -71,42 +68,28 @@ final class Text
         return $char;
     }
 
-    public function toString(): string
-    {
-        $out = '';
-        foreach ($this->left as $c) {
-            $out .= self::$chars[$c] ?? self::cacheChar($c);
-        }
-        for ($k = \count($this->right) - 1; $k >= 0; --$k) {
-            $c = $this->right[$k];
-            $out .= self::$chars[$c] ?? self::cacheChar($c);
-        }
-
-        return $out;
-    }
-
     /**
-     * UTF-8 of [$start, $limit).
+     * UTF-8 of code points: surrogate pairs join; null if there is a lone surrogate, which UTF8::string() leaves out.
+     *
+     * @param array<int, int> $codePoints
      */
-    public function utf8(int $start, int $limit): string
+    public static function encode(array $codePoints): ?string
     {
-        $out = '';
-        for ($i = $start; $i < $limit; ++$i) {
-            $c = $i < $this->gap ? $this->left[$i] : $this->right[$this->last - $i];
-            $out .= self::$chars[$c] ?? self::cacheChar($c);
+        $string = UTF8::string($codePoints);
+        if ($codePoints === [] || \max($codePoints) < 0xD800 || UTF8::strlen($string) === \count($codePoints)) {
+            return $string;
         }
 
-        return $out;
-    }
-
-    private static function cacheChar(int $c): string
-    {
-        if (\count(self::$chars) >= 0x10000) {
-            self::$chars = [];
+        // fewer characters than code points: there are surrogates
+        $high = false;
+        foreach ($codePoints as $c) {
+            if ($high !== ($c >= 0xDC00 && $c <= 0xDFFF)) {
+                return null;
+            }
+            $high = $c >= 0xD800 && $c <= 0xDBFF;
         }
 
-        // "" for what is no code point, as the concatenation of UTF8::chr()'s "null" gave before
-        return self::$chars[$c] = (string) UTF8::chr($c);
+        return $high ? null : $string;
     }
 
     public function length(): int
