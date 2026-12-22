@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.4.2 (unreleased)
+
+- Requires voku/portable-utf8 7.1.5 and leaves more to it ([#32](https://github.com/voku/transliterator-polyfill/issues/32));
+  every result is the same:
+  - `Any-Title` takes its mappings from `UTF8::titlecase()`; our own table (`resources/unicode/title.php`) is gone.
+  - Code points become UTF-8 with `UTF8::string()`, in one place instead of three; only the check for lone
+    surrogates, which `UTF8::string()` leaves out, is ours.
+  - The cache of characters is gone. It held up to 65,536 characters for the life of the process: about 2 MB after a
+    text with all characters of the first Chinese block, up to 4 MB with other scripts.
+  - What it costs: most calls take 2 to 12 % more CPU instructions, a few are faster (`Any-Upper` on 4,000 Russian
+    characters: 4 % fewer). The worst case is `NFC` of a short Japanese text (43 % more), which goes down to 7 % with the
+    faster `UTF8::string()` after portable-utf8 7.1.5; `NFC` and `NFKC` of long texts are faster than before then.
+
 ## 0.4.1 (2026-12-21)
 
 - Less memory in long-running processes ([#33](https://github.com/voku/transliterator-polyfill/issues/33)); every

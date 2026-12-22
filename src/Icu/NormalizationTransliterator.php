@@ -57,8 +57,8 @@ final class NormalizationTransliterator extends BaseTransliterator
     }
 
     /**
-     * Normalizer::normalize() on the whole slice, in one call, if a character of it can change; if Normalizer
-     * refuses the text (a lone surrogate gives no valid UTF-8), on the pieces around it.
+     * Normalizer::normalize() on the whole slice, in one call, if a character of it can change; with a lone
+     * surrogate, which gives no UTF-8, on the pieces around it.
      *
      * @param list<int> $slice
      *
@@ -69,8 +69,8 @@ final class NormalizationTransliterator extends BaseTransliterator
         $inert = $this->inert();
         foreach ($slice as $c) {
             if ($c >= $inert) {
-                $string = (new Text($slice))->toString();
-                $normalized = \Normalizer::normalize($string, $this->form);
+                $string = Text::encode($slice);
+                $normalized = $string === null ? null : \Normalizer::normalize($string, $this->form);
                 if (!\is_string($normalized)) {
                     return $this->normalizePieces($slice);
                 }
@@ -130,7 +130,8 @@ final class NormalizationTransliterator extends BaseTransliterator
                 ++$i;
             }
             $piece = \array_slice($slice, $start, $i - $start);
-            $normalized = \Normalizer::normalize((new Text($piece))->toString(), $this->form);
+            $string = Text::encode($piece);
+            $normalized = $string === null ? null : \Normalizer::normalize($string, $this->form);
             if (\is_string($normalized)) {
                 $normalizedPiece = UTF8::codepoints($normalized);
                 $changed = $changed || $normalizedPiece !== $piece;
@@ -270,7 +271,8 @@ final class NormalizationTransliterator extends BaseTransliterator
      */
     private static function nfd(array $cps): array
     {
-        $normalized = \Normalizer::normalize((new Text($cps))->toString(), \Normalizer::FORM_D);
+        $string = Text::encode($cps);
+        $normalized = $string === null ? null : \Normalizer::normalize($string, \Normalizer::FORM_D);
 
         return \is_string($normalized) ? UTF8::codepoints($normalized) : $cps;
     }

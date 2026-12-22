@@ -10,10 +10,9 @@ use voku\helper\UTF8;
  * Any-Lower, Any-Upper and Any-Title with full case mappings in the root locale (ICU's CaseMapTransliterator and
  * TitlecaseTransliterator).
  *
- * The lower- and uppercase mappings come from voku/portable-utf8 (UTF8::strtolower() / UTF8::strtoupper(): the default
- * mappings of Unicode 15.1 on every PHP version, with or without mbstring), one call per run of characters; only the
- * titlecase mappings that differ from the uppercase ones are our own data. The final sigma, whose context may reach
- * beyond the run, is mapped here.
+ * The mappings come from voku/portable-utf8 (UTF8::strtolower(), UTF8::strtoupper() and UTF8::titlecase(): the default
+ * mappings of Unicode 15.1 on every PHP version, with or without mbstring), lower- and uppercase with one call per run
+ * of characters. The final sigma, whose context may reach beyond the run, is mapped here.
  *
  * @internal
  */
@@ -25,9 +24,6 @@ final class CaseTransliterator extends BaseTransliterator
 
     /** @var "lower"|"upper"|"title" */
     private $mode;
-
-    /** @var array<int, string>|null */
-    private static $title;
 
     /** @var array<int, list<int>> the titlecase mappings used so far */
     private static $titleCache = [];
@@ -121,20 +117,17 @@ final class CaseTransliterator extends BaseTransliterator
         }
 
         $unassigned = [];
-        $chars = [];
+        $lines = [];
         $ranges = UnicodeProperties::ranges('Cn', null);
         for ($k = 0, $n = \count($ranges); $k < $n && $ranges[$k] <= 0x1FFFF; $k += 2) {
             for ($c = $ranges[$k], $last = \min($ranges[$k + 1], 0x1FFFF); $c <= $last; ++$c) {
                 $unassigned[] = $c;
-                // no surrogates, all at least U+0378
-                $chars[] = $c < 0x800
-                    ? \chr(0xC0 | ($c >> 6)) . \chr(0x80 | ($c & 0x3F))
-                    : ($c < 0x10000
-                        ? \chr(0xE0 | ($c >> 12)) . \chr(0x80 | (($c >> 6) & 0x3F)) . \chr(0x80 | ($c & 0x3F))
-                        : \chr(0xF0 | ($c >> 18)) . \chr(0x80 | (($c >> 12) & 0x3F)) . \chr(0x80 | (($c >> 6) & 0x3F)) . \chr(0x80 | ($c & 0x3F)));
+                $lines[] = $c;
+                $lines[] = 0x0A;
             }
         }
-        $text = \implode("\n", $chars);
+        $text = UTF8::string($lines);
+        $chars = \explode("\n", $text);
 
         $newer = [];
         $targets = [];
@@ -173,7 +166,8 @@ final class CaseTransliterator extends BaseTransliterator
      */
     private static function mapRun(Text $text, Position $pos, int $start, int $end, bool $lower): int
     {
-        $run = $text->utf8($start, $end);
+        // without surrogates: isSpecial()
+        $run = UTF8::string($text->slice($start, $end));
         if (\strlen($run) === $end - $start) {
             // ASCII (e.g. most words in Any-Title): only A-Z / a-z change, and as many bytes come back
             $mapped = $lower
@@ -227,13 +221,7 @@ final class CaseTransliterator extends BaseTransliterator
         if (isset(self::$titleCache[$c])) {
             return self::$titleCache[$c];
         }
-        if (self::$title === null) {
-            /** @var array<int, string> $data */
-            $data = require __DIR__ . '/../../resources/unicode/title.php';
-            self::$title = $data;
-        }
-        $string = self::$title[$c] ?? UTF8::strtoupper(Text::char($c));
-        $title = UTF8::codepoints($string);
+        $title = UTF8::codepoints(UTF8::titlecase(Text::char($c)));
         if (\count(self::$titleCache) < 1000) {
             self::$titleCache[$c] = $title;
         }

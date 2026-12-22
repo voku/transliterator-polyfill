@@ -72,7 +72,45 @@ final class TextTest extends \PHPUnit\Framework\TestCase
 
         static::assertSame(\count($expected), $text->length());
         static::assertSame($expected, $text->codePoints());
-        static::assertSame(\implode('', \array_map('chr', $expected)), $text->toString());
+        static::assertSame(\implode('', \array_map('chr', $expected)), Text::encode($text->codePoints()));
+    }
+
+    /**
+     * @return array<string, array{array<int, int>, string|null}>
+     */
+    public static function provideCodePoints(): array
+    {
+        // more than UTF8::string() takes one by one
+        $long = \array_fill(0, 40, 0x4E00);
+        $longString = \str_repeat("\u{4E00}", 40);
+
+        return [
+            'empty' => [[], ''],
+            'ASCII' => [[0x61, 0x0, 0x62], "a\0b"],
+            'BMP' => [[0x61, 0xE9, 0x4E00, 0xFFFF], "a\u{E9}\u{4E00}\u{FFFF}"],
+            'supplementary' => [[0x1F600, 0x10FFFF], "\u{1F600}\u{10FFFF}"],
+            'surrogate pair' => [[0xD83D, 0xDE00], "\u{1F600}"],
+            'two surrogate pairs' => [[0xD83D, 0xDE00, 0xD83D, 0xDE01], "\u{1F600}\u{1F601}"],
+            'surrogate pair in a long text' => [\array_merge($long, [0xD83D, 0xDE00], $long), $longString . "\u{1F600}" . $longString],
+            'high surrogate' => [[0x61, 0xD83D], null],
+            'high surrogate before a letter' => [[0xD83D, 0x61], null],
+            'low surrogate' => [[0xDE00, 0x61], null],
+            'surrogates in the wrong order' => [[0xDE00, 0xD83D], null],
+            'high surrogate before a pair' => [[0xD83D, 0xD83D, 0xDE00], null],
+            'low surrogate after a pair' => [[0xD83D, 0xDE00, 0xDE00], null],
+            'low surrogate in a long text' => [\array_merge($long, [0xDE00], $long), null],
+        ];
+    }
+
+    /**
+     * @dataProvider provideCodePoints
+     *
+     * @param array<int, int> $codePoints
+     */
+    #[\PHPUnit\Framework\Attributes\DataProvider('provideCodePoints')]
+    public function testEncode(array $codePoints, ?string $expected): void
+    {
+        static::assertSame($expected, Text::encode($codePoints));
     }
 
     /**

@@ -75,12 +75,4 @@ abstract class BaseTransliterator
 
         return $pos->limit;
     }
-
-    public function transliterateString(string $string): string
-    {
-        $text = Text::fromString($string);
-        $this->transliterateRange($text, 0, $text->length());
-
-        return $text->toString();
-    }
 }
