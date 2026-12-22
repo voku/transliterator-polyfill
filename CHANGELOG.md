@@ -10,8 +10,9 @@
   - The cache of characters is gone. It held up to 65,536 characters for the life of the process: about 2 MB after a
     text with all characters of the first Chinese block, up to 4 MB with other scripts.
   - What it costs: most calls take 2 to 12 % more CPU instructions, a few are faster (`Any-Upper` on 4,000 Russian
-    characters: 4 % fewer). The worst case is `NFC` of a short Japanese text (43 % more), which goes down to 7 % with the
+    characters: 4 % fewer). The worst case is `NFC` of a short Japanese text (43 % more), which goes down to 8 % with the
     faster `UTF8::string()` after portable-utf8 7.1.5; `NFC` and `NFKC` of long texts are faster than before then.
+    `NFC` of a short text with emoji takes 24 % more, and still 17 % with the faster method.
 
 ## 0.4.1 (2026-12-21)
 
