@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.3 (unreleased)
+## 0.4.3 (2026-12-23)
 
 - Requires voku/portable-utf8 7.1.7, whose `strtolower()` and `strtoupper()` have a fast path for ASCII: our own in
   `Any-Lower`, `Any-Upper` and `Any-Title` is gone. Every result is the same. In CPU instructions (PHP 8.3), `Any-Lower`
