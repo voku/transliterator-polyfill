@@ -18,10 +18,6 @@ use voku\helper\UTF8;
  */
 final class CaseTransliterator extends BaseTransliterator
 {
-    private const ASCII_UPPER = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
-
-    private const ASCII_LOWER = 'abcdefghijklmnopqrstuvwxyz';
-
     /** @var "lower"|"upper"|"title" */
     private $mode;
 
@@ -168,17 +164,6 @@ final class CaseTransliterator extends BaseTransliterator
     {
         // without surrogates: isSpecial()
         $run = UTF8::string($text->slice($start, $end));
-        if (\strlen($run) === $end - $start) {
-            // ASCII (e.g. most words in Any-Title): only A-Z / a-z change, and as many bytes come back
-            $mapped = $lower
-                ? \strtr($run, self::ASCII_UPPER, self::ASCII_LOWER)
-                : \strtr($run, self::ASCII_LOWER, self::ASCII_UPPER);
-            if ($mapped === $run) {
-                return $end;
-            }
-
-            return self::replace($text, $pos, $start, $end, \array_map('\ord', \str_split($mapped)));
-        }
         $mapped = $lower ? UTF8::strtolower($run) : UTF8::strtoupper($run);
         if ($mapped === $run) {
             return $end;

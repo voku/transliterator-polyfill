@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.3 (2026-12-23)
+
+- Requires voku/portable-utf8 7.1.7, whose `strtolower()` and `strtoupper()` have a fast path for ASCII: our own in
+  `Any-Lower`, `Any-Upper` and `Any-Title` is gone. Every result is the same. In CPU instructions (PHP 8.3), `Any-Lower`
+  and `Any-Upper` take 0.2 to 0.3 % less, and `Any-Title` takes 0.7 to 1.3 % more.
+
 ## 0.4.2 (2026-12-22)
 
 - Requires voku/portable-utf8 7.1.5 and leaves more to it ([#32](https://github.com/voku/transliterator-polyfill/issues/32));
